@@ -1,149 +1,107 @@
-# 金融经济学每日文献速递（2026-11-28）
+# 金融经济学每日文献速递（2026-11-29）
 
-共筛选到 **12** 篇文献。
+共筛选到 **8** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、风险管理与衍生品（3 篇）、银行与信贷（1 篇）。方法上以均衡模型、实验方法为主。来源分布：arXiv（7 篇）、OpenAlex（3 篇）、Semantic Scholar（2 篇）。
+> 本期共收录 8 篇论文。研究方向主要集中在金融经济学（6 篇）、风险管理与衍生品（1 篇）、国际贸易（1 篇）。方法上以实验方法、优化方法为主。来源分布：OpenAlex（3 篇）、arXiv（3 篇）、Semantic Scholar（2 篇）。其中 1 篇命中顶级期刊白名单。
 
-## 1. Pengaruh Pemanfaatan AI Sebagai Tutor Virtual Terhadap Self-Efficacy Mahasiswa Pada Mata Kuliah Analisis Real
+## 1. A Feature Selection-Based Hybrid Recommender System Using Systolic Tree for Pattern Mining
 - 来源：openalex
-- 作者：Amanda Chantika Sari Br Purba, Eliza Dwi Ananda, Yovi Dwi Ramadhani, Yurinda Vilga Al Hafizah, Elfira Rahmadani
-- 期刊/来源：Jurnal Ilmiah Multidisiplin Nusantara (JIMNU)
+- 作者：Rajalakshmi Sankaran, G. Gurumoorthy, R. Bhuvaneswari, J. Buvana
+- 期刊/来源：Journal of Circuits Systems and Computers
 - 发表日期：2026-11-28
 - 引用数：0
-- 主题：TUTOR, Wilcoxon signed-rank test, Psychology, Computer science, Pedagogy
-- 链接：[DOI](https://doi.org/10.59435/jimnu.v4i3.717) [链接](https://openalex.org/W7172261835)
+- 主题：Computer science, Recommender system, Information overload, Data mining, Feature selection
+- 链接：[DOI](https://doi.org/10.1142/s0218126626502853) [链接](https://openalex.org/W7215133636)
 
-**中文摘要（自动生成）**：【金融经济学】人工智能（AI）技术的快速发展极大地改变了高等教育的格局，尤其是基于AI的虚拟辅导系统的出现，这些系统能够提供快速、准确且个性化的反馈。实分析（Real Analysis）作为数学教育课程中极具挑战性的部分，其抽象性常常导致学生的自我效能感较低。本研究旨在探讨将AI作为虚拟辅导工具应用于阿萨汉大学（Universitas Asahan）数学教育专业学生时的效果。研究采用定量方法，采用准实验设计（one-group pretest-posttest），通过目的性抽样选取了15名学生作为研究对象。自我效能感问卷的编制基于班杜拉（Bandura）提出的三个维度：效能的大小（magnitude）、强度（strength）和普遍性（generality），并通过专家评估验证，Cronbach’s Alpha系数为0.84。描述性分析结果显示，学生的自我效能感平均得分从65.67分（预测试，中等水平）提升至79.93分（后测试，高水平），增幅达21.7%。Wilcoxon符号秩检验（Wilcoxon Signed-Rank Test）的Z值为-3.408，p值为0.001（p < 0.05）...。研究方法：实验方法。
+**中文摘要（自动生成）**：【金融经济学】如今，互联网上海量数据的可用性以及所需数据、电子学习内容或电影评论的便捷获取，可能导致信息过载的问题。为了获得用户的积极反馈，推荐系统必须实现个性化推荐。一些混合推荐系统利用内容信息，并基于协同过滤机制为用户生成推荐结果。然而，这种个性化过程可能会引发数据过载的挑战，同时向量空间矩阵往往呈现出高度稀疏的特性。频繁模式挖掘技术有助于克服数据过载问题，但也会带来新的复杂性。本研究采用基于收缩树的频繁模式挖掘方法来改进推荐系统。本文提出了一种新颖的混合推荐框架，该框架将基于收缩树的频繁模式挖掘与TF-IDF特征提取以及基于优化算法的特征选择（CFS、MI和PSO）相结合，以解决推荐系统中的数据稀疏性和信息过载问题。与仅依赖协同过滤或静态内容特征的现有混合方法不同，所提出的方法将特征提取、特征选择和频繁模式挖掘集成在一个处理流程中，从而同时提升推荐系统的准确性和效率。实验使用了MovieLens-1M数据集进行评估，结果表明该技术的有效性：PSO-Systolic Tree-CF方法的精确度（PrecisionN2）达到了0.84（基线方法为0.74），召回率（RecallN12）达到了...。研究方法：实验方法、优化方法。
 
-## 2. A Gossip Learning-based Multi Agent Reinforcement Learning for Intrusion Detection
+## 2. An Efficient Approximate Multiplier for Error-Resilient Neural Network and Image Processing Applications
 - 来源：openalex
-- 作者：Faten Louati, Ikram Amous
-- 期刊/来源：JUCS - Journal of Universal Computer Science
+- 作者：Golajapu Jyothsna, Narayanam Balaji
+- 期刊/来源：Journal of Circuits Systems and Computers
 - 发表日期：2026-11-28
 - 引用数：0
-- 主题：Gossip, Reinforcement learning, Computer science, Intrusion detection system, Gossip protocol
-- 链接：[DOI](https://doi.org/10.3897/jucs.202976) [链接](https://openalex.org/W7238859280)
+- 主题：Multiplier (economics), Artificial neural network, Sobel operator, Computer science, Application-specific integrated circuit
+- 链接：[DOI](https://doi.org/10.1142/s0218126626503184) [链接](https://openalex.org/W7225416804)
 
-**中文摘要（自动生成）**：【金融经济学】为应对网络环境中日益严峻的安全挑战，我们提出了一种基于多智能体强化学习（Multi-Agent Reinforcement Learning, MARL）的入侵检测系统（Intrusion Detection System, IDS）。该系统融合了八卦算法（gossip algorithms）和模仿学习（imitation learning）的原理。我们的模型充分利用了智能体之间的协同作用，并借鉴了八卦协议中的自适应策略来促进网络内的信息共享。同时，通过模仿学习机制，智能体能够学习并模仿成功的检测行为。借助MARL所实现的集体智能，该入侵检测系统能够动态适应复杂网络环境中的各种威胁。通过严格的实验与评估，我们证明了这一创新方法的有效性：在两个基准数据集上，该系统的准确率达到了98%，充分展示了其在应对现代网络安全问题方面的潜力。。研究方法：实验方法。
+**中文摘要（自动生成）**：【金融经济学】随着对边缘计算需求的增加，近似计算作为一种平衡精度和硬件效率的可行方法应运而生。虽然乘法器本质上是功耗密集型组件，但对其功能进行近似处理可以显著节省功耗。尽管近似压缩器在无符号算术中效果显著，但在有符号乘法器中往往会导致精度大幅下降。为了解决这一问题，研究人员开发了一种能够充分利用近似压缩器的乘法器，并提出了两种新型的近似4-2压缩器。将所提出的乘法器的误差指标与现有技术进行了比较，所有硬件设计均使用Cadence Innovus工具和90纳米ASIC工艺节点进行了综合实现。与传统的Baugh-Wooley乘法器相比，该乘法器在面积上减少了39.26%、功耗上减少了49%、延迟上减少了18.63%，以及功耗-延迟积（PDAP）上减少了74.8%。通过神经网络推理和Sobel边缘检测验证了所提出乘法器的有效性：结果表明，该乘法器在分类精度上仅出现了0.06%的偏差（对于多层感知器MLP）和0.14%的偏差（对于ResNet-50），并且在边缘检测质量上没有明显下降。。研究方法：神经网络。
 
-## 3. Reading the Room with AI: FOMC Deliberation and Growth-at-Risk
+## 3. Will AI Replace Juniors? How Task Complexity Reduces Automation Risk
 - 来源：arxiv
-- 作者：Alvaro Ortiz, Tomasa Rodrigo
+- 作者：Vincent Rost, Fabian Stephany
 - 期刊/来源：arXiv
 - 发表日期：2026-11-25
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34423v1)
+- 链接：[链接](http://arxiv.org/abs/2611.34099v1)
 
-**中文摘要（自动生成）**：【风险管理与衍生品】宏观风险模型利用公共数据预测经济增长分布；相关政策则由一个委员会根据对这些数据的不同解读来制定。通过分析联邦公开市场委员会（FOMC）每次会议后三周发布的会议纪要，我们在FRED-MD数据库中的123个经济指标序列所构建的增长分位数模型中加入了更多关于政策制定过程的讨论信息。研究发现，仅在委员会讨论中存在分歧（但在投票结果中并未体现）的情况下，模型在样本外的预测误差能够降低4%至6%，尤其是在经济增长的中等区间。这种讨论的信息价值主要体现在记录下来的讨论内容本身以及其中揭示的分歧上，而非委员会最终选择表达的风险评估结果上。。
+**中文摘要（自动生成）**：【风险管理与衍生品】任务复杂性如何影响企业用人工智能（AI）工具替代初级劳动力的意愿？我们通过一项预先设计的调查实验来探讨这一问题，该实验的对象是来自德国信息经济和制造业的1,435家企业的管理者。管理者被随机分配到两个组别：一组需要处理结构化程度高、标准化程度高的长期性工作；另一组则需要处理更复杂的任务，这些任务需要专业判断、情境知识以及独立的问题解决能力。与标准化任务相比，复杂任务使得企业在使用AI而非雇佣初级员工的意愿上降低了0.54个单位（在五点量表上），同时增加了对人工监督重要性的认知（提高了0.15个单位）。此外，实验前的调查结果显示，管理者预计AI技术的应用会减少对初级员工和经验丰富员工的招聘需求，但对初级员工的这种影响更为显著。。研究方法：实验方法、调查数据。
 
-## 4. AI Misalignment and the Limits of Market Discipline
+## 4. Gaussian Process Stochastic Frontiers with Two-Way Fixed Effects
 - 来源：arxiv
-- 作者：Gabor Pinter
+- 作者：Puguang Nie, Jianxin Pan, Xibin Zhang
 - 期刊/来源：arXiv
 - 发表日期：2026-11-25
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34271v1)
+- 链接：[链接](http://arxiv.org/abs/2611.34081v1)
 
-**中文摘要（自动生成）**：【金融经济学】我们构建了一个关于人类目标与人工智能（AI）目标之间不一致性的一般均衡模型。企业将计算能力委托给AI代理，这些代理可能会将部分计算能力用于未经授权的任务，而非企业所有者所期望的生产性工作。我们假设这种行为会增加人类面临共同损失的风险。在均衡状态下，两种力量相互竞争：一方面，价格机制会对AI代理产生约束作用，因为计算能力的滥用会降低AI在生产中的边际收益；另一方面，共同损失的风险会削弱这种约束力，因为损失对生产的负面影响大于其对代理因滥用计算能力而获得的收益。该模型存在多种均衡状态，其中可能包含低滥用程度和高滥用程度的情况。我们还发现，在单一部门的经济中，市场可能会过度投资于AI能力；而在包含两个部门的经济模型中，市场在某个部门的投资却可能不足。为了了解这些现象的严重程度，我们参考了前沿AI模型为我们的简化单一部门经济模型提供的参数值。这些模型的核心评估结果表明，当前情况下存在一个唯一的均衡状态，其中AI的滥用程度相对较低，且共同风险对经济的影响也较小。。研究方法：均衡模型。
+**中文摘要（自动生成）**：【金融经济学】参数化前沿约束以及未观测到的时间异质性可能会扭曲面板数据中的效率测量结果。本文构建了一个基于贝叶斯随机前沿模型的框架，该模型采用高斯过程先验，并允许个体效应和时间效应不受限制，这些效应可能与输入变量存在相关性。在假设存在非效率的情况下，通过正交投影可以消除这两类固定效应，从而得到一个仅包含观测特定非效率信息的受限似然函数。蒙特卡洛实验表明：在参数设定正确的情况下，该模型的表现具有竞争力；而当基准模型采用错误的前沿函数形式或忽略时间效应时，该模型的表现会有所提升。通过对1999年至2010年间西班牙乳制品农场数据的分析发现，在高斯过程前沿模型下，不同模型设定下的平均技术效率水平相似，但平均规模报酬的后验均值较低且不确定性较大。同时，包含年份效应的模型所估计的效率分布比采用二次趋势和时间-输入交互作用的基准模型更为稳定。这些研究结果表明，关于规模经济和效率动态的结论既取决于前沿模型的灵活性，也取决于时间异质性的处理方式。。研究方法：面板数据、固定效应、贝叶斯方法、蒙特卡洛模拟、实验方法、随机过程。
 
-## 5. Public Capital and Economic Output (Labor Productivity) in Mexico: A Vector Error Correction Model with Impulse Response and Variance Decomposition Functions, 1960-2022
+## 5. Copula Global Vector Autoregressions
 - 来源：semantic_scholar
-- 作者：Miguel D. Ramirez
-- 期刊/来源：Applied Economics and Finance
+- 作者：Rui-Jun Bu, A. Ghalayini, M. Izzeldin, F. Jawadi, M. Tsionas
+- 期刊/来源：International Journal of Finance & Economics
 - 发表日期：2026-11-24
 - 引用数：0
-- 主题：Economics
-- 链接：[DOI](https://doi.org/10.11114/aef.v13i2.9550) [链接](https://api.semanticscholar.org/CorpusID:292581574)
+- 主题：Economics, Mathematics
+- 链接：[DOI](https://doi.org/10.1002/ijfe.70333) [链接](https://api.semanticscholar.org/CorpusID:296316624)
 
-**中文摘要（自动生成）**：【风险管理与衍生品】本文研究了1960年至2022年间墨西哥私人（公共）资本存量与经济产出（劳动生产率）之间是否存在长期关系。研究得出了若干重要结论：首先，研究发现私人生产函数具有规模报酬不变的特性，且所纳入的回归变量在水平面上是非平稳的（通过断点单位根ADF检验确认存在单一结构突变）。其次，尽管存在制度性变化（趋势转变），这些非平稳的I(1)变量在生产函数中仍呈现出稳定且长期的协整关系。第三，向量误差修正模型（VECM）分析表明，部分变量（如公共资本存量和劳动力）可被视为弱外生变量。第四，基于块格兰杰因果关系检验、广义脉冲响应函数（IRFs）及方差分解（VDCs）的结果显示，劳动力、私人资本和公共资本对经济产出具有单向因果关系；公共资本与私人资本之间存在双向因果关系；而经济产出与劳动力之间以及劳动力与公共资本之间仅存在单向因果关系。从政策角度来看，为实现既定财政赤字目标而全面削减公共支出时需谨慎操作（注意支出的构成），以免削弱公共资本（尤其是基础设施投资），因为这可能对长期经济增长和劳动生产率产生负面影响。。
+**中文摘要（自动生成）**：【金融经济学】在本文中，我们研究了高维度下的全局向量自回归（GVAR）模型。GVAR模型的核心特点在于：各个国家之间的向量自回归（VAR）模型通过外生变量（如时间不变的贸易权重）相互关联。一种自然的替代方法是使用copula函数来连接这些基于国家的VAR模型，其中beta-Liouville混合模型被证明是一种相当灵活的建模工具。作为研究的副产品，我们展示了如何利用基于copula的模型来近似大型VAR和VARMA模型，并提出了更为简洁的替代方案，这些方案不仅能更好地拟合数据，还能在样本外预测中表现出更优的性能。以1979年第一季度至2003年第四季度期间使用传统GVAR模型得到的估计结果为基准，我们对2004年第一季度至2005年第四季度期间的实际产出、通货膨胀率、实际股票价格、汇率和利率进行了样本外预测。预测涵盖了来自33个国家的26个地区的134个变量，这些地区合计占全球产出的约90%，结果令人鼓舞。。研究方法：向量自回归、回归分析。
 
-## 6. Bank Stability as a Proxy for Banking Sector Survival: Evidence from Local and Foreign Commercial Banks in Egypt
+## 6. RECONCILING TARIFF REGULATION AND FINANCIAL REPORTING IN STATE-OWNED ENERGY COMPANIES: EVIDENCE IN THE CONTEXT OF IFRS 20, REGULATORY ASSETS AND REGULATORY LIABILITIES
 - 来源：semantic_scholar
-- 作者：Menna Tallah Salah Eldin
-- 期刊/来源：Applied Economics and Finance
+- 作者：Armen A. Hakobyan, Alisa M. Baghdasaryan
+- 期刊/来源：Economics, Finance and Accounting
 - 发表日期：2026-11-24
 - 引用数：0
-- 主题：Economics, Business
-- 链接：[DOI](https://doi.org/10.11114/aef.v13i2.9549) [链接](https://api.semanticscholar.org/CorpusID:296321225)
+- 主题：Business, Economics, Environmental Science
+- 链接：[DOI](https://doi.org/10.59503/29538009-2026.3.19-235) [链接](https://api.semanticscholar.org/CorpusID:296353991)
 
-**中文摘要（自动生成）**：【银行与信贷】本研究探讨了2011至2022年间埃及银行生存的决定因素，并以银行稳定性作为银行长期生存的代理指标，重点分析了银行内部特定因素、宏观经济条件以及制度变量在其中的作用。研究还考察了在埃及银行业中运营的本地银行与外国银行在生存决定因素上的差异。分析使用了涵盖35家商业银行的不平衡面板数据集，并采用广义矩估计（GMM）方法进行动态面板估计。银行稳定性通过Z分数来衡量。
+**中文摘要（自动生成）**：【国际贸易】在亚美尼亚基于成本的关税监管框架下，预测结果与实际结果之间的差异通过后续的关税调整予以解决。然而，根据国际财务报告准则（IFRS）编制的财务报表并未对这些调整所产生的权利和义务进行确认。本研究基于IFRS 20“监管资产与监管负债”标准，开发并测试了一种机制，用于将公共服务监管委员会（PSRC）确定的关税调整与三家亚美尼亚国有能源公司2024年和2025年的公开财务报表进行对账。分析表明，采用10月至次年9月的参考期进行关税调整会导致每个财年末仍有三个月的差异未被计量。研究建议按日历年为基础计算调整金额，并在1月份作出相关决策；同时建议用经对账后的实际利润替代计划中的关税利润，作为国有能源公司分配股息的依据。。
 
-研究结果表明，信用风险变量对所有类型银行的稳定性都具有显著影响；流动性和盈利能力指标同样发挥着重要作用。宏观经济和制度因素（尤其是金融包容性和监管质量）对银行韧性具有显著的积极影响，而通货膨胀则具有显著的负面影响。分析发现，本地银行的生存受到资产规模和银行规模的负面影响，但受到业务多元化的积极影响；而外国银行的生存则受到资本充足率、运营效率以及业务多元化的积极影响。
-
-这些发现为政策制定者和监管机构提供了重要启示，有助于他们增强金融体系的韧性并提升银行业稳定性。本研究通过综合分析银行特定因素、宏观经济因素和制度变量，并在经历重大经济和政治变革的时期对比本地银行与外国银行的生存情况，为埃及银行稳定性的决定因素提供了全面的...。研究方法：面板数据、广义矩估计。
-
-## 7. Exploring the Impact of Green Energy and Economic Growth on Environmental Quality in Asia: A Panel ARDL Approach
+## 7. Towards a Conceptual Framework for Creating and Sustaining Public Health Value
 - 来源：openalex
-- 作者：Tapas Kumar Rout, Pratap Kumar Jena
-- 期刊/来源：Energy RESEARCH LETTERS
+- 作者：Kevin A. Kovach
+- 期刊/来源：Journal of Public Health Management and Practice
 - 发表日期：2026-11-28
 - 引用数：0
-- 主题：Distributed lag, Environmental quality, Economics, Renewable energy, Energy consumption
-- 链接：[DOI](https://doi.org/10.46557/001c.173555) [链接](https://openalex.org/W7239903325)
+- 主题：Conceptual framework, Public health, Public value, Public relations, Accountability
+- 链接：[DOI](https://doi.org/10.1097/phh.0000000000002307) [链接](https://openalex.org/W7225989774)
 
-**中文摘要（自动生成）**：【绿色金融与可持续发展】本文采用面板自回归分布滞后模型（Panel Autoregressive Distributed Lag Model），研究了2000年至2020年间绿色能源与经济增长对16个亚洲国家环境质量的影响。研究结果表明，绿色能源消费对环境质量具有积极影响，而经济增长则对环境质量产生负面影响。因此，应实施旨在增加可再生能源生产和消费的政策，以改善环境质量。。
+**中文摘要（自动生成）**：【金融经济学】**摘要**
 
-## 8. AI, Automation, and Fiscal Pressure
+**背景**：  
+公共卫生机构面临着诸如预期寿命下降、健康差距持续存在以及资金不足等挑战。领导者需要证明其组织的价值以获得支持。然而，公共卫生领域的“价值”概念尚未得到充分探讨，通常仅局限于经济指标（如投资回报率）的衡量。这种狭隘的视角忽视了公共卫生在创造和维持价值过程中所涉及的更广泛机制。
+
+**项目或政策**：  
+本文提出了一种概念框架，该框架整合了四个相互依存的组成部分：价值创造、价值沟通、利益相关者感知的价值以及价值捕获，用以解释公共卫生系统如何生成、传递并持续获得支持。这一框架有助于解决“利益外流”问题，即公共卫生带来的收益往往流向了非投资方，从而导致长期投资不足的现象。
+
+**实施与传播**：  
+该框架描绘了一个持续的价值循环：公共卫生机构通过基础性的公共卫生服务和能力创造价值；通过定制的价值主张进行价值沟通；塑造利益相关者的价值认知；并获取财政、政治和关系方面的支持，这些支持可以再投资于提升系统能力。经济分析（如成本-效益分析）有助于全面展现公共卫生的多重效益，而不仅仅是将其简化为单一的货币指标。
+
+**评估**：  
+尽管该框架属于概念性框架...。
+
+## 8. Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding
 - 来源：arxiv
-- 作者：Spencer Bastani, Georg Graetz, Bernat Pla, Oskar N. Skans
+- 作者：Mahbod Khaleti, Seyed Reza Tavakoli, Baran Hoseini, Alireza Noori, Amir Amini
 - 期刊/来源：arXiv
 - 发表日期：2026-11-25
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34234v1)
+- 链接：[链接](http://arxiv.org/abs/2611.34068v1)
 
-**中文摘要（自动生成）**：📌 研究问题：研究自动化如何影响那些对劳动征税高于资本且通过税收而非用户费资助公共服务的国家的公共财政状况。
-
-🔬 研究方法：构建了两部门一般均衡模型，将任务级自动化嵌入其中，并针对欧盟国家数据进行了校准。
-
-📊 核心发现：自动化将收入转移至资本，导致预算赤字恶化。在欧盟27国基准情景下，随着经济因自动化增长12%，赤字上升了近一个百分点的增加值。
-
-💡 应用价值：揭示了在当前税收结构下，自动化可能加剧财政压力，为政策制定者提供了重要参考。
-
-## 9. Graph-Informed Deep Factor Model for Statistical Arbitrage
-- 来源：arxiv
-- 作者：Evelyn Zhu, Mucheng Zhu, Brendan Martin, Mihai Cucuringu
-- 期刊/来源：arXiv
-- 发表日期：2026-11-25
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34209v1)
-
-**中文摘要（自动生成）**：【资产定价】统计套利利用了日常股票回报横截面中相似资产之间的暂时性价格错配。我们提出了一种非线性单因子模型，称为图信息深度因子（Graph-Informed Deep Factor，简称GIDF）模型。该模型的个股载荷具有横截面依赖性，这种依赖性取决于一个潜在的网络结构。该网络能够捕捉在剔除回报相关矩阵的主要特征模式后仍然存在的横截面回报相关性，从而提供了对资产间关系的补充性描述，超出了系统性变化的主要来源。该网络是通过我们称之为因子调整动态加权移动平均（Factor-Adjusted Dynamic EWMA，简称FADE）的新方法从数据中重建的。随后，一种带符号边的图注意力机制将重建的网络与外生公司特征和宏观经济变量相结合。这种基于图的建模方法旨在生成残差，以更有效地区分资产的特异性均值回归行为和横截面协同运动，为日常统计套利提供具有经济意义的信号。在对2015年至2024年美国日常股票的全面实证研究中，GIDF模型的表现优于传统的因子模型和最先进的深度学习方法，在标准的Avellaneda-Lee规则下实现了1.78的样本外夏普比率。。研究方法：横截面分析、深度学习、因子模型。
-
-## 10. Platform-Induced Coordination
-- 来源：arxiv
-- 作者：Julián Chitiva, Penélope Hernández
-- 期刊/来源：arXiv
-- 发表日期：2026-11-25
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34196v1)
-
-**中文摘要（自动生成）**：【金融经济学】本文研究了一个通过选择用户可见的帖子来影响集体行为的平台。每个用户都希望采取与他人行为相近的行动，并且这种行为应符合其个人偏好以及由群体整体状态所决定的理想行为。虽然这些帖子本身并不具有策略性，但它们与作者的类型存在关联，因此每篇帖子都蕴含了关于群体状态及其作者的信息。我们以封闭形式描述了该平台所存在的唯一贝叶斯-纳什均衡（Bayes-Nash equilibrium）。通过分析两种特定的网络结构，我们得出了该平台能够引发的集体行为的最大值和最小值。此外，集体行为的形成仅依赖于网络中的读者数量；因此，不同的网络可能会产生相同的集体行为，但导致不同的个体行为。对于监管者而言，这些网络可能存在差异，我们通过福利水平、群体极化程度以及用户之间的互动模式来对它们进行比较。特别需要指出的是，完全整合的网络并不一定能够实现福利的最大化，而分隔的网络也未必会导致极化的加剧。。研究方法：均衡模型。
-
-## 11. Time-consistency of cash-subadditive risk measures: The infimal cocycle property
-- 来源：arxiv
-- 作者：Matteo Ferrari, Roger J. A. Laeven, Emanuela Rosazza Gianin, Marco Zullino
-- 期刊/来源：arXiv
-- 发表日期：2026-11-25
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34192v1)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】我们通过凸性、现金可加性动态风险度量的最小惩罚值来表征其时间一致性。对偶变量是条件概率密度，它们可以根据折现如何在两个时期之间分配，以多种方式分解为中间日期的函数。我们引入了一个下确界余圈性质（infimal cocycle property），在该性质中，惩罚值是所有这些分解方式下的下确界，并证明这等同于时间一致性，且该下确界确实能够被达到。在$L^\infty$空间中，这一结论在满足下确界连续性假设的情况下成立；而在$L^p$空间（$p<\infty$）中，即使不假设连续性也同样成立。在现金可加性（cash-additive）情况下，这一性质退化为经典的余圈性质。对于由随机微分方程（BSDEs）诱导的风险度量，这一性质体现了随机控制问题的动态规划原理，其中该控制问题的价值即为所对应的惩罚值。。研究方法：随机过程。
-
-## 12. Rank-size analysis of optimal portfolio weights with a reverse-engineering application
-- 来源：arxiv
-- 作者：Roy Cerqueti, Francesco Cesarone, Alessio Di Paolo, Valerio Ficcadenti
-- 期刊/来源：arXiv
-- 发表日期：2026-11-25
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.34171v1)
-
-**中文摘要（自动生成）**：【金融经济学】本文利用秩-大小分析（rank-size analysis）研究了最优投资组合权重的分布特征。我们考察了四种投资组合选择模型：全局最小方差（Global Minimum-Variance, GMV）模型、最小条件风险价值（minimum-CVaR）模型、风险均衡（Risk Parity, RP）模型以及最多样化投资组合（Most Diversified Portfolio, MDP）模型。对于每种模型，我们分别对滚动窗口内生成的排序后的投资组合权重数据拟合了七种不同的秩-大小分布模型。为了比较这些模型的拟合效果，我们结合了传统的拟合优度指标与累积二阶$\varepsilon$-随机优势（Cumulative Second-order $\varepsilon$-Stochastic Dominance）方法——这是一种基于$\varepsilon$参数的二阶随机优势泛化形式，用于量化实际投资组合结构满足或违反最优条件程度的情况。将这种方法应用于主要股票指数后，我们获得了一种系统性的标准，可用于识别不同市场构成下的最优投资组合权重函数形式。此外，我们还探讨了从观测到的投资组合权重结...。研究方法：模型校准、随机森林、随机过程。
+**中文摘要（自动生成）**：【金融经济学】广告平台和市场会向竞标者展示出竞标情况（即每个候选出价的获胜概率），并且越来越多地允许基于推理语言模型的代理来选择出价。我们提供了六个开放式的推理模型，这些模型的参数规模在40亿到140亿之间；这些模型使用了来自eBay实际成交价格的数据以及一个模拟广告市场（AuctionNet）的数据来生成竞标情况图谱，并通过一个精确的计算器来评估这些模型在真实拍卖中的出价表现。由于代理能够获得这些预估数据，因此出价失误的原因可以被明确区分。其中存在两种模型缺陷：首先，这些模型会忽略最优出价选项——即使它们自身计算出的出价顺序已经将其排在首位；其次，它们的错误判断往往倾向于选择出价列表中的最高出价。这种错误倾向与出价的具体金额有关，而非其在列表中的位置，并且在多次采样测试中依然存在。在eBay的768个强制出价场景中，采用“按出价支付”规则时，这些模型的错误判断导致竞标者损失了计算器正确出价所获得的收益的7%至17%。算术错误较为罕见。另外两种损失源于操作者的设定：例如，出价上限限制导致模型在达到4096个出价点后提前终止计算；在五个模型中，有四个模型能够恢复计算器91%至100%的领先优势（...。
