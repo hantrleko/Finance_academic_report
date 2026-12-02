@@ -1,139 +1,176 @@
-# 金融经济学每日文献速递（2026-12-01）
+# 金融经济学每日文献速递（2026-12-02）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、资产定价（1 篇）、公司金融（1 篇）。方法上以回归分析、数值模拟为主。来源分布：arXiv（5 篇）、OpenAlex（4 篇）、NBER（2 篇）。其中 2 篇命中顶级期刊白名单。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（9 篇）、银行与信贷（2 篇）、绿色金融与可持续发展（1 篇）。方法上以回归分析、实验方法为主。来源分布：OpenAlex（7 篇）、arXiv（3 篇）、Semantic Scholar（1 篇）。其中 1 篇命中顶级期刊白名单。
 
-## 1. Factors Influencing Coastal Household Evacuation to Public Cyclone Shelters During Cyclone Remal in Bangladesh
+## 1. ‘Art’ificial intelligence? Consumer assessment of artworks created by human vs generative AI
 - 来源：openalex
-- 作者：Md Anisuzzaman Ibne Omar, Mihoko Matsuyuki
-- 期刊/来源：Journal of Disaster Research
+- 作者：Jeyoung Son, Jiwon Lee
+- 期刊/来源：Asia Pacific Journal of Marketing and Logistics
+- 发表日期：2026-12-02
+- 引用数：1
+- 主题：Generative grammar, Psychology, Art, Visual arts, Artificial intelligence
+- 链接：[DOI](https://doi.org/10.1108/apjml-12-2025-2713) [链接](https://openalex.org/W4405146299)
+
+**中文摘要（自动生成）**：【金融经济学】**研究目的**  
+本研究探讨了消费者如何评价被标记为“由人类创作”或“由生成式人工智能创作”的艺术品，分析了在偏好“人类创作”这一标签时所伴随的判断因素，以及这种偏好在何种情况下会发生变化。  
+
+**研究设计/方法论**  
+本研究共进行了四项被试间实验（样本量N=1,053），实验中展示了内容相同的AI生成画作，但这些画作被赋予了不同的来源标签。实验1A和1B考察了“感知意义”与“审美价值”在评价过程中的中介作用；实验2将作品定位为面向普通受众或特定受众的作品；实验3则将作品描述为“原创创作”或“修复作品”。  
+
+**研究结果**  
+被标记为“人类创作”的艺术品获得了更积极的态度评价，其创作者作为艺术家的认可度也更高，这种优势与作品更高的“感知意义”和“审美价值”密切相关。针对特定受众的描述方式缩小了这种评价差异，但并未完全消除这种差异；在将作品视为“修复作品”的情况下，评价差异消失了，不过人类创作者作为艺术家的认可度仍然更高。  
+
+**原创性/价值**  
+本研究通过探索从“意义”到“审美价值”的评价路径，进一步拓展了关于人类偏好的研究。研究区分了对作品本身的评价...。研究方法：实验方法。
+
+## 2. Forming quality prediction of TC4 fabricated by SLM: a pretreatment DNN model based on a fast linear correlation judgment
+- 来源：openalex
+- 作者：Jian Han, Siyu Jiang, Shengkun Li, Junlin He
+- 期刊/来源：Rapid Prototyping Journal
+- 发表日期：2026-12-02
+- 引用数：0
+- 主题：Artificial neural network, Correlation, Alloy, Quality (philosophy), Materials science
+- 链接：[DOI](https://doi.org/10.1108/rpj-10-2025-0530) [链接](https://openalex.org/W4411863642)
+
+**中文摘要（自动生成）**：【金融经济学】**目的**  
+本研究旨在探讨多项式回归（PR）在辅助深度神经网络（DNN）架构评估中的应用，以预测通过选择性激光熔化（SLM）制造的Ti-6Al-4V合金的密度和表面硬度。研究分析了PR模型的拟合性能与不同复杂度DNN预测结果之间的关系。  
+
+**设计/方法/途径**  
+构建了二阶多项式回归模型，并在六种不同的学习率下比较了五种DNN架构的性能，评估指标包括平均绝对误差（MAE）和R²值。主要比较基于扩展后的数据集进行；同时，还对两种选定的DNN架构在原始未处理测试数据上的表现进行了评估。通过测量五个SLM样品的密度和维氏硬度，对实验结果进行了初步的一致性验证。  
+
+**研究结果**  
+多项式回归模型在预测表面硬度方面的表现优于密度预测。在对比不同复杂度的DNN模型时，对于密度预测而言，最复杂模型与最简单模型之间的性能差异更为显著；而对于表面硬度预测，简单模型同样能够获得较高的R²值。DNN模型的排名会随着学习率的变化而变化。使用原始测试数据进行评估时，两种任务的对比结果基本一致，进一步证实了观察到的预测趋势。  
+
+**创新性/价值**  
+本研究将多项式回归与DN...。研究方法：回归分析、神经网络、实验方法。
+
+## 3. Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test
+- 来源：arxiv
+- 作者：Henry Zhang
+- 期刊/来源：arXiv
 - 发表日期：2026-12-01
 - 引用数：0
-- 主题：Cyclone (programming language), Geography, Environmental science, Environmental planning, Socioeconomics
-- 链接：[DOI](https://doi.org/10.20965/jdr.2026.p1214) [链接](https://openalex.org/W4410000712)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.02319v1)
 
-**中文摘要（自动生成）**：【资产定价】尽管多次发布了飓风预警，许多沿海家庭仍不愿使用公共飓风避难所，因为撤离涉及对家庭成员、住所、财产、牲畜、通行路线以及避难所条件的担忧。本研究通过“保护行动决策模型”（Protective Action Decision Model, PADM）的视角，探讨了在雷马尔飓风期间人们使用公共飓风避难所的相关因素。研究通过结构化的面对面访谈、焦点小组讨论（Focus Group Discussions, FGDs）和关键信息提供者访谈（Key Informant Interviews, KIIs）收集了2024年5月26日雷马尔飓风影响下的库尔纳（Khulna）和巴格尔哈特（Bagerhat）地区553户家庭的灾后数据。二元逻辑回归分析了215名使用公共飓风避难所的受访者与234名未撤离的受访者之间的差异；其中104名撤离至其他地点的受访者被排除在外，因为这些地点代表了不同的避难形式和社会可及性。研究采用了两阶段回归模型，分别考察了决策前的因素和核心评估因素，并在主要调整模型中加入了行业固定效应；同时，性别和宗教因素也被纳入敏感性分析中。结果表明，核心评估模型的解释能力显著优于决策前模型...。研究方法：固定效应、回归分析。
+**中文摘要（自动生成）**：【金融经济学】在美国市场交易时段，比特币（Bitcoin）和以太坊（Ether）的ETFs会提供交易期权，而它们所持有的这两种加密货币则在整个周末都处于交易状态。那么，周五这些ETFs中的期权交易情况能否预测周末加密货币市场的走势呢？我们通过分析零售投资者能够看到的期权交易数据来验证这一假设：这些数据由IBIT、ETHA、FBTC、GBTC、ARKB和BITO等平台的商业数据提供商提供，并根据传统的判断规则被标记为看涨或看跌。我们在2025年7月至2026年9月的60个周末中，使用预先设定的12个周五信号与7个周末目标进行对比分析，结果并未发现任何显著相关性（84个对比单元中的最低p值为0.011，而Bonferroni校正后的临界值为0.0006）。在48小时后的观察期内，这些期权交易方向的预测准确率为50%；最低的原始p值出现在两个简单的基准模型中。另外60个周末的分析仅显示出约0.43以上的等级相关性，这排除了这些期权交易对市场有显著影响的可能性（即使存在影响，也属于中等程度）。在首次分析之后，我们调整了研究方法，将1至20天内的期权交易数据合并，并预测未来两周的市场走势。分析结果显示，...。研究方法：数值模拟。
 
-## 2. GenAI as "Co-founder": How Generative AI is Democratizing Entrepreneurship
-- 来源：openalex
-- 作者：Jonathan Westover
-- 期刊/来源：Human capital leadership.
+## 4. Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration
+- 来源：arxiv
+- 作者：Henry Zhang
+- 期刊/来源：arXiv
 - 发表日期：2026-12-01
 - 引用数：0
-- 主题：Entrepreneurship, Generative grammar, New Ventures, Empirical evidence, Vitality
-- 链接：[DOI](https://doi.org/10.70175/hclreview.2020.29.2.6) [链接](https://openalex.org/W7117888522)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.02302v1)
 
-**中文摘要（自动生成）**：【金融经济学】本文基于蔡等人（2025年）的大规模实证研究，该研究分析了2019至2023年间650万家中国企业的注册数据以及这些企业在使用生成式人工智能（GenAI）方面的情况。研究发现，人工智能技术较为集中的地区，新企业的注册率提升了约30%；这些新企业具有显著的不同特征：资本投入较低、创始团队规模较小，且上市时间更快。这些运用人工智能技术的企业主要集中在知识密集型行业，并在早期发展阶段展现出更强的韧性。对于企业领导者、投资者和政策制定者而言，这些发现既意味着机遇，也预示着潜在的颠覆性影响。本文将学术研究成果转化为切实可行的建议，探讨了企业在能力建设、融资模式、监管框架以及生态系统发展等方面的应对策略。随着生成式人工智能从实验性技术逐步发展成为推动创业的重要基础设施，理解这些动态变化对于促进创新、管理地区与行业间的发展差异以及保持竞争优势至关重要。。研究方法：实验方法。
+**中文摘要（自动生成）**：【金融经济学】在零售图表平台上最受欢迎的技术分析脚本并非那些基于教科书理论的指标，而是由人工绘制的分析工具，例如斐波那契回调线、回归通道、移动平均线、基于最近数据的支撑位以及以枢轴点为基准的通道线。对这类脚本进行测试实际上就是对其设计者的能力进行检验。因此，我们选取了这些脚本共有的少数几个可被验证的前提条件，并在固定参数设置下逐一进行测试（每个前提条件仅使用一个固定规则，不进行参数调整）。此外，我们还纳入了八个基于教科书理论的振荡器指标、一个关于市场波动性的分析前提、五个按照已发布脚本默认参数设置的枢轴通道指标、一个包含232个单条件日交易规则的网格系统，以及一个基于隐马尔可夫模型（HMM）的交易系统。所有测试均预先设定好规则，通过一个开源引擎执行（该引擎包含九个评估标准），并根据每个交易时段的投资组合表现进行评分，并与单纯持有股票的投资策略进行对比。结果发现，没有任何一种分析方法能够获得显著的优势。
 
-## 3. Corporate Organizational Structure and Decarbonization
-- 来源：ssrn
-- 作者：Lukas Roth, Henri Servaes, Ane Miren Tamayo
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-11-24
-- 引用数：0
-- 主题：Business, Organizational structure, Industrial organization, Capital (architecture), Capital structure
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7730378) [链接](https://openalex.org/W7239385471)
+在所有测试中，只有一个前提条件通过了所有评估标准：即在回归通道的下轨买入股票。然而在后续验证过程中，该策略每个交易时段的亏损幅度达到了22个基点。在所有基于人工绘制的分析工具的测试中，其表现均...。研究方法：回归分析。
 
-**中文摘要（自动生成）**：【公司金融】我们研究了组织结构对碳排放的影响。通过分析欧盟排放交易系统（EU ETS）中市场稳定储备（MSR）的引入机制，我们发现：当碳价上涨使得资本密集型减排措施在经济上变得可行时，组织结构更为集中的企业能够更有效地减少碳排放。具体而言，与拥有更多受监管设施的法人实体相关的设施减排幅度更大；而当这些受监管设施分散在多个隶属于同一最终所有者的法人实体之下时，减排幅度则较小。在具有层级化所有权结构的企业、最终所有者位于欧盟排放交易系统范围内的企业，以及那些需要协调资本投入才能实现减排的行业中，这种效应更为显著。总体而言，我们的研究结果表明：当企业的组织结构有利于协调减排行动时，总量控制与交易机制（cap-and-trade system）的减排效果更为显著。因此，企业脱碳不仅是一个监管层面的挑战，也是一个组织层面的问题。。
-
-## 4. Distribution-Aligned M-Estimation
-- 来源：arxiv
-- 作者：Yanqin Fan, Ruixuan Liu, Carlos A. Manzanares, Hyeonseok Park
-- 期刊/来源：arXiv
+## 5. Macroeconomic Stability in an IS-LM Model for a Small Open Economy with a Target Saver Presence: A Brief Theoretical Note
+- 来源：semantic_scholar
+- 作者：R. Cebula
+- 期刊/来源：Indian Journal of Economics and Finance
 - 发表日期：2026-11-30
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.41857v1)
+- 主题：Economics
+- 链接：[DOI](https://doi.org/10.54105/ijef.a2683.07010527) [链接](https://api.semanticscholar.org/CorpusID:296625327)
 
-**中文摘要（自动生成）**：【金融经济学】我们提出了一种在存在外部生成的替代变量时用于M估计的分布对齐方法。该方法通过一个共同的对象——即给定协变量和替代变量时真实结果的条件分布——为基于预测的推断（PPI）和代理经济建模（AEM）提供了统一的视角。这一视角还将我们的研究框架与关于缺失数据和测量误差的经典文献联系起来，并引入了验证数据。利用带有标签的观测数据，我们首先估计该条件分布，然后通过将原始损失函数与拟合得到的条件分布相结合来推断未标记数据中的缺失结果。这种“插入式分布对齐”（DA）方法保留了原始损失函数的凸结构，并且其效率与现有的PPI基准方法相当。DA的渐近性质依赖于半参数计量经济学中的标准无偏假设；当该假设不成立时，我们引入了一种去偏的分布对齐估计器（DDA），该方法适用于使用深度神经网络学习条件分布的情况。我们建立了相应的渐近理论，并提出了一种用于推断的乘数自助法（multiplier bootstrap procedure）。仿真结果验证了我们的理论。。研究方法：数值模拟、神经网络。
+**中文摘要（自动生成）**：【金融经济学】本文将目标储蓄行为纳入IS-LM（投资-储蓄-利率-货币）框架中。在描述了目标储蓄者的经济行为特征后，分析推导出在存在这类储蓄者的情况下系统稳定的条件。研究表明，目标储蓄者的存在引入了一个新的稳定性条件：IS曲线的斜率必须大于LM曲线的斜率。当模型扩展以包含总投资对利率的敏感性时，还发现稳定性条件可能与传统观点（即LM曲线比IS曲线更陡峭）相反。同样，当模型进一步扩展以包含国债的利息支付时，又得出了另一个结论：IS曲线的斜率必须大于LM曲线的斜率。此外，本文还探讨了目标储蓄行为对财政政策和货币政策效果的影响。研究发现，在所有三种情况下——特别是当目标储蓄行为与新增固定资产投资的利率敏感性以及政府支出用于偿还国债的利率敏感性相结合且其总和为正的情况下——虽然财政乘数dY/di仍然为正，但货币乘数dY/dM始终为负。这些稳定性条件以及货币政策和财政政策的效应构成了对该理论范式的重大扩展。。
 
-## 5. Two Faces of Financial Chaos
-- 来源：arxiv
-- 作者：Masoud Ataei, Shengyuan Chen, Zijiang Yang, Sepideh Forouzi
-- 期刊/来源：arXiv
-- 发表日期：2026-11-30
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.41833v1)
-
-**中文摘要（自动生成）**：【金融经济学】VIX指数用于衡量股票指数的隐含波动率；当个股价格波动而指数保持稳定时，VIX指数并不会发生变化。金融混沌指数（FCIX）则用于衡量所有股票对之间实际回报的不一致程度。本文研究了FCIX指数所揭示的信息，而这些信息是VIX指数无法捕捉到的。FCIX指数的数学表达式揭示了其与其他指标（如张量指数）之间的精确关系，以及其抽样误差和对单一股票暴跌的敏感性。通过对1990年至2025年间美国1000只最大市值股票的数据分析发现：隐含波动率占市场总混沌程度的42%。在所有高混沌事件中，有三分之一到一半是由股票价格分散性而非VIX指数所引发的，这类事件在整个研究样本期间均有发生。这些高混沌事件的成因包括股票协同运动的减弱、市场动荡超出指数期权定价的预期范围，以及在个别情况下由单一股票暴跌引起。当市场新闻集中在少数几个主题上时，隐含波动率和股票实际协同运动的程度会增加，但价格分散性并未相应提高；而滞后发布的新闻则不具备较强的预测能力。通过引入具有指数型波动特征的制度转换模型，可以解释市场混沌时期的特征。该模型相较于高斯分布模型在预测市场走势方面的优势主要源于2020年3月之后市场数据所展现出的...。
-
-## 6. Trade Dynamics When Tariffs are not Tariffs
+## 6. Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania
 - 来源：nber
-- 作者：George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg
+- 作者：Youssef Benzarti, Santiago Garriga, Darío Tortarolo
 - 期刊/来源：NBER Working Papers
 - 发表日期：
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](https://www.nber.org/papers/w36063#fromrss)
+- 链接：[链接](https://www.nber.org/papers/w36065#fromrss)
 
-**中文摘要（自动生成）**：【国际贸易】我们发现，美国进口商品对特朗普政府第二任期实施的关税上调的反应，取决于用于执行这些关税的法律条款。2025年根据《进口能源效率法》（IEEPA）被征收关税的商品进口量（这些关税后来连同利息一同被退还）下降幅度小于根据《232条款》被征税的商品进口量。我们认为，进口商品对IEEPA关税的弹性较低，是因为进口商认为关税有可能被退还，从而在决策时降低了预期关税的影响。与此观点一致的是，我们并未发现进口商品对运输成本的弹性存在统计学上的显著变化，因为运输成本并不具备被退还的可能性。此外，我们还发现IEEPA关税对生产者价格的传导效应明显低于《232条款》下的关税。。
+**中文摘要（自动生成）**：📌 研究问题：本文研究了坦桑尼亚移动货币税收对交易规模的影响及其在网络中的溢出效应。
 
-## 7. Managing Drug Use Through Administrative Burden: Evidence from Medicaid
-- 来源：nber
-- 作者：Abby E. Alpert, Ruochen Sun
-- 期刊/来源：NBER Working Papers
-- 发表日期：
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](https://www.nber.org/papers/w36064#fromrss)
+🔬 研究方法：利用坦桑尼亚三大移动货币提供商在2021年7月引入税收前后的完整交易记录进行分析。
 
-**中文摘要（自动生成）**：【金融经济学】为社会安全网计划中的低收入人群提供福利时，通常依赖行政手段而非价格机制来控制福利的分配。我们研究了“事先授权”（prior authorization）这一在医疗补助（Medicaid）项目中广泛使用的非价格管理机制的影响。“事先授权”是一种通过设定年龄门槛来限制处方药使用的制度：达到或未达到特定年龄的儿童，对于某些药物必须获得事先授权才能使用，而达到年龄门槛的儿童则无需授权即可直接购买这些药物。不同州的保险计划中这些年龄门槛存在差异，这为我们提供了独特的识别依据。研究发现，这种制度显著减少了儿童多动症（ADHD）相关处方药的使用量和相关支出。通过利用关于各保险计划事先授权审批标准的新数据（这些数据能够帮助我们识别出符合治疗条件的患者），我们发现这些效应主要是由事先授权程序带来的行政繁琐性所导致的，而非因为治疗目标的精准度得到了提升。。研究方法：回归分析。
-
-## 8. Curbing Excessive Smartphone Use Through Precommitment Apps: A Multiple Discrete-Continuous Extreme Value Approach
+## 7. AI-driven simulation and design exploration of 2D memristive devices
 - 来源：openalex
-- 作者：Hyunji So, Sang Pil Han, Jinpyo Hong, Wonseok Oh
-- 期刊/来源：MIS Quarterly
+- 作者：Benjamin Spetzler, Elizaveta Spetzler, Aurel Hamon, Saba Zamankhani, Dilara Abdel
+- 期刊/来源：Communications Materials
+- 发表日期：2026-12-02
+- 引用数：2
+- 主题：Neuromorphic engineering, Computer science, Scalability, Interpretability, Metric (unit)
+- 链接：[DOI](https://doi.org/10.1038/s43246-026-01442-0) [链接](https://openalex.org/W4415020655)
+
+**中文摘要（自动生成）**：【金融经济学】摘要
+
+由于复杂的电子-离子相互作用导致非线性的、滞后的电荷传输过程，对忆阻器器件进行建模在计算上具有较高要求。本文将高保真的有限体积模拟技术与人工神经网络（ANN）相结合，以实现动态电流-电压行为的快速替代建模。该神经网络通过基于二维（2D）MoS₂材料的空位驱动电荷传输模型的数据进行训练，并通过实验进行验证；在测试误差小于1%的情况下，其建模速度提升了4到7个数量级。这种替代建模方法使得以前难以实现的任务成为可能，例如从实验数据中进行逆向建模、通过度量映射进行设计空间探索以及进行全局敏感性分析，还有多目标优化以确定性能指标之间的权衡，从而为2D忆阻器器件的设计与运行提供物理层面的洞察。原本需要数天甚至数月才能完成的有限体积模拟任务，现在仅需几秒或几分钟即可完成。该方法为离子-电子器件的物理一致性建模以及跨广泛参数空间的数据驱动设计提供了一个框架。。研究方法：数值模拟、神经网络、实验方法、优化方法。
+
+## 8. Model Kebijakan Dividen pada Bank Pembangunan Daerah di Indonesia dengan Ukuran Perusahaan Sebagai Moderasi
+- 来源：openalex
+- 作者：Sindy Friska Alfiana, Linda Purnama Sari
+- 期刊/来源：Journal of Business and Banking
+- 发表日期：2026-12-02
+- 引用数：1
+- 主题：Dividend policy, Profitability index, Market liquidity, Dividend, Nonprobability sampling
+- 链接：[DOI](https://doi.org/10.14414/jbb.v15i01.5538) [链接](https://openalex.org/W7140183960)
+
+**中文摘要（自动生成）**：【银行与信贷】股利政策是企业在决定向股东分配利润比例时的重要决策，它反映了公司的财务状况和经营绩效。本研究旨在分析盈利能力、流动性和资本充足性对股利政策的影响，同时以公司规模作为调节变量，研究对象为2020至2024年间印度尼西亚的区域发展银行（BPD）。研究重点关注不同区域发展银行之间的股利政策差异以及影响这些政策的财务因素。研究采用了来自金融服务管理局（OJK）官方网站的年度财务报表等二手数据，采用目的性抽样方法选取了24家区域发展银行作为样本，共计120个观测值。数据分析方法包括描述性统计分析、多元线性回归和调节回归分析（MRA）。研究结果表明：盈利能力对股利政策具有正向且显著的影响；流动性对股利政策具有正向但不显著的影响；而资本充足性对股利政策具有负向且显著的影响。公司规模未能有效调节盈利能力与流动性对股利政策的影响。这些研究结果可为区域发展银行的管理层在制定股利分配决策时提供参考。。研究方法：回归分析。
+
+## 9. Digital agriculture and farmers’ access to agricultural credit: empirical evidence from China
+- 来源：openalex
+- 作者：Mingdong Zhou, Rashid Latief, Wenqin Guo, Lei Zhang
+- 期刊/来源：Frontiers in Sustainable Food Systems
+- 发表日期：2026-12-02
+- 引用数：0
+- 主题：Agriculture, Agricultural productivity, Business, Production (economics), Endogeneity
+- 链接：[DOI](https://doi.org/10.3389/fsufs.2026.1922528) [链接](https://openalex.org/W7148998357)
+
+**中文摘要（自动生成）**：【银行与信贷】引言  
+数字农业是推动农村金融包容性的关键因素，但将其与农民获得农业信贷的能力联系起来的实证证据仍然有限。本研究旨在探讨数字农业是否以及如何影响中国农户获得的农业信贷规模。  
+
+方法  
+我们使用了2023年江苏省585户农户的调查数据。通过不同的指数加权方法对基准回归结果进行了验证。在满足无法检验的排除限制条件下，工具变量估计提供了具有启示性的因果证据。我们检验了两种机制，并对不同银行类型及数字农业实践的差异性进行了分析。  
+
+结果  
+数字农业与农户获得的农业信贷规模呈正相关。其主要作用机制是降低了信贷交易成本；我们并未发现资源配置效率这一机制的存在。与小型银行相比，大型银行在提升信贷可获得性方面的作用更为显著。农业销售的数字化以及数字设备（智能机械、管理软件）的采用对信贷规模的积极影响最大。  
+
+讨论  
+数字农业主要通过降低交易成本来促进农业信贷的发展，而非通过提高资源配置效率。相关政策应优先支持农业销售的数字化和智能农业设备的推广，并推动大型银行与农户之间的定制化信贷合作。。研究方法：工具变量、回归分析、调查数据。
+
+## 10. The Decoupling Dilemma: Analyzing the CO₂ Delta with India’s Growth and National Action Plan on Climate Change
+- 来源：openalex
+- 作者：Manish Patel
+- 期刊/来源：TMP Universal Journal of Research and Review Archives.
+- 发表日期：2026-12-02
+- 引用数：0
+- 主题：Decoupling (probability), Climate change, Economics, Action plan, Gross domestic product
+- 链接：[DOI](https://doi.org/10.69557/ujrra.v5i1.258) [链接](https://openalex.org/W7152688088)
+
+**中文摘要（自动生成）**：【绿色金融与可持续发展】由于经济快速增长导致的全球二氧化碳（CO₂）排放量持续上升，这已成为对气候稳定性和可持续发展最紧迫的挑战之一。尽管技术进步和政策努力不断推进，但CO₂排放量仍在持续增加，近年来甚至达到了新的纪录，威胁到《巴黎协定》目标的实现。本研究探讨了以国内生产总值（GDP）衡量的经济增长与CO₂排放量之间的关系。主要目的是分析这种关系的本质和强度，探究经济增长是否必然会导致更高的排放量，或者在某些情况下是否可以实现排放量与经济增长的脱钩。研究利用来自可靠来源的综合性数据集，通过皮尔逊相关系数（Pearson correlation coefficient）和斯皮尔曼相关系数（Spearman correlation coefficient）、趋势比较以及去趋势后的威尔科克森符号秩检验（detrended Wilcoxon signed-rank test）等方法，来分析国家自主贡献机制（NAPCC）对CO₂排放的影响。。
+
+## 11. MUP-LBD: The ZEW Mannheim Enterprise Panel for the Analysis of Longitudinal Business Dynamism
+- 来源：openalex
+- 作者：Enrico De Monte, Thorsten Doherr, Jakob Ehlich, Lena Füner, Sandra Gottschalk
+- 期刊/来源：Jahrbücher für Nationalökonomie und Statistik
+- 发表日期：2026-12-02
+- 引用数：0
+- 主题：Dynamism, Longitudinal data, Business, German, Construct (python library)
+- 链接：[DOI](https://doi.org/10.1515/jbnst-2026-0078) [链接](https://openalex.org/W7221594195)
+
+**中文摘要（自动生成）**：【金融经济学】摘要  
+MUP–LBD数据库提供了2000年至2023年间约870万家德国企业的纵向数据，这些企业包括小型且未注册的企业。该数据库的数据由Creditreform收集，并由ZEW进行处理，记录了企业的成立与倒闭情况，同时涵盖了行业、地理位置、就业人数及营业额等信息。本文介绍了该数据库的构建方法、覆盖范围、局限性以及研究使用途径。通过与就业、创新、企业所有权及专利数据的关联，该数据库进一步拓展了其研究潜力。MUP–LBD为研究人员提供了研究德国企业动态、企业成长以及经济结构变化的重要工具。。
+
+## 12. Pathwise Nonuniqueness in the Rough Heston Model
+- 来源：arxiv
+- 作者：Eyal Neuman
+- 期刊/来源：arXiv
 - 发表日期：2026-12-01
 - 引用数：0
-- 主题：Precommitment, Temptation, Dynamic inconsistency, Economics, Endogeneity
-- 链接：[DOI](https://doi.org/10.25300/misq/2025/17699) [链接](https://openalex.org/W7128595861)
-
-**中文摘要（自动生成）**：【金融经济学】智能手机成瘾问题已得到广泛研究，但针对这些具有成瘾性的技术所引发的冲动行为和诱惑的有效应对措施仍缺乏深入探讨。尽管主要智能手机制造商推出了大量基于预先承诺机制的拦截应用（用于阻止用户使用特定功能），然而关于这些应用在抑制用户对智能手机的过度依赖方面的实际效果仍知之甚少——尤其是对于自我调节能力不同的用户群体而言。本研究基于理性习惯形成理论，探讨了预先承诺措施如何随着时间的推移降低人们对智能手机的诱惑敏感性，并重点关注了应用特性、预先承诺方式以及个体差异等因素。为了验证这一理论框架，我们采用了多重离散-连续极值（MDCEV）方法构建结构模型，该模型将用户选择的不同拦截方式（刚性拦截 vs. 柔性拦截）内生化，并同时分析了他们的应用使用行为。我们的独特数据集记录了用户在启用拦截功能与未启用拦截功能时的应用使用情况，结果显示：持续使用预先承诺应用不仅有助于形成良好的使用习惯，还能显著减少用户在享乐性和工具性应用上的过度使用行为。此外，研究发现柔性预先承诺策略在减少工具性应用使用方面比刚性策略更为有效。性别和年龄等个体因素对这些策略的效果具有调节作用。反事实模拟表明，通过反复使用拦截工具...。研究方法：结构模型、数值模拟。
-
-## 9. Symptoms and Their Temporal Distribution: An Interpretable AI Approach for Depression Detection On Social Media
-- 来源：openalex
-- 作者：Junwei Kuang, Jiaheng Xie, Zhijun Yan
-- 期刊/来源：MIS Quarterly
-- 发表日期：2026-12-01
-- 引用数：3
-- 主题：Interpretability, Social media, Psychology, Depression (economics), Mood
-- 链接：[DOI](https://doi.org/10.25300/misq/2025/18897) [链接](https://openalex.org/W7128600907)
-
-**中文摘要（自动生成）**：【金融经济学】抑郁症是一种常见的心理障碍，表现为长期的情绪低落或对事物失去兴趣，可能对社会和经济产生严重影响。基于社交媒体的抑郁症检测方法有助于实现早期干预，从而减轻这些负面影响。由于基于此类检测结果做出的干预决策可能对个人产生重大影响，因此检测过程的可靠性和可解释性至关重要。尽管已有部分研究从语言或人口统计特征的角度解释了这些决策机制，但这些解释并未直接关联到基于症状的抑郁症诊断标准。为填补这一空白，我们开发了一种“聚焦时间原型网络”（FTPNet），该网络能够根据抑郁症状及其时间分布来检测抑郁症并提供相应的解读。通过对大规模数据集的广泛评估，我们发现FTPNet的F1分数达到了0.864，优于其他综合性基准方法。研究结果还揭示了一些抑郁症状的细微表现，例如“对他人生活方式表示羡慕”，这些在传统的抑郁评估工具（如患者健康问卷-9（PHQ-9）中并未被提及。此外，我们还进行了用户研究，证实了该方法在可解释性方面的优势。这项研究为信息系统领域带来了新的贡献，提出了一种能够模拟抑郁症状时间分布的、具有可解释性的抑郁症检测方法。在实际应用中，社交媒体平台及志愿者等多方利益相关者均可利用该方法识别抑郁...。研究方法：调查数据。
-
-## 10. NoLBERT Calls It: What Managers Will Say, and When the Market Knows It
-- 来源：arxiv
-- 作者：Kevin Foley, Jonathan Hartadi, Shivesh Prakash, Hino Wirachapong Suwanphibun, Swapnil Vatsal
-- 期刊/来源：arXiv
-- 发表日期：2026-11-30
-- 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.41813v1)
+- 链接：[链接](http://arxiv.org/abs/2612.02277v1)
 
-**中文摘要（自动生成）**：【金融经济学】Kalshi公司出售一种合约，如果公司高管在下次财报电话会议上说出某个特定词汇，投资者就能获得一美元的收益。研究表明，即使不具备对未来信息的预测能力，语言模型也能预测这些词汇；在电话会议召开前一周，该模型就能掌握市场尚未知晓的信息。NoLBERT-Mentions通过NoLBERT-Calls（一个预训练于1976至1995年文本数据、并针对2023年及以后财报电话会议进行适配的编码器）来分析公司之前的两次财报电话会议内容，并结合该词汇的过往提及记录。在2025至2026年的70,231份合约数据中，该模型的表现比仅依赖历史数据的模型在Brier评分上提升了2.7%，其性能与预训练于现代金融和网络文本的编码器相当。如果在电话会议召开前一周将这一预测结果应用于Kalshi公司的合约价格，该价格在Brier评分上的表现能提升2.3%；随后价格会朝着预测结果的方向变动约三分之一（这一变动幅度取决于实际结果），并在电话会议召开时达到预测水平。基于这种预测进行交易的话，在扣除费用后，每份合约可获利5.4美分（样本量t=3.7），而仅依据价格走势进行交易的获利仅为0.3美分。进一步回测发现，...。
-
-## 11. Asymptotic Diversification of Value-at-Risk with Heterogeneous Tails
-- 来源：arxiv
-- 作者：Yongzhao Chen, Ka Chun Cheung, Hok Kan Ling, Qihe Tang, Sheung Chi Phillip Yam
-- 期刊/来源：arXiv
-- 发表日期：2026-11-30
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.41694v1)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】在本文中，我们提出了一种通用的渐近多样化理论，用于分析异质投资组合中的风险价值（Value-at-Risk, V@R）问题，该理论并未对边际风险之间的全局尾部特性提出任何假设。当投资组合尾部中占主导地位的几种风险属于具有共同尾部指数α的Fréchet最大吸引域，并且它们的生存copula具有在零点处严格变化的Archimedean性质时，风险价值的渐近性质如下：i) 当0<α<1时，风险价值具有超可加性；ii) 当α=1时，风险价值具有可加性；iii) 当α>1时，风险价值具有次可加性；同时，所有尾部较轻的风险在渐近意义上可以忽略不计。此外，在相同的Archimedean依赖性假设下，当生成器指数γ<0时，我们推导出了具有正有限极限边际尾部比率的共同指数Fréchet边际分布的总体与边际分布之间的尾部极限关系。这些极限关系为：i) 当0<α<1时，随着γ的减小而严格减小；ii) 当α=1时，极限值保持不变；iii) 当α>1时，随着γ的增大而严格增大。在上述相同的Archimedean依赖性假设下，我们还证明了聚合操作能够保持共同指数边际分布的Fréchet最大吸引域特性。对于属...。
-
-## 12. Random Basket Quotes: Minimax Distributional Recovery and Price Estimation
-- 来源：arxiv
-- 作者：Tongseok Lim, Yichen Zhang
-- 期刊/来源：arXiv
-- 发表日期：2026-11-30
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2611.41688v1)
-
-**中文摘要（自动生成）**：【金融经济学】我们研究了如何从随机且可能存在噪声的篮子期权报价中恢复一个具有紧支撑性的多元概率分布。精确的报价定义了一组可行的概率分布，这些分布构成的凸集的Wasserstein距离等于在Lipschitz索赔条件下剩余的最大价格区间。经过有限维矩校正后，$L^2$定价误差与一个齐次Sobolev范数成正比，该范数的阶数为$-(d+3)/2$。对于位于$H^α$球内的概率密度函数，我们证明了在包括精确报价在内的所有有界噪声水平下，预期的$W_1$风险的上界为$n^{-(α+1)/d} +(ς^2/n)^{(α+1)/(2α+2d+3)}$。当存在大小为$\epsilon$的有界系统性报价误差时，风险会增加$\epsilon^{(α+1)/(α+(d+3)/2)}$。该上界是通过结合局部定价表面重建与残差校正后的傅里叶矩得到的概率值估计器实现的。对于给定的收益函数，我们通过$L^2$连续性模来描述在固定正噪声水平下的最优价格估计问题。其凸对偶问题是一个带有惩罚项的静态复制问题，该问题能够得到实现最优风险率的仿射估计器。最后，仅包含长期期权的篮子期权报价能够以参数化的速率确定联合概率分布，并估计价...。
+**中文摘要（自动生成）**：【金融经济学】我们研究了粗糙Heston模型中方差的分量所满足的平方根Volterra方程。我们构造了两个由相同布朗运动驱动的非负连续解；这两个解具有相同的初始方差，但存在以正概率偏离初始值的情况。构造过程包括将系统分解为多个“移民过程”，并采用一种有利于某个移民过程增长的测度变换。通过在零边界处的条件估计，我们控制了这种测度变换对两个解之间竞争关系的影响。最终，我们通过分数Riccati方程的奇异极限得到了所需的估计结果。。
