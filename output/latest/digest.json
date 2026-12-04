@@ -1,69 +1,65 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "count": 12,
   "source_used": "openalex(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（9 篇）、银行与信贷（2 篇）、绿色金融与可持续发展（1 篇）。方法上以回归分析、实验方法为主。来源分布：OpenAlex（7 篇）、arXiv（3 篇）、Semantic Scholar（1 篇）。其中 1 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（9 篇）、资产定价（3 篇）。方法上以回归分析、固定效应为主。来源分布：arXiv（7 篇）、OpenAlex（4 篇）、Semantic Scholar（1 篇）。",
   "insights": {},
   "papers": [
     {
-      "title": "‘Art’ificial intelligence? Consumer assessment of artworks created by human vs generative AI",
+      "title": "REFORMASI KEBIJAKAN PENGARUSUTAMAAN GENDER BERBASIS OUTCOME SEBAGAI UPAYA MENURUNKAN KETIMPANGAN GENDER DI KOTA SUKABUMI",
       "authors": [
-        "Jeyoung Son",
-        "Jiwon Lee"
+        "Rika Mustikawati"
       ],
-      "venue": "Asia Pacific Journal of Marketing and Logistics",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.1108/apjml-12-2025-2713",
-      "openalex_url": "https://openalex.org/W4405146299",
-      "cited_by_count": 1,
-      "abstract": "Purpose\n                    This study examines how consumers evaluate artworks labeled as created by humans or by generative AI, which judgments accompany the preference for the human label, and when this preference narrows.\n                  \n                  \n                    Design/methodology/approach\n                    Four between-subjects experiments (N = 1,053) presented identical AI-generated paintings with different source labels. Studies 1A and 1B tested perceived meaningfulness and aesthetic value as serial mediators. Study 2 framed the work for a general or tailored audience, and Study 3 described it as a creation or a restoration.\n                  \n                  \n                    Findings\n                    Human-labeled art received more favorable attitudes and greater acceptance of its maker as an artist, and this advantage was associated with higher perceived meaningfulness and aesthetic value. Tailored audience framing narrowed the gap without reversing it. In restoration, the attitude gap disappeared, but human makers were still more accepted as artists.\n                  \n                  \n                    Originality/value\n                    The study extends work on human preference by testing a serial route from meaningfulness to aesthetic value, separating evaluation of the work from acceptance of the maker and identifying audience framing and task domain as conditions under which the AI disadvantage narrows.",
-      "summary_zh": "【金融经济学】**研究目的**  \n本研究探讨了消费者如何评价被标记为“由人类创作”或“由生成式人工智能创作”的艺术品，分析了在偏好“人类创作”这一标签时所伴随的判断因素，以及这种偏好在何种情况下会发生变化。  \n\n**研究设计/方法论**  \n本研究共进行了四项被试间实验（样本量N=1,053），实验中展示了内容相同的AI生成画作，但这些画作被赋予了不同的来源标签。实验1A和1B考察了“感知意义”与“审美价值”在评价过程中的中介作用；实验2将作品定位为面向普通受众或特定受众的作品；实验3则将作品描述为“原创创作”或“修复作品”。  \n\n**研究结果**  \n被标记为“人类创作”的艺术品获得了更积极的态度评价，其创作者作为艺术家的认可度也更高，这种优势与作品更高的“感知意义”和“审美价值”密切相关。针对特定受众的描述方式缩小了这种评价差异，但并未完全消除这种差异；在将作品视为“修复作品”的情况下，评价差异消失了，不过人类创作者作为艺术家的认可度仍然更高。  \n\n**原创性/价值**  \n本研究通过探索从“意义”到“审美价值”的评价路径，进一步拓展了关于人类偏好的研究。研究区分了对作品本身的评价...。研究方法：实验方法。",
-      "topics": [
-        "Generative grammar",
-        "Psychology",
-        "Art",
-        "Visual arts",
-        "Artificial intelligence"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Forming quality prediction of TC4 fabricated by SLM: a pretreatment DNN model based on a fast linear correlation judgment",
-      "authors": [
-        "Jian Han",
-        "Siyu Jiang",
-        "Shengkun Li",
-        "Junlin He"
-      ],
-      "venue": "Rapid Prototyping Journal",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.1108/rpj-10-2025-0530",
-      "openalex_url": "https://openalex.org/W4411863642",
+      "venue": "Truth de Journal",
+      "published_date": "2026-12-04",
+      "doi_url": "https://doi.org/10.37150/hszdwt44",
+      "openalex_url": "https://openalex.org/W7230943467",
       "cited_by_count": 0,
-      "abstract": "Purpose\n                    This study aims to investigate the use of polynomial regression (PR) to assist deep neural network (DNN) architecture assessment for predicting the density and surface hardness of Ti-6Al-4V fabricated by selective laser melting (SLM). It examines how PR fitting performance relates to the prediction behavior of DNNs with different levels of complexity.\n                  \n                  \n                    Design/methodology/approach\n                    Second-order PR models are constructed, and five DNN architectures are compared at six learning rates using MAE and R2. The main comparisons use augmented data sets, supplemented by an evaluation of two selected architectures on untouched original test observations. Density and Vickers hardness measurements from five SLM specimens provide a preliminary experimental consistency check.\n                  \n                  \n                    Findings\n                    The PR model fits surface hardness more closely than density. In selected DNN comparisons, the performance difference between the most complex and simplest architectures is larger for density, while simpler networks also achieve high R2 values for surface hardness. Network rankings vary with learning rate. The evaluation using original test observations shows a similar contrast between the two tasks for the selected architectures. The specimen measurements provide preliminary support for the observed prediction trends.\n                  \n                  \n                    Originality/value\n                    This work presents an engineering application of PR-assisted DNN architecture assessment for SLM forming-quality prediction. It explores a practical use of regression analysis as a preliminary reference for examining network complexity and identifying simpler candidate architectures.",
-      "summary_zh": "【金融经济学】**目的**  \n本研究旨在探讨多项式回归（PR）在辅助深度神经网络（DNN）架构评估中的应用，以预测通过选择性激光熔化（SLM）制造的Ti-6Al-4V合金的密度和表面硬度。研究分析了PR模型的拟合性能与不同复杂度DNN预测结果之间的关系。  \n\n**设计/方法/途径**  \n构建了二阶多项式回归模型，并在六种不同的学习率下比较了五种DNN架构的性能，评估指标包括平均绝对误差（MAE）和R²值。主要比较基于扩展后的数据集进行；同时，还对两种选定的DNN架构在原始未处理测试数据上的表现进行了评估。通过测量五个SLM样品的密度和维氏硬度，对实验结果进行了初步的一致性验证。  \n\n**研究结果**  \n多项式回归模型在预测表面硬度方面的表现优于密度预测。在对比不同复杂度的DNN模型时，对于密度预测而言，最复杂模型与最简单模型之间的性能差异更为显著；而对于表面硬度预测，简单模型同样能够获得较高的R²值。DNN模型的排名会随着学习率的变化而变化。使用原始测试数据进行评估时，两种任务的对比结果基本一致，进一步证实了观察到的预测趋势。  \n\n**创新性/价值**  \n本研究将多项式回归与DN...。研究方法：回归分析、神经网络、实验方法。",
+      "abstract": "This study aims to analyze the gap between the regulatory framework and the implementation of Gender Mainstreaming (PUG) in Sukabumi City and to formulate alternative outcome-oriented policy reforms to address the increase in the Gender Inequality Index (GII). The study employs an applied policy research design using a mixed-methods approach, combining qualitative-normative and quantitative-descriptive analyses. The data sources consist of secondary data in the form of regulatory and development planning documents, as well as primary data collected through questionnaires administered to five respondents representing four Gender Mainstreaming drivers and interviews with seven informants from Bappeda, DP2KBP3A, BPKPD, and the Inspectorate. The analysis was conducted by prioritizing issues using the Urgency, Seriousness, and Growth (USG) method, performing juridical-normative analysis, and evaluating policy alternatives based on William N. Dunn's six criteria. The assessment results indicate that the third alternative, namely Reforming the Gender Mainstreaming Implementation System through Strengthening the Regional Action Plan for Gender Mainstreaming (RAD PUG) and Outcome-Based Gender-Responsive Planning and Budgeting (PPRG), was selected as the best policy alternative. The implementation of this recommendation will be supported by a Mayor's Circular Letter, a digital monitoring system known as the Gender Accountability Transformation Dashboard (D-TAG), and the implementation of a Gender Outcome Scorecard across all regional government agencies. This policy is expected to shift the bureaucratic work paradigm from merely fulfilling administrative documentation requirements toward achieving substantive gender equality in Sukabumi City.",
+      "summary_zh": "【金融经济学】本研究旨在分析苏卡布米市性别主流化（PUG）的监管框架与实际执行之间的差距，并提出针对性的政策改革方案，以应对性别不平等指数（GII）的上升趋势。研究采用应用政策研究方法，结合定性-规范分析与定量-描述性分析手段。数据来源包括监管文件和发展规划等二手资料，以及通过问卷调查收集的五位受访者（涵盖性别主流化的关键推动者）的资料，同时还对来自Bappeda、DP2KBP3A、BPKPD和监察部门的七位知情人士进行了访谈。分析过程中，研究人员运用“紧迫性、严重性和可行性”（USG）方法对问题进行优先排序，进行了法律-规范分析，并根据William N. Dunn提出的六项标准对政策方案进行了评估。最终结果表明，第三种方案——即通过加强区域性别主流化行动计划（RAD PUG）及基于结果的性别敏感型规划与预算编制（PPRG）来改革性别主流化实施体系——被认定为最佳政策选择。该政策的实施将得到市长通知书的支持，同时借助名为“性别问责制转型仪表盘”（D-TAG）的数字监控系统以及在各区域政府机构中推广的性别成果评估机制来推动落实。预计这一政策将促使苏卡布米市的官僚工作模式从单纯满足行政文件要求转...。",
       "topics": [
-        "Artificial neural network",
-        "Correlation",
-        "Alloy",
-        "Quality (philosophy)",
-        "Materials science"
+        "Gender mainstreaming",
+        "Accountability",
+        "Mainstreaming",
+        "Government (linguistics)",
+        "Public administration"
       ],
       "source": "openalex"
     },
     {
-      "title": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
+      "title": "Cultural Blogosphere of Ekaterinburg: Event Projection and Specifics of Representation",
       "authors": [
-        "Henry Zhang"
+        "Valery M. Amirov"
+      ],
+      "venue": "Izvestia Ural Federal University Journal Series 1 Issues in Education Science and Culture",
+      "published_date": "2026-12-04",
+      "doi_url": "https://doi.org/10.15826/izv1.2026.32.4.056",
+      "openalex_url": "https://openalex.org/W7241616036",
+      "cited_by_count": 0,
+      "abstract": "The article analyzes Ekaterinburg blogs devoted to cultural issues. The author’s typology of the multilevel and multifaceted cultural blogosphere of Yekaterinburg is presented, with the help of problem-thematic and structural-thematic research methods, the main distinguishing features of various types of blogs of this segment of the blogosphere, the peculiarities of representing the events of the cultural life of the capital of the Urals, approaches to presenting analytical estimates, expert judgments are identified and characterized. Examples of the functioning of event, expert, project, figurative-analytical blogs and blog impressions are given.",
+      "summary_zh": "【金融经济学】本文分析了叶卡捷琳堡那些专注于文化议题的博客。作者运用问题主题研究方法和结构主题研究方法，对叶卡捷琳堡这一多元且多层次的文化博客圈进行了分类研究，明确了该领域各类博客的主要特征，探讨了它们在报道乌拉尔地区首府文化活动方面的独特方式，以及它们在呈现分析性观点和专家意见时的不同处理方式。文中还列举了事件类博客、专家类博客、项目类博客、象征分析类博客以及博客评论类博客的实际运作案例。。",
+      "topics": [
+        "Blogosphere",
+        "Typology",
+        "Event (particle physics)",
+        "Representation (politics)",
+        "Projection (relational algebra)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Characterizations of Sequential Scoring Rules in Rank Aggregation",
+      "authors": [
+        "Patrick Lederer"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.02319v1",
+      "openalex_url": "http://arxiv.org/abs/2612.04276v1",
       "cited_by_count": 0,
-      "abstract": "Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type rules. A pre-specified grid of 12 Friday signals against seven weekend targets, on 60 weekends from July 2025 to September 2026, finds nothing: the lowest p-value among 84 cells is 0.011 against a Bonferroni bar of 0.0006, the flow's direction call is right 50% of the time at 48 hours, and the lowest raw p-values belong to two naive baselines. Sixty weekends can only detect a rank correlation above about 0.43, so this rules out a large effect, not a moderate one. A second grid, written after the first was read, pools flow over 1 to 20 days and looks up to two weeks ahead. The sign is contrarian almost everywhere, but most of the apparent strength is a regime: the 20-day call share trends strongly over the sample, and its predictive correlation shrinks from -0.26 to about -0.11 once both series are detrended. One cell stands out: 20-day basket bull share against the two-week ETH return (Spearman -0.42, -0.41 detrended, present in both halves). It does not clear the grid's bar (Bonferroni-adjusted p about 0.3), though robust to overlapping two-week returns (Hansen-Hodrick t = -3.3; -0.46 and -0.37 on two non-overlapping halves). Found in-sample, on one asset, with no known mechanism, it is hypothesis generation. We froze it as a rule with fixed acceptance criteria, judged once after 25 resolved non-overlapping Friday calls from 9 October 2026. That takes about two years. By simulation the criteria pass a null signal in under 2% of paths and a signal half the in-sample size in about a third.",
-      "summary_zh": "【金融经济学】在美国市场交易时段，比特币（Bitcoin）和以太坊（Ether）的ETFs会提供交易期权，而它们所持有的这两种加密货币则在整个周末都处于交易状态。那么，周五这些ETFs中的期权交易情况能否预测周末加密货币市场的走势呢？我们通过分析零售投资者能够看到的期权交易数据来验证这一假设：这些数据由IBIT、ETHA、FBTC、GBTC、ARKB和BITO等平台的商业数据提供商提供，并根据传统的判断规则被标记为看涨或看跌。我们在2025年7月至2026年9月的60个周末中，使用预先设定的12个周五信号与7个周末目标进行对比分析，结果并未发现任何显著相关性（84个对比单元中的最低p值为0.011，而Bonferroni校正后的临界值为0.0006）。在48小时后的观察期内，这些期权交易方向的预测准确率为50%；最低的原始p值出现在两个简单的基准模型中。另外60个周末的分析仅显示出约0.43以上的等级相关性，这排除了这些期权交易对市场有显著影响的可能性（即使存在影响，也属于中等程度）。在首次分析之后，我们调整了研究方法，将1至20天内的期权交易数据合并，并预测未来两周的市场走势。分析结果显示，...。研究方法：数值模拟。",
+      "abstract": "In rank aggregation, the goal is to combine multiple input rankings into a single output ranking. In computational social choice, this problem is typically modeled via social preference functions (SPFs), which map profiles of strict and complete input rankings to non-empty sets of output rankings. In this paper, we provide axiomatic characterizations of four sequential SPFs, namely Instant Runoff, Sequential Plurality, and their Veto-based analogues. Our characterizations combine relaxations of the axioms that feature in Young's (1988) influential characterization of the Kemeny rule with novel proportionality and stability properties. These ``Kemeny-style'' characterizations of sequential scoring rules show that they are serious alternatives to the Kemeny rule in rank aggregation, as they share a common normative basis while addressing known stability and proportionality failures of the Kemeny rule.",
+      "summary_zh": "【金融经济学】在排名聚合（rank aggregation）中，目标是将多个输入排名合并为一个输出排名。在计算社会选择（computational social choice）领域，这一问题通常通过社会偏好函数（social preference functions, SPF）来建模，这些函数将严格且完整的输入排名映射到非空的输出排名集合。在本文中，我们对四种顺序型社会偏好函数（sequential SPFs）进行了公理化描述，分别是“即时淘汰法”（Instant Runoff）、“顺序多数制”（Sequential Plurality）及其基于否决权的类似算法。我们的描述结合了Young（1988年）对Kemeny规则进行公理化分析时所提出的公理化条件，并引入了新的比例性和稳定性属性。这些“Kemeny风格”的顺序评分规则描述表明，它们是Kemeny规则的可行替代方案，因为它们在遵循共同规范的基础上，能够解决Kemeny规则所存在的稳定性与比例性问题。。",
       "topics": [
         "Economics",
         "Finance"
@@ -71,17 +67,21 @@
       "source": "arxiv"
     },
     {
-      "title": "Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration",
+      "title": "Socio-Governance Factors and Crop Price Volatility: Evidence from Madhya Pradesh",
       "authors": [
-        "Henry Zhang"
+        "Manya Khanna",
+        "Rajiba Lochan Sahoo",
+        "Abbinav Sankar Kailasam",
+        "Ashok Kumar",
+        "Amiya Ranjan Bhowmick"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.02302v1",
+      "openalex_url": "http://arxiv.org/abs/2612.04239v1",
       "cited_by_count": 0,
-      "abstract": "The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-weighted support levels and pivot-anchored channels. Testing each script would test its author. We instead extract the small number of falsifiable premises the scripts share and test each one, at its conventional parameters, with one frozen rule and no parameter search. We add eight textbook oscillator claims, the volatility-squeeze premise, five pivot-anchored channel claims at a published script's defaults, a 232-cell grid of single-condition daily rules, and a hidden-Markov-model (HMM) regime trading system. Every test was pre-registered, run through one open-source engine with a fixed battery of nine gates, judged on a session-weighted portfolio mean, and compared with simply being long. Nothing is supported. One premise, a rising regression channel bought at its lower band, passed all nine discovery gates and then lost 22 bps per session in validation. In validation every drawn-construct premise did worse than being long, the 0.618 Fibonacci decile was beaten by both of its neighbours in both windows, the squeeze preceded moves half the size of an ordinary session, and channel breakouts reverted on both sides at once. All four discovery passers in the rule grid were one feature in both directions, an artifact of a window in which being invested paid. We report every rule, and we explain why several holdouts were deliberately left unread.",
-      "summary_zh": "【金融经济学】在零售图表平台上最受欢迎的技术分析脚本并非那些基于教科书理论的指标，而是由人工绘制的分析工具，例如斐波那契回调线、回归通道、移动平均线、基于最近数据的支撑位以及以枢轴点为基准的通道线。对这类脚本进行测试实际上就是对其设计者的能力进行检验。因此，我们选取了这些脚本共有的少数几个可被验证的前提条件，并在固定参数设置下逐一进行测试（每个前提条件仅使用一个固定规则，不进行参数调整）。此外，我们还纳入了八个基于教科书理论的振荡器指标、一个关于市场波动性的分析前提、五个按照已发布脚本默认参数设置的枢轴通道指标、一个包含232个单条件日交易规则的网格系统，以及一个基于隐马尔可夫模型（HMM）的交易系统。所有测试均预先设定好规则，通过一个开源引擎执行（该引擎包含九个评估标准），并根据每个交易时段的投资组合表现进行评分，并与单纯持有股票的投资策略进行对比。结果发现，没有任何一种分析方法能够获得显著的优势。\n\n在所有测试中，只有一个前提条件通过了所有评估标准：即在回归通道的下轨买入股票。然而在后续验证过程中，该策略每个交易时段的亏损幅度达到了22个基点。在所有基于人工绘制的分析工具的测试中，其表现均...。研究方法：回归分析。",
+      "abstract": "Understanding the determinants of agricultural price volatility is important for designing policies that protect farmer incomes and improve market stability. This study examines whether district-level socio-economic and infrastructure conditions are associated with crop price volatility in Madhya Pradesh between 2006 and 2020. We compare wheat, which is supported by more extensive government procurement, with soybean, which is more closely linked to international commodity markets. Annual district-level volatility is estimated from monthly wholesale prices using EGARCH models and analysed in a two-way fixed effects framework with Driscoll-Kraay standard errors. In the main specification, net irrigated area, per-capita electricity consumption, and agricultural labour are statistically associated with wheat volatility. For soybean, the negative association with per-capita electricity consumption remains statistically significant under the CCE robustness specification, while the labour association does not. Post-estimation tests find no statistically significant residual cross-sectional dependence for wheat, whereas dependence remains for soybean after the CCE adjustment. In a separate monthly prediction exercise, including MSP improves wheat predictions during the 2024 comparison period but does not improve soybean predictions. These results are predictive rather than evidence of an independent price-stabilising effect of MSP. Overall, the findings point to differences in how local conditions are associated with volatility across the two crops, while the sources of the remaining common movements require further investigation.",
+      "summary_zh": "【资产定价】了解农业价格波动的决定因素对于制定保护农民收入和提升市场稳定性的政策至关重要。本研究探讨了2006年至2020年间中央邦（Madhya Pradesh）地区层面的社会经济状况和基础设施条件是否与农作物价格波动存在关联。研究将小麦（该作物的生产受到政府更广泛的采购支持）与大豆（其价格与国际商品市场联系更为紧密）进行了对比。通过EGARCH模型利用月度批发价格数据估算了各地区的年度价格波动率，并在包含Driscoll-Kraay标准误差的双向固定效应框架下进行了分析。在主要分析模型中，净灌溉面积、人均电力消耗量和农业劳动力与小麦价格波动存在统计学上的关联；对于大豆而言，尽管在CCE（Cluster-Cross Error Correction）稳健性检验下人均电力消耗量与价格波动的负相关关系仍然显著，但劳动力因素的相关性则不再显著。事后检验显示，小麦价格不存在显著的横截面依赖性，而大豆在经过CCE调整后仍存在这种依赖性。在另一项月度预测实验中，纳入最低支持价格（MSP）后，2024年比较期内的小麦价格预测精度有所提高，但对大豆价格预测效果并无改善。这些结果更多体现了预测能力，而非最低...。研究方法：固定效应、GARCH 波动率模型、横截面分析。",
       "topics": [
         "Economics",
         "Finance"
@@ -89,171 +89,157 @@
       "source": "arxiv"
     },
     {
-      "title": "Macroeconomic Stability in an IS-LM Model for a Small Open Economy with a Target Saver Presence: A Brief Theoretical Note",
+      "title": "Effectiveness of Tausi Portal System Operational Efficiency on Revenue Collection in Moshi Municipal Council, Tanzania",
       "authors": [
-        "R. Cebula"
+        "J. Kweka",
+        "S. Majondo",
+        "Benardette Temba"
       ],
       "venue": "Indian Journal of Economics and Finance",
       "published_date": "2026-11-30",
-      "doi_url": "https://doi.org/10.54105/ijef.a2683.07010527",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:296625327",
+      "doi_url": "https://doi.org/10.54105/ijef.b2669.06021126",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:296630839",
       "cited_by_count": 0,
-      "abstract": "This paper integrates target saver behavior into the IS-LM framework. After describing the economic behaviour characteristics of target savers, the analysis derives the conditions for system stability in the presence of such savers. It is shown that the presence of target savers introduces a new stability condition: the slope of the IS curve must exceed that of the LM curve. When the model is expanded to include the interest sensitivity of aggregate investment, it is also shown that the stability condition may switch from the conventional wisdom case, where the LM curve is steeper than the IS curve. Similarly, when the model is extended to include debt service payments on the national debt, the conditions that lead to another finding are identified: the slope of the IS curve must be greater than that of the LM curve. Beyond that, the implications of target saving for the effectiveness of fiscal and monetary policy are developed. It is shown that in all three cases, in particular, the cases where the sum of the target saver behaviour is combined with the interest sensitivity of aggregate investment in new plant and equipment and the interest sensitivity of government spending to service the national debt, where that sum is positive, the mathematical treatment finds that while the fiscal multiplier for dY/di remains positive, the monetary multiplier dY/dM is always negative. The stability conditions and the monetary and fiscal policy outcomes constitute significant extensions of the paradigm.",
-      "summary_zh": "【金融经济学】本文将目标储蓄行为纳入IS-LM（投资-储蓄-利率-货币）框架中。在描述了目标储蓄者的经济行为特征后，分析推导出在存在这类储蓄者的情况下系统稳定的条件。研究表明，目标储蓄者的存在引入了一个新的稳定性条件：IS曲线的斜率必须大于LM曲线的斜率。当模型扩展以包含总投资对利率的敏感性时，还发现稳定性条件可能与传统观点（即LM曲线比IS曲线更陡峭）相反。同样，当模型进一步扩展以包含国债的利息支付时，又得出了另一个结论：IS曲线的斜率必须大于LM曲线的斜率。此外，本文还探讨了目标储蓄行为对财政政策和货币政策效果的影响。研究发现，在所有三种情况下——特别是当目标储蓄行为与新增固定资产投资的利率敏感性以及政府支出用于偿还国债的利率敏感性相结合且其总和为正的情况下——虽然财政乘数dY/di仍然为正，但货币乘数dY/dM始终为负。这些稳定性条件以及货币政策和财政政策的效应构成了对该理论范式的重大扩展。。",
+      "abstract": "Moshi Municipal Council continues to struggle to meet its revenue collection targets, suggesting possible shortcomings in the systems operational efficiency. The study aimed to assess the operational efficiency of the TAUSI Portal System and its impact on revenue collection in Moshi Municipal Council, Tanzania. A convergent mixed-methods research design was employed, combining quantitative and qualitative data. The target population comprised 4,297 taxpayers, and the Yamane formula (1967) was used to determine the sample size of 366 respondents and nine key informants. The study used simple random sampling and purposive sampling. Data were collected using structured questionnaires and interviews. Validity was established through expert review, while reliability was confirmed through a pilot study with a Cronbachs Alpha coefficient of 0.914. Quantitative data were analysed in SPSS version 27 using descriptive statistics (frequencies, percentages, means, and standard deviations) and multiple linear regression. Qualitative data were analysed through thematic analysis. The study observed ethical principles, including informed consent, confidentiality, and voluntary participation, throughout. The study found that the TAUSI Portal Systems operational efficiency improved revenue collection in Moshi Municipal Council. The study found that transaction speed, accuracy of tax records, reduction of manual workload and paperwork, and transaction processing capacity each had a positive and statistically significant effect (p = .000) on revenue collection in Moshi Municipal Council, leading to the rejection of all four null hypotheses. The study concluded that the operational efficiency of the TAUSI Portal System plays an important role in enhancing revenue collection in Moshi Municipal Council. The study recommends that the Council should provide adequate financial and institutional support to promote the effective use of the system in revenue collection.",
+      "summary_zh": "【金融经济学】莫希市政委员会在实现收入征收目标方面仍面临困难，这表明该系统的运行效率可能存在不足。本研究旨在评估TAUSI门户系统的运行效率及其对坦桑尼亚莫希市政委员会收入征收的影响。研究采用了混合方法设计，结合了定量和定性数据。研究对象为4,297名纳税人，根据Yamane公式（1967年）确定样本量为366名受访者及9名关键信息提供者。数据收集通过结构化问卷调查和访谈方式进行。通过专家评审验证了数据的有效性，信度通过预测试得Cronbachs Alpha系数为0.914予以确认。定量数据使用SPSS 27软件进行描述性统计分析（频率、百分比、均值和标准差）及多元线性回归分析；定性数据则通过主题分析法进行处理。研究全程遵循了伦理原则，包括知情同意、保密性和自愿参与。研究发现，TAUSI门户系统的运行效率提升了莫希市政委员会的收入征收水平。具体而言，交易速度、税务记录的准确性、手动工作量的减少以及交易处理能力的提升均对收入征收产生了积极且具有统计学意义的正向影响（p = 0.000），从而否定了所有四个零假设。研究结论认为，TAUSI门户系统的运行效率在提升莫希市政委员会收入征收方面发挥了重要...。研究方法：回归分析。",
       "topics": [
-        "Economics"
+        "Economics",
+        "Business"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania",
+      "title": "PepsiCo India and the revival of Campa Cola: marketing strategy under disruption",
       "authors": [
-        "Youssef Benzarti",
-        "Santiago Garriga",
-        "Darío Tortarolo"
+        "Thomason Rajan",
+        "Arunabhas Bose"
       ],
-      "venue": "NBER Working Papers",
-      "published_date": "",
-      "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36065#fromrss",
+      "venue": "The CASE Journal",
+      "published_date": "2026-12-04",
+      "doi_url": "https://doi.org/10.1108/tcj-02-2026-0041",
+      "openalex_url": "https://openalex.org/W7242087188",
       "cited_by_count": 0,
-      "abstract": "This paper provides evidence that a tax on mobile money transactions shrinks its base by a third, that the base responds to whether it is taxed rather than to how much, and that the damage spreads through the payment network to users and payments that are not taxed. First, using the complete transaction records of Tanzania's three largest providers around a levy on transfers and withdrawals introduced in July 2021, we show that the levy reduces the volume of taxed transactions by 23 percent and their average value by 13 percent relative to untaxed transactions, an elasticity of about 10. Second, we show that a cut of about 30 percent seven weeks later brings none of it back, nor do two further cuts, while the removal of the levy on transfers in 2023 does, slowly. Third, we find that the damage travels from user to user: senders whose contacts go quiet cut back instead of sending to others, and payments from businesses into wallets, which include wages, fall by about a tenth although they are not taxed. Because the base is this responsive, the levy destroys 47 cents of surplus for every shilling it raises, several times the cost of a value-added tax.",
-      "summary_zh": "📌 研究问题：本文研究了坦桑尼亚移动货币税收对交易规模的影响及其在网络中的溢出效应。\n\n🔬 研究方法：利用坦桑尼亚三大移动货币提供商在2021年7月引入税收前后的完整交易记录进行分析。",
+      "abstract": "Research methodology\n                    This case was developed using qualitative secondary research based on publicly available sources. The authors reviewed business media reports, industry analyses, corporate disclosures, executive interviews and advertising campaigns to construct the competitive narrative surrounding PepsiCo India, Reliance Consumer Products and Campa Cola. Sources included Business Standard, Bloomberg, The Economic Times, Forbes India, Fortune India, Reuters and other industry publications. No primary interviews were conducted, and no information has been disguised. Artificial intelligence tools were used to synthesise research, verify facts, support language refinement and for editorial consistency; all factual content, analysis, interpretation and final manuscript preparation were undertaken by the authors.\n                  \n                  \n                    Case overview/synopsis\n                    This case examines the dilemma in marketing strategy faced by PepsiCo India following the rapid revival of Campa Cola under Reliance Consumer Products. PepsiCo India represents the focal incumbent firm, while Campa Cola functions as the challenger brand.\n                    After decades of absence, Campa Cola re-entered the Indian carbonated beverages market through a combination of aggressive pricing, elevated retailer margins, preferential shelf placement, high-visibility promotions and using Reliance’s integrated retail, media and distribution ecosystem.\n                    By mid-2025, Campa Cola’s resurgence had begun to alter competitive dynamics in a market that was characterised by low per-capita consumption, high price sensitivity and entrenched multinational incumbents. While PepsiCo India benefitted from strong brand equity, an extensive bottling network and a long history of youth-oriented marketing, an aggressive response risked destabilising established pricing structures, bottler economics and brand positioning. However, a more measured response carried the huge risk of allowing a fast-scaling challenger to gain momentum.\n                    The case places students in the role of Jagrut Kotecha, CEO of PepsiCo India, as he evaluates which marketing levers to deploy, and how far they can be used in defending market share, without undermining the long-term integrity of PepsiCo’s marketing and go-to-market system.\n                    The case is intentionally focused on marketing strategy decisions rather than operational or financial restructuring choices.\n                  \n                  \n                    Complexity academic level",
+      "summary_zh": "【金融经济学】。论文标题：PepsiCo India and the revival of Campa Cola: marketing strategy under disruption。摘要概述：该研究围绕「Multinational corporation、Marketing、Dilemma」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Multinational corporation",
+        "Marketing",
+        "Dilemma",
+        "Advertising",
+        "Competitive advantage"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Blue tea: brewing growth across horizons?",
+      "authors": [
+        "Hemverna Dwivedi",
+        "Fawad Khan"
+      ],
+      "venue": "The CASE Journal",
+      "published_date": "2026-12-04",
+      "doi_url": "https://doi.org/10.1108/tcj-05-2026-0252",
+      "openalex_url": "https://openalex.org/W7242093089",
+      "cited_by_count": 0,
+      "abstract": "Research methodology\n                    Five ethnographic interviews were conducted with the founders, Sunil Chandra Saha (he) and Nitesh Singh (he) from the period of September to December 2026. Secondary information from authentic published sources like newsletters, e-magazines, research papers complement the case. A draft of the case was shared with the founders for clarification of narrative accuracy and for securing formal sign-off for publication.\n                  \n                  \n                    Case overview/synopsis\n                    The case details the strategic bottlenecks that the founders of Blue Tea were struggling with-declining market penetration and sales in its country of origin, India. Unlike other herbal tea variants, Blue Tea was composed of butterfly pea flowers that had zero percent caffeine.\n                    With a constrained time frame, the founders had to weigh three strategic options to address the confined domestic revenue bottleneck – whether to deploy funds inward to aggressively capture India’s booming herbal tea market via retail expansion and quick-commerce, accepting higher customer acquisition costs and reduced domestic margins to create home-market equity; or to double down on their proven export engine across North America and Asia-Pacific for securing immediate profitability and superior unit economics, while staying exposed to international trade and currency risks; or to leverage the diversification of their organic credentials into adjacent wellness beverage categories by launching new products like ready-to-drink functional beverages or botanical formulations tailored to local tastes, increasing customer lifetime value but risking complex regulatory issues and brand dilution.\n                    Furthermore, the case addresses the issues of entrepreneurs who had failed once, leading to the closure of a business; making informed decisions under timeline constraints. The case further attempts to prevent the loss of premium positioning while preserving margins and protecting brand value for long-term stability.\n                  \n                  \n                    Complexity academic level\n                    The case is developed for teaching postgraduate programs in management (senior level) in the domain areas of marketing and entrepreneurship. It can also address the components of strategy while strengthening concepts related to growth and expansion, product development and competitive advantage.",
+      "summary_zh": "【金融经济学】**研究方法**  \n2026年9月至12月期间，我们对Blue Tea公司的创始人Sunil Chandra Saha和Nitesh Singh进行了五次民族志访谈。此外，我们还参考了来自官方出版物（如新闻通讯、电子杂志和研究论文）的二手信息来补充案例分析。在撰写案例初稿时，我们与创始人进行了沟通，以确保叙述的准确性并获得他们对于最终发布的正式许可。  \n\n**案例概述**  \n本案例详细探讨了Blue Tea公司在其发源地印度所面临的战略瓶颈：市场渗透率和销售额持续下降。与其他草本茶产品不同，Blue Tea采用不含咖啡因的蝴蝶豌豆花作为原料。  \n\n在时间紧迫的情况下，创始人需要权衡三个战略选择：  \n1. 将资金投入国内市场，通过零售扩张和快速消费品渠道积极抢占印度蓬勃发展的草本茶市场，尽管这会导致客户获取成本上升和国内利润率下降；  \n2. 加大对北美和亚太地区的出口力度，以迅速实现盈利并提升单位经济效益，但同时需承担国际贸易和汇率风险；  \n3. 利用公司在有机产品领域的优势，推出适合当地口味的功能性饮料或植物配方产品，从而提升客户生命周期价值，但可能面临复杂的监管问...。",
+      "topics": [
+        "Marketing",
+        "Timeline",
+        "Profit margin",
+        "Business",
+        "Profitability index"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
+      "authors": [
+        "Joshua Rosaler",
+        "Keiko Kimura",
+        "Hanyi Chen",
+        "Guanchao Feng",
+        "Dan Mbanga"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-02",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.04137v1",
+      "cited_by_count": 0,
+      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
+      "summary_zh": "【金融经济学】尽管大多数关于强化学习在投资组合优化方面的研究都假设动作空间为下一时间步的投资组合权重，但本研究探索了一种新的方法：动作空间由相对于给定基准的推荐活跃权重组成。通过要求强化学习（RL）代理仅学习相对于一组基准权重的投资组合调整幅度（而非整个投资组合的权重），这种方法减轻了代理在超越基准目标时所需承担的负担。我们以信息比率作为样本外表现的核心衡量指标，引入了“差分信息比率”——这是对（Moody & Saffell, 1998）提出的差分夏普比率概念的直接推广——作为奖励函数。与（Sood等人，2026年）使用差分夏普比率作为RL奖励的方法类似，我们将我们的RL方法与基于传统均值-方差优化（MVO）策略的方法进行了比较，但这里的RL代理是在活跃管理的框架下学习的，其奖励是针对基准权重来定义的。作为概念验证，我们在11只SPY GIC行业ETFs的样本集上进行了研究，分别采用了基于市值加权的基准（SPY）和等权重基准，结果表明，我们的基于RL的活跃管理方法优于这两个基准以及相应的基于MVO的活跃管理策略。。研究方法：优化方法。",
       "topics": [
         "Economics",
         "Finance"
       ],
-      "source": "nber"
+      "source": "arxiv"
     },
     {
-      "title": "AI-driven simulation and design exploration of 2D memristive devices",
+      "title": "Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors",
       "authors": [
-        "Benjamin Spetzler",
-        "Elizaveta Spetzler",
-        "Aurel Hamon",
-        "Saba Zamankhani",
-        "Dilara Abdel"
-      ],
-      "venue": "Communications Materials",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.1038/s43246-026-01442-0",
-      "openalex_url": "https://openalex.org/W4415020655",
-      "cited_by_count": 2,
-      "abstract": "Abstract\n                  \n                    Modeling memristive devices is computationally demanding due to complex electronic-ionic interactions causing nonlinear, hysteretic charge transport. Here, we combine high-fidelity finite-volume simulations with artificial neural networks (ANNs) for fast surrogate modeling of dynamic current-voltage behavior. Trained on data from a vacancy-driven charge transport model and validated with experiments on lateral memristive devices based on two-dimensional (2D) MoS\n                    2\n                    , the ANN achieves between four and seven orders of magnitude speedup at &lt;1% test error. The surrogate enables previously prohibitive tasks such as inverse modeling from experimental data, design space exploration via metric mapping and global sensitivity analysis, and multi-objective optimization identifying trade-offs between performance metrics, yielding physical insights into design and operation of 2D memristive devices. Tasks requiring days to months of finite-volume simulations are completed in seconds or minutes. This approach provides a framework for physics-consistent, and rapid modeling of ionic-electronic devices and data-driven design across extended parameter spaces.",
-      "summary_zh": "【金融经济学】摘要\n\n由于复杂的电子-离子相互作用导致非线性的、滞后的电荷传输过程，对忆阻器器件进行建模在计算上具有较高要求。本文将高保真的有限体积模拟技术与人工神经网络（ANN）相结合，以实现动态电流-电压行为的快速替代建模。该神经网络通过基于二维（2D）MoS₂材料的空位驱动电荷传输模型的数据进行训练，并通过实验进行验证；在测试误差小于1%的情况下，其建模速度提升了4到7个数量级。这种替代建模方法使得以前难以实现的任务成为可能，例如从实验数据中进行逆向建模、通过度量映射进行设计空间探索以及进行全局敏感性分析，还有多目标优化以确定性能指标之间的权衡，从而为2D忆阻器器件的设计与运行提供物理层面的洞察。原本需要数天甚至数月才能完成的有限体积模拟任务，现在仅需几秒或几分钟即可完成。该方法为离子-电子器件的物理一致性建模以及跨广泛参数空间的数据驱动设计提供了一个框架。。研究方法：数值模拟、神经网络、实验方法、优化方法。",
-      "topics": [
-        "Neuromorphic engineering",
-        "Computer science",
-        "Scalability",
-        "Interpretability",
-        "Metric (unit)"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Model Kebijakan Dividen pada Bank Pembangunan Daerah di Indonesia dengan Ukuran Perusahaan Sebagai Moderasi",
-      "authors": [
-        "Sindy Friska Alfiana",
-        "Linda Purnama Sari"
-      ],
-      "venue": "Journal of Business and Banking",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.14414/jbb.v15i01.5538",
-      "openalex_url": "https://openalex.org/W7140183960",
-      "cited_by_count": 1,
-      "abstract": "Dividend policy is an important corporate decision in determining the proportion of profits distributed to shareholders and reflects a company’s financial condition and performance. This study aims to analyze the effect of profitability, liquidity, and capital adequacy on dividend policy, with firm size as a moderating variable, in Regional Development Banks (BPD) in Indonesia during the 2020–2024 period. The research problem focuses on differences in dividend policies among BPDs and the financial factors influencing them. This study uses secondary data in the form of annual financial statements obtained from the official website of the Financial Services Authority (OJK). The sampling method employed was purposive sampling, resulting in a sample of 24 BPDs with a total of 120 observations. Data analysis techniques include descriptive statistical analysis, multiple linear regression, and Moderated Regression Analysis (MRA). The results indicate that profitability has a positive and significant effect on dividend policy, liquidity has a positive but insignificant effect, and capital adequacy has a negative and significant effect on dividend policy. Firm size is unable to moderate the effect of profitability and liquidity on dividend policy. The findings may serve as a consideration for BPD management in making dividend distribution decisions.",
-      "summary_zh": "【银行与信贷】股利政策是企业在决定向股东分配利润比例时的重要决策，它反映了公司的财务状况和经营绩效。本研究旨在分析盈利能力、流动性和资本充足性对股利政策的影响，同时以公司规模作为调节变量，研究对象为2020至2024年间印度尼西亚的区域发展银行（BPD）。研究重点关注不同区域发展银行之间的股利政策差异以及影响这些政策的财务因素。研究采用了来自金融服务管理局（OJK）官方网站的年度财务报表等二手数据，采用目的性抽样方法选取了24家区域发展银行作为样本，共计120个观测值。数据分析方法包括描述性统计分析、多元线性回归和调节回归分析（MRA）。研究结果表明：盈利能力对股利政策具有正向且显著的影响；流动性对股利政策具有正向但不显著的影响；而资本充足性对股利政策具有负向且显著的影响。公司规模未能有效调节盈利能力与流动性对股利政策的影响。这些研究结果可为区域发展银行的管理层在制定股利分配决策时提供参考。。研究方法：回归分析。",
-      "topics": [
-        "Dividend policy",
-        "Profitability index",
-        "Market liquidity",
-        "Dividend",
-        "Nonprobability sampling"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Digital agriculture and farmers’ access to agricultural credit: empirical evidence from China",
-      "authors": [
-        "Mingdong Zhou",
-        "Rashid Latief",
-        "Wenqin Guo",
-        "Lei Zhang"
-      ],
-      "venue": "Frontiers in Sustainable Food Systems",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.3389/fsufs.2026.1922528",
-      "openalex_url": "https://openalex.org/W7148998357",
-      "cited_by_count": 0,
-      "abstract": "Introduction\n                    Digital agriculture is a key enabler of rural financial inclusion, but empirical evidence linking it to farmers’ agricultural credit access remains limited. This study investigates whether and how digital agriculture affects the volume of agricultural credit obtained by farm households in China.\n                  \n                  \n                    Methods\n                    We use 2023 survey data of 585 farm households in Jiangsu Province. Baseline regressions are validated by alternative index-weighting schemes. Instrumental variable estimation provides suggestive causal evidence, conditional on the untestable exclusion restriction. We test two mechanisms and conduct heterogeneity analysis across bank types and digital agriculture practices.\n                  \n                  \n                    Results\n                    Digital agriculture is positively associated with farmers’ agricultural credit volume. The main channel is reduced credit transaction costs; we find no support for the resource-allocation-efficiency channel. The credit-enhancing effect is stronger for loans from large banks than small banks. Digitized agricultural sales and adoption of digital equipment (smart machinery, management software) exert the largest positive effects.\n                  \n                  \n                    Discussion\n                    Digital agriculture facilitates farm credit primarily by cutting transaction costs rather than improving resource allocation efficiency. Policies should prioritize agricultural sales digitalization and smart farming equipment, and foster tailored lending cooperation between large banks and farmers.",
-      "summary_zh": "【银行与信贷】引言  \n数字农业是推动农村金融包容性的关键因素，但将其与农民获得农业信贷的能力联系起来的实证证据仍然有限。本研究旨在探讨数字农业是否以及如何影响中国农户获得的农业信贷规模。  \n\n方法  \n我们使用了2023年江苏省585户农户的调查数据。通过不同的指数加权方法对基准回归结果进行了验证。在满足无法检验的排除限制条件下，工具变量估计提供了具有启示性的因果证据。我们检验了两种机制，并对不同银行类型及数字农业实践的差异性进行了分析。  \n\n结果  \n数字农业与农户获得的农业信贷规模呈正相关。其主要作用机制是降低了信贷交易成本；我们并未发现资源配置效率这一机制的存在。与小型银行相比，大型银行在提升信贷可获得性方面的作用更为显著。农业销售的数字化以及数字设备（智能机械、管理软件）的采用对信贷规模的积极影响最大。  \n\n讨论  \n数字农业主要通过降低交易成本来促进农业信贷的发展，而非通过提高资源配置效率。相关政策应优先支持农业销售的数字化和智能农业设备的推广，并推动大型银行与农户之间的定制化信贷合作。。研究方法：工具变量、回归分析、调查数据。",
-      "topics": [
-        "Agriculture",
-        "Agricultural productivity",
-        "Business",
-        "Production (economics)",
-        "Endogeneity"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "The Decoupling Dilemma: Analyzing the CO₂ Delta with India’s Growth and National Action Plan on Climate Change",
-      "authors": [
-        "Manish Patel"
-      ],
-      "venue": "TMP Universal Journal of Research and Review Archives.",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.69557/ujrra.v5i1.258",
-      "openalex_url": "https://openalex.org/W7152688088",
-      "cited_by_count": 0,
-      "abstract": "The relentless rise in global CO₂ emissions driven by rapid economic expansion poses one of the most pressing challenges to climate stability and sustainable development. Despite technological advances and policy efforts, CO₂ emissions continue to increase, reaching new records in recent years and threatening the achievement of Paris Agreement targets. This study investigates the relationship between economic growth as measured by Gross Domestic Product (GDP) and CO₂ emissions. The primary objective is to examine the nature and strength of this relationship, exploring whether economic expansion inevitably leads to higher emissions or if decoupling is observable in certain contexts. Using a comprehensive dataset from reliable sources, the analysis employs Pearson and spearman correlation coefficients, trend comparisons and detrended Wilcoxon signed-rank test to understand the effect of NAPCC.",
-      "summary_zh": "【绿色金融与可持续发展】由于经济快速增长导致的全球二氧化碳（CO₂）排放量持续上升，这已成为对气候稳定性和可持续发展最紧迫的挑战之一。尽管技术进步和政策努力不断推进，但CO₂排放量仍在持续增加，近年来甚至达到了新的纪录，威胁到《巴黎协定》目标的实现。本研究探讨了以国内生产总值（GDP）衡量的经济增长与CO₂排放量之间的关系。主要目的是分析这种关系的本质和强度，探究经济增长是否必然会导致更高的排放量，或者在某些情况下是否可以实现排放量与经济增长的脱钩。研究利用来自可靠来源的综合性数据集，通过皮尔逊相关系数（Pearson correlation coefficient）和斯皮尔曼相关系数（Spearman correlation coefficient）、趋势比较以及去趋势后的威尔科克森符号秩检验（detrended Wilcoxon signed-rank test）等方法，来分析国家自主贡献机制（NAPCC）对CO₂排放的影响。。",
-      "topics": [
-        "Decoupling (probability)",
-        "Climate change",
-        "Economics",
-        "Action plan",
-        "Gross domestic product"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "MUP-LBD: The ZEW Mannheim Enterprise Panel for the Analysis of Longitudinal Business Dynamism",
-      "authors": [
-        "Enrico De Monte",
-        "Thorsten Doherr",
-        "Jakob Ehlich",
-        "Lena Füner",
-        "Sandra Gottschalk"
-      ],
-      "venue": "Jahrbücher für Nationalökonomie und Statistik",
-      "published_date": "2026-12-02",
-      "doi_url": "https://doi.org/10.1515/jbnst-2026-0078",
-      "openalex_url": "https://openalex.org/W7221594195",
-      "cited_by_count": 0,
-      "abstract": "Abstract\n                  The MUP–LBD provides longitudinal information on approximately 8.7 million German businesses observed between 2000 and 2023, including small, non-registered businesses. Based on data collected by Creditreform and processed at ZEW, the panel identifies business entry and exit and provides information on industry, location, employment, and turnover. We describe the construction, coverage, limitations, and research access of the database. Linkages to employment, innovation, ownership, and patent data expand its research potential. The MUP–LBD enables researchers to investigate business dynamics, firm growth, and structural changes in the German economy.",
-      "summary_zh": "【金融经济学】摘要  \nMUP–LBD数据库提供了2000年至2023年间约870万家德国企业的纵向数据，这些企业包括小型且未注册的企业。该数据库的数据由Creditreform收集，并由ZEW进行处理，记录了企业的成立与倒闭情况，同时涵盖了行业、地理位置、就业人数及营业额等信息。本文介绍了该数据库的构建方法、覆盖范围、局限性以及研究使用途径。通过与就业、创新、企业所有权及专利数据的关联，该数据库进一步拓展了其研究潜力。MUP–LBD为研究人员提供了研究德国企业动态、企业成长以及经济结构变化的重要工具。。",
-      "topics": [
-        "Dynamism",
-        "Longitudinal data",
-        "Business",
-        "German",
-        "Construct (python library)"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Pathwise Nonuniqueness in the Rough Heston Model",
-      "authors": [
-        "Eyal Neuman"
+        "Sebastien Valeyre"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-01",
+      "published_date": "2026-12-02",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.02277v1",
+      "openalex_url": "http://arxiv.org/abs/2612.04096v1",
       "cited_by_count": 0,
-      "abstract": "We consider the square-root Volterra equation for the variance in the rough Heston model. We construct two nonnegative continuous solutions driven by the same Brownian motion. They start from the same initial variance and differ with positive probability. The construction uses a decomposition into immigrant processes and a change of measure that favors the growth of one immigrant. A conditional estimate at the zero boundary controls the effect of this change of measure on the competing solution. We obtain the estimate from the singular limit of the fractional Riccati equation.",
-      "summary_zh": "【金融经济学】我们研究了粗糙Heston模型中方差的分量所满足的平方根Volterra方程。我们构造了两个由相同布朗运动驱动的非负连续解；这两个解具有相同的初始方差，但存在以正概率偏离初始值的情况。构造过程包括将系统分解为多个“移民过程”，并采用一种有利于某个移民过程增长的测度变换。通过在零边界处的条件估计，我们控制了这种测度变换对两个解之间竞争关系的影响。最终，我们通过分数Riccati方程的奇异极限得到了所需的估计结果。。",
+      "abstract": "Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the growth with the time lag of their largest eigenvalue, and the distribution of their eigenvalues. We consider a model in which only the volatilities of the risk factors are stochastic, a stochastic volatility model with constant correlations applied to the factors instead of the assets. Because the factors are not orthogonal, this is sufficient to make the eigenvectors diffuse: the leading eigenvectors are invested, at each date, in the factors that are the most volatile at that date. We compare this model with five standard models, based on Wishart processes, on the Wright-Fisher diffusion and on random walks on rotation matrices. Each model is calibrated on a single parameter, and the models are judged on the quantities that were not used in the calibration. The model driven by the factor volatilities is the closest to the measurements",
+      "summary_zh": "【资产定价】测量股票收益相关矩阵随时间的变化情况十分困难，因为真实矩阵的变化会被测量噪声所掩盖。我们使用每五分钟一次的收益数据，将500只股票的相关矩阵简化为23个基于财务信息构建的市场中性风险因子，从而能够准确测量该矩阵的变化量。我们通过两种模式来描述这些变化：一是最大特征值随时间延迟的增长趋势，二是特征值的分布情况。我们考虑了一个模型，在该模型中只有风险因子的波动性是随机的；具体而言，是风险因子的波动性遵循随机波动模型，且这些波动性具有恒定的相关性（而非资产本身的波动性）。由于这些风险因子并非相互正交，因此这种设定足以导致特征向量发生扩散：在每个时间点，投资组合都会主要投资于当时波动性最大的风险因子。我们将这个模型与五种标准模型进行比较，这些标准模型分别基于Wishart过程、Wright-Fisher扩散模型以及旋转矩阵上的随机游走模型。每种模型都通过单一参数进行校准，其性能评估依据的是在校准过程中未使用的指标。结果表明，由风险因子波动性驱动的模型与实际测量数据最为吻合。。研究方法：模型校准、随机过程。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "A Revealed Preference Approach to Multidimensional Screening",
+      "authors": [
+        "Maxwell Rosenthal"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-02",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.04080v1",
+      "cited_by_count": 0,
+      "abstract": "This paper develops a data-driven approach to multidimensional screening. The principal observes a population of decision makers each choose from a finite number of exogenously-specified sets of allocations, and her beliefs about the agent's preferences are informed by this data. In our model, there are a multiplicity of preference distributions that are consistent with the principal's observations. Rather than assign privilege to any one distribution, she evaluates mechanisms by computing their worst-case payoff against the set of distributions that are compatible with the choice data. We show that there are circumstances in which the principal can do better than using a mechanism that recreates one of the choice environments in her data set, even if she has no information about the agent's preferences beyond what is implied by the data. More broadly, we allow for arbitrary domains of preferences, and identify conditions under which update mechanisms that use only allocations that are vertically differentiated from the allocations in the principal's data set are optimal.",
+      "summary_zh": "【金融经济学】本文提出了一种基于数据驱动的多维度筛选方法。在这一方法中，决策者群体从预先设定好的分配方案中做出选择，而决策者关于代理人偏好的判断则依赖于这些观察数据。在我们的模型中，存在多种与观察结果相符的偏好分布。决策者并非偏爱某一种特定的偏好分布，而是通过比较这些分布在不同机制下的最坏情况收益来评估各种机制的优劣。研究发现，在某些情况下，决策者采用一种能够模拟其数据集中某一种选择环境的机制反而可能效果更佳——即便她对代理人偏好的了解仅限于数据本身所提供的信息。更广泛地说，本文允许存在任意形式的偏好结构，并确定了在何种条件下，仅使用与决策者数据集中的分配方案存在垂直差异的更新机制才是最优选择。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Contract Rolls Change the Persistence Benchmark for Commodity Futures Forecasts",
+      "authors": [
+        "Abhijit Gupta"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-02",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.04031v1",
+      "cited_by_count": 0,
+      "abstract": "A forecast of a published commodity futures quote may be scored against a different delivery contract from the one priced at the forecast origin. We measure how much this choice matters using public contract-identified quotes for 17 markets in 2021--2023. A pooled regression uses prices across maturities and an estimate of the next roll's contribution. On 35,579 active-quote forecasts at horizons of 1, 5 and 22 observed sessions, it reduces geometric mean root-mean-square error (RMSE) by 1.59% against a validation-selected price-only benchmark (95% block interval 1.10 to 2.07%). On the 34,300 windows where both targets can be marked, the gain is 0.96% for the active quote and -0.05% for the contract identified at the origin, a difference of 1.01 percentage points (paired interval 0.47 to 1.57). An exploratory benchmark that multiplies the observed forward spread by a training-period roll probability reduces active-quote RMSE by 1.89% against the price-only benchmark. The result identifies a predictable component of this archive's choice of contract. A general forecasting advantage over simple benchmarks remains unproven.",
+      "summary_zh": "【金融经济学】对于已发布的商品期货报价预测，其评估标准可能会与报价生成时所依据的交割合约不同。我们通过分析2021至2023年间17个市场的公开合约数据，来衡量这种合约选择的重要性。采用混合回归方法（综合考虑不同到期日的价格信息以及下一次合约转换的预期影响），在1个、5个和22个观察时段内的35,579个活跃报价预测案例中，该方法的预测结果相较于仅基于价格的基准模型（95%置信区间为1.10%至2.07%），能够将几何平均均方根误差（RMSE）降低1.59%。在同时能够标记两个目标合约的34,300个数据窗口中，使用活跃报价作为预测依据的模型误差降低了0.96%，而使用报价生成时所依据的合约作为预测依据的模型误差则增加了0.05%，两者之间的差异为1.01个百分点（配对区间为0.47%至1.57%）。另一种探索性评估方法是将观察到的远期价差与训练期间的合约转换概率相乘，该方法同样能使活跃报价的预测误差相对于仅基于价格的基准模型降低1.89%。研究结果揭示了这种合约选择中存在一定的可预测性因素。不过，这种预测方法相较于简单基准模型是否具有普遍性的优势，目前尚未得到证实。。研究方法：回归分析。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Factor loadings are linear in the rank",
+      "authors": [
+        "Sebastien Valeyre"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-02",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.04009v1",
+      "cited_by_count": 0,
+      "abstract": "Factor portfolios are often built with weights that are linear in the rank of the stocks according to a characteristic. This is a convention, adopted for its robustness to outliers. We recall a measurement showing that it is also an empirical law. For large US stocks, the loadings on the factor associated with a characteristic are measured, with no assumption on their shape, by principal component analysis under constraint. For nine of fourteen characteristics, including all the strongest but one, they are linear in the rank. We propose an interpretation based on investors who sort stocks with no preferred quantile",
+      "summary_zh": "【资产定价】因子投资组合的构建通常会依据某种特征对股票的排名进行线性加权。这种做法被广泛采用，主要是因为它对异常值具有较强的鲁棒性。有研究表明，这实际上也符合一种经验规律。对于美国的大型股票而言，可以通过约束条件下的主成分分析来测量与特定特征相关的因子载荷，而无需对载荷的分布形态做出任何假设。在14个特征中，有9个特征（包括所有最强的特征，但有一个除外）的载荷与股票的排名呈线性关系。我们提出了一种基于投资者行为的解释：这些投资者在排序股票时并不会偏好某个特定的分位数。。研究方法：主成分分析。",
       "topics": [
         "Economics",
         "Finance"
