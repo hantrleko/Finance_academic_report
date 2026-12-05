@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-05",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（10 篇）、银行与信贷（1 篇）、金融科技（1 篇）。方法上以数值模拟、模型校准为主。来源分布：SSRN（7 篇）、arXiv（3 篇）、OpenAlex（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "A Cross-Regional Analysis of Cybersecurity Practices, Regulatory Policies, and Market Dynamics in Global E-Business",
+      "authors": [
+        "Anandakumar Haldorai",
+        "Evelyn Sharma"
+      ],
+      "venue": "Journal of Enterprise and Business Intelligence",
+      "published_date": "2026-12-05",
+      "doi_url": "https://doi.org/10.53759/5181/jebi202606001",
+      "openalex_url": "https://openalex.org/W7118160055",
+      "cited_by_count": 0,
+      "abstract": "In this study, we analyze the critical issues of multi-national e-business using a cross-regional approach. This method surveyed South Asian, African, Latin American, Asia-Pacific, European, and North American firms to retrieve quantitative and qualitative data. Our findings show that technological issues are the most prevalent, with approximately 68% of firms confirming their struggle with cyber threats, while 54% faced issues adopting novel technologies. In addition, 62% of interviewed individuals reported that compliance to regulations is a critical issue, while 68% reported issues accessing the required infrastructure. Lastly, there was unstable customer trust, and rising financial challenges, which limited efforts channels at mitigating cyber threats. Our study indicates a high degree of geographical distinction, and therefore context-specific solutions should be applied to effectively deal with e-business adoption globally.",
+      "summary_zh": "【金融经济学】在本研究中，我们采用跨区域的研究方法，分析了跨国电子商务面临的关键问题。该方法调查了来自南亚、非洲、拉丁美洲、亚太地区、欧洲和北美的企业，以收集定量和定性数据。研究结果表明，技术问题是企业普遍面临的主要难题：约68%的企业表示在应对网络威胁方面存在困难；54%的企业在采用新技术时遇到了问题。此外，62%的受访者指出合规性是一个关键问题，68%的企业在获取所需基础设施方面存在障碍。同时，客户信任度不稳定以及财务挑战的加剧，也限制了企业缓解网络威胁的努力。研究表明，不同地区之间存在显著差异，因此应针对具体情境制定相应的解决方案，以有效推动全球范围内的电子商务发展。。研究方法：调查数据。",
+      "topics": [
+        "Business",
+        "Latin Americans",
+        "Dynamics (music)",
+        "Industrial organization",
+        "Qualitative analysis"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges",
+      "authors": [
+        "Samir Khanji"
+      ],
+      "venue": "International Journal of Information & Digital Security",
+      "published_date": "2026-12-05",
+      "doi_url": "https://doi.org/10.54878/9bv6m266",
+      "openalex_url": "https://openalex.org/W7223274559",
+      "cited_by_count": 0,
+      "abstract": "Next-generation firewalls (NGFWs) sit on the critical path between public networks and production services. Their most consequential error is no longer a missed signature; it is the inability to tell a malicious flood from a genuine surge in legitimate demand. Flash crowds, seasonal campaigns, media-driven spikes, and elastic microservice fan-out can resemble distributed denial-of-service (DDoS) traffic in volume while remaining economically and operationally valid. Static access-control lists, fixed rate limits, and signature catalogs therefore produce an unacceptable trade-off: either they under-block stealthy application-layer attacks or they over-block paying users. This article reviews, compares, and synthesizes peer-reviewed evidence from 2020 onward on machine-learning and deep-learning methods that can be embedded in NGFW and software-defined enforcement points to discriminate attacks from legitimate service-intensity bursts. We organize the literature into statistical filters, classical classifiers, representation-learning hybrids, sequential models, and two-tier designs that first cheaply detect a burst and then classify its intent. Published detectors regularly report accuracy above 98% on CICDDoS2019 and related traces, yet most benchmarks omit a dedicated flash-event class, which inflates apparent performance and leaves the operationally hardest decision under-tested. Building on that gap, we propose AID-NGFW, a three-tier architecture that couples entropy and cumulative-sum screening with a calibrated three-class discriminator (benign, flash crowd, attack) and a policy engine that drops malicious flows while scaling or shaping legitimate surges. Comparative tables and figures compile reported accuracies, F1-scores, datasets, and latency–accuracy trade-offs. We argue that the scientific and engineering priority is no longer binary attack detection in isolation, but reliable, low-latency, and explainable discrimination under encrypted traffic, class imbalance, concept drift, and adversarial mimicry.",
+      "summary_zh": "【金融经济学】下一代防火墙（NGFWs）位于公共网络与生产服务之间的关键路径上。它们最严重的错误已不再是漏判恶意流量；而是无法区分恶意流量与合法需求的正常增长。突发性人群聚集、季节性活动、媒体引发的流量激增以及弹性微服务的扩展，在流量规模上可能与分布式拒绝服务（DDoS）攻击相似，但这些行为在经济和运营层面都是合理的。因此，静态访问控制列表、固定速率限制以及签名库存在一个难以接受的权衡：要么会漏掉隐蔽的应用层攻击，要么会误阻正常付费用户。本文回顾、比较并综合了自2020年以来的同行评审文献，探讨了可以嵌入NGFW及软件定义执行点中的机器学习与深度学习方法，以区分恶意攻击与合法的服务流量激增。我们将相关研究分为四类：统计过滤器、经典分类器、基于表示学习的混合模型、以及先进行低成本检测再判断攻击意图的顺序模型。已发布的检测工具在CICDDoS2019等测试中的准确率通常超过98%，但大多数测试基准忽略了针对突发事件的专门分类，这夸大了检测效果，同时也使得最复杂的运营决策缺乏充分验证。针对这一不足，我们提出了AID-NGFW这一三层架构：该架构结合了熵分析和累积和筛选技术，以及一个经过校准的三类判别...。研究方法：模型校准。",
+      "topics": [
+        "Computer science",
+        "Computer security",
+        "Discriminator",
+        "Intrusion detection system",
+        "Cyber-attack"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Differentiable Kernel Methods with Error Certificates for Deep Learning Pipelines",
+      "authors": [
+        "Jean-Marc Mercier",
+        "Gabriele Santin"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-03",
+      "doi_url": "https://doi.org/10.2139/ssrn.7415858",
+      "openalex_url": "https://openalex.org/W7212310347",
+      "cited_by_count": 0,
+      "abstract": "Modern deep learning pipelines deliver strong accuracy but little per-prediction error control, whereas classical kernel methods come with a mature approximation theory that does not, by default, scale to or plug into such pipelines. We close that gap with two constructs. Sparse kernels make kernel ridge regression scalable: a localized lazy variant that defers computation to inference and solves only small local systems. Differentiable kernel layers make it modular: the same regressor exposed as an end-to-end trainable module, in a doubly-projected form that admits distinct embeddings for the query and the centers while keeping a symmetric positive-definite kernel, and whose three parameter sets-representations, targets, evaluation points-may each be fixed or learned. The two compose, and the design space that follows is broader than end-to-end training alone: training-free transfer, nonlinear probing, hybrid and purely kernel models, classification and policy heads. Our thesis is that these constructs let a deep model carry a computable, geometry aware error indicator, evaluated at each query and propagated through the pipeline-a kernel-specialized estimate that conformal prediction can build on, and a concrete step towards auditable predictions. Across vision, reinforcement learning, out-of-distribution detection and tabular data, such components integrate at competitive cost. And because the readout is a metric object, it suggests training objectives one would not otherwise consider: we report a Gromov-Monge criterion on the representation geometry that involves no likelihood and no logits.",
+      "summary_zh": "【金融经济学】现代深度学习流程在准确性方面表现出色，但在每个预测结果的误差控制方面较为薄弱；而传统的核方法虽然拥有成熟的近似理论，但这些理论默认情况下无法直接应用于此类深度学习流程中。我们通过两种创新机制填补了这一空白。首先，稀疏核技术使得核岭回归算法具备了可扩展性：该技术采用了一种“惰性”计算策略，将计算任务推迟到推理阶段，并仅处理局部数据集。其次，可微分的核层为模型提供了模块化设计：相同的回归模型可以被构建为一个端到端可训练的模块，该模块采用双重投影结构，能够为查询数据和特征中心分别生成不同的嵌入表示，同时保持核函数的正定性。这三个核心组件相互结合，从而拓展了模型的设计空间——不仅包括传统的端到端训练方式，还涵盖了无训练数据的迁移学习、非线性探索、混合模型以及纯核模型，以及分类和策略相关的应用场景。我们的观点是，这些创新机制使得深度学习模型能够携带一个可计算的、基于几何结构的误差指标，该指标在每次查询时都会被评估并传递至整个模型流程中。这种基于核函数的误差估计为一致性预测（conformal prediction）提供了基础，同时也是实现可审计预测（auditable prediction...。研究方法：回归分析、深度学习、岭回归。",
+      "topics": [
+        "Kernel (algebra)",
+        "Differentiable function",
+        "Metric (unit)",
+        "Artificial intelligence",
+        "Kernel method"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "THE MAKING OF THE COPYRIGHT ACT OF 1976: PART I-TECHNOCRACY AND COMPROMISE",
+      "authors": [
+        "Peter S. Menell"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-02",
+      "doi_url": "https://doi.org/10.2139/ssrn.6727198",
+      "openalex_url": "https://openalex.org/W7160392956",
+      "cited_by_count": 1,
+      "abstract": "&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;After multiple aborted attempts to reform the 1909 Copyright Act, Congress in 1955 embarked on an unprecedented “experiment in legislative technique,” tasking the Copyright Office with researching, drafting, and vetting what it hoped would become the next general revision of the Copyright Act. In recognition of the difficulties and long delay in reforming the 1909 Act and amidst ongoing advances in communications technologies, the drafters of what would become the 1976 Act were especially concerned that copyright reform be resilient to technological change. They wrote in 1965 that “[o]bviously no one can foresee accurately and in detail the evolving patterns in the ways author’s works will reach the public 10, 20, or 50 years from now. Lacking that kind of foresight, the bill should, we believe, adopt a general approach aimed at providing compensation to the author for future as well as present uses of [the] work that materially affect the value of [the] copyright.” It would take another decade for omnibus copyright reform to reach fruition.\n&lt;/div&gt;\n&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;As we mark the 50th anniversary of the 1976 Act, it is useful to trace and reflect upon the origins and ramifications of this momentous legislative achievement. This article reconstructs the drafting and legislative process as the foundation for understanding the meaning and interpretation of the 1976 Act. Although the 1976 Act has been criticized as merely the product of interest group politics of its time, viewing the Act through a wide-angle lens reveals a much richer story. Contrary to accounts emphasizing industry capture or unprincipled compromise, the 1976 Act exemplifies a deeply engaged, transparent, and inclusive drafting and legislative process in which an expert agency carefully studied the issues and focused on society’s broader interests, while stakeholders and legislators jointly navigated the tradeoffs in crafting forward-looking and balanced statutory regime based on what was known and knowable and amidst the political landscape.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;This article traces the personnel, key debates, drafting process, hearings, and reports that led to the final bill. This exploration reveals that the making of the Act unfolded over two distinct phases: the first leading to the core principles, architecture, and provisions by the mid-1960s, and the second, unfolding in fits and starts over the next decade, addressing both particular disruptions caused by rapid technological advances and lingering tensions over unresolved issues.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;Part II of this project explores the political economy of this experiment in technocratic legislative drafting, investigates the ramifications of the phased legislative history for the interpretation of the 1976 Act, and examines the actual practice of interpreting the 1976 Act, revealing an uneven and at times internally inconsistent jurisprudential record.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;",
+      "summary_zh": "【金融经济学】。论文标题：THE MAKING OF THE COPYRIGHT ACT OF 1976: PART I-TECHNOCRACY AND COMPROMISE。摘要概述：该研究围绕「Vetting、Compromise、Legislature」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：实验方法。",
+      "topics": [
+        "Vetting",
+        "Compromise",
+        "Legislature",
+        "Law and economics",
+        "Political science"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
+      "authors": [
+        "Philipp Stark",
+        "Alexandros Sopasakis",
+        "Ola Hall",
+        "Markus Grillitsch"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.06239v1",
+      "cited_by_count": 0,
+      "abstract": "Regional opportunities for industrial development arise when local conditions favor particular economic activities. These conditions depend in part on a region's existing industry profile and on the economic relationships among its activities. Heterogeneous data sources on mobility, production, and firm ownership provide complementary evidence about this underlying industrial structure. We therefore develop a multi-view representation-learning framework for industries that integrates these different sources into a shared latent representation. By using graph diffusion, the framework captures both direct and indirect connections between industries. Applied to Swedish industries over three decades and three classification versions, the learned representation places industries from different classification periods within a common latent space. To evaluate this operationalization of opportunity, we construct an opportunity-density measure by combining latent similarity with local industry size. Higher opportunity density is consistently associated with industry entry and startup formation and with lower industry exit. Across classification periods, a one-standard-deviation increase in opportunity density is associated with 5.3-6.2 percentage-point higher industry-entry probabilities (117-136% of baseline rates), 8.9-13.7 percentage-point lower industry-exit probabilities (145-208%), and 1.1-1.7 percentage-point higher startup-formation probabilities (131-187%). Opportunity density remains associated with these outcomes in 41 of 42 models after accounting for information contained in the individual data sources. Our machine-learning framework shows how heterogeneous data can be integrated into a common latent structure and used to operationalize regional opportunity spaces, providing a new approach to studying industrial path development.",
+      "summary_zh": "【金融经济学】当当地条件有利于特定经济活动时，就会出现区域工业发展的机会。这些条件在一定程度上取决于该地区的现有产业结构以及各产业之间的经济关系。关于人口流动、生产和企业所有权的多样化数据来源为理解这种潜在的产业结构提供了互补的证据。因此，我们开发了一个多视角表示学习框架，将不同数据源整合到一个共同的潜在表示中。通过使用图扩散算法，该框架能够捕捉产业之间的直接和间接联系。将该框架应用于瑞典三十年的产业数据，并采用三种分类方法进行分析后，得到的表示结果将不同时期的产业置于同一个潜在空间中。为了评估这种机会识别的方法有效性，我们通过结合潜在相似性与当地产业规模来构建了一个机会密度指标。较高的机会密度与产业进入和创业活动显著相关，而与产业退出则呈负相关。在所有分类时期中，机会密度增加一个标准差时，产业进入概率上升5.3-6.2个百分点（是基线水平的117-136%），产业退出概率下降8.9-13.7个百分点（是基线水平的145-208%），创业概率上升1.1-1.7个百分点（是基线水平的131-187%）。即使在考虑了各个数据来源所包含的信息后，仍有42个模型中的41个模型显示机会密度与这些结果存在...。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies",
+      "authors": [
+        "Fabian Höfer",
+        "Felix Höfer"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.06193v1",
+      "cited_by_count": 0,
+      "abstract": "We present an Aiyagari-Bewley-Huggett framework to study single-asset heterogeneous-agent economies in continuous time. For a general class of models without aggregate uncertainty, we establish the existence of time-dependent equilibria for arbitrary initial cross-sectional distributions over an infinite time horizon. We showcase our existence result in examples that include standard fixed-asset supply, fiscal, and production economies.",
+      "summary_zh": "【金融经济学】我们提出了一个Aiyagari-Bewley-Huggett框架，用于研究连续时间下的单资产异质代理人经济。对于一类不存在总体不确定性的模型，我们证明了在无限时间范围内，只要初始横截面分布满足一定条件，就存在时间依赖的均衡解。我们通过实例验证了这一结论，这些实例包括标准的固定资产供给模型、财政经济模型和生产经济模型。。研究方法：横截面分析。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Author Empowerment in the Copyright Act of 1976: Work Made for Hire and Termination of Transfers",
+      "authors": [
+        "Peter S. Menell",
+        "David Nimmer"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-02",
+      "doi_url": "https://doi.org/10.2139/ssrn.6727241",
+      "openalex_url": "https://openalex.org/W7160451245",
+      "cited_by_count": 1,
+      "abstract": "&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;From its genesis in the wake of the printing press, copyright law has mediated the division of autonomy and remuneration between publishers (and, later, other intermediaries) and authors. For much of copyright’s history, publishers held tremendous sway due to organizational strength and the high cost of mechanically reproducing and distributing books.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;The Copyright Office drafters of what would become the Copyright Act of 1976 sought to shift the balance toward author control and remuneration. In that context, they sought to break free from the Supreme Court’s 1943 decision validating advance assignment of copyright renewal terms, which constituted a significant setback to author control and remuneration. Moreover, the desire to move U.S. copyright law to the international unitary duration norm complicated affording a right to reclaim copyright protection.\n&lt;/div&gt;\n&lt;div&gt;\n &amp;nbsp; &amp;nbsp; &amp;nbsp;Part I traces the development of an inalienable termination of transfer right in conjunction with the work made for hire definition the 1976 Act. Part II examines how courts have interpreted—and at times destabilized—that integrated ownership architecture.\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;",
+      "summary_zh": "【金融经济学】。论文标题：Author Empowerment in the Copyright Act of 1976: Work Made for Hire and Termination of Transfers。摘要概述：该研究围绕「Remuneration、Law and economics、Law」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Remuneration",
+        "Law and economics",
+        "Law",
+        "Setback",
+        "Balance (ability)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "BinML: Detectability-Conditioned Anomaly Triage for Synthetic Roman-like Partial Light Curves",
+      "authors": [
+        "Kunal Bhatia"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-02",
+      "doi_url": "https://doi.org/10.2139/ssrn.7295158",
+      "openalex_url": "https://openalex.org/W7203570976",
+      "cited_by_count": 0,
+      "abstract": "The Nancy Grace Roman Space Telescope will produce more microlensing light curves than can be inspected manually. We present BinML, a compact (505,479-parameter) neural network for triaging synthetic Roman-like light curves into six classes: no detectable event, single-lens microlensing, detectable binary-lens anomalies (NonPSPL), and three broad variable-star classes. Labels are conditioned on explicit synthetic detectability thresholds and on the portion of the season revealed to the model. BinML recovers 87.9% of detectable NonPSPL events at a purity of 0.90 on complete 72-day light curves in a held-out 360,472-event test set whose detectable-anomaly prevalence is 5.6%. Both numbers are conditional on that mixture: at a 1% prevalence the same threshold yields purity 0.627, and holding purity at 0.90 instead costs completeness, which falls to 0.735. A disjoint 4.5-million-event set drawn from the same priors reproduces this complete-season macro-F1, whereas targeted out-of-distribution tests expose several failures. We evaluate 1000 eligible simulated binary lenses in half-day increments. BinML alerts on 89.0% within the season; 1.6% alert before a truth-informed, noise-free first-detectable onset (95% CI [1.0, 2.6]%), and non-premature alerts have a median delay of +5.0 days. That scan covers eligible binaries only, so it measures timing rather than streaming purity or alert burden; the latency supports post-hoc modelling priority rather than real-time triggering of hours-long perturbations. Out-of-distribution tests bound the operating envelope: on faint sources anomaly precision falls to 0.033, which would dominate any follow-up budget. Validation is synthetic throughout, on a legacy-like schedule with an adopted 0.02 mag detectability floor, so these are benchmark values rather than Roman yield forecasts. Code, weights, and reproducibility artifacts are released openly.",
+      "summary_zh": "【金融经济学】南希·格蕾丝·罗曼太空望远镜将产生大量微引力透镜效应光曲线数据，这些数据量超出了人工检查的能力。我们提出了BinML这一紧凑型神经网络（包含505,479个参数），用于将模拟的罗曼望远镜观测数据分为六类：无可检测事件、单透镜微引力透镜效应、可检测的双透镜异常现象（NonPSPL）以及三类广义变星现象。该网络的分类依据是预先设定的合成数据可检测性阈值以及模型所能获取的数据时间段。在包含360,472个样本的测试集中，BinML在完整72天光曲线数据下正确识别出87.9%的可检测NonPSPL事件，其分类准确率为0.90；在该测试集中，可检测异常现象的总体比例为5.6%。需要注意的是，这些结果是在特定假设条件下得出的：当异常现象的总体比例降至1%时，相同的分类阈值会导致准确率降至0.627；而若保持0.90的分类准确率，则数据完整性会下降至0.735。从相同先验分布中抽取的另外450万个样本也验证了这一分类效果。我们对1000个符合条件的模拟双透镜系统进行了测试，发现BinML在观测季节内正确发出警报的比例为89.0%；在首次可检测到异常现象之前的平均延迟时间为5.0天（95%置信区...。研究方法：神经网络。",
+      "topics": [
+        "Light curve",
+        "Algorithm",
+        "Computer science",
+        "Gravitational microlensing",
+        "Benchmark (surveying)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events",
+      "authors": [
+        "Zhaowei Li",
+        "Yixiong Chen",
+        "Yin Tao",
+        "Tianqi Zong",
+        "JS Gao"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-01",
+      "doi_url": "https://doi.org/10.2139/ssrn.7083223",
+      "openalex_url": "https://openalex.org/W7167703207",
+      "cited_by_count": 0,
+      "abstract": "Accurate nowcasting of heavy rainfall remains difficult because convective extremes evolve abruptly, are highly non-stationary, and occupy only a small fraction of radar pixels. Under these conditions, existing deep learning models frequently generate over-smoothed predictions and excessive false alarms, especially at high rainfall thresholds. To address this problem, we propose Quantum Enhanced RainNet (QERainNet), a hybrid quantum-classical framework for pixel-level segmentation of hourly heavy rainfall events from radar sequences. Built on an EfficientNet-B4 encoder and a RainNet-style decoder, the framework introduces parameterized quantum circuits as lightweight feature-modulation operators. A quantum squeeze-and-excitation (QuantumSE) module is inserted into the encoder to recalibrate channel responses and strengthen convective-core-sensitive features, while a quantum bridge (QuantumBridge) module is placed at the bottleneck to enhance the separability of rare heavy rainfall patterns in high-level semantic space. Experiments on reprocessed radar precipitation data from the German Weather Service show that the proposed framework outperforms recurrent and transformer-based baselines across all evaluated thresholds. At the most challenging 1-hour accumulation threshold of τ = 20 mm, QERainNet improves the Critical Success Index from 0.0567 to 0.0922 and reduces the False Alarm Ratio from 0.9368 to 0.8863 relative to Earthformer, indicating a better detection--false-alarm trade-off. Ablation results show that the two quantum modules play complementary roles in suppressing background-induced false alarms and enhancing event-sensitive semantics. End-to-end inference on the Tianyan-176 superconducting quantum computer system provides preliminary evidence that the proposed modulation mechanism can be executed on noisy intermediate-scale quantum hardware with nearly the same verification performance as in simulation.",
+      "summary_zh": "【金融经济学】目前，对强降雨的精准临近预报仍然具有挑战性，因为对流现象变化剧烈、高度非平稳，并且仅占据雷达像素的一小部分区域。在这种条件下，现有的深度学习模型常常产生过于平滑的预测结果以及过多的误报，尤其是在高降雨阈值时。为了解决这一问题，我们提出了Quantum Enhanced RainNet（QERainNet），这是一种结合量子计算与经典计算的混合框架，用于从雷达数据序列中逐像素地识别每小时发生的强降雨事件。该框架基于EfficientNet-B4编码器和RainNet风格的解码器构建，并引入了参数化的量子电路作为轻量级的特征调制操作符。在编码器中加入了量子挤压-激发（QuantumSE）模块，以重新校准通道响应并增强对流核心相关的特征；同时在解码器的关键环节加入了量子桥（QuantumBridge）模块，以提高高级语义空间中罕见强降雨模式的可区分性。通过对德国气象局重新处理的雷达降水数据进行的实验验证，结果表明，该框架在所有评估的降雨阈值下均优于基于循环神经网络和Transformer的基线模型。在最具挑战性的1小时累积降雨阈值（τ = 20毫米）下，QERainNet将关键成功率从...。研究方法：数值模拟、模型校准、深度学习、Transformer 模型、实验方法。",
+      "topics": [
+        "Computer science",
+        "Encoder",
+        "Segmentation",
+        "Bottleneck",
+        "Real-time computing"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Resource Adequacy with Renewables and Storage—Part III: Long Renewable Droughts and a Two-Part Capacity Credit for Storage",
+      "authors": [
+        "Philip Q. Hanser"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-01",
+      "doi_url": "https://doi.org/10.2139/ssrn.7716678",
+      "openalex_url": "https://openalex.org/W7238763469",
+      "cited_by_count": 1,
+      "abstract": "This paper extends the Spanish record used in Part II of this study from 4 years to the 76 years from 1950 to 2025. Parts I and II show that, with storage, expected energy not served splits exactly into a power-limited term, which the classical capacity-outage convolution computes, and an energy-limited boundary term, which it cannot compute. The boundary term equals the sum of the amounts by which drawdown episodes exceed the energy rating. On the long record, the term persists up to about 40 hours of storage, against 12 hours on the 4-year record, because multi-day droughts form a slow phase with a slightly heavy tail. Simulation stratified by weather drawdown reduces the simulated years needed by a factor of 3 to 40. The decomposition also gives separate marginal values for storage power and storage energy. In a system held to 0.1 day per year, energy carries the value of short-duration storage, and power the value of long-duration storage. A credit matched on a count of days shifts value from energy to power. Round-trip losses lower the power credit but not the energy credit. The split between the two credits follows the season of the remaining risk, which electrified heating moves to winter in New England.",
+      "summary_zh": "【银行与信贷】本文将本研究第二部分中使用的西班牙数据记录时间范围从4年延长至1950年至2025年的76年。第一部分和第二部分的研究结果表明：在考虑储能因素后，未满足的能源需求可以精确地分为两部分：一部分是受功率限制的因素（这部分可以通过传统的容量-停电卷积方法计算得出）；另一部分是受能量限制的因素（该方法无法计算）。后者等于电力消耗超出储能容量上限的累积值。在较长的数据记录中，这一受能量限制的因素在储能持续时间达到约40小时时依然存在，而在4年的数据记录中这一现象仅持续12小时，这是因为多日干旱会导致电力需求缓慢增加且峰值较为显著。通过根据天气条件对模拟过程进行分层处理，所需模拟年数减少了3到40倍。该分析方法还分别得出了储能功率和储能能量的边际价值。在每年储能使用量不超过0.1天的系统中，能量主要体现为短期储能的价值，而功率则体现为长期储能的价值；当储能补偿基于使用天数进行计算时，能量的价值会部分转移到功率上。往返传输过程中的能量损失会降低功率的补偿值，但不会影响能量的补偿值。这两种补偿值之间的分配比例取决于剩余风险的季节性特征——在新英格兰地区，这种风险主要体现在冬季的电力需求上。。研究方法：数值模拟。",
+      "topics": [
+        "Renewable energy",
+        "Marginal value",
+        "Value (mathematics)",
+        "Environmental science",
+        "Drawdown (hydrology)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Research-Processes of Students in the Digital Learning Environment -Potential of Interdisciplinary COR-Analyses in Multimodal Datasets",
+      "authors": [
+        "Dominik Braunheim",
+        "Carla Schelle",
+        "Sarah Nell-Müller",
+        "Tobias Scherer",
+        "Alice Laufer"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-01",
+      "doi_url": "https://doi.org/10.2139/ssrn.7739799",
+      "openalex_url": "https://openalex.org/W7241952716",
+      "cited_by_count": 0,
+      "abstract": "&lt;div&gt;\n Background: The Internet is increasingly used by students for information acquisition, while bearing risks of lacking reliability. In the CORE-Project we track the research steps, the sourceselection and information processing of students in performance-assessments within a longitudinal study-design. Students prepare responses for domain-specific tasks, which instruct them to perform an open-access internet search, evaluate the quality of sources and compile the information found into written statements. A virtual platform tracks their search-queries, selected websites, and more in logfiles, while the statements and reasoning for selection are given as open-answers.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n Objective: Within this framework websites can be theoretically conceptualized as boundary objects. They differ in robustness of structure and allow different actors divergent approaches to the same content (crossing boundary). The research interest in the project frames websites as part of the study-design within parameters of reliability and fit. For the students websites are primarily a source of information directly related to the tasks given. We ask how students and researchers constitute respective websites and how different methodologies can describe these processes?&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n Method: A single case file response is reconstructed using objective-hermeneutics to generate context-free interpretations, which are then contrasted with the original websites and their quantitative content analysis to showcase how the student drew from them. The logfile-data and answers for choices of specific sources act as contextual information for the interpretations.&amp;nbsp;\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n Results: Initial results show that students might judge the nature of websites quickly and that their reasons for selection might differ from expectations within the study design.\n&lt;/div&gt;",
+      "summary_zh": "【金融科技】。论文标题：Research-Processes of Students in the Digital Learning Environment -Potential of Interdisciplinary COR-Analyses in Multimodal Datasets。摘要概述：该研究围绕「Computer science、Artificial intelligence、Human–computer interaction」相关议题展开，属于金融科技方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Computer science",
+        "Artificial intelligence",
+        "Human–computer interaction",
+        "Digital learning",
+        "Electronic learning"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models",
+      "authors": [
+        "Shakeeb Khan Elie Tamer Qingsong Yao"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.06149v1",
+      "cited_by_count": 0,
+      "abstract": "We study semiparametric estimation of selective-labels models, in which a binary outcome is observed only for the individuals selected by an earlier binary decision and the joint distribution of the unobserved individual shocks is left unspecified. We propose a {\\it sphere sieve batch gradient descent algorithm} (SS-BGD) that estimates the selection and outcome index coefficients by iterating on the unit sphere based on a novel profiled moment. The profiled moment is orthogonal to the direction at which it is evaluated and has a negative inner product with the true direction, so each update increases the alignment with the truth. In each iteration, the unknown nonparametric components of the profiled moment are approximated by the method of sieves, and the iteration requires only one sieve least-squares regression and elementary matrix products and subtractions, so no optimization solver is used at any step. We show that the population iteration enters a neighborhood of the truth from any starting direction in a fixed region and contracts there, that the sample iterates are $\\sqrt{n}$-consistent and asymptotically normal, including the correction for the generated selection index, and that a plug-in covariance estimator requiring one extra projection per equation is consistent. In simulations with fifty regressors per equation and nonnormal disturbances, the estimator removes the second-stage bias of   parametric procedures such as two-step nonlinear least squares and joint maximum likelihood estimators, and furthermore, the plug-in intervals have coverage close to the nominal level. In an application using data from the Stanford Open Policing Project that involved $2.6$ million police stops , both equations are estimated in close to two minutes in total using our proposed algorithm.",
+      "summary_zh": "【金融经济学】我们研究了选择性标签模型的半参数估计问题。在这种模型中，只有通过早期二元决策被选中的个体才会观察到二元结果，而未观测到的个体冲击的联合分布则未被明确指定。我们提出了一种名为“球面筛选批量梯度下降算法”（SS-BGD）的方法，该方法通过基于一种新型的剖面矩在单位球面上进行迭代来估计选择指数和结果指数系数。这种剖面矩与其评估方向正交，并且与真实方向的内积为负，因此每次更新都能使估计结果更接近真实值。在每次迭代中，剖面矩中的未知非参数成分通过筛选法进行近似；整个迭代过程仅需要一次筛选最小二乘回归以及基本的矩阵运算和减法操作，因此无需使用任何优化算法。我们证明了：无论从哪个初始方向开始，总体估计都会收敛到真实值的附近区域并保持稳定；样本迭代结果具有$\\sqrt{n}$的一致性，并且渐近服从正态分布（包括对生成的选择指数的修正）；此外，一种需要每个方程额外进行一次投影的插值协方差估计器也是一致的。在每个方程包含50个回归量且扰动服从非正态分布的模拟实验中，该估计器能够消除参数化方法（如两步非线性最小二乘法和联合最大似然估计器）所存在的第二阶段偏差；而且，插值区间的一致性接近名义水平。在利用...。研究方法：回归分析、最大似然估计、数值模拟、优化方法。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    }
+  ]
+}
