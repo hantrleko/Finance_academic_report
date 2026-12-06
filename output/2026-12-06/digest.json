@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-06",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（4 篇）、行为金融（2 篇）、资产定价（1 篇）。方法上以梯度提升、调查数据为主。来源分布：arXiv（7 篇）、SSRN（3 篇）、Semantic Scholar（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "\"Application of Business Analytics in Credit Risk Management: A Conceptual Framework with a Risk-Return Gate\"",
+      "authors": [
+        "Yashraj Verma"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-03",
+      "doi_url": "https://doi.org/10.2139/ssrn.7745579",
+      "openalex_url": "https://openalex.org/W7242375456",
+      "cited_by_count": 0,
+      "abstract": "&lt;p&gt;&lt;strong&gt;Abstract&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;The growing adoption of digital lending and data-driven financial services has increased the importance of effective credit risk management. Business analytics plays a significant role in identifying potential defaults, evaluating borrower creditworthiness, and improving lending decisions. However, statistical accuracy alone does not necessarily ensure better financial outcomes for lenders. This paper proposes a conceptual framework, known as the &lt;strong&gt;5S Framework (Scope, Source, Score, Stress, and Steer)&lt;/strong&gt;, to integrate business analytics with risk-adjusted lending decisions. The framework introduces a Risk-Return Gate that evaluates each borrower's Probability of Default (PD), expected loss, and potential return before determining loan approval, pricing, and credit limits.&lt;/p&gt;\n&lt;p&gt;The proposed framework is illustrated through a simulated portfolio of 36,000 loans representing a hypothetical Indian personal lending institution. The analysis compares traditional bureau-based scoring, logistic regression scorecards, and gradient boosting techniques. The illustrative findings indicate that a multi-variable scorecard improves credit risk classification and generates approximately 19% higher net returns compared with bureau-score-only lending at the same approval rate. However, gradient boosting does not demonstrate a significant improvement over the logistic scorecard in the simulated dataset. The study also highlights the importance of calibration monitoring, model transparency, data privacy, and responsible lending practices. Overall, the paper provides an integrated analytical approach to connecting predictive credit models with economically informed lending decisions, particularly in the context of India's evolving digital lending environment.&lt;/p&gt;",
+      "summary_zh": "【资产定价】。论文标题：\"Application of Business Analytics in Credit Risk Management: A Conceptual Framework with a Risk-Return Gate\"。摘要概述：该研究围绕「Balanced scorecard、Credit risk、Risk appetite」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、模型校准、梯度提升。",
+      "topics": [
+        "Balanced scorecard",
+        "Credit risk",
+        "Risk appetite",
+        "Portfolio",
+        "Conceptual framework"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "One Numerical Example, Two Nobel Prizes: Monopolistic Competition from Sraffa to Krugman and Romer",
+      "authors": [
+        "Fabrice Mazerolle"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-03",
+      "doi_url": "https://doi.org/10.2139/ssrn.7780599",
+      "openalex_url": "https://openalex.org/W7242477360",
+      "cited_by_count": 1,
+      "abstract": "Two Nobel prizes in economics, awarded to Paul Krugman in 2008 and to Paul Romer in 2018, rest on the same piece of theory: the model of monopolistic competition that Dixit and Stiglitz formalized in 1977. This paper retells, for undergraduate students and their teachers, how that model came about and what it made possible. It follows a single numerical example from beginning to end: an economy of ten workers, a fixed cost of one hour, a marginal cost of one hour, and a taste for variety. Step by step, the example shows why Sraffa (1926) judged increasing returns incompatible with perfect competition, how Chamberlin and Robinson (1933) responded, why their response waited forty years for a workable model, how Dixit and Stiglitz supplied one, and how Krugman applied it to the varieties that consumers buy while Ethier and Romer applied it to the inputs that firms use. Two figures summarize the argument, and all derivations are available online.",
+      "summary_zh": "【金融经济学】两项诺贝尔经济学奖——2008年授予保罗·克鲁格曼（Paul Krugman），2018年授予保罗·罗默（Paul Romer）——都建立在同一理论基础之上：即迪克西特（Dixit）和斯蒂格利茨（Stiglitz）于1977年提出的垄断竞争模型。本文旨在向本科生及其教师阐明这一模型的起源及其所实现的学术贡献。全文通过一个具体的数值案例进行讲解：该案例假设一个由十名工人组成的经济体，固定成本为一小时，边际成本也为一小时，且消费者偏好产品多样性。通过逐步分析，本文揭示了为什么斯拉法（Sraffa，1926）认为规模报酬递增与完全竞争理论相矛盾；随后探讨了钱伯林（Chamberlin）和罗宾逊（Robinson，1933）对此的回应，以及为何他们的理论成果直到四十年后才发展出可行的数学模型；接着介绍了迪克西特和斯蒂格利茨如何构建了这一模型，克鲁格曼如何将其应用于消费者购买的商品多样性，而埃蒂尔（Ethier）和罗默则将其应用于企业使用的生产要素。文中用两个图表总结了整个论证过程，所有推导过程均可在线查阅。。",
+      "topics": [
+        "Romer",
+        "Monopolistic competition",
+        "Economics",
+        "Publication",
+        "Competition (biology)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
+      "authors": [
+        "Yonggyun Kim",
+        "Curtis R. Taylor"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.06077v1",
+      "cited_by_count": 0,
+      "abstract": "We study how a principal optimally manages a project over time when the agent's effort is unobservable and completion is uncertain. The principal can assign a direct route, in which the agent works directly toward completion, or a staged route, in which the agent must first deliver a verifiable intermediate milestone. A milestone is evidence of effort that can be rewarded with more time, but producing it may slow the project. We show that the optimal contract switches between the two routes at most twice. Initially, the principal may allow the agent to pursue completion directly. If completion fails to materialize, she may require an intermediate milestone. If this too fails to arrive, she drops the requirement and gives the agent a final opportunity to complete the project before an endogenously chosen deadline. The demand for milestones can thus be nonmonotonic over a project's life.",
+      "summary_zh": "【金融经济学】我们研究了在代理的努力无法被观察到且项目完成具有不确定性的情况下，委托人如何最优地管理项目。委托人可以选择直接路径，即让代理直接致力于项目完成；或者选择分阶段路径，要求代理首先完成一个可验证的中间里程碑。里程碑可以作为代理付出努力的证据，并因此获得更多时间作为奖励，但完成里程碑可能会延缓项目的整体进度。我们发现，最优合同方案最多会在这两种路径之间切换两次。起初，委托人可能会允许代理直接尝试完成项目；如果项目未能完成，她可能会要求代理先完成一个中间里程碑；如果中间里程碑也没有达到，她将放弃这一要求，并在预先设定的截止日期之前给予代理最后一次完成项目的机会。因此，对里程碑的需求在整个项目周期内可能是非单调变化的。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "The lattice of worker-quasi-stable matchings under strong substitutability for firms",
+      "authors": [
+        "Agustin G. Bonifacio",
+        "Noelia Juarez",
+        "Paola B. Manasero"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.05955v1",
+      "cited_by_count": 0,
+      "abstract": "We study worker-quasi-stable matchings in many-to-many markets. Under substitutability, this set is known to be a lattice for Blair's order. We show that if firms' preferences are strongly substitutable, while workers' preferences remain substitutable, it is also a lattice for the firms' unanimous order. Its join has a particularly simple form: each firm receives its preferred assignment among the two matchings. We also show that a known Tarski operator for worker-quasi-stable matchings is isotone for the unanimous order and has the stable matchings as its fixed points.",
+      "summary_zh": "【公司金融】我们研究了多对多市场中工人与企业之间的准稳定匹配问题。在可替代性条件下，这类匹配关系被证明符合Blair序的性质（即构成一个格结构）。我们进一步证明：当企业之间的偏好具有强可替代性，而工人的偏好仍保持可替代性时，这类匹配关系也符合企业一致同意序的性质（即同样构成一个格结构）。该格结构的“并集”具有非常简单的形式：每家企业都能获得其在两种匹配方案中的首选分配结果。此外，我们还发现：一种用于描述工人准稳定匹配关系的Tarski运算符对于企业一致同意序也是同调的（即满足某些数学性质），并且稳定匹配结果正是该运算符的不动点。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Economic Sustainability Through Exploring Youth Entrepreneurship",
+      "authors": [
+        "S. Jailapdeen",
+        "F. Premraj"
+      ],
+      "venue": "Indian Journal of Economics and Finance",
+      "published_date": "2026-11-30",
+      "doi_url": "https://doi.org/10.54105/ijef.b2661.06021126",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:296603992",
+      "cited_by_count": 0,
+      "abstract": "The Global world seeks massive economic results, with jobs as one of the foundations that drive a higher vision to combat poverty and financial hardships. Dependency, income insecurity, and workplace complications can be resolved by setting up enterprises that help recover from employment gaps and work effectively for the Vulnerable. A better transformation can be brought through young minds being involved in innovation and creation, and being enabled to become entrepreneurs in the global world. It involves certain barriers faced by young entrepreneurs that highlight youth Entrepreneurship from other forms of entrepreneurship. There are several policy implementations which focus on Youth Entrepreneurship having its own legislation. Gender considerations are also an important element that contributes to the progress of entrepreneurship. To witness positive progression in the stream, it requires key components like education, training, career opportunities, workshops, and awareness related to the field. Along with this, additional business support for entrepreneurs boosts management and marketing, and helps them keep up with marketing trends. The data for the research were collected through focus group discussions, Interviews, and Surveys to understand the effectiveness of Entrepreneurship among youth aged 20 and above in rural settings, with Special reference to Kalapatti Village, Coimbatore District. This paper explores the significant role of Youth Entrepreneurship as a tool to achieve SDGs. It discusses the primary goals connected to it, focusing on the possibilities of achieving efficient Youth Entrepreneurship.",
+      "summary_zh": "【绿色金融与可持续发展】全球社会追求巨大的经济成果，而就业是实现这一目标的重要基础之一，它有助于战胜贫困和财务困境。通过建立能够帮助人们弥补就业缺口、并为弱势群体提供有效服务的企业，可以解决依赖性、收入不稳定以及职场问题。通过让年轻人参与创新和创业活动，并鼓励他们成为全球范围内的企业家，可以实现更积极的变革。然而，年轻企业家面临一些特定障碍，这些障碍使得青年创业与其他形式的创业有所不同。目前已有若干政策致力于推动青年创业，并为此制定了专门的法律法规。性别因素也是促进创业发展的重要因素。要在这个领域取得积极进展，需要教育、培训、职业机会、研讨会以及相关领域的宣传等关键要素。此外，为企业家提供额外的商业支持有助于提升他们的管理能力和市场营销水平，使他们能够紧跟市场趋势。本研究的数据通过焦点小组讨论、访谈和调查收集，旨在了解20岁及以上的农村地区青年（特别以哥印拜陀地区的卡拉帕蒂村为例）在创业方面的实际情况。本文探讨了青年创业作为实现可持续发展目标（SDGs）的重要工具的作用，讨论了与之相关的主要目标，并重点分析了实现高效青年创业的可能性。。研究方法：调查数据。",
+      "topics": [
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Female Education and Full-Time Employment Prospects in Cameroon",
+      "authors": [
+        "Djibril Dinven Sitan",
+        "F. Baye",
+        "M. Tambi"
+      ],
+      "venue": "Finance & Economics Review",
+      "published_date": "2026-12-01",
+      "doi_url": "https://doi.org/10.38157/fer.v8i1.791",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:296824182",
+      "cited_by_count": 0,
+      "abstract": "Purpose: This paper investigates the effects of female education on full-time employment in Cameroon, with particular emphasis on how different levels of educational attainment influence women's participation in the full-time labor market.\nMethod: The study uses pooled data from the 2004, 2011, and 2018 Cameroon Demographic and Health Surveys (DHS). To address potential endogeneity and unobserved heterogeneity, the analysis employs the probit control function approach and the neighborhood identification strategy.\nResults: The findings reveal an inverted U-shaped relationship between female education and full-time employment. Specifically, mothers with less than 8.5 years of schooling have an approximately 11.5-percentage-point higher likelihood of full-time labor market participation, whereas those with more than 8.5 years of schooling experience a marginal decline of approximately 0.1 percentage point. This suggests that the positive effect of education diminishes beyond a certain threshold. Furthermore, the interaction between maternal education and its unobserved correlates exhibits a complementary relationship, indicating positive indirect effects on full-time employment.\nImplications: The findings underscore the importance of investing in female education, particularly at the primary and secondary levels, to enhance women's access to full-time employment and improve household economic welfare. They also highlight the need for complementary labor market policies that help highly educated women balance paid employment with household production activities, including childcare and family responsibilities.\nOriginality: This study contributes to the literature by examining the nonlinear effect of female education on full-time employment in Cameroon using three rounds of nationally representative DHS data. By accounting for endogeneity and unobserved heterogeneity, it provides new evidence on the educational threshold beyond which additional schooling may not translate into increased full-time labor market participation.",
+      "summary_zh": "【行为金融】**目的**：本文探讨了女性教育对喀麦隆全职就业的影响，重点关注不同教育水平如何影响女性参与全职劳动力市场的情况。\n\n**方法**：研究使用了2004年、2011年和2018年喀麦隆人口与健康调查（DHS）的汇总数据。为了解决潜在的内生性和未观察到的异质性问题，分析采用了Probit控制函数方法和邻里识别策略。\n\n**结果**：研究结果表明，女性教育与全职就业之间存在倒U形关系。具体而言，受教育年限低于8.5年的母亲参与全职劳动力市场的可能性高出约11.5个百分点，而受教育年限超过8.5年的母亲这一可能性则略有下降（约0.1个百分点）。这表明教育的积极效应在达到某个阈值后会减弱。此外，母亲教育水平与其未观察到的相关因素之间的交互作用表现出互补关系，表明教育对全职就业具有间接的积极影响。\n\n**意义**：研究结果强调了投资女性教育（尤其是初等和中等教育）的重要性，以增加女性获得全职就业的机会并改善家庭经济福祉。同时，这也表明需要制定配套的劳动力市场政策，帮助受过高等教育的妇女在有偿就业与家务生产活动（包括育儿和家庭责任）之间找到平衡。\n\n**创新性**：本研究通过使用三轮具有全国代...。研究方法：调查数据。",
+      "topics": [
+        "Economics",
+        "Education",
+        "Sociology"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Cement That Crosses the Border: Testing Brander–Krugman Reciprocal Dumping on Intra-EU Trade in Homogeneous Goods, 2014–2024",
+      "authors": [
+        "Fabrice Mazerolle"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-02",
+      "doi_url": "https://doi.org/10.2139/ssrn.7777640",
+      "openalex_url": "https://openalex.org/W7242216254",
+      "cited_by_count": 0,
+      "abstract": "The reciprocal dumping model of Brander (1981) and Brander and Krugman (1983) predicts that two countries may trade the very same homogeneous good, with each firm selling abroad at a mill price below its domestic price. This paper takes three of the model’s predictions to publicly available Eurostat data (Comext and Prodcom) on eight heavy, homogeneous goods traded among the 27 EU member states from 2014 to 2024: clinker, two grades of Portland cement, two hot-rolled flat steel products, unwrought aluminium, and two nitrogen fertilizers. Three findings emerge. First, cross-hauling is large for grey cement (31 percent of tonnage traded on average), flat steel (23 to 30 percent), and urea (22 percent), and nearly absent for clinker and unwrought aluminium (4 to 5 percent). Second, 62 percent of the cement shipped to another member state leaves at an FOB unit value below the exporting country’s average domestic price; the tonnage-weighted ratio is 0.93 and stays below one in every year. Third, the quantitative link that Cournot competition implies between the export markup and the exporter’s market share does not show up in country-level data: once shipment size is controlled for, neither distance nor market share explains price differences. Finally, we put a number on the cost of cross-hauling: about 4.5 billion tonne-kilometers a year, or 0.26 to 0.41 million tonnes of CO₂, worth €23 million at the 2025 average EU allowance price. The waste emphasized by the model is real, but it is modest relative to the value of trade. In the author’s view, these notes would not have been written without AI; conversely, the decision to publish them never came from AI.",
+      "summary_zh": "【国际贸易】布兰德（Brander, 1981）以及布兰德与克鲁格曼（Brander and Krugman, 1983）提出的“互惠倾销模型”预测，两个国家可能会交易完全同质的商品，且每家企业在国外的销售价格均低于其国内价格。本文利用该模型的三个预测结果，结合欧盟统计局（Eurostat）公开的数据（Comext和Prodcom），分析了2014至2024年间27个欧盟成员国之间交易的八种重型、同质商品的交易情况：熟料、两种等级的波特兰水泥、两种热轧平板钢材、未加工铝和两种氮肥。研究得出以下结论：首先，灰水泥、平板钢材和尿素的运输距离较长（平均运输距离占比分别为31%、23%至30%和22%），而熟料和未加工铝的运输距离较短（4%至5%）；其次，62%运往其他成员国的水泥产品其离岸价格（FOB）低于出口国的平均国内价格，按吨位加权计算这一比例为0.93，并且每年都低于1；第三，库诺竞争（Cournot competition）模型所预测的出口加价与出口商市场份额之间的定量关系在国家级数据中并未得到体现——在控制了运输距离后，无论是运输距离还是市场份额都无法解释价格差异。最后，我们估算了运输...。",
+      "topics": [
+        "Dumping",
+        "Homogeneous",
+        "Economics",
+        "Allowance (engineering)",
+        "Value (mathematics)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures",
+      "authors": [
+        "Paavani Tewari",
+        "Ambuj Tewari"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.05925v1",
+      "cited_by_count": 0,
+      "abstract": "In bankruptcy problems, the constrained equal awards and constrained equal losses rules are known to be extremal with respect to the Lorenz order, and previous work has established corresponding extremality results for specific inequality measures such as the gap and the variance. This note shows that these results are instances of a single principle: Lorenz extremality implies extremality for every symmetric Schur-convex inequality measure. As corollaries, we obtain results not only for gap and variance but also for several related inequality measures. The note also records simple sufficient conditions, notably symmetry plus convexity, for verifying that newly proposed inequality measures are symmetric Schur-convex.",
+      "summary_zh": "【收入分配与福利】在破产问题研究中，受限平等赔偿（constrained equal awards）和受限平等损失（constrained equal losses）规则被证明在洛伦兹序（Lorenz order）下具有极端性。以往的研究已经针对特定的不等式度量（如差距（gap）和方差（variance）建立了相应的极端性结果。本文指出，这些结果其实都遵循同一个原理：洛伦兹极端性（Lorenz extremality）意味着所有对称的舒尔凸不等式度量（symmetric Schur-convex inequality measures）也具有极端性。作为推论，我们不仅得到了关于差距和方差的结果，还得到了其他几种相关不等式度量的结果。本文还提出了简单的充分条件，尤其是对称性加上凸性（symmetry plus convexity），用于验证新提出的不等式度量是否属于对称的舒尔凸不等式。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "On propagation of (strong-)convexity by real martingale diffusions",
+      "authors": [
+        "Julio Backhoff",
+        "Armand Ley",
+        "Clara Unterberger"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.05905v1",
+      "cited_by_count": 0,
+      "abstract": "Martingale diffusions on the real line propagate convexity: the expected value of a convex function of the process at a given time is a convex function of its starting point. This well-known fact is for instance important in mathematical finance, as it leads to comparison results for option prices and strategies. In this article we recover this propagation of convexity result via an elementary probabilistic approach based on Erlang's method of stages. In fact, for regular functions the same arguments allow us to compute the second derivative of the expected value with respect to the starting point, in turn yielding various propagation of strong convexity results which seem to be novel.",
+      "summary_zh": "【金融经济学】实数线上的鞅扩散过程具有凸性传播特性：即在给定时间，该过程所对应的凸函数的期望值也是其起始点的凸函数。这一众所周知的性质在数学金融领域尤为重要，因为它为期权价格和策略的比较提供了理论基础。在本文中，我们通过基于Erlang分阶段方法的基本概率论方法重新证明了这一凸性传播现象。实际上，对于常规函数，同样的论证方法还可以用来计算期望值关于起始点的二阶导数，进而得出一系列看似新颖的强凸性传播结果。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+      "authors": [
+        "Yiyao Yang"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.05866v1",
+      "cited_by_count": 0,
+      "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
+      "summary_zh": "【金融科技】机构交易者越来越多地使用基础大型语言模型（LLMs）来解析实时新闻并执行低延迟的算法策略，但这些共享的模型架构可能会导致市场中的订单流同步。利用GPT4的公开发布作为一个外生冲击事件，在一个全天候运行的、无交易暂停的数字资产市场中，我们对20种主要数字资产进行了三差分（DDD）分析，比较了在信息密集型和信息稀疏型资产在突发新闻事件期间的表现。我们发现了一个基本的效率与脆弱性之间的权衡：虽然基础LLMs能够压缩有效的买卖价差并加速新闻冲击期间的日内价格发现，但它们同时也引发了48.30%的日内闪崩尾部风险增加。通过使用可解释机器学习方法（包括极端梯度提升（XGBoost）和Shapley加性解释（SHAP）以及非参数自助法（bootstrap mediation），我们发现非线性的跨资产算法拥挤现象解释了尾部风险放大的47.22%，而细粒度的订单拆分则起到了改善流动性的积极作用。在系统层面，无监督的制度转换和网络结构分析表明，人工智能驱动的同步性增加了潜在的传染效应，加剧了不同资产群体之间的回报共动性，并使多资产同时崩盘的广度增加了54.57%。这些发现对宏观经济因素、虚假对照组以...。研究方法：机器学习、XGBoost、梯度提升、大语言模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data",
+      "authors": [
+        "Quinten De Wettinck"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.05850v1",
+      "cited_by_count": 0,
+      "abstract": "Integrating additional objectives, such as sustainability outcomes, into economic complexity and relatedness analyses requires granular product-level indicators. However, such fine-grained measures are often scarcely available and may be biased by unobserved confounding factors. We therefore propose a trade-based Product-level Debiased Machine Learning (P-DML) approach that isolates the contribution of granular (4-digit of the Harmonized System) product exports to a country-level outcome, while accounting for high-dimensional country and product controls. We apply the method to national CO$_2$ emissions and validate the resulting product-level estimates against an external, life cycle-based product emission benchmark. The P-DML estimates correspond considerably better with this benchmark than conventional weighted average-based indicators. Moreover, in a semi-synthetic setting in which the outcome is generated from observed exports and known product emission factors, P-DML recovers information on the true product ranking, whereas the weighted average does not. Together, these results highlight the importance of addressing confounding bias when deriving product-level indicators from an aggregate outcome using trade data.",
+      "summary_zh": "【行为金融】将可持续性等额外目标纳入经济复杂性和相关性分析中，需要使用详细的产品级指标。然而，这类精细的衡量指标往往难以获得，并可能受到未观察到的混杂因素的影响。因此，我们提出了一种基于贸易的产品级去偏机器学习（Product-level Debiased Machine Learning，简称P-DML）方法，该方法能够分离出特定产品（采用协调制度编码中的4位数字）出口对国家层面结果的贡献，同时考虑了高维度的国家和产品控制变量。我们将该方法应用于国家二氧化碳排放数据，并将得到的产品级估算结果与外部基于生命周期的产品排放基准进行对比验证。结果表明，P-DML的估算结果与这一基准更为吻合，优于传统的基于加权平均的指标。此外，在一个半合成环境中（其中结果是根据观测到的出口数据和已知的产品排放因子生成的），P-DML能够恢复产品的真实排名信息，而加权平均方法则无法做到这一点。综上所述，这些结果强调了在使用贸易数据推导产品级指标时处理混杂偏差的重要性。。研究方法：机器学习。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain",
+      "authors": [
+        "Antonio Cabrales",
+        "Mengjia Chen",
+        "Maria Cubel",
+        "Santiago Sánchez Pagés",
+        "Christiane Schwieren"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-03",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.05688v1",
+      "cited_by_count": 0,
+      "abstract": "In this paper we study the potential of simple norm-based interventions to encourage helpseeking for mental health problems. The target outcomes are mental-health stigma and helpseeking among young adults in Spain. Participants were randomly assigned to either a control group, an information treatment, a testimonial treatment, or a treatment combining information and testimonials. We find that testimonials from individuals with similar characteristics are the most effective intervention. Immediately after the intervention, the testimonial arm reduced self-stigma. At the one-month follow-up, the testimonial arm was associated with increased self-reported contact with psychologists and primary-care providers. By contrast, the effect of information alone is weak. The combined treatment does not yield clearly better outcomes than testimonials. Exploratory heterogeneity analyses suggest that some effects may be larger among female participants. The findings suggest that narratives from socially similar people are more effective than abstract norm information for changing attitudes and behavior.",
+      "summary_zh": "【金融经济学】本文探讨了基于简单规范的干预措施在鼓励人们寻求心理健康问题帮助方面的潜在作用。研究的目标是了解西班牙年轻人在心理健康污名化现象及寻求帮助行为方面的变化情况。参与者被随机分配到对照组、信息干预组、见证分享组，或同时包含信息与见证分享的混合干预组。研究发现，来自具有相似背景的人的见证分享是效果最显著的干预方式。干预实施后立即，见证分享组参与者的自我污名感有所减轻；在一个月后的随访中，该组参与者报告与心理学家及初级保健服务提供者的接触频率显著增加。相比之下，仅提供信息的效果较为有限；而结合信息与见证分享的混合干预方式并未显示出比单独使用见证分享更显著的优势。进一步的异质性分析表明，这种干预方式对女性参与者的影响可能更为显著。研究结果表明，来自社会背景相似者的个人故事在改变态度和行为方面比抽象的规范信息更具说服力。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    }
+  ]
+}

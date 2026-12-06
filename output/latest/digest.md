@@ -1,139 +1,147 @@
-# 金融经济学每日文献速递（2026-12-05）
+# 金融经济学每日文献速递（2026-12-06）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（10 篇）、银行与信贷（1 篇）、金融科技（1 篇）。方法上以数值模拟、模型校准为主。来源分布：SSRN（7 篇）、arXiv（3 篇）、OpenAlex（2 篇）。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（4 篇）、行为金融（2 篇）、资产定价（1 篇）。方法上以梯度提升、调查数据为主。来源分布：arXiv（7 篇）、SSRN（3 篇）、Semantic Scholar（2 篇）。
 
-## 1. A Cross-Regional Analysis of Cybersecurity Practices, Regulatory Policies, and Market Dynamics in Global E-Business
-- 来源：openalex
-- 作者：Anandakumar Haldorai, Evelyn Sharma
-- 期刊/来源：Journal of Enterprise and Business Intelligence
-- 发表日期：2026-12-05
-- 引用数：0
-- 主题：Business, Latin Americans, Dynamics (music), Industrial organization, Qualitative analysis
-- 链接：[DOI](https://doi.org/10.53759/5181/jebi202606001) [链接](https://openalex.org/W7118160055)
-
-**中文摘要（自动生成）**：【金融经济学】在本研究中，我们采用跨区域的研究方法，分析了跨国电子商务面临的关键问题。该方法调查了来自南亚、非洲、拉丁美洲、亚太地区、欧洲和北美的企业，以收集定量和定性数据。研究结果表明，技术问题是企业普遍面临的主要难题：约68%的企业表示在应对网络威胁方面存在困难；54%的企业在采用新技术时遇到了问题。此外，62%的受访者指出合规性是一个关键问题，68%的企业在获取所需基础设施方面存在障碍。同时，客户信任度不稳定以及财务挑战的加剧，也限制了企业缓解网络威胁的努力。研究表明，不同地区之间存在显著差异，因此应针对具体情境制定相应的解决方案，以有效推动全球范围内的电子商务发展。。研究方法：调查数据。
-
-## 2. Artificial Intelligence in Next-Generation Firewalls for Discriminating Cyber Attacks from Legitimate Service Traffic Surges
-- 来源：openalex
-- 作者：Samir Khanji
-- 期刊/来源：International Journal of Information & Digital Security
-- 发表日期：2026-12-05
-- 引用数：0
-- 主题：Computer science, Computer security, Discriminator, Intrusion detection system, Cyber-attack
-- 链接：[DOI](https://doi.org/10.54878/9bv6m266) [链接](https://openalex.org/W7223274559)
-
-**中文摘要（自动生成）**：【金融经济学】下一代防火墙（NGFWs）位于公共网络与生产服务之间的关键路径上。它们最严重的错误已不再是漏判恶意流量；而是无法区分恶意流量与合法需求的正常增长。突发性人群聚集、季节性活动、媒体引发的流量激增以及弹性微服务的扩展，在流量规模上可能与分布式拒绝服务（DDoS）攻击相似，但这些行为在经济和运营层面都是合理的。因此，静态访问控制列表、固定速率限制以及签名库存在一个难以接受的权衡：要么会漏掉隐蔽的应用层攻击，要么会误阻正常付费用户。本文回顾、比较并综合了自2020年以来的同行评审文献，探讨了可以嵌入NGFW及软件定义执行点中的机器学习与深度学习方法，以区分恶意攻击与合法的服务流量激增。我们将相关研究分为四类：统计过滤器、经典分类器、基于表示学习的混合模型、以及先进行低成本检测再判断攻击意图的顺序模型。已发布的检测工具在CICDDoS2019等测试中的准确率通常超过98%，但大多数测试基准忽略了针对突发事件的专门分类，这夸大了检测效果，同时也使得最复杂的运营决策缺乏充分验证。针对这一不足，我们提出了AID-NGFW这一三层架构：该架构结合了熵分析和累积和筛选技术，以及一个经过校准的三类判别...。研究方法：模型校准。
-
-## 3. Differentiable Kernel Methods with Error Certificates for Deep Learning Pipelines
+## 1. "Application of Business Analytics in Credit Risk Management: A Conceptual Framework with a Risk-Return Gate"
 - 来源：ssrn
-- 作者：Jean-Marc Mercier, Gabriele Santin
+- 作者：Yashraj Verma
 - 期刊/来源：SSRN Electronic Journal
 - 发表日期：2026-12-03
 - 引用数：0
-- 主题：Kernel (algebra), Differentiable function, Metric (unit), Artificial intelligence, Kernel method
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7415858) [链接](https://openalex.org/W7212310347)
+- 主题：Balanced scorecard, Credit risk, Risk appetite, Portfolio, Conceptual framework
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7745579) [链接](https://openalex.org/W7242375456)
 
-**中文摘要（自动生成）**：【金融经济学】现代深度学习流程在准确性方面表现出色，但在每个预测结果的误差控制方面较为薄弱；而传统的核方法虽然拥有成熟的近似理论，但这些理论默认情况下无法直接应用于此类深度学习流程中。我们通过两种创新机制填补了这一空白。首先，稀疏核技术使得核岭回归算法具备了可扩展性：该技术采用了一种“惰性”计算策略，将计算任务推迟到推理阶段，并仅处理局部数据集。其次，可微分的核层为模型提供了模块化设计：相同的回归模型可以被构建为一个端到端可训练的模块，该模块采用双重投影结构，能够为查询数据和特征中心分别生成不同的嵌入表示，同时保持核函数的正定性。这三个核心组件相互结合，从而拓展了模型的设计空间——不仅包括传统的端到端训练方式，还涵盖了无训练数据的迁移学习、非线性探索、混合模型以及纯核模型，以及分类和策略相关的应用场景。我们的观点是，这些创新机制使得深度学习模型能够携带一个可计算的、基于几何结构的误差指标，该指标在每次查询时都会被评估并传递至整个模型流程中。这种基于核函数的误差估计为一致性预测（conformal prediction）提供了基础，同时也是实现可审计预测（auditable prediction...。研究方法：回归分析、深度学习、岭回归。
+**中文摘要（自动生成）**：【资产定价】。论文标题："Application of Business Analytics in Credit Risk Management: A Conceptual Framework with a Risk-Return Gate"。摘要概述：该研究围绕「Balanced scorecard、Credit risk、Risk appetite」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、模型校准、梯度提升。
 
-## 4. THE MAKING OF THE COPYRIGHT ACT OF 1976: PART I-TECHNOCRACY AND COMPROMISE
+## 2. One Numerical Example, Two Nobel Prizes: Monopolistic Competition from Sraffa to Krugman and Romer
 - 来源：ssrn
-- 作者：Peter S. Menell
+- 作者：Fabrice Mazerolle
 - 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-02
+- 发表日期：2026-12-03
 - 引用数：1
-- 主题：Vetting, Compromise, Legislature, Law and economics, Political science
-- 链接：[DOI](https://doi.org/10.2139/ssrn.6727198) [链接](https://openalex.org/W7160392956)
+- 主题：Romer, Monopolistic competition, Economics, Publication, Competition (biology)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7780599) [链接](https://openalex.org/W7242477360)
 
-**中文摘要（自动生成）**：【金融经济学】。论文标题：THE MAKING OF THE COPYRIGHT ACT OF 1976: PART I-TECHNOCRACY AND COMPROMISE。摘要概述：该研究围绕「Vetting、Compromise、Legislature」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：实验方法。
+**中文摘要（自动生成）**：【金融经济学】两项诺贝尔经济学奖——2008年授予保罗·克鲁格曼（Paul Krugman），2018年授予保罗·罗默（Paul Romer）——都建立在同一理论基础之上：即迪克西特（Dixit）和斯蒂格利茨（Stiglitz）于1977年提出的垄断竞争模型。本文旨在向本科生及其教师阐明这一模型的起源及其所实现的学术贡献。全文通过一个具体的数值案例进行讲解：该案例假设一个由十名工人组成的经济体，固定成本为一小时，边际成本也为一小时，且消费者偏好产品多样性。通过逐步分析，本文揭示了为什么斯拉法（Sraffa，1926）认为规模报酬递增与完全竞争理论相矛盾；随后探讨了钱伯林（Chamberlin）和罗宾逊（Robinson，1933）对此的回应，以及为何他们的理论成果直到四十年后才发展出可行的数学模型；接着介绍了迪克西特和斯蒂格利茨如何构建了这一模型，克鲁格曼如何将其应用于消费者购买的商品多样性，而埃蒂尔（Ethier）和罗默则将其应用于企业使用的生产要素。文中用两个图表总结了整个论证过程，所有推导过程均可在线查阅。。
 
-## 5. Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development
+## 3. When to Stage? Optimal Contracts and Dynamic Project Organization
 - 来源：arxiv
-- 作者：Philipp Stark, Alexandros Sopasakis, Ola Hall, Markus Grillitsch
+- 作者：Yonggyun Kim, Curtis R. Taylor
 - 期刊/来源：arXiv
 - 发表日期：2026-12-03
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.06239v1)
+- 链接：[链接](http://arxiv.org/abs/2612.06077v1)
 
-**中文摘要（自动生成）**：【金融经济学】当当地条件有利于特定经济活动时，就会出现区域工业发展的机会。这些条件在一定程度上取决于该地区的现有产业结构以及各产业之间的经济关系。关于人口流动、生产和企业所有权的多样化数据来源为理解这种潜在的产业结构提供了互补的证据。因此，我们开发了一个多视角表示学习框架，将不同数据源整合到一个共同的潜在表示中。通过使用图扩散算法，该框架能够捕捉产业之间的直接和间接联系。将该框架应用于瑞典三十年的产业数据，并采用三种分类方法进行分析后，得到的表示结果将不同时期的产业置于同一个潜在空间中。为了评估这种机会识别的方法有效性，我们通过结合潜在相似性与当地产业规模来构建了一个机会密度指标。较高的机会密度与产业进入和创业活动显著相关，而与产业退出则呈负相关。在所有分类时期中，机会密度增加一个标准差时，产业进入概率上升5.3-6.2个百分点（是基线水平的117-136%），产业退出概率下降8.9-13.7个百分点（是基线水平的145-208%），创业概率上升1.1-1.7个百分点（是基线水平的131-187%）。即使在考虑了各个数据来源所包含的信息后，仍有42个模型中的41个模型显示机会密度与这些结果存在...。
+**中文摘要（自动生成）**：【金融经济学】我们研究了在代理的努力无法被观察到且项目完成具有不确定性的情况下，委托人如何最优地管理项目。委托人可以选择直接路径，即让代理直接致力于项目完成；或者选择分阶段路径，要求代理首先完成一个可验证的中间里程碑。里程碑可以作为代理付出努力的证据，并因此获得更多时间作为奖励，但完成里程碑可能会延缓项目的整体进度。我们发现，最优合同方案最多会在这两种路径之间切换两次。起初，委托人可能会允许代理直接尝试完成项目；如果项目未能完成，她可能会要求代理先完成一个中间里程碑；如果中间里程碑也没有达到，她将放弃这一要求，并在预先设定的截止日期之前给予代理最后一次完成项目的机会。因此，对里程碑的需求在整个项目周期内可能是非单调变化的。。
 
-## 6. Existence of Dynamic Equilibria in Continuous-Time Heterogeneous-Agent Economies
+## 4. The lattice of worker-quasi-stable matchings under strong substitutability for firms
 - 来源：arxiv
-- 作者：Fabian Höfer, Felix Höfer
+- 作者：Agustin G. Bonifacio, Noelia Juarez, Paola B. Manasero
 - 期刊/来源：arXiv
 - 发表日期：2026-12-03
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.06193v1)
+- 链接：[链接](http://arxiv.org/abs/2612.05955v1)
 
-**中文摘要（自动生成）**：【金融经济学】我们提出了一个Aiyagari-Bewley-Huggett框架，用于研究连续时间下的单资产异质代理人经济。对于一类不存在总体不确定性的模型，我们证明了在无限时间范围内，只要初始横截面分布满足一定条件，就存在时间依赖的均衡解。我们通过实例验证了这一结论，这些实例包括标准的固定资产供给模型、财政经济模型和生产经济模型。。研究方法：横截面分析。
+**中文摘要（自动生成）**：【公司金融】我们研究了多对多市场中工人与企业之间的准稳定匹配问题。在可替代性条件下，这类匹配关系被证明符合Blair序的性质（即构成一个格结构）。我们进一步证明：当企业之间的偏好具有强可替代性，而工人的偏好仍保持可替代性时，这类匹配关系也符合企业一致同意序的性质（即同样构成一个格结构）。该格结构的“并集”具有非常简单的形式：每家企业都能获得其在两种匹配方案中的首选分配结果。此外，我们还发现：一种用于描述工人准稳定匹配关系的Tarski运算符对于企业一致同意序也是同调的（即满足某些数学性质），并且稳定匹配结果正是该运算符的不动点。。
 
-## 7. Author Empowerment in the Copyright Act of 1976: Work Made for Hire and Termination of Transfers
+## 5. Economic Sustainability Through Exploring Youth Entrepreneurship
+- 来源：semantic_scholar
+- 作者：S. Jailapdeen, F. Premraj
+- 期刊/来源：Indian Journal of Economics and Finance
+- 发表日期：2026-11-30
+- 引用数：0
+- 主题：Economics, Business
+- 链接：[DOI](https://doi.org/10.54105/ijef.b2661.06021126) [链接](https://api.semanticscholar.org/CorpusID:296603992)
+
+**中文摘要（自动生成）**：【绿色金融与可持续发展】全球社会追求巨大的经济成果，而就业是实现这一目标的重要基础之一，它有助于战胜贫困和财务困境。通过建立能够帮助人们弥补就业缺口、并为弱势群体提供有效服务的企业，可以解决依赖性、收入不稳定以及职场问题。通过让年轻人参与创新和创业活动，并鼓励他们成为全球范围内的企业家，可以实现更积极的变革。然而，年轻企业家面临一些特定障碍，这些障碍使得青年创业与其他形式的创业有所不同。目前已有若干政策致力于推动青年创业，并为此制定了专门的法律法规。性别因素也是促进创业发展的重要因素。要在这个领域取得积极进展，需要教育、培训、职业机会、研讨会以及相关领域的宣传等关键要素。此外，为企业家提供额外的商业支持有助于提升他们的管理能力和市场营销水平，使他们能够紧跟市场趋势。本研究的数据通过焦点小组讨论、访谈和调查收集，旨在了解20岁及以上的农村地区青年（特别以哥印拜陀地区的卡拉帕蒂村为例）在创业方面的实际情况。本文探讨了青年创业作为实现可持续发展目标（SDGs）的重要工具的作用，讨论了与之相关的主要目标，并重点分析了实现高效青年创业的可能性。。研究方法：调查数据。
+
+## 6. Female Education and Full-Time Employment Prospects in Cameroon
+- 来源：semantic_scholar
+- 作者：Djibril Dinven Sitan, F. Baye, M. Tambi
+- 期刊/来源：Finance & Economics Review
+- 发表日期：2026-12-01
+- 引用数：0
+- 主题：Economics, Education, Sociology
+- 链接：[DOI](https://doi.org/10.38157/fer.v8i1.791) [链接](https://api.semanticscholar.org/CorpusID:296824182)
+
+**中文摘要（自动生成）**：【行为金融】**目的**：本文探讨了女性教育对喀麦隆全职就业的影响，重点关注不同教育水平如何影响女性参与全职劳动力市场的情况。
+
+**方法**：研究使用了2004年、2011年和2018年喀麦隆人口与健康调查（DHS）的汇总数据。为了解决潜在的内生性和未观察到的异质性问题，分析采用了Probit控制函数方法和邻里识别策略。
+
+**结果**：研究结果表明，女性教育与全职就业之间存在倒U形关系。具体而言，受教育年限低于8.5年的母亲参与全职劳动力市场的可能性高出约11.5个百分点，而受教育年限超过8.5年的母亲这一可能性则略有下降（约0.1个百分点）。这表明教育的积极效应在达到某个阈值后会减弱。此外，母亲教育水平与其未观察到的相关因素之间的交互作用表现出互补关系，表明教育对全职就业具有间接的积极影响。
+
+**意义**：研究结果强调了投资女性教育（尤其是初等和中等教育）的重要性，以增加女性获得全职就业的机会并改善家庭经济福祉。同时，这也表明需要制定配套的劳动力市场政策，帮助受过高等教育的妇女在有偿就业与家务生产活动（包括育儿和家庭责任）之间找到平衡。
+
+**创新性**：本研究通过使用三轮具有全国代...。研究方法：调查数据。
+
+## 7. Cement That Crosses the Border: Testing Brander–Krugman Reciprocal Dumping on Intra-EU Trade in Homogeneous Goods, 2014–2024
 - 来源：ssrn
-- 作者：Peter S. Menell, David Nimmer
+- 作者：Fabrice Mazerolle
 - 期刊/来源：SSRN Electronic Journal
 - 发表日期：2026-12-02
-- 引用数：1
-- 主题：Remuneration, Law and economics, Law, Setback, Balance (ability)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.6727241) [链接](https://openalex.org/W7160451245)
-
-**中文摘要（自动生成）**：【金融经济学】。论文标题：Author Empowerment in the Copyright Act of 1976: Work Made for Hire and Termination of Transfers。摘要概述：该研究围绕「Remuneration、Law and economics、Law」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
-
-## 8. BinML: Detectability-Conditioned Anomaly Triage for Synthetic Roman-like Partial Light Curves
-- 来源：ssrn
-- 作者：Kunal Bhatia
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-02
 - 引用数：0
-- 主题：Light curve, Algorithm, Computer science, Gravitational microlensing, Benchmark (surveying)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7295158) [链接](https://openalex.org/W7203570976)
+- 主题：Dumping, Homogeneous, Economics, Allowance (engineering), Value (mathematics)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7777640) [链接](https://openalex.org/W7242216254)
 
-**中文摘要（自动生成）**：【金融经济学】南希·格蕾丝·罗曼太空望远镜将产生大量微引力透镜效应光曲线数据，这些数据量超出了人工检查的能力。我们提出了BinML这一紧凑型神经网络（包含505,479个参数），用于将模拟的罗曼望远镜观测数据分为六类：无可检测事件、单透镜微引力透镜效应、可检测的双透镜异常现象（NonPSPL）以及三类广义变星现象。该网络的分类依据是预先设定的合成数据可检测性阈值以及模型所能获取的数据时间段。在包含360,472个样本的测试集中，BinML在完整72天光曲线数据下正确识别出87.9%的可检测NonPSPL事件，其分类准确率为0.90；在该测试集中，可检测异常现象的总体比例为5.6%。需要注意的是，这些结果是在特定假设条件下得出的：当异常现象的总体比例降至1%时，相同的分类阈值会导致准确率降至0.627；而若保持0.90的分类准确率，则数据完整性会下降至0.735。从相同先验分布中抽取的另外450万个样本也验证了这一分类效果。我们对1000个符合条件的模拟双透镜系统进行了测试，发现BinML在观测季节内正确发出警报的比例为89.0%；在首次可检测到异常现象之前的平均延迟时间为5.0天（95%置信区...。研究方法：神经网络。
+**中文摘要（自动生成）**：【国际贸易】布兰德（Brander, 1981）以及布兰德与克鲁格曼（Brander and Krugman, 1983）提出的“互惠倾销模型”预测，两个国家可能会交易完全同质的商品，且每家企业在国外的销售价格均低于其国内价格。本文利用该模型的三个预测结果，结合欧盟统计局（Eurostat）公开的数据（Comext和Prodcom），分析了2014至2024年间27个欧盟成员国之间交易的八种重型、同质商品的交易情况：熟料、两种等级的波特兰水泥、两种热轧平板钢材、未加工铝和两种氮肥。研究得出以下结论：首先，灰水泥、平板钢材和尿素的运输距离较长（平均运输距离占比分别为31%、23%至30%和22%），而熟料和未加工铝的运输距离较短（4%至5%）；其次，62%运往其他成员国的水泥产品其离岸价格（FOB）低于出口国的平均国内价格，按吨位加权计算这一比例为0.93，并且每年都低于1；第三，库诺竞争（Cournot competition）模型所预测的出口加价与出口商市场份额之间的定量关系在国家级数据中并未得到体现——在控制了运输距离后，无论是运输距离还是市场份额都无法解释价格差异。最后，我们估算了运输...。
 
-## 9. Quantum-Enhanced RainNet: A Hybrid Quantum-Classical Framework for Pixel-Level Segmentation of Hourly Heavy-Rainfall Events
-- 来源：ssrn
-- 作者：Zhaowei Li, Yixiong Chen, Yin Tao, Tianqi Zong, JS Gao
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-01
-- 引用数：0
-- 主题：Computer science, Encoder, Segmentation, Bottleneck, Real-time computing
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7083223) [链接](https://openalex.org/W7167703207)
-
-**中文摘要（自动生成）**：【金融经济学】目前，对强降雨的精准临近预报仍然具有挑战性，因为对流现象变化剧烈、高度非平稳，并且仅占据雷达像素的一小部分区域。在这种条件下，现有的深度学习模型常常产生过于平滑的预测结果以及过多的误报，尤其是在高降雨阈值时。为了解决这一问题，我们提出了Quantum Enhanced RainNet（QERainNet），这是一种结合量子计算与经典计算的混合框架，用于从雷达数据序列中逐像素地识别每小时发生的强降雨事件。该框架基于EfficientNet-B4编码器和RainNet风格的解码器构建，并引入了参数化的量子电路作为轻量级的特征调制操作符。在编码器中加入了量子挤压-激发（QuantumSE）模块，以重新校准通道响应并增强对流核心相关的特征；同时在解码器的关键环节加入了量子桥（QuantumBridge）模块，以提高高级语义空间中罕见强降雨模式的可区分性。通过对德国气象局重新处理的雷达降水数据进行的实验验证，结果表明，该框架在所有评估的降雨阈值下均优于基于循环神经网络和Transformer的基线模型。在最具挑战性的1小时累积降雨阈值（τ = 20毫米）下，QERainNet将关键成功率从...。研究方法：数值模拟、模型校准、深度学习、Transformer 模型、实验方法。
-
-## 10. Resource Adequacy with Renewables and Storage—Part III: Long Renewable Droughts and a Two-Part Capacity Credit for Storage
-- 来源：ssrn
-- 作者：Philip Q. Hanser
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-01
-- 引用数：1
-- 主题：Renewable energy, Marginal value, Value (mathematics), Environmental science, Drawdown (hydrology)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7716678) [链接](https://openalex.org/W7238763469)
-
-**中文摘要（自动生成）**：【银行与信贷】本文将本研究第二部分中使用的西班牙数据记录时间范围从4年延长至1950年至2025年的76年。第一部分和第二部分的研究结果表明：在考虑储能因素后，未满足的能源需求可以精确地分为两部分：一部分是受功率限制的因素（这部分可以通过传统的容量-停电卷积方法计算得出）；另一部分是受能量限制的因素（该方法无法计算）。后者等于电力消耗超出储能容量上限的累积值。在较长的数据记录中，这一受能量限制的因素在储能持续时间达到约40小时时依然存在，而在4年的数据记录中这一现象仅持续12小时，这是因为多日干旱会导致电力需求缓慢增加且峰值较为显著。通过根据天气条件对模拟过程进行分层处理，所需模拟年数减少了3到40倍。该分析方法还分别得出了储能功率和储能能量的边际价值。在每年储能使用量不超过0.1天的系统中，能量主要体现为短期储能的价值，而功率则体现为长期储能的价值；当储能补偿基于使用天数进行计算时，能量的价值会部分转移到功率上。往返传输过程中的能量损失会降低功率的补偿值，但不会影响能量的补偿值。这两种补偿值之间的分配比例取决于剩余风险的季节性特征——在新英格兰地区，这种风险主要体现在冬季的电力需求上。。研究方法：数值模拟。
-
-## 11. Research-Processes of Students in the Digital Learning Environment -Potential of Interdisciplinary COR-Analyses in Multimodal Datasets
-- 来源：ssrn
-- 作者：Dominik Braunheim, Carla Schelle, Sarah Nell-Müller, Tobias Scherer, Alice Laufer
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-01
-- 引用数：0
-- 主题：Computer science, Artificial intelligence, Human–computer interaction, Digital learning, Electronic learning
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7739799) [链接](https://openalex.org/W7241952716)
-
-**中文摘要（自动生成）**：【金融科技】。论文标题：Research-Processes of Students in the Digital Learning Environment -Potential of Interdisciplinary COR-Analyses in Multimodal Datasets。摘要概述：该研究围绕「Computer science、Artificial intelligence、Human–computer interaction」相关议题展开，属于金融科技方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
-
-## 12. SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models
+## 8. Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures
 - 来源：arxiv
-- 作者：Shakeeb Khan Elie Tamer Qingsong Yao
+- 作者：Paavani Tewari, Ambuj Tewari
 - 期刊/来源：arXiv
 - 发表日期：2026-12-03
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.06149v1)
+- 链接：[链接](http://arxiv.org/abs/2612.05925v1)
 
-**中文摘要（自动生成）**：【金融经济学】我们研究了选择性标签模型的半参数估计问题。在这种模型中，只有通过早期二元决策被选中的个体才会观察到二元结果，而未观测到的个体冲击的联合分布则未被明确指定。我们提出了一种名为“球面筛选批量梯度下降算法”（SS-BGD）的方法，该方法通过基于一种新型的剖面矩在单位球面上进行迭代来估计选择指数和结果指数系数。这种剖面矩与其评估方向正交，并且与真实方向的内积为负，因此每次更新都能使估计结果更接近真实值。在每次迭代中，剖面矩中的未知非参数成分通过筛选法进行近似；整个迭代过程仅需要一次筛选最小二乘回归以及基本的矩阵运算和减法操作，因此无需使用任何优化算法。我们证明了：无论从哪个初始方向开始，总体估计都会收敛到真实值的附近区域并保持稳定；样本迭代结果具有$\sqrt{n}$的一致性，并且渐近服从正态分布（包括对生成的选择指数的修正）；此外，一种需要每个方程额外进行一次投影的插值协方差估计器也是一致的。在每个方程包含50个回归量且扰动服从非正态分布的模拟实验中，该估计器能够消除参数化方法（如两步非线性最小二乘法和联合最大似然估计器）所存在的第二阶段偏差；而且，插值区间的一致性接近名义水平。在利用...。研究方法：回归分析、最大似然估计、数值模拟、优化方法。
+**中文摘要（自动生成）**：【收入分配与福利】在破产问题研究中，受限平等赔偿（constrained equal awards）和受限平等损失（constrained equal losses）规则被证明在洛伦兹序（Lorenz order）下具有极端性。以往的研究已经针对特定的不等式度量（如差距（gap）和方差（variance）建立了相应的极端性结果。本文指出，这些结果其实都遵循同一个原理：洛伦兹极端性（Lorenz extremality）意味着所有对称的舒尔凸不等式度量（symmetric Schur-convex inequality measures）也具有极端性。作为推论，我们不仅得到了关于差距和方差的结果，还得到了其他几种相关不等式度量的结果。本文还提出了简单的充分条件，尤其是对称性加上凸性（symmetry plus convexity），用于验证新提出的不等式度量是否属于对称的舒尔凸不等式。。
+
+## 9. On propagation of (strong-)convexity by real martingale diffusions
+- 来源：arxiv
+- 作者：Julio Backhoff, Armand Ley, Clara Unterberger
+- 期刊/来源：arXiv
+- 发表日期：2026-12-03
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.05905v1)
+
+**中文摘要（自动生成）**：【金融经济学】实数线上的鞅扩散过程具有凸性传播特性：即在给定时间，该过程所对应的凸函数的期望值也是其起始点的凸函数。这一众所周知的性质在数学金融领域尤为重要，因为它为期权价格和策略的比较提供了理论基础。在本文中，我们通过基于Erlang分阶段方法的基本概率论方法重新证明了这一凸性传播现象。实际上，对于常规函数，同样的论证方法还可以用来计算期望值关于起始点的二阶导数，进而得出一系列看似新颖的强凸性传播结果。。
+
+## 10. The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets
+- 来源：arxiv
+- 作者：Yiyao Yang
+- 期刊/来源：arXiv
+- 发表日期：2026-12-03
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.05866v1)
+
+**中文摘要（自动生成）**：【金融科技】机构交易者越来越多地使用基础大型语言模型（LLMs）来解析实时新闻并执行低延迟的算法策略，但这些共享的模型架构可能会导致市场中的订单流同步。利用GPT4的公开发布作为一个外生冲击事件，在一个全天候运行的、无交易暂停的数字资产市场中，我们对20种主要数字资产进行了三差分（DDD）分析，比较了在信息密集型和信息稀疏型资产在突发新闻事件期间的表现。我们发现了一个基本的效率与脆弱性之间的权衡：虽然基础LLMs能够压缩有效的买卖价差并加速新闻冲击期间的日内价格发现，但它们同时也引发了48.30%的日内闪崩尾部风险增加。通过使用可解释机器学习方法（包括极端梯度提升（XGBoost）和Shapley加性解释（SHAP）以及非参数自助法（bootstrap mediation），我们发现非线性的跨资产算法拥挤现象解释了尾部风险放大的47.22%，而细粒度的订单拆分则起到了改善流动性的积极作用。在系统层面，无监督的制度转换和网络结构分析表明，人工智能驱动的同步性增加了潜在的传染效应，加剧了不同资产群体之间的回报共动性，并使多资产同时崩盘的广度增加了54.57%。这些发现对宏观经济因素、虚假对照组以...。研究方法：机器学习、XGBoost、梯度提升、大语言模型。
+
+## 11. From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data
+- 来源：arxiv
+- 作者：Quinten De Wettinck
+- 期刊/来源：arXiv
+- 发表日期：2026-12-03
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.05850v1)
+
+**中文摘要（自动生成）**：【行为金融】将可持续性等额外目标纳入经济复杂性和相关性分析中，需要使用详细的产品级指标。然而，这类精细的衡量指标往往难以获得，并可能受到未观察到的混杂因素的影响。因此，我们提出了一种基于贸易的产品级去偏机器学习（Product-level Debiased Machine Learning，简称P-DML）方法，该方法能够分离出特定产品（采用协调制度编码中的4位数字）出口对国家层面结果的贡献，同时考虑了高维度的国家和产品控制变量。我们将该方法应用于国家二氧化碳排放数据，并将得到的产品级估算结果与外部基于生命周期的产品排放基准进行对比验证。结果表明，P-DML的估算结果与这一基准更为吻合，优于传统的基于加权平均的指标。此外，在一个半合成环境中（其中结果是根据观测到的出口数据和已知的产品排放因子生成的），P-DML能够恢复产品的真实排名信息，而加权平均方法则无法做到这一点。综上所述，这些结果强调了在使用贸易数据推导产品级指标时处理混杂偏差的重要性。。研究方法：机器学习。
+
+## 12. Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain
+- 来源：arxiv
+- 作者：Antonio Cabrales, Mengjia Chen, Maria Cubel, Santiago Sánchez Pagés, Christiane Schwieren
+- 期刊/来源：arXiv
+- 发表日期：2026-12-03
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.05688v1)
+
+**中文摘要（自动生成）**：【金融经济学】本文探讨了基于简单规范的干预措施在鼓励人们寻求心理健康问题帮助方面的潜在作用。研究的目标是了解西班牙年轻人在心理健康污名化现象及寻求帮助行为方面的变化情况。参与者被随机分配到对照组、信息干预组、见证分享组，或同时包含信息与见证分享的混合干预组。研究发现，来自具有相似背景的人的见证分享是效果最显著的干预方式。干预实施后立即，见证分享组参与者的自我污名感有所减轻；在一个月后的随访中，该组参与者报告与心理学家及初级保健服务提供者的接触频率显著增加。相比之下，仅提供信息的效果较为有限；而结合信息与见证分享的混合干预方式并未显示出比单独使用见证分享更显著的优势。进一步的异质性分析表明，这种干预方式对女性参与者的影响可能更为显著。研究结果表明，来自社会背景相似者的个人故事在改变态度和行为方面比抽象的规范信息更具说服力。。
