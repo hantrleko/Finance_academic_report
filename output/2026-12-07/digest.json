@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-07",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（9 篇）、公司金融（1 篇）、绿色金融与可持续发展（1 篇）。方法上以均衡模型、回归分析为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Deep learning-based coarse alignment and cophasing of a distributed-aperture telescope. Application to the Small ExoLife Finder (SELF)",
+      "authors": [
+        "Natalia Arteaga-Marrero",
+        "Jordi Iborra-Luis",
+        "Auxiliadora Padrón-Brito",
+        "J. Kuhn"
+      ],
+      "venue": "Astronomy and Astrophysics",
+      "published_date": "2026-12-07",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202662762",
+      "openalex_url": "https://openalex.org/W7204492089",
+      "cited_by_count": 0,
+      "abstract": "The ExoLife Finder (ELF), a 35--50-meter-class Fizeau interferometric telescope, was designed to detect potential biosignatures on exoplanets through direct imaging. The Small ExoLife Finder (SELF), a 3.5-meter prototype, serves as a testbed for the innovative technologies required to realize such a facility.\nA key challenge in SELF is the precise cophasing of its distributed aperture, where the optical path differences between subapertures must remain below a small fraction of the operating wavelength under dynamic conditions. This work investigates the use of convolutional neural networks (CNNs) to estimate alignment errors directly from focal-plane images, providing the basis for a fast, data-driven coarse-alignment procedure intended to bring the subapertures into alignment conditions compatible with the subsequent cophasing.\nA supervised regression framework was developed using a custom CNN trained to model the nonlinear mapping between subaperture misalignments and focal-plane intensity distributions. Training and validation datasets were generated from high-fidelity optical simulations of the simplified SELF system. Gaussian-noise augmentation was used to assess robustness under realistic observing conditions. Several established CNN architectures were also evaluated for comparison. The custom CNN achieved root mean square error (RMSE) values below 2.6 μrad for tilt and 16 μm for piston across the evaluated mirror pairs and augmentation conditions. These residual errors were further evaluated against selected coarse-alignment tolerances to characterize the performance of the proposed approach.\nThe proposed approach successfully estimated piston and tilt misalignments across all mirror pairs, demonstrating that focal-plane interference patterns can be effectively exploited for alignment estimation. The custom CNN provided a favorable balance between estimation performance, robustness, and computational efficiency, with inference times on the order of milliseconds, compared with several standard CNN architectures. A trade-off between nominal reconstruction performance and noise tolerance was identified, with Gaussian-noise augmentation improving robustness at low signal-to-noise ratios (S/N) while becoming less beneficial near noise-free conditions.\nThese results demonstrate the feasibility of data-driven, focal-plane-based alignment estimation for distributed-aperture telescopes. The proposed framework, evaluated on a high-fidelity optical model, provides a foundation for computationally efficient coarse-alignment strategies toward the cophasing requirements of future high-resolution interferometric systems.",
+      "summary_zh": "【金融经济学】ExoLife Finder（ELF）是一台口径为35至50米的Fizeau干涉望远镜，旨在通过直接成像技术探测系外行星上的潜在生物特征。作为其前身，Small ExoLife Finder（SELF）是一台3.5米口径的原型望远镜，用于验证实现这一目标所需的关键创新技术。\n\nSELF面临的一个关键挑战是精确控制其分布式孔径的相位同步，即在动态条件下，各子孔径之间的光路差异必须保持在操作波长的一小部分以下。本研究探讨了利用卷积神经网络（CNN）直接从焦平面图像中估计对准误差的方法，为快速、数据驱动的粗对准过程提供了基础，从而使子孔径达到后续相位同步所需的精度。\n\n研究人员开发了一个基于监督回归的框架，并使用定制的CNN来模拟子孔径错位与焦平面强度分布之间的非线性关系。训练和验证数据集来自对简化版SELF系统的高保真光学模拟结果。为了评估在实际观测条件下的鲁棒性，采用了高斯噪声增强技术。同时，还对比了几种现有的CNN架构。结果表明，该定制CNN在所有测试的镜面对和增强条件下，倾斜误差的均方根误差（RMSE）低于2.6微弧度，活塞式错位的RMSE低于16微米。这些残差误差进一步根据选...。研究方法：回归分析、数值模拟、神经网络。",
+      "topics": [
+        "Computer science",
+        "Robustness (evolution)",
+        "Convolutional neural network",
+        "Artificial intelligence",
+        "Interferometry"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Privilege or responsibility? Bumiputera control firms and corporate tax avoidance in Malaysia",
+      "authors": [
+        "Balasingham Balachandran",
+        "Darniya Prabu",
+        "Chwee Ming Tee",
+        "Han Zhou",
+        "Arfian Erma Zudana"
+      ],
+      "venue": "Journal of Accounting Literature",
+      "published_date": "2026-12-07",
+      "doi_url": "https://doi.org/10.1108/jal-09-2026-0680",
+      "openalex_url": "https://openalex.org/W7214768609",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This study examines whether Bumiputera control is associated with corporate tax avoidance among Malaysian-listed firms within the country's affirmative economic policy framework.\n                  \n                  \n                    Design/methodology/approach\n                    We compare Bumiputera-controlled and non-Bumiputera-controlled firms using cash-based, generally accepted accounting principles (GAAP)-based, and longer-horizon tax avoidance measures. We control for measured political connections, apply propensity score matching and entropy balancing, and examine whether the association differs between firms listed before and after the 2009 liberalization of Bumiputera equity requirements. A sequential analysis examines free cash flow as a potential channel.\n                  \n                  \n                    Findings\n                    Bumiputera control is associated with lower tax avoidance across cash-based, GAAP-based, and longer-horizon measures. In the listing-cohort analysis, the association is negative and significant for firms listed before June 2009. Estimates for firms listed after June 2009 are generally negative, but the differences between cohort coefficients are not statistically significant; the later cohort contains only four Bumiputera-controlled firms. Bumiputera control is also associated with lower free cash flow in the following year, while higher free cash flow is associated with greater tax avoidance one year later. This temporal pattern is consistent with free cash flow as a potential channel, although it does not establish causal mediation.\n                  \n                  \n                    Originality/value\n                    This study extends research on ownership and corporate tax avoidance by examining an ownership identity shaped by Malaysia's affirmative economic policies. Bumiputera control is associated with lower tax avoidance, an outcome desirable from a public-revenue perspective. The findings caution against assuming that policy-favored ownership is inherently associated with greater tax risk in Malaysia and may inform the evaluation of ownership-based affirmative policies elsewhere, subject to differences in institutional context.",
+      "summary_zh": "【公司金融】**研究目的**  \n本研究旨在探讨在马来西亚的积极经济政策框架下， bumiputera（马来族）控股与企业避税行为之间是否存在关联。  \n\n**研究设计/方法**  \n我们采用基于现金流量、公认会计原则（GAAP）以及长期视角的避税指标，对 bumiputera 控股企业与非 bumiputera 控股企业进行了比较。研究控制了可测量的政治关联因素，运用倾向得分匹配（propensity score matching）和熵平衡（entropy balancing）方法，并分析了在 2009 年 bumiputera 股权要求放宽政策实施前后，这种关联是否存在差异。此外，还通过序贯分析（sequential analysis）探讨了自由现金流（free cash flow）作为潜在的中介变量可能性。  \n\n**研究结果**  \n无论采用哪种衡量标准（基于现金流量、GAAP 还是长期视角），bumiputera 控股都与较低的避税行为相关。在针对上市公司的分组分析中，2009 年 6 月之前上市的企业的这一关联呈负相关且具有统计学意义；2009 年 6 月之后上市的企业虽然也表现...。研究方法：倾向得分匹配。",
+      "topics": [
+        "Propensity score matching",
+        "Business",
+        "Tax avoidance",
+        "Cash flow",
+        "Corporate tax"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Decomposition of Russian Economic Growth Rates in 2025–2026",
+      "authors": [
+        "Sergey M. Drobyshevsky",
+        "Andrey Kaukin",
+        "Хубежова Диана Ибрагимовна"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-05",
+      "doi_url": "https://doi.org/10.2139/ssrn.7686640",
+      "openalex_url": "https://openalex.org/W7225985172",
+      "cited_by_count": 0,
+      "abstract": "&lt;p&gt;&lt;span&gt;To assess the current state of the Russian economy, we conducted decomposition of Russian GDP growth rates. The contribution of fundamental factors of production (labor, capital, total factor productivity) reached approximately 1.97 p.p. in 2025. The contribution of global oil price dynamics was negative, amounting to around -1.23 p.p., while the sum of the business cycle and random shocks components accounted for approximately 0.26 p.p. of growth&lt;/span&gt;&lt;/p&gt;\n&lt;div&gt;\n &lt;div&gt;\n &lt;/div&gt;\n&lt;/div&gt;",
+      "summary_zh": "【金融经济学】。论文标题：Decomposition of Russian Economic Growth Rates in 2025–2026。摘要概述：该研究围绕「Economics、Decomposition、Production (economics)」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Economics",
+        "Decomposition",
+        "Production (economics)",
+        "Business cycle",
+        "Russian economy"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Energy-Efficient Evaluation of Permission-Based Android Malware Detection using Random Forest, CNN, and Hybrid CNN-RF Models with Model Optimization and CodeCarbon Energy Profiling",
+      "authors": [
+        "ALF Sajeetha",
+        "Fathima Sasni"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-02",
+      "doi_url": "https://doi.org/10.2139/ssrn.7753362",
+      "openalex_url": "https://openalex.org/W7242136502",
+      "cited_by_count": 0,
+      "abstract": "Android malware detection remains important because malicious applications can misuse device resources and sensitive information. This study evaluates permission-based detection using Random Forest (RF), an EfficientNet-inspired one-dimensional convolutional neural network (CNN), and a hybrid CNN-RF classifier. The prepared dataset contains 40,808 Android application records and 194 permission features, comprising 22,690 benign and 18,118 malware applications. Following preprocessing, 53 complete binary permission features were retained for the initial modelling pipeline, while 27 selected features were used in the optimized RF and CNN-based experiments. The study compares baseline and optimized versions of the three model architectures and examines five CNN optimization techniques: hyperparameter optimization, magnitude pruning, INT8 quantization, knowledge distillation, and low-rank factorization. In the principal six-model comparison, baseline and optimized RF achieved accuracies of 95.76% and 96.02%, respectively, while baseline and optimized CNN achieved 94.15% and 94.17%. The baseline hybrid CNN-RF achieved 95.62%, and the optimized hybrid achieved the highest accuracy of 96.14%. CodeCarbon was used to estimate computational energy consumption and associated Carbon dioxide (CO₂) emissions. The findings highlight the importance of evaluating malware detection performance alongside computational efficiency.",
+      "summary_zh": "【绿色金融与可持续发展】Android恶意软件检测仍然具有重要意义，因为恶意应用程序可能会滥用设备资源及敏感信息。本研究评估了基于权限的检测方法，采用了随机森林（Random Forest, RF）、受EfficientNet启发的一维卷积神经网络（one-dimensional convolutional neural network, CNN），以及一种CNN-RF混合分类器。所准备的数据集包含40,808条Android应用程序记录和194个权限特征，其中22,690个为良性应用程序，18,118个为恶意应用程序。经过预处理后，有53个完整的二进制权限特征被保留用于初始建模流程；而在优化的RF和基于CNN的实验中，则使用了27个选定的特征。研究比较了这三种模型架构的基线版本和优化版本，并考察了五种CNN优化技术：超参数优化（hyperparameter optimization）、幅度剪枝（magnitude pruning）、INT8量化（INT8 quantization）、知识蒸馏（knowledge distillation）以及低秩分解（low-rank factorization）。在...。研究方法：神经网络、随机森林、实验方法、优化方法。",
+      "topics": [
+        "Computer science",
+        "Hyperparameter",
+        "Permission",
+        "Random forest",
+        "Android (operating system)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Strategic Trial and Error in Innovation",
+      "authors": [
+        "Fei Li",
+        "Mofei Zhao",
+        "Wu Zhu"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-04",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.07875v1",
+      "cited_by_count": 0,
+      "abstract": "Firms sequentially experiment with related technological approaches. A firm may choose an expensive approach to make imitation costly, inducing future competitors to pursue cheaper alternatives with a greater risk of failure. This strategic incentive shapes innovation dynamics and policy outcomes. Experimentation can begin with small investment increments when inexpensive success remains possible but would invite rapid imitation. Failures make a breakthrough more costly, yet can also make subsequent entry less profitable. Investment increments can therefore rise even as technological prospects deteriorate. Product-market profits determine whether this transition occurs or whether experimentation stops earlier. The same incentive to deter entry through R\\&D choices can also cause innovation policies, such as rewards for first success or broader patent protection, to backfire.",
+      "summary_zh": "【金融经济学】企业会依次尝试相关的技术方法。某家企业可能会选择一种成本较高的技术方法，以增加模仿的难度，从而促使未来的竞争对手转向成本更低但失败风险更高的替代方案。这种战略激励机制影响了创新动态和政策结果。当低成本的成功仍有可能实现时，企业可以从较小的投资额开始尝试；但如果模仿行为迅速发生，这种策略可能会失效。失败会提高技术突破的成本，但同时也可能降低后续进入市场的盈利能力。因此，即使技术前景恶化，企业的投资额仍有可能继续增加。产品市场的盈利能力决定了这种转变是否会发生，或者实验是否会提前终止。通过研发决策来阻止竞争对手进入市场的同一激励机制，也可能导致某些创新政策（如对首次成功的奖励或更广泛的专利保护）产生反效果。。研究方法：实验方法。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+      "authors": [
+        "Nan Chen",
+        "Yumin Xu",
+        "Ruixun Zhang",
+        "Mingyue Zhong"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-04",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.07868v1",
+      "cited_by_count": 0,
+      "abstract": "We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent reinforcement learning. Rather than solving a Nash equilibrium each episode as in the traditional Nash Q-learning, our approach combines a perturbed best-response rule, a fictitious-play belief estimator that requires observing only rivals' actions, and a two-timescale schedule that updates Q-values faster than policies and beliefs to tame non-stationarity. We prove that, from any initialization in the basin of a Lyapunov-stable rest point, the process converges with high probability to an $ε$-Nash equilibrium, without the global-optimum or saddle-point conditions the literature typically imposes. Applying BATTLE to the numerical examples of Bertrand oligopoly and algorithmic market making, we find that collusion is contingent, not universal. We isolate several decisive factors behind collusion formation. Initial policies and agents' patience determine which equilibrium the market reaches. Explicit belief modeling separates robust reward-punishment collusion from fragile pseudo-collusion. In market making, we identify adverse selection as a novel disciplining force-as informed trading intensifies, learned quotes retreat toward the competitive benchmark, so tacit collusion is likeliest in markets dominated by uninformed liquidity traders.",
+      "summary_zh": "【金融经济学】我们提出了一种基于信念增强的双时间尺度学习（BATTLE）算法，用于解决一般和多智能体强化学习问题。与传统纳什Q学习方法不同，该算法并非在每个学习周期内都试图求解纳什均衡，而是结合了以下三种机制：一种经过调整的最佳响应规则、一种仅需观察对手行为的虚拟博弈信念估计器，以及一种双时间尺度更新机制——这种机制能够比策略和信念更新更快，从而有效应对系统中的非平稳性。我们证明了：从任何位于李雅普诺夫稳定平衡点附近的初始状态出发，该算法都能以高概率收敛到$\\epsilon$-纳什均衡，且无需满足文献中通常要求的全局最优或鞍点条件。通过将BATTLE算法应用于伯特兰寡头垄断和算法做市等实际案例，我们发现共谋行为并非普遍存在，而是具有条件性的。我们识别出了影响共谋形成的几个关键因素：初始策略以及智能体的耐心程度决定了市场最终会达到哪种均衡状态；明确的信念建模有助于区分那些具有鲁棒性的奖励-惩罚共谋行为与那些脆弱的、基于虚假信息的共谋行为。在算法做市场景中，我们发现逆向选择是一种重要的约束力量——随着知情交易行为的增加，学习到的报价会逐渐趋近于竞争基准价格，因此在由不知情的流动性交易者主导的市场中...。研究方法：均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "The Innovation Engel Curve",
+      "authors": [
+        "Vasco M. Carvalho",
+        "Nir Jaimovich",
+        "Sergio Rebelo"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w35995#fromrss",
+      "cited_by_count": 0,
+      "abstract": "Linking U.S. household purchases to firms’ sales and patent records, we find that firms deriving a disproportionate share of their revenue from affluent households are less innovation-intensive than firms serving broader markets. We incorporate this pattern into a general equilibrium model to quantify how income concentration affects growth and welfare. When AI raises research productivity but concentrates income gains at the top, weaker demand for mass-market products can offset or reverse the growth gains from higher research productivity. Even when growth and aggregate welfare rise, households outside the top group can be worse off.",
+      "summary_zh": "【金融经济学】通过将美国家庭的购买行为与企业销售数据及专利记录相结合，我们发现：那些从高收入家庭那里获得大部分收入的企业，其创新投入程度低于那些服务于更广泛市场的企业。我们将这一现象纳入一般均衡模型中，以量化收入集中对经济增长和福利的影响。当人工智能（AI）提高研究生产率的同时，却将收入增长主要集中在高收入群体时，对大众市场产品的需求下降可能会抵消或逆转因研究生产率提升所带来的增长收益。即便整体经济增长和福利水平有所提高，处于收入分配底层的人群仍可能面临更糟糕的处境。。研究方法：均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing",
+      "authors": [
+        "Daniel V. Chaves",
+        "Robert Clark",
+        "Marco Duarte",
+        "Jean-François Houde"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36086#fromrss",
+      "cited_by_count": 0,
+      "abstract": "We develop a method to quantify misallocation from collusion, accounting for demand-side frictions using a novel model of spatial differentiation. By estimating a non-cooperative equilibrium model, we recover marginal costs and decompose inefficiencies due to collusion versus other frictions. We apply this to Quebec City’s retail gasoline market, which transitioned to uniform-price collusion. We show that colluding on a common focal price causes substantial misallocation, accounting for 80\\% of allocative efficiency gains from marginal-cost pricing. Measures ignoring demand-side frictions overstate collusion’s effect by a factor of eight. Finally, uniform-price collusion introduces dynamic inefficiencies by maintaining excess capacity and reducing investment.",
+      "summary_zh": "【金融经济学】我们提出了一种量化因串通行为导致的资源错配的方法，该方法通过引入一种新的空间差异化模型来考虑需求方面的摩擦因素。通过估计非合作均衡模型，我们得以确定边际成本，并区分出由串通行为与其他摩擦因素所导致的效率低下问题。我们将这一方法应用于魁北克市的零售汽油市场——该市场曾出现过统一价格串通的现象。研究结果表明，串通行为导致严重的资源错配，使得基于边际成本定价所带来的资源配置效率提升被大幅削弱（实际效率提升幅度仅为80%）。如果忽略需求方面的摩擦因素，对串通效应的评估结果会被高估八倍。此外，统一价格串通还会通过维持过剩产能和减少投资来引发动态性的效率损失。。研究方法：均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "BEYOND TECHNOSTRESS AI Fatigue as a Cumulative Adaptation Burden in Education and Work",
+      "authors": [
+        "Wael Badawy"
+      ],
+      "venue": "Emirati Journal of Applied Psychology",
+      "published_date": "2026-12-07",
+      "doi_url": "https://doi.org/10.54878/bxxewh81",
+      "openalex_url": "https://openalex.org/W7223198136",
+      "cited_by_count": 0,
+      "abstract": "Artificial intelligence has become a persistent layer of work and learning rather than an occasional tool. Users must repeatedly decide when to delegate, how to prompt, whether to trust, how to verify, and how responsibility should be distributed. This integrative review defines AI fatigue as a cumulative reduction in the cognitive, affective, or motivational capacity for adaptive AI engagement when interaction, evaluation, correction, learning, and role-adjustment demands accumulate faster than recovery and support. The review connects technostress, automation vigilance, cognitive load and offloading, trust calibration, digital fatigue, and the Job Demands–Resources perspective. It introduces an Exposure–Adaptation–Depletion–Response framework, a five-domain taxonomy, and an AI Fatigue Load model that separates use volume from uncertainty, task stakes, correction burden, interruption, role disruption, and imposed adoption velocity. The analysis is updated to incorporate a 2026 validated 15-item AI Fatigue Scale; the proposed load model complements that psychophysiological outcome measure by specifying socio-technical antecedents and exposure conditions. Educational and organizational applications show why AI may simultaneously improve output and worsen human sustainability. The article identifies recurring inferential errors, presents a measurement and longitudinal research agenda, and proposes an intervention hierarchy spanning interface design, workflow, curriculum, organizational policy, and governance. AI fatigue is positioned neither as generic screen tiredness nor as a synonym for burnout, but as an adaptation problem located in the coupled human–AI–institution system.",
+      "summary_zh": "【金融经济学】人工智能已不再仅仅是一种偶尔使用的工具，而成为人们工作与学习中不可或缺的一部分。用户需要不断做出决策：何时将任务委托给人工智能、如何向它发出指令、是否信任其结果、如何验证其准确性，以及如何合理分配责任。本文将“AI疲劳”定义为一种综合性的心理状态——当与人工智能的互动、评估、修正、学习及角色调整的需求增长速度超过个体恢复与获得支持的能力时，个体的认知、情感或动机能力会逐渐下降。该研究将“技术压力”、“自动化带来的警觉性”、“认知负荷与负担的转移”、“信任机制的调整”、“数字疲劳”等概念与“工作需求-资源模型”（Job Demands–Resources model）相结合进行探讨。同时，作者提出了一个名为“暴露-适应-耗竭-反应”（Exposure-Adaptation-Depletion-Response）的框架，以及一个包含五个维度的分类体系，并构建了一个AI疲劳负荷模型，该模型将使用频率与任务的不确定性、任务的重要性、修正工作的负担、干扰因素、角色冲突以及强制性的采用速度等因素区分开来。研究还更新了评估工具，采用了2026年修订后的15项AI疲劳量表；所提出的负荷模型通过明...。研究方法：模型校准。",
+      "topics": [
+        "Psychology",
+        "Adaptation (eye)",
+        "Task (project management)",
+        "Applied psychology",
+        "Cognitive load"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Causes and consequences of rice price hikes in Bangladesh during periods of economic uncertainty",
+      "authors": [
+        "Mohammad Chhiddikur Rahman",
+        "Md Abdur Rouf Sarkar",
+        "Md. Shajedur Rahaman",
+        "Mohammad Ariful Islam",
+        "Md. Abdullah Aziz"
+      ],
+      "venue": "Journal of Agribusiness in Developing and Emerging Economies",
+      "published_date": "2026-12-07",
+      "doi_url": "https://doi.org/10.1108/jadee-07-2025-0308",
+      "openalex_url": "https://openalex.org/W7242371588",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This study investigates the causes and consequences of rice price hikes in Bangladesh during overlapping global shocks, particularly the COVID-19 pandemic and the Russia–Ukraine conflict. It addresses an important research gap concerning how such disruptions affect national food security and market stability.\n                  \n                  \n                    Design/methodology/approach\n                    Drawing on primary data from 2,018 stakeholders, including farmers, traders, millers, and consumers across 13 rice-producing regions, the study combines structured surveys and interviews to examine supply chain disruptions, price volatility, and socioeconomic impacts using descriptive and thematic analyses.\n                  \n                  \n                    Findings\n                    The findings indicate that pandemic-induced supply constraints and panic buying, compounded by geopolitical tensions, were associated with rising input costs, currency depreciation, and increases in rice prices. These dynamics reduced household purchasing power, altered consumption patterns, and were associated with social discontent, highlighting the vulnerability of Bangladesh’s food system to compound shocks.\n                  \n                  \n                    Research limitations/implications\n                    Although the cross-sectional design limits the analysis of long-term trends, the study provides important baseline evidence on vulnerabilities in the rice market. Future research should examine climate-conflict-economy interactions and adaptive mechanisms for strengthening the resilience of staple food systems in the Global South. The findings support price-stabilization measures, improvements in storage and logistics infrastructure, and better coordination of input supplies. Strengthening social protection and market transparency is also important for mitigating food insecurity and social unrest during future crises.\n                  \n                  \n                    Originality/value\n                    The study links global shocks to local supply chain responses and consumer outcomes, providing empirical evidence from an under-researched context. By examining multiple actors across the rice value chain, it contributes to the evidence base for policies and future research on food-price dynamics and food-system resilience.",
+      "summary_zh": "【金融经济学】**研究目的**  \n本研究探讨了在多重全球性冲击（尤其是COVID-19大流行和俄乌冲突）背景下，孟加拉国大米价格上涨的原因及其后果。它旨在填补一个重要的研究空白，即这些冲击如何影响国家粮食安全与市场稳定。  \n\n**研究设计/方法**  \n本研究基于2018年从13个大米生产地区的农民、贸易商、米厂和消费者等2018名利益相关者处收集的一手数据，通过结构化调查和访谈相结合的方式，运用描述性分析与主题分析方法，研究了供应链中断、价格波动以及社会经济影响。  \n\n**研究结果**  \n研究结果表明，由疫情引发的供应限制和恐慌性购买行为，再加上地缘政治紧张局势，导致了投入成本上升、货币贬值以及大米价格飙升。这些因素削弱了家庭的购买力，改变了消费模式，并引发了社会不满，凸显了孟加拉国粮食系统对多重冲击的脆弱性。  \n\n**研究局限性与启示**  \n尽管横断面设计限制了对长期趋势的分析，但本研究为了解大米市场的脆弱性提供了重要的基础数据。未来的研究应探讨气候变化、冲突与经济之间的相互作用，以及增强全球南方国家主食系统抵御冲击能力的适应机制。研究结果支持采取价格稳定措施、改善仓储和物流基...。研究方法：横截面分析、调查数据。",
+      "topics": [
+        "Food security",
+        "Economics",
+        "Food prices",
+        "Supply chain",
+        "Business"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Does CEO power affect corporate tax avoidance in France? The mediating effect of environmental performance",
+      "authors": [
+        "Anissa Dakhli",
+        "Asma Houcine"
+      ],
+      "venue": "Corporate Governance",
+      "published_date": "2026-12-07",
+      "doi_url": "https://doi.org/10.1108/cg-09-2025-0684",
+      "openalex_url": "https://openalex.org/W7242381740",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This paper aims to investigate the direct and indirect relationship between chief executive officer (CEO) power and corporate tax avoidance using corporate environmental performance (CEP) as a mediating variable.\n                  \n                  \n                    Design/methodology/approach\n                    The authors examined 157 French firms listed on the CAC ALL TRADABLE Index (2,198 firm-year observations) over 2010–2023 to investigate the relationship between CEO power (CEOP), CEP and corporate tax avoidance. This study uses a panel mediation framework, with firm- and year-fixed-effects regression models to estimate the direct and indirect effects of CEOP on tax avoidance.\n                  \n                  \n                    Findings\n                    The results indicate that CEOP is positively associated with tax avoidance (i.e. negatively associated with the effective tax rate). In the mediation test, environmental performance partially mediates the link between CEOP and corporate tax avoidance. Additional analyses indicate that the positive effect of CEOP on tax avoidance is driven by two components: CEO duality and CEO tenure. This study also provides further evidence that the product innovation and emissions reduction sub-pillars of environmental performance mediate this effect. Even when accounting for the impact of the COVID-19 crisis, the findings remain consistent.\n                  \n                  \n                    Research limitations/implications\n                    This study is limited to French-listed firms, which may affect generalizability. CEOP and CEP are measured using proxies that may not capture their full complexity.\n                  \n                  \n                    Practical implications\n                    The findings highlight the need for regulators and policymakers to monitor the influence of powerful CEOs and to ensure that sustainability-oriented firms maintain ethical tax behavior.\n                  \n                  \n                    Social implications\n                    The findings highlight the need for stronger corporate accountability in aligning environmental commitments with ethical tax practices. Powerful CEOs may undermine social trust if tax avoidance persists despite sustainability claims. Policymakers should enhance transparency and oversight mechanisms. This study supports the implementation of socially responsible leadership and governance reforms.\n                  \n                  \n                    Originality/value\n                    This study claims originality insofar as (1) it establishes both direct and indirect relationships between CEOP and corporate tax avoidance through CEP. Unlike prior studies that examined only the direct relationship between CEOP and corporate tax avoidance, this study further investigated whether CEP mediates this relationship. This study also differs from prior studies by examining the effect of CEOP on each CEP sub-pillar. To date, much environmental research has used the corporate social responsibility environmental pillar score, but the effects on the different CEP sub-pillars remain underinvestigated.",
+      "summary_zh": "【金融经济学】**目的**  \n本文旨在探讨首席执行官（CEO）权力与企业避税行为之间的直接和间接关系，并以企业环境绩效（CEP）作为中介变量。\n\n**设计/方法/途径**  \n作者研究了2010至2023年间在CAC ALL TRADABLE指数上市的157家法国企业（共计2,198个企业-年份观测值），以探究CEO权力（CEOP）、企业环境绩效（CEP）与企业避税行为之间的关系。本研究采用面板中介框架，通过固定企业和年份效应的回归模型来估计CEO权力对避税行为的直接和间接影响。\n\n**研究结果**  \n研究结果表明，CEO权力与企业避税行为呈正相关（即与实际税率呈负相关）。中介效应分析显示，环境绩效在CEO权力与企业避税行为之间起到了部分中介作用。进一步分析表明，CEO权力对避税行为的正向影响由两个因素驱动：CEO的双重身份特征（同时担任董事和总经理等职务）及其任期长度。研究还发现，企业环境绩效中的产品创新和减排两大支柱在其中的中介作用尤为显著。即使在考虑了COVID-19危机的影响后，研究结果依然保持一致。\n\n**研究局限性与启示**  \n本研究仅限于法国上市公司的数据，这可能影响其普遍...。研究方法：回归分析。",
+      "topics": [
+        "Corporate governance",
+        "Business",
+        "Tax avoidance",
+        "Corporate tax",
+        "Accounting"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Sharia governance of productive zakat and the sustainable development goal of poverty alleviation: empirical evidence from Indonesia",
+      "authors": [
+        "Asrori Asrori",
+        "Hasan Mukhibad",
+        "Prabowo Yudo Jayanto",
+        "Ahmad Nurkhin",
+        "Athoillah Athoillah"
+      ],
+      "venue": "Qualitative Research in Financial Markets",
+      "published_date": "2026-12-07",
+      "doi_url": "https://doi.org/10.1108/qrfm-03-2026-0124",
+      "openalex_url": "https://openalex.org/W7242444405",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This study aims to explore the concept, mechanisms and structure of Sharia governance of productive zakat in achieving Sustainable Development Goal 1 (SDG 1), poverty alleviation, among poor Muslims in Indonesia.\n                  \n                  \n                    Design/methodology/approach\n                    This qualitative study uses a phenomenological approach. Data was collected through in-depth interviews with 17 informants using a semi-structured questionnaire. The validity and reliability of the proposed data were examined through triangulation. Data analysis was performed manually across nine stages: data collection, data presentation, data immersion, horizontalization, clustering meaning units into themes, textural description, structural description, synthesis of the meaning and essence of the phenomena and conclusion.\n                  \n                  \n                    Findings\n                    The concept, mechanism and structure of Sharia governance of productive zakat are effective in achieving SDG 1. This study enriches the literature on the Sharia governance of productive zakat to alleviate poverty by integrating stakeholder theory with Islamic theories of accountability and collective obligation.\n                  \n                  \n                    Research limitations/implications\n                    This study examines the Sharia governance of productive zakat to achieve SDG 1, focusing solely on the experiences of Amil. Further research should explore the experiences of stakeholders in productive zakat, including amil (zakat management), mustahik (zakat beneficiaries) and zakat authorities.\n                  \n                  \n                    Originality/value\n                    This study found that the SDG 1 of poverty alleviation is achieved through combining stakeholder theory with accountability and collective obligation theories from an Islamic perspective on the Sharia governance of productive zakat.",
+      "summary_zh": "【收入分配与福利】**目的**  \n本研究旨在探讨伊斯兰教法（Sharia）在管理生产性天课（productive zakat）方面的概念、机制及结构，以及这些因素如何有助于实现可持续发展目标1（SDG 1），即减轻印度尼西亚贫困穆斯林的贫困问题。  \n\n**设计/方法/途径**  \n本研究采用现象学方法，通过半结构化问卷对17名受访者进行了深入访谈以收集数据。通过三角验证（triangulation）方法对数据的有效性和可靠性进行了检验。数据分析分为九个阶段：数据收集、数据呈现、数据深入分析、将意义单元分类为不同主题、文本描述、结构分析、对现象的本质进行综合归纳以及得出结论。  \n\n**研究结果**  \n研究表明，伊斯兰教法在管理生产性天课方面的概念、机制及结构对于实现可持续发展目标1具有积极作用。本研究通过将利益相关者理论（stakeholder theory）与伊斯兰教的问责制和集体义务理论（accountability and collective obligation）相结合，丰富了关于利用天课缓解贫困的相关文献。  \n\n**研究局限性与启示**  \n本研究仅聚焦于“阿米尔”（amil，...。",
+      "topics": [
+        "Sharia",
+        "Corporate governance",
+        "Accountability",
+        "Stakeholder",
+        "Business"
+      ],
+      "source": "openalex"
+    }
+  ]
+}

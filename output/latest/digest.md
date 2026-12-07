@@ -1,147 +1,180 @@
-# 金融经济学每日文献速递（2026-12-06）
+# 金融经济学每日文献速递（2026-12-07）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（4 篇）、行为金融（2 篇）、资产定价（1 篇）。方法上以梯度提升、调查数据为主。来源分布：arXiv（7 篇）、SSRN（3 篇）、Semantic Scholar（2 篇）。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（9 篇）、公司金融（1 篇）、绿色金融与可持续发展（1 篇）。方法上以均衡模型、回归分析为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。
 
-## 1. "Application of Business Analytics in Credit Risk Management: A Conceptual Framework with a Risk-Return Gate"
+## 1. Deep learning-based coarse alignment and cophasing of a distributed-aperture telescope. Application to the Small ExoLife Finder (SELF)
+- 来源：openalex
+- 作者：Natalia Arteaga-Marrero, Jordi Iborra-Luis, Auxiliadora Padrón-Brito, J. Kuhn
+- 期刊/来源：Astronomy and Astrophysics
+- 发表日期：2026-12-07
+- 引用数：0
+- 主题：Computer science, Robustness (evolution), Convolutional neural network, Artificial intelligence, Interferometry
+- 链接：[DOI](https://doi.org/10.1051/0004-6361/202662762) [链接](https://openalex.org/W7204492089)
+
+**中文摘要（自动生成）**：【金融经济学】ExoLife Finder（ELF）是一台口径为35至50米的Fizeau干涉望远镜，旨在通过直接成像技术探测系外行星上的潜在生物特征。作为其前身，Small ExoLife Finder（SELF）是一台3.5米口径的原型望远镜，用于验证实现这一目标所需的关键创新技术。
+
+SELF面临的一个关键挑战是精确控制其分布式孔径的相位同步，即在动态条件下，各子孔径之间的光路差异必须保持在操作波长的一小部分以下。本研究探讨了利用卷积神经网络（CNN）直接从焦平面图像中估计对准误差的方法，为快速、数据驱动的粗对准过程提供了基础，从而使子孔径达到后续相位同步所需的精度。
+
+研究人员开发了一个基于监督回归的框架，并使用定制的CNN来模拟子孔径错位与焦平面强度分布之间的非线性关系。训练和验证数据集来自对简化版SELF系统的高保真光学模拟结果。为了评估在实际观测条件下的鲁棒性，采用了高斯噪声增强技术。同时，还对比了几种现有的CNN架构。结果表明，该定制CNN在所有测试的镜面对和增强条件下，倾斜误差的均方根误差（RMSE）低于2.6微弧度，活塞式错位的RMSE低于16微米。这些残差误差进一步根据选...。研究方法：回归分析、数值模拟、神经网络。
+
+## 2. Privilege or responsibility? Bumiputera control firms and corporate tax avoidance in Malaysia
+- 来源：openalex
+- 作者：Balasingham Balachandran, Darniya Prabu, Chwee Ming Tee, Han Zhou, Arfian Erma Zudana
+- 期刊/来源：Journal of Accounting Literature
+- 发表日期：2026-12-07
+- 引用数：0
+- 主题：Propensity score matching, Business, Tax avoidance, Cash flow, Corporate tax
+- 链接：[DOI](https://doi.org/10.1108/jal-09-2026-0680) [链接](https://openalex.org/W7214768609)
+
+**中文摘要（自动生成）**：【公司金融】**研究目的**  
+本研究旨在探讨在马来西亚的积极经济政策框架下， bumiputera（马来族）控股与企业避税行为之间是否存在关联。  
+
+**研究设计/方法**  
+我们采用基于现金流量、公认会计原则（GAAP）以及长期视角的避税指标，对 bumiputera 控股企业与非 bumiputera 控股企业进行了比较。研究控制了可测量的政治关联因素，运用倾向得分匹配（propensity score matching）和熵平衡（entropy balancing）方法，并分析了在 2009 年 bumiputera 股权要求放宽政策实施前后，这种关联是否存在差异。此外，还通过序贯分析（sequential analysis）探讨了自由现金流（free cash flow）作为潜在的中介变量可能性。  
+
+**研究结果**  
+无论采用哪种衡量标准（基于现金流量、GAAP 还是长期视角），bumiputera 控股都与较低的避税行为相关。在针对上市公司的分组分析中，2009 年 6 月之前上市的企业的这一关联呈负相关且具有统计学意义；2009 年 6 月之后上市的企业虽然也表现...。研究方法：倾向得分匹配。
+
+## 3. Decomposition of Russian Economic Growth Rates in 2025–2026
 - 来源：ssrn
-- 作者：Yashraj Verma
+- 作者：Sergey M. Drobyshevsky, Andrey Kaukin, Хубежова Диана Ибрагимовна
 - 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-03
+- 发表日期：2026-12-05
 - 引用数：0
-- 主题：Balanced scorecard, Credit risk, Risk appetite, Portfolio, Conceptual framework
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7745579) [链接](https://openalex.org/W7242375456)
+- 主题：Economics, Decomposition, Production (economics), Business cycle, Russian economy
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7686640) [链接](https://openalex.org/W7225985172)
 
-**中文摘要（自动生成）**：【资产定价】。论文标题："Application of Business Analytics in Credit Risk Management: A Conceptual Framework with a Risk-Return Gate"。摘要概述：该研究围绕「Balanced scorecard、Credit risk、Risk appetite」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、模型校准、梯度提升。
+**中文摘要（自动生成）**：【金融经济学】。论文标题：Decomposition of Russian Economic Growth Rates in 2025–2026。摘要概述：该研究围绕「Economics、Decomposition、Production (economics)」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
 
-## 2. One Numerical Example, Two Nobel Prizes: Monopolistic Competition from Sraffa to Krugman and Romer
+## 4. Energy-Efficient Evaluation of Permission-Based Android Malware Detection using Random Forest, CNN, and Hybrid CNN-RF Models with Model Optimization and CodeCarbon Energy Profiling
 - 来源：ssrn
-- 作者：Fabrice Mazerolle
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-03
-- 引用数：1
-- 主题：Romer, Monopolistic competition, Economics, Publication, Competition (biology)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7780599) [链接](https://openalex.org/W7242477360)
-
-**中文摘要（自动生成）**：【金融经济学】两项诺贝尔经济学奖——2008年授予保罗·克鲁格曼（Paul Krugman），2018年授予保罗·罗默（Paul Romer）——都建立在同一理论基础之上：即迪克西特（Dixit）和斯蒂格利茨（Stiglitz）于1977年提出的垄断竞争模型。本文旨在向本科生及其教师阐明这一模型的起源及其所实现的学术贡献。全文通过一个具体的数值案例进行讲解：该案例假设一个由十名工人组成的经济体，固定成本为一小时，边际成本也为一小时，且消费者偏好产品多样性。通过逐步分析，本文揭示了为什么斯拉法（Sraffa，1926）认为规模报酬递增与完全竞争理论相矛盾；随后探讨了钱伯林（Chamberlin）和罗宾逊（Robinson，1933）对此的回应，以及为何他们的理论成果直到四十年后才发展出可行的数学模型；接着介绍了迪克西特和斯蒂格利茨如何构建了这一模型，克鲁格曼如何将其应用于消费者购买的商品多样性，而埃蒂尔（Ethier）和罗默则将其应用于企业使用的生产要素。文中用两个图表总结了整个论证过程，所有推导过程均可在线查阅。。
-
-## 3. When to Stage? Optimal Contracts and Dynamic Project Organization
-- 来源：arxiv
-- 作者：Yonggyun Kim, Curtis R. Taylor
-- 期刊/来源：arXiv
-- 发表日期：2026-12-03
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.06077v1)
-
-**中文摘要（自动生成）**：【金融经济学】我们研究了在代理的努力无法被观察到且项目完成具有不确定性的情况下，委托人如何最优地管理项目。委托人可以选择直接路径，即让代理直接致力于项目完成；或者选择分阶段路径，要求代理首先完成一个可验证的中间里程碑。里程碑可以作为代理付出努力的证据，并因此获得更多时间作为奖励，但完成里程碑可能会延缓项目的整体进度。我们发现，最优合同方案最多会在这两种路径之间切换两次。起初，委托人可能会允许代理直接尝试完成项目；如果项目未能完成，她可能会要求代理先完成一个中间里程碑；如果中间里程碑也没有达到，她将放弃这一要求，并在预先设定的截止日期之前给予代理最后一次完成项目的机会。因此，对里程碑的需求在整个项目周期内可能是非单调变化的。。
-
-## 4. The lattice of worker-quasi-stable matchings under strong substitutability for firms
-- 来源：arxiv
-- 作者：Agustin G. Bonifacio, Noelia Juarez, Paola B. Manasero
-- 期刊/来源：arXiv
-- 发表日期：2026-12-03
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.05955v1)
-
-**中文摘要（自动生成）**：【公司金融】我们研究了多对多市场中工人与企业之间的准稳定匹配问题。在可替代性条件下，这类匹配关系被证明符合Blair序的性质（即构成一个格结构）。我们进一步证明：当企业之间的偏好具有强可替代性，而工人的偏好仍保持可替代性时，这类匹配关系也符合企业一致同意序的性质（即同样构成一个格结构）。该格结构的“并集”具有非常简单的形式：每家企业都能获得其在两种匹配方案中的首选分配结果。此外，我们还发现：一种用于描述工人准稳定匹配关系的Tarski运算符对于企业一致同意序也是同调的（即满足某些数学性质），并且稳定匹配结果正是该运算符的不动点。。
-
-## 5. Economic Sustainability Through Exploring Youth Entrepreneurship
-- 来源：semantic_scholar
-- 作者：S. Jailapdeen, F. Premraj
-- 期刊/来源：Indian Journal of Economics and Finance
-- 发表日期：2026-11-30
-- 引用数：0
-- 主题：Economics, Business
-- 链接：[DOI](https://doi.org/10.54105/ijef.b2661.06021126) [链接](https://api.semanticscholar.org/CorpusID:296603992)
-
-**中文摘要（自动生成）**：【绿色金融与可持续发展】全球社会追求巨大的经济成果，而就业是实现这一目标的重要基础之一，它有助于战胜贫困和财务困境。通过建立能够帮助人们弥补就业缺口、并为弱势群体提供有效服务的企业，可以解决依赖性、收入不稳定以及职场问题。通过让年轻人参与创新和创业活动，并鼓励他们成为全球范围内的企业家，可以实现更积极的变革。然而，年轻企业家面临一些特定障碍，这些障碍使得青年创业与其他形式的创业有所不同。目前已有若干政策致力于推动青年创业，并为此制定了专门的法律法规。性别因素也是促进创业发展的重要因素。要在这个领域取得积极进展，需要教育、培训、职业机会、研讨会以及相关领域的宣传等关键要素。此外，为企业家提供额外的商业支持有助于提升他们的管理能力和市场营销水平，使他们能够紧跟市场趋势。本研究的数据通过焦点小组讨论、访谈和调查收集，旨在了解20岁及以上的农村地区青年（特别以哥印拜陀地区的卡拉帕蒂村为例）在创业方面的实际情况。本文探讨了青年创业作为实现可持续发展目标（SDGs）的重要工具的作用，讨论了与之相关的主要目标，并重点分析了实现高效青年创业的可能性。。研究方法：调查数据。
-
-## 6. Female Education and Full-Time Employment Prospects in Cameroon
-- 来源：semantic_scholar
-- 作者：Djibril Dinven Sitan, F. Baye, M. Tambi
-- 期刊/来源：Finance & Economics Review
-- 发表日期：2026-12-01
-- 引用数：0
-- 主题：Economics, Education, Sociology
-- 链接：[DOI](https://doi.org/10.38157/fer.v8i1.791) [链接](https://api.semanticscholar.org/CorpusID:296824182)
-
-**中文摘要（自动生成）**：【行为金融】**目的**：本文探讨了女性教育对喀麦隆全职就业的影响，重点关注不同教育水平如何影响女性参与全职劳动力市场的情况。
-
-**方法**：研究使用了2004年、2011年和2018年喀麦隆人口与健康调查（DHS）的汇总数据。为了解决潜在的内生性和未观察到的异质性问题，分析采用了Probit控制函数方法和邻里识别策略。
-
-**结果**：研究结果表明，女性教育与全职就业之间存在倒U形关系。具体而言，受教育年限低于8.5年的母亲参与全职劳动力市场的可能性高出约11.5个百分点，而受教育年限超过8.5年的母亲这一可能性则略有下降（约0.1个百分点）。这表明教育的积极效应在达到某个阈值后会减弱。此外，母亲教育水平与其未观察到的相关因素之间的交互作用表现出互补关系，表明教育对全职就业具有间接的积极影响。
-
-**意义**：研究结果强调了投资女性教育（尤其是初等和中等教育）的重要性，以增加女性获得全职就业的机会并改善家庭经济福祉。同时，这也表明需要制定配套的劳动力市场政策，帮助受过高等教育的妇女在有偿就业与家务生产活动（包括育儿和家庭责任）之间找到平衡。
-
-**创新性**：本研究通过使用三轮具有全国代...。研究方法：调查数据。
-
-## 7. Cement That Crosses the Border: Testing Brander–Krugman Reciprocal Dumping on Intra-EU Trade in Homogeneous Goods, 2014–2024
-- 来源：ssrn
-- 作者：Fabrice Mazerolle
+- 作者：ALF Sajeetha, Fathima Sasni
 - 期刊/来源：SSRN Electronic Journal
 - 发表日期：2026-12-02
 - 引用数：0
-- 主题：Dumping, Homogeneous, Economics, Allowance (engineering), Value (mathematics)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7777640) [链接](https://openalex.org/W7242216254)
+- 主题：Computer science, Hyperparameter, Permission, Random forest, Android (operating system)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7753362) [链接](https://openalex.org/W7242136502)
 
-**中文摘要（自动生成）**：【国际贸易】布兰德（Brander, 1981）以及布兰德与克鲁格曼（Brander and Krugman, 1983）提出的“互惠倾销模型”预测，两个国家可能会交易完全同质的商品，且每家企业在国外的销售价格均低于其国内价格。本文利用该模型的三个预测结果，结合欧盟统计局（Eurostat）公开的数据（Comext和Prodcom），分析了2014至2024年间27个欧盟成员国之间交易的八种重型、同质商品的交易情况：熟料、两种等级的波特兰水泥、两种热轧平板钢材、未加工铝和两种氮肥。研究得出以下结论：首先，灰水泥、平板钢材和尿素的运输距离较长（平均运输距离占比分别为31%、23%至30%和22%），而熟料和未加工铝的运输距离较短（4%至5%）；其次，62%运往其他成员国的水泥产品其离岸价格（FOB）低于出口国的平均国内价格，按吨位加权计算这一比例为0.93，并且每年都低于1；第三，库诺竞争（Cournot competition）模型所预测的出口加价与出口商市场份额之间的定量关系在国家级数据中并未得到体现——在控制了运输距离后，无论是运输距离还是市场份额都无法解释价格差异。最后，我们估算了运输...。
+**中文摘要（自动生成）**：【绿色金融与可持续发展】Android恶意软件检测仍然具有重要意义，因为恶意应用程序可能会滥用设备资源及敏感信息。本研究评估了基于权限的检测方法，采用了随机森林（Random Forest, RF）、受EfficientNet启发的一维卷积神经网络（one-dimensional convolutional neural network, CNN），以及一种CNN-RF混合分类器。所准备的数据集包含40,808条Android应用程序记录和194个权限特征，其中22,690个为良性应用程序，18,118个为恶意应用程序。经过预处理后，有53个完整的二进制权限特征被保留用于初始建模流程；而在优化的RF和基于CNN的实验中，则使用了27个选定的特征。研究比较了这三种模型架构的基线版本和优化版本，并考察了五种CNN优化技术：超参数优化（hyperparameter optimization）、幅度剪枝（magnitude pruning）、INT8量化（INT8 quantization）、知识蒸馏（knowledge distillation）以及低秩分解（low-rank factorization）。在...。研究方法：神经网络、随机森林、实验方法、优化方法。
 
-## 8. Constrained Equal Awards and Losses Extremize All Schur-Convex Inequality Measures
+## 5. Strategic Trial and Error in Innovation
 - 来源：arxiv
-- 作者：Paavani Tewari, Ambuj Tewari
+- 作者：Fei Li, Mofei Zhao, Wu Zhu
 - 期刊/来源：arXiv
-- 发表日期：2026-12-03
+- 发表日期：2026-12-04
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.05925v1)
+- 链接：[链接](http://arxiv.org/abs/2612.07875v1)
 
-**中文摘要（自动生成）**：【收入分配与福利】在破产问题研究中，受限平等赔偿（constrained equal awards）和受限平等损失（constrained equal losses）规则被证明在洛伦兹序（Lorenz order）下具有极端性。以往的研究已经针对特定的不等式度量（如差距（gap）和方差（variance）建立了相应的极端性结果。本文指出，这些结果其实都遵循同一个原理：洛伦兹极端性（Lorenz extremality）意味着所有对称的舒尔凸不等式度量（symmetric Schur-convex inequality measures）也具有极端性。作为推论，我们不仅得到了关于差距和方差的结果，还得到了其他几种相关不等式度量的结果。本文还提出了简单的充分条件，尤其是对称性加上凸性（symmetry plus convexity），用于验证新提出的不等式度量是否属于对称的舒尔凸不等式。。
+**中文摘要（自动生成）**：【金融经济学】企业会依次尝试相关的技术方法。某家企业可能会选择一种成本较高的技术方法，以增加模仿的难度，从而促使未来的竞争对手转向成本更低但失败风险更高的替代方案。这种战略激励机制影响了创新动态和政策结果。当低成本的成功仍有可能实现时，企业可以从较小的投资额开始尝试；但如果模仿行为迅速发生，这种策略可能会失效。失败会提高技术突破的成本，但同时也可能降低后续进入市场的盈利能力。因此，即使技术前景恶化，企业的投资额仍有可能继续增加。产品市场的盈利能力决定了这种转变是否会发生，或者实验是否会提前终止。通过研发决策来阻止竞争对手进入市场的同一激励机制，也可能导致某些创新政策（如对首次成功的奖励或更广泛的专利保护）产生反效果。。研究方法：实验方法。
 
-## 9. On propagation of (strong-)convexity by real martingale diffusions
+## 6. BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion
 - 来源：arxiv
-- 作者：Julio Backhoff, Armand Ley, Clara Unterberger
+- 作者：Nan Chen, Yumin Xu, Ruixun Zhang, Mingyue Zhong
 - 期刊/来源：arXiv
-- 发表日期：2026-12-03
+- 发表日期：2026-12-04
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.05905v1)
+- 链接：[链接](http://arxiv.org/abs/2612.07868v1)
 
-**中文摘要（自动生成）**：【金融经济学】实数线上的鞅扩散过程具有凸性传播特性：即在给定时间，该过程所对应的凸函数的期望值也是其起始点的凸函数。这一众所周知的性质在数学金融领域尤为重要，因为它为期权价格和策略的比较提供了理论基础。在本文中，我们通过基于Erlang分阶段方法的基本概率论方法重新证明了这一凸性传播现象。实际上，对于常规函数，同样的论证方法还可以用来计算期望值关于起始点的二阶导数，进而得出一系列看似新颖的强凸性传播结果。。
+**中文摘要（自动生成）**：【金融经济学】我们提出了一种基于信念增强的双时间尺度学习（BATTLE）算法，用于解决一般和多智能体强化学习问题。与传统纳什Q学习方法不同，该算法并非在每个学习周期内都试图求解纳什均衡，而是结合了以下三种机制：一种经过调整的最佳响应规则、一种仅需观察对手行为的虚拟博弈信念估计器，以及一种双时间尺度更新机制——这种机制能够比策略和信念更新更快，从而有效应对系统中的非平稳性。我们证明了：从任何位于李雅普诺夫稳定平衡点附近的初始状态出发，该算法都能以高概率收敛到$\epsilon$-纳什均衡，且无需满足文献中通常要求的全局最优或鞍点条件。通过将BATTLE算法应用于伯特兰寡头垄断和算法做市等实际案例，我们发现共谋行为并非普遍存在，而是具有条件性的。我们识别出了影响共谋形成的几个关键因素：初始策略以及智能体的耐心程度决定了市场最终会达到哪种均衡状态；明确的信念建模有助于区分那些具有鲁棒性的奖励-惩罚共谋行为与那些脆弱的、基于虚假信息的共谋行为。在算法做市场景中，我们发现逆向选择是一种重要的约束力量——随着知情交易行为的增加，学习到的报价会逐渐趋近于竞争基准价格，因此在由不知情的流动性交易者主导的市场中...。研究方法：均衡模型。
 
-## 10. The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets
-- 来源：arxiv
-- 作者：Yiyao Yang
-- 期刊/来源：arXiv
-- 发表日期：2026-12-03
+## 7. The Innovation Engel Curve
+- 来源：nber
+- 作者：Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo
+- 期刊/来源：NBER Working Papers
+- 发表日期：
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.05866v1)
+- 链接：[链接](https://www.nber.org/papers/w35995#fromrss)
 
-**中文摘要（自动生成）**：【金融科技】机构交易者越来越多地使用基础大型语言模型（LLMs）来解析实时新闻并执行低延迟的算法策略，但这些共享的模型架构可能会导致市场中的订单流同步。利用GPT4的公开发布作为一个外生冲击事件，在一个全天候运行的、无交易暂停的数字资产市场中，我们对20种主要数字资产进行了三差分（DDD）分析，比较了在信息密集型和信息稀疏型资产在突发新闻事件期间的表现。我们发现了一个基本的效率与脆弱性之间的权衡：虽然基础LLMs能够压缩有效的买卖价差并加速新闻冲击期间的日内价格发现，但它们同时也引发了48.30%的日内闪崩尾部风险增加。通过使用可解释机器学习方法（包括极端梯度提升（XGBoost）和Shapley加性解释（SHAP）以及非参数自助法（bootstrap mediation），我们发现非线性的跨资产算法拥挤现象解释了尾部风险放大的47.22%，而细粒度的订单拆分则起到了改善流动性的积极作用。在系统层面，无监督的制度转换和网络结构分析表明，人工智能驱动的同步性增加了潜在的传染效应，加剧了不同资产群体之间的回报共动性，并使多资产同时崩盘的广度增加了54.57%。这些发现对宏观经济因素、虚假对照组以...。研究方法：机器学习、XGBoost、梯度提升、大语言模型。
+**中文摘要（自动生成）**：【金融经济学】通过将美国家庭的购买行为与企业销售数据及专利记录相结合，我们发现：那些从高收入家庭那里获得大部分收入的企业，其创新投入程度低于那些服务于更广泛市场的企业。我们将这一现象纳入一般均衡模型中，以量化收入集中对经济增长和福利的影响。当人工智能（AI）提高研究生产率的同时，却将收入增长主要集中在高收入群体时，对大众市场产品的需求下降可能会抵消或逆转因研究生产率提升所带来的增长收益。即便整体经济增长和福利水平有所提高，处于收入分配底层的人群仍可能面临更糟糕的处境。。研究方法：均衡模型。
 
-## 11. From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data
-- 来源：arxiv
-- 作者：Quinten De Wettinck
-- 期刊/来源：arXiv
-- 发表日期：2026-12-03
+## 8. Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing
+- 来源：nber
+- 作者：Daniel V. Chaves, Robert Clark, Marco Duarte, Jean-François Houde
+- 期刊/来源：NBER Working Papers
+- 发表日期：
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.05850v1)
+- 链接：[链接](https://www.nber.org/papers/w36086#fromrss)
 
-**中文摘要（自动生成）**：【行为金融】将可持续性等额外目标纳入经济复杂性和相关性分析中，需要使用详细的产品级指标。然而，这类精细的衡量指标往往难以获得，并可能受到未观察到的混杂因素的影响。因此，我们提出了一种基于贸易的产品级去偏机器学习（Product-level Debiased Machine Learning，简称P-DML）方法，该方法能够分离出特定产品（采用协调制度编码中的4位数字）出口对国家层面结果的贡献，同时考虑了高维度的国家和产品控制变量。我们将该方法应用于国家二氧化碳排放数据，并将得到的产品级估算结果与外部基于生命周期的产品排放基准进行对比验证。结果表明，P-DML的估算结果与这一基准更为吻合，优于传统的基于加权平均的指标。此外，在一个半合成环境中（其中结果是根据观测到的出口数据和已知的产品排放因子生成的），P-DML能够恢复产品的真实排名信息，而加权平均方法则无法做到这一点。综上所述，这些结果强调了在使用贸易数据推导产品级指标时处理混杂偏差的重要性。。研究方法：机器学习。
+**中文摘要（自动生成）**：【金融经济学】我们提出了一种量化因串通行为导致的资源错配的方法，该方法通过引入一种新的空间差异化模型来考虑需求方面的摩擦因素。通过估计非合作均衡模型，我们得以确定边际成本，并区分出由串通行为与其他摩擦因素所导致的效率低下问题。我们将这一方法应用于魁北克市的零售汽油市场——该市场曾出现过统一价格串通的现象。研究结果表明，串通行为导致严重的资源错配，使得基于边际成本定价所带来的资源配置效率提升被大幅削弱（实际效率提升幅度仅为80%）。如果忽略需求方面的摩擦因素，对串通效应的评估结果会被高估八倍。此外，统一价格串通还会通过维持过剩产能和减少投资来引发动态性的效率损失。。研究方法：均衡模型。
 
-## 12. Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain
-- 来源：arxiv
-- 作者：Antonio Cabrales, Mengjia Chen, Maria Cubel, Santiago Sánchez Pagés, Christiane Schwieren
-- 期刊/来源：arXiv
-- 发表日期：2026-12-03
+## 9. BEYOND TECHNOSTRESS AI Fatigue as a Cumulative Adaptation Burden in Education and Work
+- 来源：openalex
+- 作者：Wael Badawy
+- 期刊/来源：Emirati Journal of Applied Psychology
+- 发表日期：2026-12-07
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.05688v1)
+- 主题：Psychology, Adaptation (eye), Task (project management), Applied psychology, Cognitive load
+- 链接：[DOI](https://doi.org/10.54878/bxxewh81) [链接](https://openalex.org/W7223198136)
 
-**中文摘要（自动生成）**：【金融经济学】本文探讨了基于简单规范的干预措施在鼓励人们寻求心理健康问题帮助方面的潜在作用。研究的目标是了解西班牙年轻人在心理健康污名化现象及寻求帮助行为方面的变化情况。参与者被随机分配到对照组、信息干预组、见证分享组，或同时包含信息与见证分享的混合干预组。研究发现，来自具有相似背景的人的见证分享是效果最显著的干预方式。干预实施后立即，见证分享组参与者的自我污名感有所减轻；在一个月后的随访中，该组参与者报告与心理学家及初级保健服务提供者的接触频率显著增加。相比之下，仅提供信息的效果较为有限；而结合信息与见证分享的混合干预方式并未显示出比单独使用见证分享更显著的优势。进一步的异质性分析表明，这种干预方式对女性参与者的影响可能更为显著。研究结果表明，来自社会背景相似者的个人故事在改变态度和行为方面比抽象的规范信息更具说服力。。
+**中文摘要（自动生成）**：【金融经济学】人工智能已不再仅仅是一种偶尔使用的工具，而成为人们工作与学习中不可或缺的一部分。用户需要不断做出决策：何时将任务委托给人工智能、如何向它发出指令、是否信任其结果、如何验证其准确性，以及如何合理分配责任。本文将“AI疲劳”定义为一种综合性的心理状态——当与人工智能的互动、评估、修正、学习及角色调整的需求增长速度超过个体恢复与获得支持的能力时，个体的认知、情感或动机能力会逐渐下降。该研究将“技术压力”、“自动化带来的警觉性”、“认知负荷与负担的转移”、“信任机制的调整”、“数字疲劳”等概念与“工作需求-资源模型”（Job Demands–Resources model）相结合进行探讨。同时，作者提出了一个名为“暴露-适应-耗竭-反应”（Exposure-Adaptation-Depletion-Response）的框架，以及一个包含五个维度的分类体系，并构建了一个AI疲劳负荷模型，该模型将使用频率与任务的不确定性、任务的重要性、修正工作的负担、干扰因素、角色冲突以及强制性的采用速度等因素区分开来。研究还更新了评估工具，采用了2026年修订后的15项AI疲劳量表；所提出的负荷模型通过明...。研究方法：模型校准。
+
+## 10. Causes and consequences of rice price hikes in Bangladesh during periods of economic uncertainty
+- 来源：openalex
+- 作者：Mohammad Chhiddikur Rahman, Md Abdur Rouf Sarkar, Md. Shajedur Rahaman, Mohammad Ariful Islam, Md. Abdullah Aziz
+- 期刊/来源：Journal of Agribusiness in Developing and Emerging Economies
+- 发表日期：2026-12-07
+- 引用数：0
+- 主题：Food security, Economics, Food prices, Supply chain, Business
+- 链接：[DOI](https://doi.org/10.1108/jadee-07-2025-0308) [链接](https://openalex.org/W7242371588)
+
+**中文摘要（自动生成）**：【金融经济学】**研究目的**  
+本研究探讨了在多重全球性冲击（尤其是COVID-19大流行和俄乌冲突）背景下，孟加拉国大米价格上涨的原因及其后果。它旨在填补一个重要的研究空白，即这些冲击如何影响国家粮食安全与市场稳定。  
+
+**研究设计/方法**  
+本研究基于2018年从13个大米生产地区的农民、贸易商、米厂和消费者等2018名利益相关者处收集的一手数据，通过结构化调查和访谈相结合的方式，运用描述性分析与主题分析方法，研究了供应链中断、价格波动以及社会经济影响。  
+
+**研究结果**  
+研究结果表明，由疫情引发的供应限制和恐慌性购买行为，再加上地缘政治紧张局势，导致了投入成本上升、货币贬值以及大米价格飙升。这些因素削弱了家庭的购买力，改变了消费模式，并引发了社会不满，凸显了孟加拉国粮食系统对多重冲击的脆弱性。  
+
+**研究局限性与启示**  
+尽管横断面设计限制了对长期趋势的分析，但本研究为了解大米市场的脆弱性提供了重要的基础数据。未来的研究应探讨气候变化、冲突与经济之间的相互作用，以及增强全球南方国家主食系统抵御冲击能力的适应机制。研究结果支持采取价格稳定措施、改善仓储和物流基...。研究方法：横截面分析、调查数据。
+
+## 11. Does CEO power affect corporate tax avoidance in France? The mediating effect of environmental performance
+- 来源：openalex
+- 作者：Anissa Dakhli, Asma Houcine
+- 期刊/来源：Corporate Governance
+- 发表日期：2026-12-07
+- 引用数：0
+- 主题：Corporate governance, Business, Tax avoidance, Corporate tax, Accounting
+- 链接：[DOI](https://doi.org/10.1108/cg-09-2025-0684) [链接](https://openalex.org/W7242381740)
+
+**中文摘要（自动生成）**：【金融经济学】**目的**  
+本文旨在探讨首席执行官（CEO）权力与企业避税行为之间的直接和间接关系，并以企业环境绩效（CEP）作为中介变量。
+
+**设计/方法/途径**  
+作者研究了2010至2023年间在CAC ALL TRADABLE指数上市的157家法国企业（共计2,198个企业-年份观测值），以探究CEO权力（CEOP）、企业环境绩效（CEP）与企业避税行为之间的关系。本研究采用面板中介框架，通过固定企业和年份效应的回归模型来估计CEO权力对避税行为的直接和间接影响。
+
+**研究结果**  
+研究结果表明，CEO权力与企业避税行为呈正相关（即与实际税率呈负相关）。中介效应分析显示，环境绩效在CEO权力与企业避税行为之间起到了部分中介作用。进一步分析表明，CEO权力对避税行为的正向影响由两个因素驱动：CEO的双重身份特征（同时担任董事和总经理等职务）及其任期长度。研究还发现，企业环境绩效中的产品创新和减排两大支柱在其中的中介作用尤为显著。即使在考虑了COVID-19危机的影响后，研究结果依然保持一致。
+
+**研究局限性与启示**  
+本研究仅限于法国上市公司的数据，这可能影响其普遍...。研究方法：回归分析。
+
+## 12. Sharia governance of productive zakat and the sustainable development goal of poverty alleviation: empirical evidence from Indonesia
+- 来源：openalex
+- 作者：Asrori Asrori, Hasan Mukhibad, Prabowo Yudo Jayanto, Ahmad Nurkhin, Athoillah Athoillah
+- 期刊/来源：Qualitative Research in Financial Markets
+- 发表日期：2026-12-07
+- 引用数：0
+- 主题：Sharia, Corporate governance, Accountability, Stakeholder, Business
+- 链接：[DOI](https://doi.org/10.1108/qrfm-03-2026-0124) [链接](https://openalex.org/W7242444405)
+
+**中文摘要（自动生成）**：【收入分配与福利】**目的**  
+本研究旨在探讨伊斯兰教法（Sharia）在管理生产性天课（productive zakat）方面的概念、机制及结构，以及这些因素如何有助于实现可持续发展目标1（SDG 1），即减轻印度尼西亚贫困穆斯林的贫困问题。  
+
+**设计/方法/途径**  
+本研究采用现象学方法，通过半结构化问卷对17名受访者进行了深入访谈以收集数据。通过三角验证（triangulation）方法对数据的有效性和可靠性进行了检验。数据分析分为九个阶段：数据收集、数据呈现、数据深入分析、将意义单元分类为不同主题、文本描述、结构分析、对现象的本质进行综合归纳以及得出结论。  
+
+**研究结果**  
+研究表明，伊斯兰教法在管理生产性天课方面的概念、机制及结构对于实现可持续发展目标1具有积极作用。本研究通过将利益相关者理论（stakeholder theory）与伊斯兰教的问责制和集体义务理论（accountability and collective obligation）相结合，丰富了关于利用天课缓解贫困的相关文献。  
+
+**研究局限性与启示**  
+本研究仅聚焦于“阿米尔”（amil，...。
