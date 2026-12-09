@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-09",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、劳动经济学（1 篇）、绿色金融与可持续发展（1 篇）。方法上以机器学习、实验方法为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Information-theoretic foundations for machine learning",
+      "authors": [
+        "Hong Jun Jeon",
+        "Benjamin Van Roy"
+      ],
+      "venue": "Foundations and Trends® in Machine Learning",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.1108/ftmal-01-2025-0128",
+      "openalex_url": "https://openalex.org/W4406058544",
+      "cited_by_count": 11,
+      "abstract": "The progress of machine learning over the past decade is undeniable. In retrospect, it is both remarkable and unsettling that this progress was achievable with little to no rigorous theory to guide experimentation. Despite this fact, practitioners have been able to guide their future experimentation via observations from previous large-scale empirical investigations. However, alluding to Plato’s Allegory of the Cave, it is likely that the observations which form the field’s notion of reality are but shadows representing fragments of that reality. In this work, the authors propose a theoretical framework which attempts to answer what exists outside of the cave. To the theorist, the authors provide a framework which is mathematically rigorous and leaves open many interesting ideas for future exploration. To the practitioner, the authors provide a framework with simple results that offer intuition to guide future investigations across a wide range of learning paradigms. Concretely, this study provides a theoretical framework rooted in Bayesian statistics and Shannon’s information theory which is general enough to unify the analysis of many phenomena in machine learning. The framework characterizes the expected log-loss of an optimal Bayesian learner as it learns from a stream of experience. Unlike existing analyses that weaken with increasing data complexity, the theoretical tools provide accurate insights across diverse machine learning settings. Throughout this work, the authors derive theoretical results and demonstrate their generality by applying them to derive insights specific to multiple settings. These settings range from learning from data which is independently and identically distributed under an unknown distribution, to data which is sequential, to data which exhibits hierarchical structure amenable to meta-learning, and finally to data which is not fully explainable under the learner’s beliefs (misspecification). These results are particularly relevant as they strive to understand and overcome increasingly difficult machine learning challenges in this endlessly complex world.",
+      "summary_zh": "【金融经济学】过去十年中，机器学习的进步是不可否认的。回顾这一历程，令人既感到惊叹又感到不安的是，这样的进步几乎是在没有任何严格理论指导的情况下实现的。尽管如此，实践者们仍能够通过以往大规模实证研究的观察结果来指导未来的实验工作。然而，借用柏拉图的“洞穴寓言”来类比，那些构成该领域现实认知的观察结果，很可能只是现实片段在洞穴中的投影罢了。在这项研究中，作者提出了一个理论框架，试图探索“洞穴之外”究竟存在什么。对于理论研究者而言，该框架具有严谨的数学基础，并为未来的探索留下了许多有趣的研究方向；对于实践者而言，该框架提供了易于理解的结果，有助于指导各种学习范式下的研究工作。具体而言，该理论框架基于贝叶斯统计学和香农信息论，其通用性足以统一对机器学习中多种现象的分析。该框架描述了最优贝叶斯学习者在从经验流中学习过程中的预期对数损失。与那些随着数据复杂性增加而失效的现有分析方法不同，这一理论工具能够在多种机器学习场景中提供准确的洞察。在整个研究中，作者推导出了理论结果，并通过将其应用于不同场景来验证其普适性。这些场景涵盖了从在未知分布下独立同分布的数据学习，到序列数据的学习，再到具有层次结构的数据（...。研究方法：贝叶斯方法、机器学习、实验方法。",
+      "topics": [
+        "Computer science",
+        "Artificial intelligence",
+        "Machine learning"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "On the impact of graph neural networks in recommender systems: a topological perspective",
+      "authors": [
+        "Daniele Malitesta",
+        "Alberto Carlo Maria Mancino",
+        "Claudio Pomo",
+        "Vito Walter Anelli",
+        "Alejandro Bellogín"
+      ],
+      "venue": "Foundations and Trends® in Information Retrieval",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.1108/ftinr-05-2025-0112",
+      "openalex_url": "https://openalex.org/W7110927354",
+      "cited_by_count": 1,
+      "abstract": "In recommender systems (RSs), user–item interactions can be modeled as a bipartite graph, where user and item nodes are connected by undirected edges. This graph-based view has motivated the rapid adoption of graph neural networks (GNNs), which often outperform collaborative filtering (CF) methods such as latent factor models, deep neural networks and generative strategies. Yet, despite their empirical success, the reasons why GNNs offer systematic advantages over other CF approaches remain only partially understood. This monograph advances a topology-centered perspective on GNN-based recommendation. The authors argue that a comprehensive understanding of these models’ performance should consider the structural properties of user–item graphs and their interaction with GNN architectural design. To support this view, they introduce a formal taxonomy that distills common modeling patterns across eleven representative GNN-based recommendation approaches and consolidates them into a unified conceptual pipeline. The authors further formalize thirteen classical and topological characteristics of recommendation data sets and reinterpret them through the lens of graph machine learning. Using these definitions, they analyze the considered GNN-based recommender architectures to assess how and to what extent they encode such properties. Building on this analysis, they derive an explanatory framework that links measurable data set characteristics to model behavior and performance. Taken together, this monograph re-frames GNN-based recommendation through its topological underpinnings and outlines open theoretical, data-centric and evaluation challenges for the next generation of topology-aware RSs.",
+      "summary_zh": "【劳动经济学】在推荐系统中（RSs），用户与物品之间的交互可以被建模为一个二分图，其中用户节点和物品节点通过无向边相连。这种基于图的视角推动了图神经网络（GNNs）的迅速应用，GNNs通常在性能上优于协同过滤（CF）方法，如潜在因子模型、深度神经网络和生成策略。然而，尽管GNNs在实践中取得了成功，但它们为何能系统性地优于其他CF方法的原因仍仅被部分理解。本专著提出了一种以拓扑结构为中心的GNN推荐视角。作者认为，要全面理解这些模型的性能，需要考虑用户-物品图的结构特性及其与GNN架构设计的相互作用。为了支持这一观点，他们引入了一个正式的分类体系，该体系提炼了十一种代表性GNN推荐方法中的常见建模模式，并将它们整合到一个统一的概念框架中。作者进一步明确了推荐数据集的十三个经典和拓扑特征，并从图机器学习的角度重新诠释了这些特征。利用这些定义，他们分析了所研究的GNN推荐架构，评估了这些架构在多大程度上以及如何编码这些特征。基于这一分析，他们构建了一个解释性框架，将可测量的数据集特征与模型行为和性能联系起来。总体而言，本专著通过拓扑基础重新定义了基于GNN的推荐系统，并指出了下一代具有拓扑感知能力...。研究方法：机器学习、神经网络、因子模型。",
+      "topics": [
+        "Computer science",
+        "Recommender system",
+        "Bipartite graph",
+        "Perspective (graphical)",
+        "Collaborative filtering"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Evolution and Future of Mission-Oriented Innovation Policy",
+      "authors": [
+        "Martin Ho",
+        "Eoin O’Sullivan"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-08",
+      "doi_url": "https://doi.org/10.2139/ssrn.7056359",
+      "openalex_url": "https://openalex.org/W7170295497",
+      "cited_by_count": 0,
+      "abstract": "Mission-oriented innovation policy (MOIP), grand challenges, and big science have become central to contemporary industrial strategy, yet these concepts are often used interchangeably despite addressing distinct coordination problems. As innovation systems face AI-driven, fiscal, geopolitical, and technological shifts, we synthesise the evolution of these traditions and reinterpret them through a contemporary lens. We distinguish the respective roles of grand challenges, big science, and MOIP, identify the conditions under which mission-oriented innovation policy is an appropriate policy instrument, and examine how changing innovation systems reshape mission design. Beyond clarifying the conceptual foundations of MOIP, the paper offers a structured framework that helps policymakers and practitioners diagnose when mission-oriented coordination is warranted, challenge classical assumptions about mission design, and navigate alternative institutional approaches for future technologies.",
+      "summary_zh": "【金融经济学】以任务为导向的创新政策（Mission-oriented Innovation Policy, MOIP）、重大挑战（grand challenges）与大型科研项目（big science）已成为当代产业战略的核心要素。然而，尽管这些概念各自涉及不同的协调问题，人们常常将它们混为一谈。随着创新体系面临由人工智能驱动的变革、财政压力、地缘政治因素以及技术进步等多重挑战，我们梳理了这些传统的发展脉络，并从当代视角重新诠释了它们的内涵。本文明确了重大挑战、大型科研项目与以任务为导向的创新政策各自的职能，探讨了在何种条件下该政策能够成为有效的工具，并分析了不断变化的创新体系如何重塑创新任务的设定方式。除了阐明以任务为导向的创新政策的理论基础外，本文还提供了一个结构化的分析框架，帮助政策制定者和实践者判断何时需要采取以任务为导向的协调机制，挑战关于创新任务设计的传统观念，并为未来技术的发展探索替代性的制度路径。。",
+      "topics": [
+        "Grand Challenges",
+        "Face (sociological concept)",
+        "Big data",
+        "Innovation system",
+        "Technology policy"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "GLOBAL - The Political Theory of Orthodoxy",
+      "authors": [
+        "Nikolaos Chatzigrigoriou"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-08",
+      "doi_url": "https://doi.org/10.2139/ssrn.7448458",
+      "openalex_url": "https://openalex.org/W7213234553",
+      "cited_by_count": 0,
+      "abstract": "This paper develops GLOBAL as a normative political theory connecting Orthodox Christian personalism with democratic authority, monetary institutions, and access to productive resources. Its central claim is that democratic authority over Collective Monetary Issuance, an enforceable individual right to instruct Individual Monetary Issuance under common eligibility conditions and auditable rules, and access to productive independence are constitutive dimensions of political freedom. Monetary organization therefore concerns the distribution of political power itself. GLOBAL joins three mechanisms: binding democratic mandates organized through KRITIS; interest-free collective and individual monetary issuance under publicly authorized rules; and access to a first necessary productive base, complemented by protected participation in positive business results during dependent employment. The argument distinguishes theological inspiration from public justification and biblical analogy from historical evidence. It presents a minimal accounting framework separating issuance, repayment, monetary cancellation, and the collective coverage of good-faith debt remission. This framework identifies necessary accounting conditions without claiming macroeconomic sufficiency. Comparison with personalism, republican freedom, property-owning democracy, and polycentric governance clarifies the proposal's contribution as an institutional synthesis rather than an unprecedented discovery of economic democracy. The paper argues that GLOBAL is defensible as a research programme only if equal citizenship is independent of religious belief, majority decisions remain constitutionally limited, productive access does not become compulsory entrepreneurship, and monetary and digital mechanisms remain open to independent testing. It concludes with a staged programme for evaluating distributional effects, fiscal burdens, administrative discretion, and democratic security.",
+      "summary_zh": "【金融经济学】本文提出了“GLOBAL”这一规范政治理论，旨在将东正教个人主义与民主权威、货币制度以及生产资源的获取方式联系起来。该理论的核心观点认为：对集体货币发行的民主控制权（即在共同资格条件和可审计规则下，个人拥有指导货币发行的权利）、以及对生产资源的获取权，是构成政治自由的本质要素。因此，货币体系的构建直接关系到政治权力的分配问题。“GLOBAL”理论整合了三种机制：通过“KRITIS”框架组织的具有约束力的民主授权机制；在公共授权规则下进行的无息集体和个人货币发行；以及为人们提供基本的生产资源，并在受雇期间保障其参与企业盈利活动的权利。该理论区分了神学灵感与公共理性的基础，同时将圣经中的类比与历史事实相区分。它构建了一个简单的会计框架，用于明确货币发行、偿还、货币注销以及善意债务减免的集体处理流程，并明确了必要的会计条件，但并未对宏观经济效果作出绝对的判断。通过与个人主义、共和主义自由、财产所有权民主制度及多中心治理模式的比较，本文进一步阐明了“GLOBAL”理论的贡献——它更是一种制度性的综合创新，而非对经济民主的开创性发现。作者认为，“GLOBAL”理论作为一项研究计划只有在其前...。",
+      "topics": [
+        "Economics",
+        "Democracy",
+        "Argument (complex analysis)",
+        "Politics",
+        "Law and economics"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+      "authors": [
+        "Julia M. Schmidt"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-08",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.13560v1",
+      "cited_by_count": 0,
+      "abstract": "How does AI adoption affect emissions and optimal carbon pricing? We develop a dynamic general-equilibrium model in which AI services are produced using carbon-intensive compute and unpriced, household-generated data. Calibrating the model to the United States, we find that AI raises emissions across all productivity scenarios. At the first best, emissions increase by 6.3-22.9 percent, while the social cost of carbon rises to \\$24-\\$32 per tonne for domestic damages and \\$121-\\$137 for global damages. A government required to introduce a carbon tax while market power and the data externality remain uncorrected faces a trade-off: carbon taxation reduces climate damages but further restricts the productive use of AI. In our baseline calibration, the welfare-maximizing tax is 62 percent below the first-best Pigouvian benchmark. Combining carbon pricing with a subsidy correcting the GenAI markup and a payment for household-generated data generates welfare gains equivalent to \\$152 billion in annual U.S. consumption.",
+      "summary_zh": "【绿色金融与可持续发展】人工智能的采用如何影响碳排放及最优碳定价？我们构建了一个动态一般均衡模型，在该模型中，人工智能服务是通过高碳密集型的计算过程以及未定价的家庭生成数据来实现的。将模型应用于美国的情况后，我们发现无论在何种生产率情景下，人工智能都会导致碳排放增加。在最理想的情况下，碳排放量会增加6.3%至22.9%；同时，碳的社会成本（针对国内损害）上升至每吨24至32美元，针对全球损害则上升至每吨121至137美元。如果政府在市场力量和数据外部性问题尚未得到解决的情况下强制实施碳税，将会面临一个权衡：碳税虽然能够减少气候损害，但也会进一步限制人工智能的生产性应用。在我们的基准校准中，实现福利最大化的碳税税率比最理想的庇古税税率低62%。将碳定价与一项用于弥补通用人工智能（GenAI）产品加价的补贴以及一项针对家庭生成数据的补偿措施相结合，能够带来相当于每年1520亿美元美国消费额的福利增长。。研究方法：均衡模型、模型校准。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk",
+      "authors": [
+        "Christiane Scholl",
+        "Joachim Paulusch"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-08",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.13479v1",
+      "cited_by_count": 0,
+      "abstract": "Aggregating risk capital with the square-root formula and a matrix of tail correlations is standard in insurance regulation and banking, but the formula is exact only in special cases such as elliptical risks. We describe the diversification structure of a portfolio by its manifold of constant risk, the set of all portfolios that require one unit of capital. Its shape is governed by a single matrix-valued function of the portfolio mix, which we call the fundamental matrix after the fundamental tensor of Finsler geometry. Through the fundamental matrix, geometric notions acquire economic meaning: the normal of the manifold is the vector of marginal capital rates, its tangent vectors are capital-neutral reallocations, and its curvature is the second-order capital cost of such reallocations. A risk function never penalises diversification exactly when its fundamental matrix is positive semi-definite everywhere, and without hedges no unit-capital portfolio holds more than one unit of stand-alone capital in any line. In elliptical models the fundamental matrix is the correlation matrix, whatever the risk measure. How fast it changes with the portfolio mix measures the departure from ellipticity; this yields error bounds for the square-root formula and a third-order correction. Finally, the fundamental matrix characterises the RORAC-optimal portfolio. The sensitivity of the optimum to estimation errors, in expected returns and in the fundamental matrix itself, is governed by the curvature of the manifold of constant risk. Markowitz optimisation with a recalibrated fundamental matrix converges quadratically to the true optimum, and the return forgone by steering with a mis-calibrated correlation matrix depends only on the error in the marginal capital rates it implies.",
+      "summary_zh": "【风险管理与衍生品】在保险监管和银行业中，通常使用平方根公式以及尾部相关性矩阵来聚合风险资本，但该公式仅在特殊情况下（例如椭圆风险模型）才具有精确性。我们通过“恒定风险流形”来描述投资组合的多样化结构——即所有需要单位资本的投资组合集合。该流形的形状由一个与投资组合组合相关的矩阵值函数决定，我们将其称为“基本矩阵”，这一名称源自芬斯勒几何学中的基本张量。通过基本矩阵，几何概念获得了经济意义：流形的法向量代表边际资本率向量，其切向量表示资本中性的资产重新配置方式，而其曲率则反映了这种重新配置所产生的二阶资本成本。当基本矩阵在任何地方都为半正定时，风险函数不会对多样化行为产生负面影响；在没有对冲措施的情况下，任何单位资本的投资组合在任何资产组合中都无法持有超过一个单位的独立资本。在椭圆风险模型中，无论采用何种风险度量方式，基本矩阵始终等于相关性矩阵。基本矩阵随投资组合组合变化的快慢反映了投资组合偏离椭圆形态的程度，这为平方根公式的应用提供了误差界限，并提示了需要进行三阶修正。此外，基本矩阵还决定了具有最优风险调整后回报率（RORAC）的投资组合。最优解对估计误差的敏感性（无论是预期回报方面还是基本矩阵本...。研究方法：模型校准。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Evidence of an asymmetric relationship between financial strength and economic growth in Nigeria: A NARDL approach",
+      "authors": [
+        "Rabiu Abubakar",
+        "A. Deka",
+        "Ibrahim AbdulhamidDanlami",
+        "Fezile Ozdamlı"
+      ],
+      "venue": "Computational Finance & Economics",
+      "published_date": "2026-12-06",
+      "doi_url": "https://doi.org/10.68171/j.cofeco.2026.28",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297329666",
+      "cited_by_count": 0,
+      "abstract": "Developing countries often implement economic programs to enhance macroeconomic stability, with financial strength measured by the reserve-to-debt ratio, playing a vital role in economic resilience. This study examines the bidirectional and nonlinear relationship between financial strength and Gross Domestic Product in Nigeria using a nonlinear autoregressive distributed lag method with data from 1980 to 2022. Unlike traditional research focusing on one-way effects, the paper highlights the symmetric and asymmetric relationship between financial strength and Gross Domestic Product. Major findings show that both positive and negative financial strength shocks boost Gross Domestic Product in the short- and long-term horizons. This supports the postulations of the Endogenous Growth Model, which shows the importance of capital accumulation and savings in supporting growth. Conversely, Gross Domestic Product exhibits asymmetric effects on financial strength; positive Gross Domestic Product shocks increase financial strength in the short term, but negative shocks have no impact. Policymakers are advised to prioritize reserve-strengthening policies related to debt and encourage investments that drive Gross Domestic Product growth for sustainable economic development.",
+      "summary_zh": "【金融经济学】发展中国家通常会实施经济计划以增强宏观经济稳定性，而财政实力的衡量指标是储备金与债务比率，这一比率对经济的韧性具有至关重要的作用。本研究利用1980年至2022年的数据，采用非线性自回归分布滞后方法（NLARDL），探讨了尼日利亚财政实力与国内生产总值（GDP）之间的双向和非线性关系。与传统研究仅关注单向影响不同，本文着重分析了财政实力与GDP之间的对称与非对称关系。主要研究结果表明，无论是正向还是负向的财政实力冲击，都在短期和长期内促进了GDP的增长。这一发现支持了内生增长模型的观点，即资本积累和储蓄对经济增长具有重要意义。相反，GDP对财政实力具有非对称影响：正向的GDP冲击会在短期内增强财政实力，而负向冲击则不会产生任何影响。因此，政策制定者应优先考虑加强储备金的政策，并鼓励能够推动GDP增长的投资，以实现可持续的经济发展。。",
+      "topics": [
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "TRAFFIC CONGESTION AND ITS IMPACT ON THE SOCIO-PSYCHOLOGICAL STATE OF SOCIETY",
+      "authors": [
+        "Hayk Hakobyan"
+      ],
+      "venue": "Economics, Finance and Accounting",
+      "published_date": "2026-12-06",
+      "doi_url": "https://doi.org/10.59503/29538009-2026.3.19-275",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297335471",
+      "cited_by_count": 0,
+      "abstract": "This article presents two studies examining the impact of procedural constraints - specifically regarding the favorability and fairness of outcomes - on the Gross Domestic Product (GDP). Two-factor experimental studies were conducted, varying two procedural conditions (fair vs. unfair) and two outcome-related dimensions (favorability or fairness). Study 1 found no effect of procedural fairness; instead, the acceptance of decisions depended solely on the favorability of the outcome. Respondents accepted personally favorable decisions even when they resulted from unfair procedures. The impact of a fair process was linked exclusively to the fairness of the outcome, with tax-related decisions stemming from fair procedures being more readily accepted, regardless of their specific consequences. The findings suggest that the prevalence of favorable decisions and the rule of law would help improve the current situation.",
+      "summary_zh": "【金融经济学】本文介绍了两项研究，探讨了程序性约束（特别是程序的公正性和结果的可接受性）对国内生产总值（GDP）的影响。研究采用了双因素实验设计，改变了两种程序条件（公平与不公平）以及两个与结果相关的维度（可接受性或公正性）。研究发现，程序的公正性本身并未对GDP产生显著影响；决策的被接受程度完全取决于结果的可接受性。即使决策是通过不公平的程序产生的，受访者仍会接受对自己有利的结果。程序公正性的影响仅与结果本身的公正性相关——无论具体后果如何，通过公平程序作出的税收相关决策更容易被接受。研究结果表明，增加有利决策的比例以及加强法治建设有助于改善当前的经济状况。。研究方法：实验方法。",
+      "topics": [
+        "Psychology",
+        "Economics",
+        "Sociology"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Digitalisation in times of financial stress: SMEs and large firms across the business cycle",
+      "authors": [
+        "Dolores Añón Higón",
+        "Juan A. Mañez",
+        "Amparo Sanchis-Llopis",
+        "Juan A. Sanchis Llopis"
+      ],
+      "venue": "Applied Economic Analysis",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.1108/aea-04-2026-0191",
+      "openalex_url": "https://openalex.org/W7113481108",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This paper aims to investigate the relationship between financial constraints and digitalisation in Spanish manufacturing firms, accounting for the business cycle and distinguishing between small and medium-sized enterprises (SMEs) and large firms.\n                  \n                  \n                    Design/methodology/approach\n                    Using a representative panel of Spanish manufacturing firms over 2001–2017, the authors construct firm-year financial health and synthetic digitalisation indices and estimate a fractional response panel model.\n                  \n                  \n                    Findings\n                    Three findings emerge. First, financial constraints are negatively associated with digitalisation intensity, particularly for SMEs. Second, digitalisation is counter-cyclical for both SMEs and large firms, increasing during downturns as the opportunity cost of organisational investment falls. Third, this counter-cyclical response does not differ by financial conditions or firm size, suggesting that digitalisation during downturns is a widely shared investment driven by necessity rather than a discretionary choice available only to financially stronger firms.\n                  \n                  \n                    Social implications\n                    The findings support counter-cyclical financial support specifically targeted at SME digitalisation during downturns.\n                  \n                  \n                    Originality/value\n                    The authors contribute to the nascent literature on the cyclicality of firms’ digitalisation and highlight the relevance of counter-cyclical financial support for sustaining SME digitalisation.",
+      "summary_zh": "【公司金融】**目的**  \n本文旨在探讨西班牙制造企业中财务约束与数字化之间的关系，同时考虑商业周期的影响，并区分小型和中型企业（SMEs）与大型企业。  \n\n**设计/方法/途径**  \n作者利用2001–2017年间西班牙制造企业的代表性样本数据，构建了企业年度财务健康状况指数和数字化综合指数，并估计了一个分数响应面板模型。  \n\n**研究结果**  \n研究得出以下三个主要结论：  \n1. 财务约束与数字化程度呈负相关，尤其是对中小企业而言。  \n2. 无论是中小企业还是大型企业，数字化都具有逆周期特征：在经济低迷时期，随着组织投资的机会成本下降，数字化进程会加速。  \n3. 这种逆周期反应与企业的财务状况或规模无关，表明在经济低迷时期，数字化是一种普遍存在的投资行为，其动机是出于必要性，而非仅限于财务实力较强的企业所能做出的自主选择。  \n\n**社会意义**  \n研究结果支持为中小企业在经济低迷时期的数字化提供逆周期性财务支持的政策建议。  \n\n**创新性与价值**  \n本文为关于企业数字化周期性的新兴研究领域做出了贡献，并强调了逆周期性财务支持在推动中小企业数字化方面的重要性。。",
+      "topics": [
+        "Business",
+        "Sample (material)",
+        "Index (typography)",
+        "Finance",
+        "Panel data"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "GREEN FINANCE THROUGH DIGITAL AND INNOVATIVE FINANCIAL INSTRUMENTS IN INDIA: EMERGING TRENDS, CHALLENGES AND POLICY IMPLICATIONS",
+      "authors": [
+        "Manoj Sangisetti"
+      ],
+      "venue": "TMP Universal Journal of Research and Review Archives.",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.69557/ujrra.v4i4.290",
+      "openalex_url": "https://openalex.org/W7165647642",
+      "cited_by_count": 0,
+      "abstract": "“In emerging economies Green Finance (GF) is a key pillar of sustainable economic development and climate governance. In India itself, green financial instruments have grown increasingly innovative and digital to mobilise green investment in renewable energy, climate adaptation, sustainable infrastructure and in environmentally responsible investments. The Indian financial ecosystem is undergoing a transformation, with the introduction of innovative climate-themed financial instruments like digital green bonds, environmental, social, and governance-oriented funds, blended finance, climate fintech platforms, carbon markets, and sustainability-linked financing. The current research delves into the utility of innovative green financial instruments for attaining sustainable development in India and explores the opportunities and challenges in their deployment. The study has a descriptive and analytical research design in which the secondary data are obtained from the government reports, newspaper articles, RBIs publications, SEBI reports and institutional studies. The findings show that innovative, GF instruments are playing a significant role in the development of renewable energy, green infrastructure and climate finance in India. The study recommends the adoption of GF needs to be strengthened by implementing stronger governance mechanisms, enhanced transparency using digital tools, educating investors about GF, and harmonisingGF policies.",
+      "summary_zh": "【金融科技】在新兴经济体中，绿色金融（Green Finance, GF）是实现可持续经济发展和气候治理的关键支柱。在印度，绿色金融工具不断创新并向数字化方向发展，以促进对可再生能源、气候适应、可持续基础设施以及环境责任型投资的投入。印度的金融生态系统正在经历变革，引入了多种创新性的气候相关金融工具，如数字绿色债券、环境、社会和治理导向型基金（ESG基金）、混合融资（Blended Finance）、气候金融科技平台（Climate Fintech Platforms）、碳市场（Carbon Markets）以及与可持续性挂钩的融资产品（Sustainability-Linked Financing）。本研究探讨了这些创新绿色金融工具在推动印度可持续发展方面的作用，并分析了其在实际应用中面临的机会与挑战。研究采用描述性分析与实证分析相结合的方法，数据来源包括政府报告、报纸文章、印度储备银行（RBI）的出版物、证券交易委员会（SEBI）的报告以及相关机构的研究成果。研究结果表明，这些创新绿色金融工具对印度可再生能源、绿色基础设施和气候金融领域的发展起到了重要作用。研究建议通过加强治理机制、利用...。",
+      "topics": [
+        "Finance",
+        "Financial instrument",
+        "Green economy",
+        "Business",
+        "Sustainable development"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "ROLE OF RERA IN IMPROVING DEMAND FOR AFFORDABLE HOUSING",
+      "authors": [
+        "Battula Sudip"
+      ],
+      "venue": "TMP Universal Journal of Research and Review Archives.",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.69557/ujrra.v4i4.288",
+      "openalex_url": "https://openalex.org/W7165675684",
+      "cited_by_count": 0,
+      "abstract": "The Real Estate (Regulation and Development) Act”, more generally referred to as RERA, has emerged as a revolutionary force in the real estate industry, especially in terms of strengthening the demand for housing that is cheap. The purpose of this essay is to investigate the critical role that the Real Estate Regulatory Act (RERA) plays in transforming the dynamics of the real estate market, with a particular emphasis on improving the accessibility and attractiveness of affordable housing alternatives.\nA substantial contribution to the rise in consumer confidence has been made by the “Real Estate Regulatory Authority (RERA)”, which was established to protect the interests of purchasers and to promote openness in the real estate market. “The Real Estate Regulatory Authority (RERA)” imposes severe rules and mandated disclosures, which result in developers being required to stick to timetables, reveal project information, and maintain financial discipline. It is not just the reduction of risk for purchasers that results from this openness, but it also helps to establish confidence in the real estate market.",
+      "summary_zh": "【房地产金融】《房地产（监管与发展）法》（以下简称RERA）已成为房地产行业中的一股革命性力量，尤其是在推动对经济适用住房的需求方面发挥了重要作用。本文旨在探讨《房地产监管法》在改变房地产市场动态方面所起的关键作用，特别关注其如何提高经济适用住房的可获得性和吸引力。\n\n“房地产监管局（RERA）”的成立为提升消费者信心做出了重大贡献，该机构的设立旨在保护购房者的权益并促进房地产市场的透明度。RERA实施了严格的法规和信息披露要求，迫使开发商严格遵守时间表、公开项目信息并保持财务纪律。这种透明度不仅降低了购房者的风险，还有助于增强人们对房地产市场的信心。。",
+      "topics": [
+        "Real estate",
+        "Business",
+        "Finance",
+        "Real estate development",
+        "Attractiveness"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "EFFECT OF POLYGONISATION AND SECTION-PLANE STRATEGY ON CAD RECONSTRUCTION ACCURACY IN REVERSE ENGINEERING",
+      "authors": [
+        "Maroš Dubnička",
+        "Ivan Buranský",
+        "Roman Beduš"
+      ],
+      "venue": "MM Science Journal",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.17973/mmsj.2026_12_2026026",
+      "openalex_url": "https://openalex.org/W7246069472",
+      "cited_by_count": 0,
+      "abstract": "This study analyses the influence of polygonisation profile and section position or orientation on dimensional deviations of geometric features reconstructed from industrial computed tomography (CT) data of fused deposition modelling (FDM) parts. Cylindrical, cuboid, and spherical features with nominal dimensions of 15, 20, and 25 mm were evaluated using four predefined polygonisation profiles under constant digitisation, segmentation, alignment, and fitting conditions. Dimensional deviation was determined relative to the nominal computer-aided design (CAD) geometry, and tolerance conformity was assessed according to ISO 2768-1. The observed response to polygonisation profiles varied across geometric feature types and nominal sizes. The Raw Data profile was favourable mainly for cylindrical and spherical features, whereas cuboid features showed a more size-dependent response. Descriptive differences between section positions and orientations suggest that profile-extraction strategy may influence the resulting dimensional values.",
+      "summary_zh": "【金融经济学】本研究分析了多边形化参数以及截面位置或方向对基于工业计算机断层扫描（CT）数据重建的熔融沉积建模（FDM）零件几何特征尺寸偏差的影响。研究选用了直径为15毫米、20毫米和25毫米的圆柱形、长方体形和球形零件，在恒定的数字化、分割、对齐和拟合条件下，使用四种预定义的多边形化参数进行了测试。尺寸偏差是相对于标称的计算机辅助设计（CAD）几何尺寸进行测量的，公差符合性则依据ISO 2768-1标准进行评估。研究发现，不同几何特征类型和标称尺寸对多边形化参数的响应存在差异：原始数据（Raw Data）多边形化参数主要适用于圆柱形和球形零件，而长方体形零件的尺寸依赖性更为明显。此外，不同截面位置和方向之间的差异表明，多边形化参数的提取策略可能会影响最终的尺寸数值。。",
+      "topics": [
+        "Reverse engineering",
+        "CAD",
+        "Position (finance)",
+        "Cuboid",
+        "Orientation (vector space)"
+      ],
+      "source": "openalex"
+    }
+  ]
+}

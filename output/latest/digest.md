@@ -1,165 +1,157 @@
-# 金融经济学每日文献速递（2026-12-08）
+# 金融经济学每日文献速递（2026-12-09）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（10 篇）、货币政策与宏观经济（1 篇）、风险管理与衍生品（1 篇）。方法上以数值模拟、深度学习为主。来源分布：OpenAlex（6 篇）、arXiv（5 篇）、SSRN（1 篇）。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、劳动经济学（1 篇）、绿色金融与可持续发展（1 篇）。方法上以机器学习、实验方法为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。
 
-## 1. Perceived fiscal ambiguity and excessive compensatory consumption among urban Muslim Generation Z
+## 1. Information-theoretic foundations for machine learning
 - 来源：openalex
-- 作者：Alif Razaq Aryadi, Fakhrul Indra Hermansyah, Mashur Naufal Hamid, Ismail Kadir H Palladjarang, Muhammad Furqan
-- 期刊/来源：Journal of Islamic accounting and business research
-- 发表日期：2026-12-08
-- 引用数：0
-- 主题：Consumption (sociology), Economics, Mediation, Monetary economics, Pessimism
-- 链接：[DOI](https://doi.org/10.1108/jiabr-05-2026-0433) [链接](https://openalex.org/W7128647082)
+- 作者：Hong Jun Jeon, Benjamin Van Roy
+- 期刊/来源：Foundations and Trends® in Machine Learning
+- 发表日期：2026-12-09
+- 引用数：11
+- 主题：Computer science, Artificial intelligence, Machine learning
+- 链接：[DOI](https://doi.org/10.1108/ftmal-01-2025-0128) [链接](https://openalex.org/W4406058544)
 
-**中文摘要（自动生成）**：【货币政策与宏观经济】**研究目的**  
-本研究旨在探讨在印度尼西亚，城市中的穆斯林Z世代消费者所感知的财政不确定性（fiscal ambiguity）和财政压力（fiscal pressure）如何与过度补偿性消费（excessive compensatory consumption）相关联，同时分析财务焦虑（financial anxiety）的间接作用以及“Iqtisad导向”（Iqtisad orientation）的调节作用。
+**中文摘要（自动生成）**：【金融经济学】过去十年中，机器学习的进步是不可否认的。回顾这一历程，令人既感到惊叹又感到不安的是，这样的进步几乎是在没有任何严格理论指导的情况下实现的。尽管如此，实践者们仍能够通过以往大规模实证研究的观察结果来指导未来的实验工作。然而，借用柏拉图的“洞穴寓言”来类比，那些构成该领域现实认知的观察结果，很可能只是现实片段在洞穴中的投影罢了。在这项研究中，作者提出了一个理论框架，试图探索“洞穴之外”究竟存在什么。对于理论研究者而言，该框架具有严谨的数学基础，并为未来的探索留下了许多有趣的研究方向；对于实践者而言，该框架提供了易于理解的结果，有助于指导各种学习范式下的研究工作。具体而言，该理论框架基于贝叶斯统计学和香农信息论，其通用性足以统一对机器学习中多种现象的分析。该框架描述了最优贝叶斯学习者在从经验流中学习过程中的预期对数损失。与那些随着数据复杂性增加而失效的现有分析方法不同，这一理论工具能够在多种机器学习场景中提供准确的洞察。在整个研究中，作者推导出了理论结果，并通过将其应用于不同场景来验证其普适性。这些场景涵盖了从在未知分布下独立同分布的数据学习，到序列数据的学习，再到具有层次结构的数据（...。研究方法：贝叶斯方法、机器学习、实验方法。
 
-**研究设计/方法**  
-采用定量横断面调查方法，从印度尼西亚主要城市的725名具有数字连接能力的穆斯林Z世代消费者中收集了原始数据。通过偏最小二乘结构方程模型（partial least squares structural equation modelling）对概念框架和各变量之间的结构关系进行了分析。
-
-**研究结果**  
-感知到的财政不确定性与较高的财政压力存在正相关关系；财政压力与经济悲观情绪（economic pessimism）之间也存在正相关关系；财务焦虑与过度补偿性消费呈正相关，而“Iqtisad导向”则与过度补偿性消费呈负相关。所有假设的...。研究方法：横截面分析、调查数据。
-
-## 2. A Multimodal Artificial Intelligence and Data Analytics Framework for Intelligent Supply Chain Decision-Making: An Explainable Deep Learning Approach
+## 2. On the impact of graph neural networks in recommender systems: a topological perspective
 - 来源：openalex
-- 作者：Nasima Akter, Fariha Noor Nitu, Md Tanvirul Islam, Mohammad Kawsur Sharif, Md Yousuf
-- 期刊/来源：The American Journal of Engineering And Technology
-- 发表日期：2026-12-08
-- 引用数：0
-- 主题：Computer science, Artificial intelligence, Interpretability, Cloud computing, Deep learning
-- 链接：[DOI](https://doi.org/10.37547/tajet/volume08issue08-02) [链接](https://openalex.org/W7202308272)
+- 作者：Daniele Malitesta, Alberto Carlo Maria Mancino, Claudio Pomo, Vito Walter Anelli, Alejandro Bellogín
+- 期刊/来源：Foundations and Trends® in Information Retrieval
+- 发表日期：2026-12-09
+- 引用数：1
+- 主题：Computer science, Recommender system, Bipartite graph, Perspective (graphical), Collaborative filtering
+- 链接：[DOI](https://doi.org/10.1108/ftinr-05-2025-0112) [链接](https://openalex.org/W7110927354)
 
-**中文摘要（自动生成）**：【金融经济学】全球供应链运营的日益复杂性迫切需要智能决策支持系统，这些系统能够处理异构的操作数据并提供准确的实时洞察。传统的供应链管理方法通常依赖于单一来源的结构化数据和传统的分析技术，这限制了它们捕捉采购、库存、运输、仓储、供应商绩效和客户需求之间动态关系的能力。为应对这些挑战，本研究提出了一个综合的多模态人工智能（AI）和数据分析框架，用于智能供应链决策。该框架整合了从Kaggle仓库获取的开源供应链数据集中提取的数值型、分类型、时间型和工程化业务特征。通过数据预处理、特征提取、特征工程、模型开发和模型评估等系统化方法，构建了稳健的预测模型。研究使用了包括逻辑回归、决策树、随机森林、支持向量机、XGBoost、LightGBM、CatBoost以及一种提出的多模态深度神经网络（MDNN）在内的八种机器学习和深度学习算法，并在相同的实验设置下对它们进行了训练和评估。实验结果表明，所提出的MDNN显著优于所有基准模型，其准确率为98.43%，精确率为98.5%，召回率为98.3%，F1分数为98.4%，AUC-ROC值为0.995，马修斯相关系数（MCC）为0.968，显示出卓越的预测能力和泛...。研究方法：回归分析、机器学习、深度学习、神经网络、随机森林、XGBoost、实验方法、优化方法。
+**中文摘要（自动生成）**：【劳动经济学】在推荐系统中（RSs），用户与物品之间的交互可以被建模为一个二分图，其中用户节点和物品节点通过无向边相连。这种基于图的视角推动了图神经网络（GNNs）的迅速应用，GNNs通常在性能上优于协同过滤（CF）方法，如潜在因子模型、深度神经网络和生成策略。然而，尽管GNNs在实践中取得了成功，但它们为何能系统性地优于其他CF方法的原因仍仅被部分理解。本专著提出了一种以拓扑结构为中心的GNN推荐视角。作者认为，要全面理解这些模型的性能，需要考虑用户-物品图的结构特性及其与GNN架构设计的相互作用。为了支持这一观点，他们引入了一个正式的分类体系，该体系提炼了十一种代表性GNN推荐方法中的常见建模模式，并将它们整合到一个统一的概念框架中。作者进一步明确了推荐数据集的十三个经典和拓扑特征，并从图机器学习的角度重新诠释了这些特征。利用这些定义，他们分析了所研究的GNN推荐架构，评估了这些架构在多大程度上以及如何编码这些特征。基于这一分析，他们构建了一个解释性框架，将可测量的数据集特征与模型行为和性能联系起来。总体而言，本专著通过拓扑基础重新定义了基于GNN的推荐系统，并指出了下一代具有拓扑感知能力...。研究方法：机器学习、神经网络、因子模型。
 
-## 3. Evaluating Agentic AI in Transportation: A Multidimensional Framework and Deterministic Stress Test for Traffic-Simulation Workflows
+## 3. Evolution and Future of Mission-Oriented Innovation Policy
 - 来源：ssrn
-- 作者：Xiangyong Luo, Li Wan, Guanhao Xu, Haowen Xu, Abhilasha Saroj
+- 作者：Martin Ho, Eoin O’Sullivan
 - 期刊/来源：SSRN Electronic Journal
+- 发表日期：2026-12-08
+- 引用数：0
+- 主题：Grand Challenges, Face (sociological concept), Big data, Innovation system, Technology policy
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7056359) [链接](https://openalex.org/W7170295497)
+
+**中文摘要（自动生成）**：【金融经济学】以任务为导向的创新政策（Mission-oriented Innovation Policy, MOIP）、重大挑战（grand challenges）与大型科研项目（big science）已成为当代产业战略的核心要素。然而，尽管这些概念各自涉及不同的协调问题，人们常常将它们混为一谈。随着创新体系面临由人工智能驱动的变革、财政压力、地缘政治因素以及技术进步等多重挑战，我们梳理了这些传统的发展脉络，并从当代视角重新诠释了它们的内涵。本文明确了重大挑战、大型科研项目与以任务为导向的创新政策各自的职能，探讨了在何种条件下该政策能够成为有效的工具，并分析了不断变化的创新体系如何重塑创新任务的设定方式。除了阐明以任务为导向的创新政策的理论基础外，本文还提供了一个结构化的分析框架，帮助政策制定者和实践者判断何时需要采取以任务为导向的协调机制，挑战关于创新任务设计的传统观念，并为未来技术的发展探索替代性的制度路径。。
+
+## 4. GLOBAL - The Political Theory of Orthodoxy
+- 来源：ssrn
+- 作者：Nikolaos Chatzigrigoriou
+- 期刊/来源：SSRN Electronic Journal
+- 发表日期：2026-12-08
+- 引用数：0
+- 主题：Economics, Democracy, Argument (complex analysis), Politics, Law and economics
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7448458) [链接](https://openalex.org/W7213234553)
+
+**中文摘要（自动生成）**：【金融经济学】本文提出了“GLOBAL”这一规范政治理论，旨在将东正教个人主义与民主权威、货币制度以及生产资源的获取方式联系起来。该理论的核心观点认为：对集体货币发行的民主控制权（即在共同资格条件和可审计规则下，个人拥有指导货币发行的权利）、以及对生产资源的获取权，是构成政治自由的本质要素。因此，货币体系的构建直接关系到政治权力的分配问题。“GLOBAL”理论整合了三种机制：通过“KRITIS”框架组织的具有约束力的民主授权机制；在公共授权规则下进行的无息集体和个人货币发行；以及为人们提供基本的生产资源，并在受雇期间保障其参与企业盈利活动的权利。该理论区分了神学灵感与公共理性的基础，同时将圣经中的类比与历史事实相区分。它构建了一个简单的会计框架，用于明确货币发行、偿还、货币注销以及善意债务减免的集体处理流程，并明确了必要的会计条件，但并未对宏观经济效果作出绝对的判断。通过与个人主义、共和主义自由、财产所有权民主制度及多中心治理模式的比较，本文进一步阐明了“GLOBAL”理论的贡献——它更是一种制度性的综合创新，而非对经济民主的开创性发现。作者认为，“GLOBAL”理论作为一项研究计划只有在其前...。
+
+## 5. The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy
+- 来源：arxiv
+- 作者：Julia M. Schmidt
+- 期刊/来源：arXiv
+- 发表日期：2026-12-08
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.13560v1)
+
+**中文摘要（自动生成）**：【绿色金融与可持续发展】人工智能的采用如何影响碳排放及最优碳定价？我们构建了一个动态一般均衡模型，在该模型中，人工智能服务是通过高碳密集型的计算过程以及未定价的家庭生成数据来实现的。将模型应用于美国的情况后，我们发现无论在何种生产率情景下，人工智能都会导致碳排放增加。在最理想的情况下，碳排放量会增加6.3%至22.9%；同时，碳的社会成本（针对国内损害）上升至每吨24至32美元，针对全球损害则上升至每吨121至137美元。如果政府在市场力量和数据外部性问题尚未得到解决的情况下强制实施碳税，将会面临一个权衡：碳税虽然能够减少气候损害，但也会进一步限制人工智能的生产性应用。在我们的基准校准中，实现福利最大化的碳税税率比最理想的庇古税税率低62%。将碳定价与一项用于弥补通用人工智能（GenAI）产品加价的补贴以及一项针对家庭生成数据的补偿措施相结合，能够带来相当于每年1520亿美元美国消费额的福利增长。。研究方法：均衡模型、模型校准。
+
+## 6. The Fundamental Matrix: Diversification, the Square-Root Formula, and Manifolds of Constant Risk
+- 来源：arxiv
+- 作者：Christiane Scholl, Joachim Paulusch
+- 期刊/来源：arXiv
+- 发表日期：2026-12-08
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.13479v1)
+
+**中文摘要（自动生成）**：【风险管理与衍生品】在保险监管和银行业中，通常使用平方根公式以及尾部相关性矩阵来聚合风险资本，但该公式仅在特殊情况下（例如椭圆风险模型）才具有精确性。我们通过“恒定风险流形”来描述投资组合的多样化结构——即所有需要单位资本的投资组合集合。该流形的形状由一个与投资组合组合相关的矩阵值函数决定，我们将其称为“基本矩阵”，这一名称源自芬斯勒几何学中的基本张量。通过基本矩阵，几何概念获得了经济意义：流形的法向量代表边际资本率向量，其切向量表示资本中性的资产重新配置方式，而其曲率则反映了这种重新配置所产生的二阶资本成本。当基本矩阵在任何地方都为半正定时，风险函数不会对多样化行为产生负面影响；在没有对冲措施的情况下，任何单位资本的投资组合在任何资产组合中都无法持有超过一个单位的独立资本。在椭圆风险模型中，无论采用何种风险度量方式，基本矩阵始终等于相关性矩阵。基本矩阵随投资组合组合变化的快慢反映了投资组合偏离椭圆形态的程度，这为平方根公式的应用提供了误差界限，并提示了需要进行三阶修正。此外，基本矩阵还决定了具有最优风险调整后回报率（RORAC）的投资组合。最优解对估计误差的敏感性（无论是预期回报方面还是基本矩阵本...。研究方法：模型校准。
+
+## 7. Evidence of an asymmetric relationship between financial strength and economic growth in Nigeria: A NARDL approach
+- 来源：semantic_scholar
+- 作者：Rabiu Abubakar, A. Deka, Ibrahim AbdulhamidDanlami, Fezile Ozdamlı
+- 期刊/来源：Computational Finance & Economics
 - 发表日期：2026-12-06
 - 引用数：0
-- 主题：Computer science, Workflow, Correctness, Task (project management), Protocol (science)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7733979) [链接](https://openalex.org/W7242203186)
+- 主题：Economics
+- 链接：[DOI](https://doi.org/10.68171/j.cofeco.2026.28) [链接](https://api.semanticscholar.org/CorpusID:297329666)
 
-**中文摘要（自动生成）**：【金融经济学】交通运输工程的工作流程涵盖了数据准备、仿真模型生成、微观模拟、校准、验证以及报告编制等环节。智能代理（AI）可以协调这些相互依赖的步骤，但仅凭最终结果的正确性并不能判断所生成的仿真模型、工具执行过程以及工程决策的有效性、可靠性、安全性及可重复性。我们提出了一种以交通运输领域为背景的端到端工作流程评估方案，将从请求到报告的整个过程作为一个完整的分析单元。该方案评估任务完成情况、领域适用性、工具可靠性、系统鲁棒性、风险控制能力、可审计性以及运行效率，并将评估结果映射为“通过”、“警告”、“失败”或“需要人工审核”等状态。我们通过一个包含40个具体任务的交通仿真工作流程来验证该评估方案的可行性。在行为规则明确且固定的情况下，采用智能代理与人工确认相结合的评估机制后，任务通过率为100.0%，仿真模型有效性评分为83.2%，仿真运行状态评估得分为88.2%，工具性能评分为90.8%，关键操作确认准确率为100.0%。然而，在处理复杂任务时，仿真模型有效性评分降至73.7%，尽管所有复杂任务均被判定为“通过”。这表明现有的评估标准过于宽松，无法作为系统部署的可靠依据。进一步的分析测试了综合...。研究方法：数值模拟、模型校准。
+**中文摘要（自动生成）**：【金融经济学】发展中国家通常会实施经济计划以增强宏观经济稳定性，而财政实力的衡量指标是储备金与债务比率，这一比率对经济的韧性具有至关重要的作用。本研究利用1980年至2022年的数据，采用非线性自回归分布滞后方法（NLARDL），探讨了尼日利亚财政实力与国内生产总值（GDP）之间的双向和非线性关系。与传统研究仅关注单向影响不同，本文着重分析了财政实力与GDP之间的对称与非对称关系。主要研究结果表明，无论是正向还是负向的财政实力冲击，都在短期和长期内促进了GDP的增长。这一发现支持了内生增长模型的观点，即资本积累和储蓄对经济增长具有重要意义。相反，GDP对财政实力具有非对称影响：正向的GDP冲击会在短期内增强财政实力，而负向冲击则不会产生任何影响。因此，政策制定者应优先考虑加强储备金的政策，并鼓励能够推动GDP增长的投资，以实现可持续的经济发展。。
 
-## 4. The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture
-- 来源：arxiv
-- 作者：Surbhi Goel, Meena Jagadeesan, Michael Kearns, Sophia Pi, Aaron Roth
-- 期刊/来源：arXiv
-- 发表日期：2026-12-07
+## 8. TRAFFIC CONGESTION AND ITS IMPACT ON THE SOCIO-PSYCHOLOGICAL STATE OF SOCIETY
+- 来源：semantic_scholar
+- 作者：Hayk Hakobyan
+- 期刊/来源：Economics, Finance and Accounting
+- 发表日期：2026-12-06
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.11677v1)
+- 主题：Psychology, Economics, Sociology
+- 链接：[DOI](https://doi.org/10.59503/29538009-2026.3.19-275) [链接](https://api.semanticscholar.org/CorpusID:297335471)
 
-**中文摘要（自动生成）**：【金融经济学】在竞争激烈的人工智能模型市场中，是否可以通过简单地组合市场上已有的、价格较低的模型，在给定成本下显著超越最优秀的单一模型？受到金融学和经济学中有效市场假说所基于的无套利原理的启发，我们提出了“人工智能有效市场假说”（AIEMH）：在任何时间点，只要遵循特定的每次查询推理预算，简单的集成方法所获得的性能提升应该微乎其微，几乎无法超越该预算下的单一模型性能极限。我们探讨了这一假说对处于或接近性能极限的底层模型意味着什么，并通过三种常见的集成方法——投票、路由和验证选择——证明了无套利条件会迫使模型发展出某种“单一化”趋势。具体来说，使用投票集成方法时，如果不存在套利机会，那么这些模型在处理共同可负担的查询时所犯的错误必然集中在少数查询上，从而导致它们必须共同应对大量难度较高的查询；在路由集成方法中，无套利机会意味着不存在在常见、易于识别的查询类别上具有显著优势的专用模型；而在使用可靠验证器或评判者的选择方法中，无套利机会也会导致所有模型在几乎相同的查询上出现高错误率。这些结果为模型之间的关联性提供了一种基于市场的解释，即使这些模型没有共享相同的训练数据或架构也是如此。我们通过分析MM...。
+**中文摘要（自动生成）**：【金融经济学】本文介绍了两项研究，探讨了程序性约束（特别是程序的公正性和结果的可接受性）对国内生产总值（GDP）的影响。研究采用了双因素实验设计，改变了两种程序条件（公平与不公平）以及两个与结果相关的维度（可接受性或公正性）。研究发现，程序的公正性本身并未对GDP产生显著影响；决策的被接受程度完全取决于结果的可接受性。即使决策是通过不公平的程序产生的，受访者仍会接受对自己有利的结果。程序公正性的影响仅与结果本身的公正性相关——无论具体后果如何，通过公平程序作出的税收相关决策更容易被接受。研究结果表明，增加有利决策的比例以及加强法治建设有助于改善当前的经济状况。。研究方法：实验方法。
 
-## 5. Common shock multivariate Hawkes processes and multiscale statistical calibration
-- 来源：arxiv
-- 作者：Thomas Deschatre, Pierre Gruet, Marc Hoffmann
-- 期刊/来源：arXiv
-- 发表日期：2026-12-07
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.11615v1)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】我们提出了一种具有随机跳跃大小的多变量点过程模型，该模型结合了两种依赖性来源：一种是外生的，由类泊松的共同冲击产生，这些冲击的影响以随机延迟的方式传递到不同组成部分；另一种是内生的，由Hawkes激励机制产生。在具有时变基线的局部平稳状态下，我们证明了在大数定律成立的前提下，对于任何小于观测范围的采样尺度和滞后值，计算得到的经验协方差矩阵都是收敛的。该极限表达式能够明确区分单个跳跃效应与延迟共同冲击的贡献。由此我们构建了一种矩估计方法，该方法能够同时拟合不同时间尺度上的特征图（signature plots）和Epps效应。作为应用案例，我们研究了德国连续交易时段内的日内电价数据，发现其价格依赖性主要受延迟共同冲击的影响，而非交叉激励效应。。
-
-## 6. Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter
+## 9. Digitalisation in times of financial stress: SMEs and large firms across the business cycle
 - 来源：openalex
-- 作者：May Noa Kokavka, Nir Grinberg
-- 期刊/来源：Harvard Kennedy School Misinformation Review
-- 发表日期：2026-12-08
-- 引用数：0
-- 主题：Politics, Social media, Covert, Falling (accident), Advertising
-- 链接：[DOI](https://doi.org/10.37016/mr-2020-217) [链接](https://openalex.org/W7242405103)
-
-**中文摘要（自动生成）**：【金融经济学】与社交媒体上的外国影响力互动的选民所具有的长期、分散性特征（即这些选民的行为具有长期性和多样性）目前尚未得到充分研究。我们利用了664,744名在美国注册的Twitter（现名为X）用户的四年（2017–2021年）活动数据，来分析他们如何与那些被Twitter认定为由外国政府资助的信息操作（InfoOps）账号进行互动。研究发现，3.8%的美国选民直接关注了这些外国影响力账号；但在2020年大选期间，这一比例显著下降，这很可能是由于社交平台的干预措施所致。那些关注InfoOps账号的用户年龄较大，且属于未经过身份验证的用户群体；他们同时关注了大量账号，并从自己的社交网络中接收了大量政治相关内容。。
-
-## 7. Government payment regulation in SOE-SME supply chain finance
-- 来源：openalex
-- 作者：Joshua Li, Tianping Ma, Mengyao Zhang
-- 期刊/来源：Journal of Modelling in Management
-- 发表日期：2026-12-08
-- 引用数：0
-- 主题：Enforcement, Payment, Business, Finance, Investment (military)
-- 链接：[DOI](https://doi.org/10.1108/jm2-05-2026-0291) [链接](https://openalex.org/W7242589714)
-
-**中文摘要（自动生成）**：【金融经济学】**目的**  
-国有大型企业（SOEs）对中小企业（SMEs）的延迟付款已成为全球供应链金融（SCF）稳定性的重大威胁。本文以中国修订的关于确保向中小企业及时付款的法规为背景，旨在研究政府支付监管在稳定国有企业与中小企业关系方面的作用机制——即何时监管能够有效，何时又可能失效。  
-
-**设计/方法/途径**  
-作者构建了一个包含国有企业、中小企业和政府三方的进化博弈模型，并确定了该模型的八个纯策略均衡状态。  
-
-**主要发现**  
-研究得出以下两个重要结论：  
-1. 作者以封闭形式明确了监管的有效性边界：只有当中小企业的合同具有基本可行性且监管机构的监管成本低于其收益时，理想的监管均衡状态（即国有企业按时付款、中小企业积极提供商品和服务、监管机构持续有效执行监管）才能实现。  
-2. 作者发现并分析了一种此前未被供应链金融文献记录的中间振荡状态，在这种状态下，监管强度会在加强和放松之间循环波动。关键在于，这种振荡状态会随着法定处罚力度的增加而线性扩大；这意味着，如果不对监管能力进行相应的制度投资，不断增加处罚力度反而会加剧振荡而非促进合作。这一发现有助于解释中国省级政...。研究方法：数值模拟、均衡模型。
-
-## 8. Yolov8-based SE-MobileNet with EfficientNet features for plant leaf disease detection and classification
-- 来源：openalex
-- 作者：G. Karthika Priya Dharshini, G. Bhuvaneswari
-- 期刊/来源：Bioinspired Biomimetic and Nanobiomaterials
-- 发表日期：2026-12-08
-- 引用数：0
-- 主题：Artificial intelligence, Pattern recognition (psychology), Feature extraction, Computer science, Feature (linguistics)
-- 链接：[DOI](https://doi.org/10.1680/jbibn.26.00059) [链接](https://openalex.org/W7242590481)
-
-**中文摘要（自动生成）**：【金融经济学】植物叶部病害会显著降低作物产量和品质，因此对其的早期检测与准确分类对于实现可持续农业至关重要。本研究提出了一种基于深度学习的混合框架，利用图像分析技术实现植物叶部病害的自动化检测与分类。在预处理阶段，通过双边滤波（Bilateral Filtering）和对比度受限自适应直方图均衡化（Contrast Limited Adaptive Histogram Equalization）技术对植物叶片图像进行处理，以提升图像质量和对比度。随后使用U-Net算法将叶片区域从背景中精确分割出来。特征提取过程结合了纹理、颜色、形状以及来自EfficientNet的深度特征，从而全面捕捉病害的特征信息。最后，采用基于YOLOv8的SE-MobileNet模型进行病害检测与分类，该模型融合了YOLOv8的定位能力和Squeeze-and-Excitation MobileNet的特征细化能力，有效提升了分类的准确性和鲁棒性。实验结果表明，所提出的方法具有显著优势，实现了96.3%的准确率、96.4%的召回率、93.2%的精确度以及94.6的F1分数和90的平均精度（mAP）。。研究方法：深度学习、实验方法。
-
-## 9. Measuring national entrepreneurial ecosystems in Africa – a critical response
-- 来源：openalex
-- 作者：Alex Coad, Clemens Domnick, Wim Naudé, Pietro Santoleri, Stjepan Srhoj
+- 作者：Dolores Añón Higón, Juan A. Mañez, Amparo Sanchis-Llopis, Juan A. Sanchis Llopis
 - 期刊/来源：Applied Economic Analysis
-- 发表日期：2026-12-08
+- 发表日期：2026-12-09
 - 引用数：0
-- 主题：Interpretation (philosophy), Criticism, Attribution, Ranking (information retrieval), Regional science
-- 链接：[DOI](https://doi.org/10.1108/aea-05-2026-0249) [链接](https://openalex.org/W7242595971)
+- 主题：Business, Sample (material), Index (typography), Finance, Panel data
+- 链接：[DOI](https://doi.org/10.1108/aea-04-2026-0191) [链接](https://openalex.org/W7113481108)
 
-**中文摘要（自动生成）**：【金融经济学】**目的**  
-本文旨在批判性地分析Stam等人（2026年）在《世界发展》杂志中提出的非洲创业生态系统指数（AEEI）。作者指出了该指数构建和解释过程中存在的一系列技术性、数学性和实证性问题。  
+**中文摘要（自动生成）**：【公司金融】**目的**  
+本文旨在探讨西班牙制造企业中财务约束与数字化之间的关系，同时考虑商业周期的影响，并区分小型和中型企业（SMEs）与大型企业。  
 
 **设计/方法/途径**  
-在技术层面，本文存在符号不一致、方程式错误以及关键量定义模糊等问题。在实证层面，AEEI存在显著的局限性：大约一半的非洲国家被排除在指数统计范围之外；所使用的指标来自不同的时间窗口；同时，数据来源的选取可能更多地反映了平台的可见度，而非真实的创业活动情况。  
+作者利用2001–2017年间西班牙制造企业的代表性样本数据，构建了企业年度财务健康状况指数和数字化综合指数，并估计了一个分数响应面板模型。  
 
 **研究结果**  
-作者公布的数据引发了关于研究结果可重复性的质疑，包括排名结果的可靠性、变量构建方法以及国家覆盖范围的合理性等问题。此外，作者用零值替换了缺失数据，并将这些零值纳入计算过程，从而以不可预测的方式改变了AEEI的最终结果。另外，本文还存在文本表述不清、未充分回应先前批评意见以及未正确标注相关方法论问题的缺陷。  
+研究得出以下三个主要结论：  
+1. 财务约束与数字化程度呈负相关，尤其是对中小企业而言。  
+2. 无论是中小企业还是大型企业，数字化都具有逆周期特征：在经济低迷时期，随着组织投资的机会成本下降，数字化进程会加速。  
+3. 这种逆周期反应与企业的财务状况或规模无关，表明在经济低迷时期，数字化是一种普遍存在的投资行为，其动机是出于必要性，而非仅限于财务实力较强的企业所能做出的自主选择。  
 
-**原创性/价值**  
-综合来看，这些问题使得AEEI作为衡量创业生态系统的科学严谨指标的有效性受到质疑，其是否适合用于比较分析和政策制定值得重新审视。。
+**社会意义**  
+研究结果支持为中小企业在经济低迷时期的数字化提供逆周期性财务支持的政策建议。  
 
-## 10. High-dimensional moderate deviations and Gaussian bootstrap over rectangles
-- 来源：arxiv
-- 作者：Victor Chernozhukov, Denis Chetverikov
-- 期刊/来源：arXiv
-- 发表日期：2026-12-07
+**创新性与价值**  
+本文为关于企业数字化周期性的新兴研究领域做出了贡献，并强调了逆周期性财务支持在推动中小企业数字化方面的重要性。。
+
+## 10. GREEN FINANCE THROUGH DIGITAL AND INNOVATIVE FINANCIAL INSTRUMENTS IN INDIA: EMERGING TRENDS, CHALLENGES AND POLICY IMPLICATIONS
+- 来源：openalex
+- 作者：Manoj Sangisetti
+- 期刊/来源：TMP Universal Journal of Research and Review Archives.
+- 发表日期：2026-12-09
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.11551v1)
+- 主题：Finance, Financial instrument, Green economy, Business, Sustainable development
+- 链接：[DOI](https://doi.org/10.69557/ujrra.v4i4.290) [链接](https://openalex.org/W7165647642)
 
-**中文摘要（自动生成）**：【金融经济学】在本文中，我们为高维矩形区域内的普通求和以及逐坐标自标准化求和建立了Cramér型相对高斯逼近方法，并提出了相应的高斯乘数自助法（Gaussian multiplier bootstrap）。我们的出发点是一种简单的复制机制，该机制能够将关于矩形区域的加性高维中心极限定理转化为针对罕见矩形退出情况的相对逼近。在任意相关矩阵的条件下，我们推导出了这两种求和的有界向量及亚Weibull分布（\(ψ_γ\)，\(γ\ge 1\)）的联合维度与尾部水平范围；在有限矩包络条件下，我们还对自标准化求和进行了分析，并证明了有限矩指数在数值上具有较高的精确度（精确到对数因子）。在固定单侧相关间隙的情况下，我们得到了更精确的范围估计；对于自标准化求和，我们用边际矩替换了包络矩，并且在所有维度上统一恢复了经典的单侧和绝对最大值的适度偏差范围。在双侧相关间隙的情况下，我们在有限的三阶包络矩条件下进一步得到了接近正阈值时的有界观测误差率。此外，我们还证明了高斯乘数自助法在矩形区域内的相对一致性，以及同样本乘数临界值的相对有效性，并将采样和自助法的界限扩展到了有限多面体情形。。
+**中文摘要（自动生成）**：【金融科技】在新兴经济体中，绿色金融（Green Finance, GF）是实现可持续经济发展和气候治理的关键支柱。在印度，绿色金融工具不断创新并向数字化方向发展，以促进对可再生能源、气候适应、可持续基础设施以及环境责任型投资的投入。印度的金融生态系统正在经历变革，引入了多种创新性的气候相关金融工具，如数字绿色债券、环境、社会和治理导向型基金（ESG基金）、混合融资（Blended Finance）、气候金融科技平台（Climate Fintech Platforms）、碳市场（Carbon Markets）以及与可持续性挂钩的融资产品（Sustainability-Linked Financing）。本研究探讨了这些创新绿色金融工具在推动印度可持续发展方面的作用，并分析了其在实际应用中面临的机会与挑战。研究采用描述性分析与实证分析相结合的方法，数据来源包括政府报告、报纸文章、印度储备银行（RBI）的出版物、证券交易委员会（SEBI）的报告以及相关机构的研究成果。研究结果表明，这些创新绿色金融工具对印度可再生能源、绿色基础设施和气候金融领域的发展起到了重要作用。研究建议通过加强治理机制、利用...。
 
-## 11. The Calculus of Majority Correctness under Organized Influence and Peer Communication
-- 来源：arxiv
-- 作者：Dan Braha, Marcus A. M. de Aguiar
-- 期刊/来源：arXiv
-- 发表日期：2026-12-07
+## 11. ROLE OF RERA IN IMPROVING DEMAND FOR AFFORDABLE HOUSING
+- 来源：openalex
+- 作者：Battula Sudip
+- 期刊/来源：TMP Universal Journal of Research and Review Archives.
+- 发表日期：2026-12-09
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.11534v1)
+- 主题：Real estate, Business, Finance, Real estate development, Attractiveness
+- 链接：[DOI](https://doi.org/10.69557/ujrra.v4i4.288) [链接](https://openalex.org/W7165675684)
 
-**中文摘要（自动生成）**：【金融经济学】我们将Condorcet多数正确性框架扩展到受有组织倡导和同伴交流影响的决策情境中，这些情境中不存在独立的私人信息。我们提出的“狂热反对者选民模型”允许决策者模仿或反对由同伴及支持不同公共利益或利益相关方选择的竞争阵营所倡导的观点。对于完全混合的选民群体，我们推导出了稳定的投票结果分布，并证明了多数规则会放大个别选民倾向于某种选择的倾向，尽管投票之间存在相互依赖性。与没有同伴互动的基准情况相比，同伴交流将多数正确性的水平提升到了50%。当有组织的影响力以及选民的投票倾向有利于公共利益选项时，这种交流会降低多数正确性的水平；而当这些因素有利于利益相关方选择的选项时，虽然会部分加剧某些负面效应（如“俘获”现象），但并不会完全抵消这种不利影响。在阵营权重保持不变的情况下，随着完全混合选民群体的扩大，个体正确性和多数正确性都会趋近于50%。在完全一致的情况下，优势阵营的优势依然存在。网络模拟表明，投票之间的独立性增强可能会根据影响过程所偏好的选项不同，从而改善或恶化多数正确性的水平。电子补充材料通过五项关于影响力和网络结构的数值研究进一步深化了这一分析，并在阵营影响力随选民规模增长时推导...。研究方法：数值模拟。
+**中文摘要（自动生成）**：【房地产金融】《房地产（监管与发展）法》（以下简称RERA）已成为房地产行业中的一股革命性力量，尤其是在推动对经济适用住房的需求方面发挥了重要作用。本文旨在探讨《房地产监管法》在改变房地产市场动态方面所起的关键作用，特别关注其如何提高经济适用住房的可获得性和吸引力。
 
-## 12. Forecasting Index Rebalancing with Private Inventories
-- 来源：arxiv
-- 作者：Khizar Qureshi, Jose Blanchet
-- 期刊/来源：arXiv
-- 发表日期：2026-12-07
+“房地产监管局（RERA）”的成立为提升消费者信心做出了重大贡献，该机构的设立旨在保护购房者的权益并促进房地产市场的透明度。RERA实施了严格的法规和信息披露要求，迫使开发商严格遵守时间表、公开项目信息并保持财务纪律。这种透明度不仅降低了购房者的风险，还有助于增强人们对房地产市场的信心。。
+
+## 12. EFFECT OF POLYGONISATION AND SECTION-PLANE STRATEGY ON CAD RECONSTRUCTION ACCURACY IN REVERSE ENGINEERING
+- 来源：openalex
+- 作者：Maroš Dubnička, Ivan Buranský, Roman Beduš
+- 期刊/来源：MM Science Journal
+- 发表日期：2026-12-09
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.11507v1)
+- 主题：Reverse engineering, CAD, Position (finance), Cuboid, Orientation (vector space)
+- 链接：[DOI](https://doi.org/10.17973/mmsj.2026_12_2026026) [链接](https://openalex.org/W7246069472)
 
-**中文摘要（自动生成）**：【金融经济学】指数再平衡会调整指数中的股票及其权重。相应地，跟踪该指数的基金会在调整公告发布后进行交易。这些变化为交易者提供了通过抢先于基金获利的机会。假设有两名交易者，他们各自进行两次交易后必须平仓。每位交易者都知晓自己的初始持仓情况，但只能通过观察对手的订单来了解对方的持仓。市场对指数成分股的预测会影响到他们对未来收益的预期。我们构建了两个完美的贝叶斯均衡模型。我们通过计算一名交易者在基于错误预测进行订单调整时预期净成本的减少来衡量其预测误差。而另一名交易者则坚持自己的交易规则和持仓推断方法。当影响下一笔交易的价格变动比例接近由成本因素设定的阈值时，当前收益预测中的微小误差可能导致较大的交易调整，并在一个均衡中带来收益；而在另一个均衡中则不会出现这种效应。在共同成本变化较小或执行过程中的高斯噪声较小时，这种对比依然成立。我们在规模限制条件下推导出了精确的收益值以及最佳的初始交易调整策略。我们利用MSCI指数资金流动数据和过去十五个美国交易周期的股票收益数据来检验公告发布后的收益预测，同时保持校准参数与训练数据一致。随着时间的推移，每日预测结果能够紧密追踪累计收益的变化趋势。。研究方法：贝叶斯方法、模型校准、均衡模型。
+**中文摘要（自动生成）**：【金融经济学】本研究分析了多边形化参数以及截面位置或方向对基于工业计算机断层扫描（CT）数据重建的熔融沉积建模（FDM）零件几何特征尺寸偏差的影响。研究选用了直径为15毫米、20毫米和25毫米的圆柱形、长方体形和球形零件，在恒定的数字化、分割、对齐和拟合条件下，使用四种预定义的多边形化参数进行了测试。尺寸偏差是相对于标称的计算机辅助设计（CAD）几何尺寸进行测量的，公差符合性则依据ISO 2768-1标准进行评估。研究发现，不同几何特征类型和标称尺寸对多边形化参数的响应存在差异：原始数据（Raw Data）多边形化参数主要适用于圆柱形和球形零件，而长方体形零件的尺寸依赖性更为明显。此外，不同截面位置和方向之间的差异表明，多边形化参数的提取策略可能会影响最终的尺寸数值。。
