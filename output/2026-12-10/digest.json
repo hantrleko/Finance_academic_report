@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-10",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、房地产金融（2 篇）、风险管理与衍生品（1 篇）。方法上以调查数据、Transformer 模型为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Joint probabilistic inference of galaxy redshifts and rest-frame spectra from photometric fluxes with latent diffusion",
+      "authors": [
+        "Han-Yue Guo",
+        "Martin Eriksen"
+      ],
+      "venue": "Astronomy and Astrophysics",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202660855",
+      "openalex_url": "https://openalex.org/W7160956566",
+      "cited_by_count": 1,
+      "abstract": "Wide-field imaging surveys now provide photometry for billions of sources, while spectroscopic observations remain limited, motivating a search for methods that can extract spectroscopic information from photometric data.\nWe present a generative framework for the joint probabilistic inference of galaxy redshifts and rest-frame spectra from broadband photometric fluxes. The model provides a sampling-based estimate of the photometric-redshift probability density function (PDF) for each galaxy, from which accurate point estimates are derived, and reconstructs rest-frame spectra that preserve key spectral properties.\nWe pre-trained a spectral autoencoder, , on five million spectra from the first data release of the Dark Energy Spectroscopic Instrument to learn a low-dimensional latent space that represents rest-frame spectra. Conditioned on galaxy broadband photometric fluxes, a diffusion model jointly infers the corresponding spectral latent representation and photometric redshift. The inferred latent representation is decoded into a high-resolution rest-frame spectrum, which can be transformed to the observed frame by redshifting and resampling. spender\nSampling from the conditional diffusion model yields a full photometric-redshift PDF for each galaxy, with the resulting point estimates showing a precision comparable to that of a gradient-boosted decision tree model. In most cases, the reconstructed rest-frame spectra reproduce the overall continuum shape and capture the presence of prominent spectral features. For galaxies with sufficiently high signal-to-noise ratios in their observed spectra, the D_n4000 index shows good agreement between the reconstructed spectra and the observed spectra. On average, the spectral reconstruction residuals are close to the noise level of the observed spectra.\nLatent-diffusion generative modeling enables joint inference of galaxy photometric-redshift PDFs and rest-frame spectra from photometric fluxes.",
+      "summary_zh": "【金融经济学】广域成像巡天现已为数十亿个天体提供了光度数据，而光谱观测仍较为有限，这促使人们寻找能够从光度数据中提取光谱信息的方法。我们提出了一种生成框架，用于从宽带光度通量中联合概率推断星系的红移和静止帧光谱。该模型为每个星系提供了基于采样的光度-红移概率密度函数（PDF）估计值，并据此得出精确的点估计值，同时重建出保留关键光谱特性的静止帧光谱。\n\n我们使用来自暗能量光谱仪首次数据发布的五百万条光谱对一个光谱自编码器进行了预训练，以学习表示静止帧光谱的低维潜在空间。在给定星系宽带光度通量的条件下，扩散模型联合推断出相应的光谱潜在表示和光度红移。推断出的潜在表示被解码为高分辨率的静止帧光谱，然后通过红移和重采样转换回观测帧。从条件扩散模型中采样可以得到每个星系的完整光度-红移PDF，其点估计的精度与梯度提升决策树模型相当。在大多数情况下，重建的静止帧光谱能够再现整体连续谱形状并捕捉到显著的光谱特征。对于观测光谱信噪比较高的星系，D_n4000指数显示重建光谱与观测光谱之间有很好的一致性。平均而言，光谱重建的残差接近观测光谱的噪声水平。\n\n潜在扩散生成模型使得可以从光度通量中联合推断星系的光度-...。研究方法：调查数据。",
+      "topics": [
+        "Galaxy",
+        "Physics",
+        "Astrophysics",
+        "Photometry (optics)",
+        "Spectral line"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "The performance of pre-trained vision transformers for supernova spectral classification using different spectral representations",
+      "authors": [
+        "J. Serrano Bell",
+        "P. Galvez Molina",
+        "V. Contreras Rojas",
+        "Willow Fox Fortino",
+        "M. Rojas"
+      ],
+      "venue": "Astronomy and Astrophysics",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202662495",
+      "openalex_url": "https://openalex.org/W7204192607",
+      "cited_by_count": 0,
+      "abstract": "The spectroscopic classification of supernovae is a key component of time-domain astronomy and plays an important role in the identification of type-Ia events for cosmological applications. In recent years, the field has seen a proliferation of automated, neural-network-based approaches, reflecting sustained methodological interest in classification tools that are accurate, robust, and scalable to the diversity and volume of spectra produced by modern surveys. In this work, we explored the use of transformer-based vision models for supernova spectral classification, focusing on how different visual representations of spectra and fine-tuning strategies affect classification performance when image-based architectures are applied to intrinsically 1D data. We considered a dataset of 4,011 supernova spectra, augmented and rebalanced into three classes: normal type Ia, other type-Ia subtypes, and core-collapse supernovae. Spectra were encoded as line-plot images using direct flux-wavelength visualizations as well as alternative flux-difference versus wavelength-difference heatmap representations ( designed to emphasize differential spectral structure. We evaluated several pre-trained transformer architectures, including isotropic vision transformers (ViTs), hierarchical Swin transformers, and a self-supervised DINOv3-pre-trained ViT, and examined the effects of fine-tuning depth, visual representation, and hyperparameter choices. We find that a plain flux-wavelength line plot outperforms the purpose-built maps on average, though log-scale maps remain competitive for specific architecture and fine-tuning combinations. On the held-out test set, our best model ( ) reaches a macro-F1 score of 86.3%, with per-class F1 scores of 94% for normal Ia, 77% for other Ia subtypes, and 88% for core-collapse supernovae. We note that on validation the top-ranked configuration was instead with the log-scaled 50times50 with the flux-wavelength representation as the most promising configuration among those tested. Our results suggest that pre-trained transformer-based vision models can provide competitive performance for automated single-spectrum supernova classification in the context of published automated-classifier metrics. vitb-p16 swinv2t-p4 map (90.0%), highlighting a modest validation-to-test gap. The dominant misclassification arises from confusion between Ia-91T and normal Ia spectra, a phase-dependent effect consistent with the known spectral evolution of this subtype. Our work provides an exploratory, methodological comparison of pre-trained vision-transformer architectures and spectral encoding, identifying vitb-p16",
+      "summary_zh": "【金融经济学】超新星的光谱分类是时域天文学的关键组成部分，在识别Ia型超新星事件以用于宇宙学研究方面发挥着重要作用。近年来，基于神经网络的自动化方法在该领域得到了广泛应用，这反映了人们对能够准确、稳健且能够适应现代天文调查所产生的多样化、大量光谱数据的分类工具的持续关注。在这项研究中，我们探讨了使用基于Transformer的视觉模型进行超新星光谱分类的方法，重点研究了不同光谱可视化表示方式以及微调策略对分类性能的影响，尤其是在将基于图像的架构应用于本质上为1D数据的情况下。我们使用了包含4,011个超新星光谱的数据集，并将其分为三类：普通Ia型超新星、其他Ia型亚型以及核塌缩超新星。这些光谱通过直接通量-波长可视化方法以及通量差值与波长差值热图表示法（旨在突出光谱结构的差异）被编码为线图图像。我们评估了几种预训练的Transformer架构，包括各向同性视觉Transformer（ViTs）、分层Swin Transformer以及一个经过DINOv3预训练的ViT，并研究了微调深度、可视化表示方式以及超参数选择对分类性能的影响。研究发现，普通的通量-波长线图在平均性能上优于专门设计的映射方...。研究方法：Transformer 模型、调查数据。",
+      "topics": [
+        "Supernova",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Spectral line",
+        "Computer science"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "The Revealed Preference Approach to Time Risk",
+      "authors": [
+        "Sebastian Ebert",
+        "Clément Staner"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.2139/ssrn.7763678",
+      "openalex_url": "https://openalex.org/W7248869275",
+      "cited_by_count": 0,
+      "abstract": "We develop revealed preference tests for time risk preferences—preferences toward the risk of something happening sooner or later—and apply them to new data from three experiments that use a novel design based on convex budget sets. Our tests assess monotonicity, time risk attitudes, stochastic (im)patience, and existing models. We obtain strong support for stochastic impatience and widespread violations of stochastic patience. Generalized Expected Discounted Utility (GEDU) best describes most subjects, with probability weighting improving fit for many. These findings weigh against descriptive models that impose stochastic patience and highlight rank-dependent GEDU as a promising framework for future theoretical and applied work.",
+      "summary_zh": "【风险管理与衍生品】我们开发了用于衡量时间风险偏好的揭示性偏好测试方法（即衡量人们对事件发生时间早晚的偏好），并将这些方法应用于三项基于凸预算集的新实验数据。这些测试方法用于评估风险偏好的单调性、时间风险态度、随机性（或非）耐心特征，以及现有的风险偏好模型。研究结果强烈支持随机性不耐烦行为的存在，并发现许多受试者的风险偏好行为违反了传统模型中的随机性耐心假设。广义期望贴现效用（Generalized Expected Discounted Utility, GEDU）模型能够最好地描述大多数受试者的风险偏好特征；在某些情况下，引入概率权重后模型的拟合度进一步提高。这些发现对那些假设受试者具有随机性耐心行为的描述性模型提出了质疑，同时强调了基于排名依赖性的广义期望贴现效用模型作为未来理论研究和应用研究的有效框架的潜力。。研究方法：实验方法、随机过程。",
+      "topics": [
+        "Preference",
+        "Weighting",
+        "Econometrics",
+        "Patience",
+        "Expected utility hypothesis"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Critical transaction costs in market impact games with convex decay kernels",
+      "authors": [
+        "Tobias Coad"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-08",
+      "doi_url": "https://doi.org/10.2139/ssrn.7772518",
+      "openalex_url": "https://openalex.org/W7248770979",
+      "cited_by_count": 0,
+      "abstract": "In the market impact games of Schied and Zhang [9] and Luo and Schied [5], n agents liquidate positions under transient price impact with decay kernel G, quadratic transaction costs θ and risk aversion γ. It was conjectured that the oscillations of the equilibrium strategies cease exactly when θ ≥ (n-1)G(0)/4 for agents with equal positions and when θ ≥ G(0)/4 for positions summing to zero. This was known for n = 2, γ = 0 and exponential, respectively log-convex, kernels on equidistant time grids. We prove this for all convex nonincreasing kernels that are continuous at 0, and all n and γ: at or above these levels no equilibrium strategy oscillates on any time grid, and below them oscillations occur on all sufficiently fine grids. The proof applies the second-difference operator of the time grid to the equilibrium equations, which produces a matrix with nonpositive off-diagonal entries and zero column sums. For kernels that are positive definite but not convex, the statement for equal positions can fail. We also treat continuous time without risk aversion: for convex nonincreasing kernels of class C 2 we write down the first-order equations, show that they have a unique solution, that it never trades in the wrong direction and that it is a Nash equilibrium among deterministic strategies, and we give numerical evidence that it is the high-frequency limit of the discrete equilibria.",
+      "summary_zh": "【金融经济学】在Schied和Zhang [9]以及Luo和Schied [5]的研究中，n个代理人在具有衰减核G的瞬态价格影响下平仓，交易成本为θ，风险厌恶系数为γ。研究推测：当θ ≥ (n-1)G(0)/4时（对于代理人持有相同数量的头寸），或者当θ ≥ G(0)/4时（对于代理人持有的头寸总和为零），均衡策略的振荡将完全停止。这一结论在n = 2、γ = 0的情况下已经得到验证，且分别适用于指数核和对数凸核在等距时间网格上的情况。我们证明了这一结论对于所有在0点连续的凸非递增核也成立，无论n和γ取何值：当θ达到或超过这些阈值时，任何时间网格上的均衡策略都不会发生振荡；而当θ低于这些阈值时，所有足够细的时间网格上都会出现振荡。证明过程中使用了时间网格的二阶差分运算符对均衡方程进行处理，从而得到一个非对角线元素为非正且各列元素之和为零的矩阵。对于那些正定但非凸的核，当代理人持有相同数量的头寸时，上述结论可能不成立。我们还研究了无风险厌恶的连续时间情况：对于属于C²类的凸非递增核，我们推导出了一阶方程，证明了该方程有唯一解，且该解永远不会采取错误的方向进行交易；同时证明了该解是确定性策略中的纳...。研究方法：均衡模型。",
+      "topics": [
+        "Nash equilibrium",
+        "Mathematics",
+        "Limit (mathematics)",
+        "Operator (biology)",
+        "Regular polygon"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Learning to Compete: Intellectual~Property and Generative AI",
+      "authors": [
+        "Peter Achim"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-09",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.15389v1",
+      "cited_by_count": 0,
+      "abstract": "This paper develops a microeconomic framework for generative AI as a prompt-responsive production technology whose productive capabilities are learned from existing intellectual works. The quantity and composition of the training corpus determine how accurately the technology can produce works with particular characteristics. By integrating statistical learning with a model of differentiated-product competition, the paper examines the economic foundations and optimal design of intellectual property rights. Under individual input rights, competition from AI can reduce intellectual production sufficiently to constrain its own learning. Collective input rights sustain production incentives but can make the acquisition of training information commercially infeasible. Output protection can simultaneously increase human production and improve AI accuracy by inducing the production of informative works. The optimal assignment of intellectual property rights depends on the differentiation of intellectual works, the efficiency of learning, and the commercial feasibility of compensating creators.v `b",
+      "summary_zh": "【房地产金融】本文构建了一个微观经济框架，用于分析生成式人工智能（Generative AI）作为一种基于提示进行创作的技术。该技术的生产能力源自现有的智力成果。训练语料库的数量和构成决定了其生成具有特定特征作品的准确性。通过将统计学习方法与差异化产品竞争模型相结合，本文探讨了知识产权的经济基础及其最优配置方式。在个体输入权利制度下，人工智能的竞争可能显著抑制智力产品的创作，从而限制其自身的学习能力；而集体输入权利虽然能够维持创作激励，但可能导致训练信息的商业获取变得不具可行性。输出保护机制既能促进人类创作活动的开展，又能通过激励创作具有信息价值的作品来提升人工智能的生成质量。知识产权的最优分配需考虑智力作品的差异化程度、学习效率以及补偿创作者的商业可行性等因素。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Level-Dependent Disappointment Preferences",
+      "authors": [
+        "Kemal Ozbek"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-09",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.15334v1",
+      "cited_by_count": 0,
+      "abstract": "We axiomatize preferences over monetary lotteries in which the relative weight on utility shortfalls can vary with the certainty equivalent. A substitution axiom aligns the local indices supplied by betweenness on a common Bernoulli scale. Binary choices identify the unique normalized Bernoulli index and the best-prize probability in the best-worst lottery that matches each sure payoff. We characterize increasing and decreasing disappointment sensitivity and show that Gul's Weak Independence holds exactly when sensitivity is constant. A bonus-plan example shows how raising a common payout can reverse the ranking at a fixed probability of disappointment, with the same branches classified as shortfalls.",
+      "summary_zh": "【金融经济学】我们对涉及货币彩票的偏好进行了公理化处理，在这类彩票中，效用损失的相对权重会随着确定性等价物的变化而变化。一个替代公理将基于“介数”（betweenness）计算得出的局部指标统一到一个共同的伯努利（Bernoulli）尺度上。二元选择能够确定唯一的标准化伯努利指数，以及与每种确定收益相匹配的最佳-最差彩票中的最优奖励概率。我们定义了“递增失望敏感性”和“递减失望敏感性”，并证明了当敏感性保持不变时，Gul的弱独立性（Weak Independence）成立。通过一个奖金计划（bonus-plan）的例子，我们展示了在固定失望概率的情况下，提高共同支付金额如何改变收益的排序；在这种情况下，相同类别的收益仍被归类为“效用损失”。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "From Inclusiveness to Targeting: A Literature Review of Digital Finance in Promoting Rural Consumption and the Shift Toward a County-Level Research Perspective",
+      "authors": [
+        "Yuan-Jing Wang"
+      ],
+      "venue": "Financial Economics Research",
+      "published_date": "2026-12-03",
+      "doi_url": "https://doi.org/10.70267/fer.v3n7.112122",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297137362",
+      "cited_by_count": 0,
+      "abstract": "In the context of rural revitalization and common prosperity, digital inclusive finance has become an important means to promote the growth of rural consumption and the upgrading of the consumption structure. This study adopts the literature review method to systematically review relevant domestic and international research on the impact of digital inclusive finance on rural consumption. It summarizes the existing research findings in terms of overall implementation effects, mechanisms, patterns of consumption upgrading, and heterogeneity characteristics. The study finds that digital inclusive finance mainly affects rural consumption through improving financial accessibility, reducing transaction costs, and promoting residents' income growth, but its effects are constrained by factors such as household income, financial literacy, digital infrastructure, and regional development conditions. Existing research mostly focuses on the inclusive coverage of digital finance and its overall promotional effects, while there is still room for further research on its differentiated effects at the county level and the issue of targeted adaptation. In the future, research should shift its focus to the county level, paying attention to the actual use of digital finance, differences in benefits across groups, and the alignment between financial services and local needs, in order to provide a reference for improving the quality and expanding the scale of rural consumption.",
+      "summary_zh": "📌 研究问题：数字普惠金融如何影响农村消费及其结构升级？现有研究在县级层面的差异化效应和精准定位方面存在哪些不足？\n\n🔬 研究方法：采用文献综述方法，系统梳理了国内外关于数字普惠金融对农村消费影响的相关研究。\n\n📊 核心发现：数字普惠金融主要通过提升金融可及性、降低交易成本及促进居民收入增长来影响农村消费，但其效果受家庭收入、金融素养及区域条件等因素制约；现有研究多关注整体覆盖与推广效应，对县级层面的差异化影响关注不足。\n\n💡 应用价值：为未来研究视角向县级层面转变提供参考，有助于优化金融服务以更好地满足当地需求，从而提升农村消费的质量和规模。",
+      "topics": [
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Measuring Learning Outcomes in Undergraduate Finance: An Applied Direct-Assessment Approach",
+      "authors": [
+        "Brian D. Fitzpatrick",
+        "Shahid I. Ali"
+      ],
+      "venue": "Journal of Applied Business and Economics",
+      "published_date": "2026-12-05",
+      "doi_url": "https://doi.org/10.33423/d3dd2t97",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297337688",
+      "cited_by_count": 0,
+      "abstract": "This study examines a concept-based pre-test/post-test assessment of 76 undergraduate finance students across three semesters. Students completed a 10-item assessment at the beginning and end of the course. Scores increased significantly, t (75) = 14.12, p < .001, with a large effect (Cohen’s d = 1.60). An OLS model predicting post-test performance from pre-test score, cumulative GPA was a positive predictor; pre-test score and gender were not (R2 = 0.176). The findings show how a brief assessment can provide evidence of learning for assurance of learning and continuous improvement.",
+      "summary_zh": "【金融经济学】本研究对76名金融专业本科生在三个学期内的学习情况进行了基于概念的前测与后测评估。学生在课程开始和结束时各完成了一次包含10个题目的评估。结果显示，他们的成绩显著提高，t（75）= 14.12，p < .001，效应量较大（Cohen’s d = 1.60）。通过OLS模型分析发现，前测成绩以及累积GPA能够正向预测后测成绩，而前测成绩和性别因素则无法起到预测作用（R2 = 0.176）。研究结果表明，简短的学习评估能够为学习效果的验证及持续改进提供依据。。",
+      "topics": [
+        "Business",
+        "Economics",
+        "Education"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Municipal Property as a Constitutional Ground for the Economic Independence of Local Self-Government",
+      "authors": [
+        "Nikolay N. Nadezhin"
+      ],
+      "venue": "Municipal property economics law management",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.18572/2500-0349-2026-4-2-5",
+      "openalex_url": "https://openalex.org/W7214292896",
+      "cited_by_count": 0,
+      "abstract": "The article examines municipal property as an independent constitutional and legal prerequisite for the economic independence of local\nself-government. It argues that municipal property and local budget funds constitute not merely the resource base of municipal activity, but the\nmaterial foundation of the real autonomy of municipal authority, without which local self-government loses its substance as a form of popular\ndemocracy. The methodological basis of the study includes formal legal, systemic and doctrinal methods, as well as an analysis of legislation and\nthe case law of the Constitutional Court of the Russian Federation. The scientific novelty lies in treating municipal assets not only as objects\nof civil circulation, but primarily as constitutionally significant public assets that determine the limits of permissible redistribution of powers,\nfinancial obligations and property complexes between different levels of public authority. The article concludes that, under Federal Law\nNo. 33-FZ of March 20, 2025, the composition and legal regime of municipal property should be assessed through the criteria of proportionality,\nsufficiency of the material basis of local self-government and the inadmissibility of imposing a disproportionate public burden on local budgets",
+      "summary_zh": "【房地产金融】本文探讨了市政财产作为地方自治经济独立性的独立宪法和法律前提的重要性。文章认为，市政财产及地方预算资金不仅是市政活动的资源基础，更是市政权力真正自主性的物质保障；缺乏这些要素，地方自治作为人民民主的一种形式便会失去其实质意义。研究的方法论基础包括正式的法律分析、系统分析及学说研究，同时还对俄罗斯联邦宪法法院的立法和判例进行了分析。本文的科学创新之处在于：它将市政资产不仅仅视为民事流通的对象，而主要视为具有宪法意义的公共资产，这些资产决定了不同层级公共权力之间权力分配、财政义务及财产构成的界限。文章最后指出，根据2025年3月20日颁布的联邦法律第33-FZ号，评估市政财产的构成及其法律制度时应遵循比例性原则、地方自治物质基础的充足性标准，以及禁止对地方预算施加过度负担的原则。。",
+      "topics": [
+        "Legislation",
+        "Independence (probability theory)",
+        "Private property",
+        "Law",
+        "Property (philosophy)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Some Aspects of Legal Regulation of Participation of Local Self-Government Bodies of the Russian Federation in International and Foreign Economic Relations (Part 2)",
+      "authors": [
+        "Oleg Kozhevnikov"
+      ],
+      "venue": "Municipal property economics law management",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.18572/2500-0349-2026-4-12-16",
+      "openalex_url": "https://openalex.org/W7214336629",
+      "cited_by_count": 0,
+      "abstract": "The article is devoted to the issues of historical and legal development of the legal regulation of the participation of local governments\nin international and foreign economic relations. The author has studied the provisions of all basic laws on local self-government since 1991, which\nhighlight the norms that consolidate the powers of local self-government at various stages of its modern development in the field of international\nrelations and foreign economic relations, which show the positive and negative aspects of the formation of a modern three-level model (federal,\nregional and municipal level) legal regulation of the mechanism of implementation by local governments of their powers in the field of international\nand foreign economic relations.\nUsing methods of analysis and synthesis developed and tested by constitutional law, municipal law science, as well as the general theory\nof state and law, Based on the results of the study, the author concludes that it is necessary to further improve regulatory regulation in this area\nas one of the directions for improving the effectiveness of local government bodies in addressing issues of direct support for the livelihoods of the\npopulation in the context of sanctions restrictions in the world and the formation of new aspects of local government development in our country\nwithin the framework of building a centralized unified system of public authority in the Russian Federation.",
+      "summary_zh": "【金融经济学】本文致力于探讨地方政府参与国际及对外经济关系的法律规范的历史与法律发展问题。作者研究了自1991年以来所有关于地方自治的基本法律条文，这些条文明确了在不同发展阶段巩固地方政府在国际关系及对外经济关系领域权力的规范。这些规范展现了现代三级法律体系（联邦、地区和市级）在规范地方政府行使权力方面的积极作用与局限性。通过运用宪法学、市政法学以及国家与法的一般理论所发展出的分析与综合方法，作者基于研究结果得出结论：有必要进一步完善该领域的法律规范，以此作为提高地方政府在制裁背景下保障民众生计能力、以及在我国构建集中统一的公共权力体系框架内推动地方政府发展的新方向之一。。",
+      "topics": [
+        "Sanctions",
+        "Political science",
+        "Economic sanctions",
+        "Context (archaeology)",
+        "Local government"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Inter-Municipal Cooperation in Urban Agglomeration Management: From Horizontal Forms to Vertical Governance",
+      "authors": [
+        "Maria Ashirova"
+      ],
+      "venue": "Municipal property economics law management",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.18572/2500-0349-2026-4-16-20",
+      "openalex_url": "https://openalex.org/W7214359509",
+      "cited_by_count": 0,
+      "abstract": "An urban agglomeration unites several autonomous municipalities but has no governing body of its own; therefore, the joint handling\nof shared tasks relies on the institution of inter-municipal cooperation. The article examines this institution as the organizational and legal\ncontour of agglomeration governance and reveals why horizontal forms of inter-municipal cooperation fail to consolidate into a stable mechanism\nof agglomeration governance. Comparative institutional analysis and a comparison of organizational and legal forms are applied to four\nagglomerations (Chelyabinsk, Samara-Togliatti, Rostov, and Krasnodar). The theoretical basis is O. Williamson’s transaction-cost theory and\nthe distinction between the natural and the regulative-imperative origins of spatial development. It is shown that in all four cases horizontal\ncooperation either remains declarative or is shifted to the regional level through the redistribution of powers. The cause of this verticalization\nis institutional: Part 2 of Article 75 of Federal Law No. 33-FZ prohibits vesting inter-municipal structures with the powers of local self-government\nbodies, so the hybrid form cannot become a governing body of the agglomeration.",
+      "summary_zh": "【金融经济学】一个城市集聚区由多个自治市镇组成，但本身没有独立的管理机构；因此，各项共同任务的协调依赖于市镇间合作机制。本文探讨了这种合作机制作为集聚区治理的组织与法律框架，并分析了为何这种横向合作形式难以形成稳定的治理结构。研究通过比较制度分析以及对四个集聚区（车里雅宾斯克、萨马拉-托利阿蒂、罗斯托夫和克拉斯诺达尔）的组织与法律结构的对比，来深入剖析这一问题。理论基础包括O. 威廉姆森的交易成本理论，以及空间发展过程中自然因素与制度性规范因素的区分。研究发现，在所有四个案例中，横向合作要么仅停留在形式层面，要么通过权力重新分配被转移到区域层面。这种垂直化趋势的根本原因在于制度限制：根据联邦法律第33-FZ号第75条第2款的规定，市镇间合作机构被禁止被赋予地方自治机构的权力，因此这种混合形式的合作机制无法成为集聚区的真正治理主体。。",
+      "topics": [
+        "Urban agglomeration",
+        "Institution",
+        "Economic geography",
+        "Horizontal and vertical",
+        "Economies of agglomeration"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "The Right to Work in the Market Conditions: National Specifics",
+      "authors": [
+        "Yury E. Monastyrsky"
+      ],
+      "venue": "Labor law in Russia and abroad",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.18572/2221-3295-2026-4-10-13",
+      "openalex_url": "https://openalex.org/W7214721393",
+      "cited_by_count": 0,
+      "abstract": "The author of the article, who specialises in civil law, discusses such a legal phenomenon as the right to human labour,\nwhich is the most important fundamental resource of the modern economy but has a special legal status, initially appearing\nin all countries as personal hiring, it now constitutes a separate asset deliberately isolated from civil law with inalienable\npublic legal encumbrances constituting the right to labour raised to the constitutional legal level.\nIn continental legal systems, especially in France, there has also been a legislative evolution with some conceptual\nexceptions to the assumed pan-European approaches. Many researchers argue that market needs and economic incentives\nlead to civil law regulation “crowding out” the labour status of workers, and that this process is objective for all legal\nsystems, which is impossible to agree with due to the legal principles established in the Russian Federation.\nThe presumption of labour relations is the main conceptual difference between Russian and foreign labour legislation,\nwhere civil law supplements it.",
+      "summary_zh": "【金融经济学】本文作者专攻民法领域，探讨了“劳动权”这一法律现象。劳动权是现代经济最重要的基础性资源，但其法律地位具有特殊性：最初在各国表现为个人雇佣关系，如今已发展成为一种与民法相分离的独立权利类型，并被赋予不可剥夺的公共法律保障，其法律地位已提升至宪法层面。在大陆法系国家（尤其是法国），相关立法也经历了演变，某些情况下出现了与泛欧洲法律框架不同的概念性例外。许多研究者认为，市场需求和经济激励因素导致民法规范逐渐“排挤”了劳动权的法律地位，但这一观点难以被所有法律体系所认同，尤其是考虑到俄罗斯联邦所确立的法律原则。劳动关系的法律推定是俄罗斯劳动法与外国劳动法之间的主要概念性差异——在俄罗斯，劳动权是由民法加以补充和规定的。。",
+      "topics": [
+        "Presumption",
+        "Law",
+        "Work (physics)",
+        "Civil law (Civil law)",
+        "Legislature"
+      ],
+      "source": "openalex"
+    }
+  ]
+}
