@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-11",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（4 篇）、银行与信贷（3 篇）、绿色金融与可持续发展（1 篇）。方法上以实验方法、面板数据为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Corporate feudalism: how the concentration of power in American corporations contradicts constitutional freedoms",
+      "authors": [
+        "Carlo Simoncelli"
+      ],
+      "venue": "Corporate Governance",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.1108/cg-11-2025-0943",
+      "openalex_url": "https://openalex.org/W7105854101",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This conceptual paper aims to develop an analytical framework − “corporate feudalism” − to examine how concentrated corporate authority can generate workplace conditions that are normatively discordant with democratic values. Rather than claiming a doctrinal constitutional violation by private employers, this paper uses constitutional-democratic ideals as governance benchmarks to interpret the transition employees experience when civic freedoms meet private ordering inside firms.\n                  \n                  \n                    Design/methodology/approach\n                    This paper uses historical analogy, political theory and governance analysis to specify a triad of mechanisms (authority concentration, conditional rights, dependency reproduction) and a boundary condition (the civic–corporate threshold). It situates these mechanisms within stakeholder theory, agency theory, labor process theory and disciplinary power, and links them to institutional features such as at-will employment, arbitration design, non-compete enforcement, workplace surveillance and corporate personhood doctrine.\n                  \n                  \n                    Findings\n                    Corporate governance can reproduce feudal-like dynamics through centralized decision rights, privatized dispute resolution, constrained mobility and surveillance-enabled compliance. The framework clarifies boundary conditions and proposes a spectrum distinguishing high-, hybrid- and low-feudalization contexts, emphasizing variation across sectors and governance designs rather than universal labeling.\n                  \n                  \n                    Research limitations/implications\n                    This paper is conceptual and does not report empirical estimates. It provides a disciplined research agenda by identifying observable indicators for each mechanism and specifying empirical strategies (comparative, mixed-method and quasi-experimental) that can test the framework across jurisdictions and firm types.\n                  \n                  \n                    Practical implications\n                    Within-system reforms can mitigate feudalizing dynamics: strengthening internal voice channels and board oversight, constraining overbroad mobility restraints, improving arbitration transparency and fairness and setting governance limits for privacy-relevant monitoring. Educational implications include director training and curricula that foreground stakeholder accountability and the governance consequences of power concentration.\n                  \n                  \n                    Social implications\n                    The argument highlights how corporate governance shapes everyday experiences of freedom, dignity and agency. When workplace structures mirror feudal hierarchies, they contribute to rising inequality, weakened civic trust and diminished participation in democratic life. These dynamics disproportionately affect workers with limited bargaining power, amplifying social stratification and eroding confidence in public institutions. By revealing how corporate power can undermine constitutional ideals, the paper underscores the broader societal need for governance reforms that strengthen rights, promote fairness and support a more democratic economic order.\n                  \n                  \n                    Originality/value\n                    This paper translates a commonly used metaphor into a structured governance framework with clear mechanisms, boundary conditions and testable indicators. It contributes a conceptual lens for diagnosing governance designs that weaken voice, accountability and autonomy within the firm.",
+      "summary_zh": "【金融经济学】**目的**  \n本文旨在构建一个分析框架——“企业封建主义”——以探讨企业权力的高度集中如何导致工作场所环境与民主价值观产生规范上的冲突。本文并非指责私营雇主违反了宪法原则，而是以宪政民主理念作为治理基准，来解读员工在公民自由与企业内部规则相互作用时所经历的转变。\n\n**设计/方法/途径**  \n本文通过历史类比、政治理论及治理分析，明确了三种机制（权力集中、有条件的权利、依赖关系的再生产）以及一个边界条件（公民权利与企业规则的界限）。将这些机制置于利益相关者理论、代理理论、劳动过程理论及纪律权力框架之中，并将其与企业的人格化特征（如随意雇佣、仲裁机制、竞业禁止规定、工作场所监控等）联系起来。\n\n**研究结果**  \n企业治理可通过集中决策权、私有化争议解决机制、限制员工流动以及强化监控来再现封建式的权力结构。该框架明确了不同情境的边界条件，并提出了一个区分高度封建化、混合封建化和低度封建化状态的谱系，强调不同行业及治理模式之间的差异，而非采用一刀切的标签化方法。\n\n**研究局限性与启示**  \n本文属于概念性研究，未提供实证数据。它通过为每种机制确定可观测的指标，并提出相应的...。研究方法：实验方法。",
+      "topics": [
+        "Parallels",
+        "Power (physics)",
+        "Ideology",
+        "Feudalism",
+        "Politics"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Pengaruh Struktur Modal, Profitabilitas, dan Likuiditas terhadap Risiko Keuangan pada Perusahaan Makanan dan Minuman di BEI",
+      "authors": [
+        "Doni Hermawan",
+        "Isni Andriana",
+        "Taufik",
+        "Kemas Muhammad Husni Thamrin"
+      ],
+      "venue": "Jurilma",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.69533/jurilma.volume3number2.653",
+      "openalex_url": "https://openalex.org/W7223551660",
+      "cited_by_count": 0,
+      "abstract": "Penelitian ini bertujuan untuk menganalisis pengaruh struktur modal, profitabilitas, dan likuiditas terhadap risiko keuangan pada perusahaan subsektor makanan dan minuman yang terdaftar di Bursa Efek Indonesia (BEI). Penelitian ini menggunakan pendekatan kuantitatif dengan data panel periode 2020–2024. Sampel terdiri dari 56 perusahaan yang dipilih menggunakan teknik purposive sampling, dengan total 280 observasi. Risiko keuangan diukur menggunakan Interest Coverage Ratio (ICR), sedangkan analisis data dilakukan melalui regresi data panel dengan Fixed Effects Model dan cluster-robust standard errors untuk mengatasi heteroskedastisitas. Hasil penelitian menunjukkan bahwa profitabilitas berpengaruh positif dan signifikan terhadap ICR, yang mengindikasikan bahwa peningkatan profitabilitas berkaitan dengan meningkatnya kemampuan perusahaan dalam memenuhi kewajiban pembayaran bunga. Sementara itu, struktur modal dan likuiditas tidak berpengaruh signifikan terhadap ICR. Temuan ini menunjukkan bahwa profitabilitas berperan penting dalam mendukung kemampuan perusahaan memenuhi kewajiban bunga, sedangkan struktur modal dan likuiditas belum menunjukkan pengaruh yang signifikan secara statistik selama periode penelitian.",
+      "summary_zh": "【金融经济学】本研究旨在分析资本结构、盈利能力和流动性对在印度尼西亚证券交易所（BEI）上市的食品和饮料子行业公司财务风险的影响。研究采用定量方法，使用2020–2024年期间的面板数据。样本由56家公司组成，这些公司是通过目的性抽样方法选取的，共计280个观测值。财务风险通过利息保障倍数（ICR）来衡量，数据分析通过面板数据回归进行分析，并采用固定效应模型（Fixed Effects Model）和群组稳健标准误差（cluster-robust standard errors）来处理异方差性问题。研究结果表明，盈利能力对ICR具有显著的正向影响，这说明盈利能力的提升与企业偿还债务利息的能力增强有关。相比之下，资本结构和流动性对ICR的影响并不显著。这一发现表明，盈利能力在帮助企业偿还债务利息方面发挥着重要作用，而在研究期间，资本结构和流动性并未显示出统计学上的显著影响。。研究方法：固定效应。",
+      "topics": [
+        "Business",
+        "Business administration",
+        "Market liquidity",
+        "Economics",
+        "Panel data"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "An Analysis of Consumer Protection in Credit Agreements under the Framework of the National Credit Act: Are Consumers Adequately Protected?",
+      "authors": [
+        "Nicole Govender"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.2139/ssrn.7734040",
+      "openalex_url": "https://openalex.org/W7242253221",
+      "cited_by_count": 0,
+      "abstract": "This dissertation provides a comprehensive analysis of consumer protections embedded within credit agreements under the National Credit Act 34 of 2005 (hereinafter referred to as the “NCA” or the “Act”). The NCA was enacted to regulate the credit industry and to protect consumers by prohibiting certain unfair practices, promoting responsible credit granting and enhancing transparency within the credit market.1 The study examines the efficacy of the NCA in balancing consumer protection and responsible credit lending through an analysis of its legislative framework. It further evaluates the extent to which the Act’s provisions prevent consumer exploitation and promote a fair, transparent and sustainable credit market. \n&lt;br&gt;\n&lt;br&gt;\n &amp;nbsp;This dissertation further discusses the roles and responsibilities of the National Credit Regulator2 (hereinafter referred to as the “NCR”) which was established in terms of section 12 of the NCA in enforcing these protections and overseeing the credit industry. \n&lt;br&gt;\n&lt;br&gt;\n &amp;nbsp;The instrument of credit has been described as a “double edged sword”.3 Before the NCA was passed in 2005, it was too easy for unethical credit providers to take advantage of people who are often desperate for help. Some lenders took advantage of consumers by using difficult language and jargon to confuse them into unfair credit agreements, which could lead them to taking on more credit than they could afford.4  Credit is neither inherently harmful nor inherently beneficial; its justice lies in the conditions under which it is granted and the understanding with which it is accepted.5 The NCA introduced extensive legal protections aimed at addressing predatory lending practices, the effectiveness of which is evaluated in this study. While the NCA is comprehensive in its protections, certain operational weaknesses and enforcement defects&amp;nbsp;remain. However, these do not negate the adequacy of consumer protection under the Act but rather point to areas for improvement in enforcement and consumer education.",
+      "summary_zh": "【银行与信贷】本论文全面分析了2005年《国家信贷法》（以下简称“NCA”或“该法案”）中规定的信贷协议中的消费者保护条款。该法案旨在规范信贷行业，通过禁止某些不公平行为、促进负责任的信贷发放以及提高信贷市场的透明度来保护消费者。本研究通过分析该法案的立法框架，评估了其在平衡消费者保护与负责任信贷发放方面的有效性，并进一步探讨了该法案条款在防止消费者被剥削以及促进公平、透明和可持续信贷市场发展方面的作用。\n\n此外，本文还讨论了根据NCA第12条设立的全国信贷监管机构（以下简称“NCR”）在实施这些保护措施和监督信贷行业方面的职责与作用。\n\n信贷工具被形容为一把“双刃剑”。在2005年NCA颁布之前，不道德的信贷提供者很容易利用那些急需帮助的消费者。一些贷款机构利用晦涩难懂的语言和专业术语，使消费者陷入不公平的信贷协议中，导致他们承担超出自身承受能力的债务。信贷本身既非绝对有害，也非绝对有益；其公平性取决于发放信贷的条件以及消费者对信贷条款的理解程度。NCA引入了广泛的法律保护措施，旨在遏制掠夺性贷款行为，本研究对这些措施的有效性进行了评估。尽管NCA在保护消费者方面较为全面，但仍存在一些操作上...。",
+      "topics": [
+        "Credit reference",
+        "Credit enhancement",
+        "Credit history",
+        "Business",
+        "Credit card interest"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Distributional Impacts of Climate Change between and within European Regions",
+      "authors": [
+        "Enrico Maria Turco",
+        "Massimiliano C. P. Rizzati",
+        "Emanuele Ciola",
+        "Sergio Vergalli"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.2139/ssrn.7807449",
+      "openalex_url": "https://openalex.org/W7249807703",
+      "cited_by_count": 0,
+      "abstract": "Climate change is expected to widen inequality, but evidence comes mostly from global studies of poor, hot and agriculture-dependent economies, and little is known about how damages are distributed within advanced, integrated economies such as the European Union. Here we develop a multi-regional agent-based integrated assessment model of the EU, with four macro-regions linked by trade and migration and with hazard-, sector-and region-specific damage functions. We find that warming lowers output in every region and that regional losses diverge as temperatures rise, only partly in line with income: Eastern Europe, the poorest region, loses most and Central Europe, the richest, least, but Northern Europe loses more than the poorer South. Inequality also rises within every region, even though exposure is uniform, due to labor market adjustments: firms dismiss low-skilled workers first and skills are accumulated on the job; in Southern and Eastern Europe, this permanently lowers the earning capacity of workers at the bottom of the distribution. Temperature extremes and droughts drive most of the aggregate loss, whereas storms and floods, concentrated in the North, shape regional differences. Trade and migration shift activity only modestly toward the least affected region, because all regions are hit at once. Market integration therefore offers limited insurance, which points to a role for targeted regional and labor-market adaptation policies.",
+      "summary_zh": "【绿色金融与可持续发展】气候变化预计会加剧不平等现象，但目前的相关证据主要来自对贫困、炎热且依赖农业的经济体的全球性研究，而对于像欧盟这样的发达、高度一体化的经济体内部，损害分布情况知之甚少。为此，我们构建了一个多区域的基于代理的综合性评估模型，该模型涵盖了四个通过贸易和移民相互联系的宏观区域，并采用了针对不同灾害类型、行业及地区的损害函数。研究结果表明，气温升高会导致所有区域的产出下降；随着温度的进一步上升，各区域的损失程度出现分化，这种分化与收入水平并不完全吻合：最贫困的东欧地区损失最大，而最富裕的中欧地区损失最小；不过，北欧地区的损失幅度超过了较贫困的南欧地区。尽管各地区的暴露程度相同，但由于劳动力市场的调整，不平等现象仍在加剧——企业首先会解雇低技能工人，导致技能在就业过程中逐渐向高技能人群集中；在南欧和东欧，这种趋势会长期降低收入分配底层人群的就业能力。总体而言，极端温度和干旱是造成最大损失的主要因素，而风暴和洪水（主要发生在北部地区）则加剧了区域间的差异。由于所有地区都会同时受到影响，贸易和移民流动对减轻损失的作用较为有限。因此，市场一体化在应对气候变化方面提供的保障作用有限，这表明有必要制...。",
+      "topics": [
+        "Climate change",
+        "Damages",
+        "Economics",
+        "Global warming",
+        "Storm"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Analytical Average Treatment Effect Bounds with Outcome-Dependent Instruments",
+      "authors": [
+        "Santiago Acerenza",
+        "Otávio Bartalotti",
+        "Hannah Wich",
+        "Brent Kreider"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-10",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.17164v1",
+      "cited_by_count": 0,
+      "abstract": "We study instruments that are independent of latent treatment resistance but remain associated with potential outcomes within resistance type. Known directional restrictions then yield outer bounds on the average treatment effect. With continuous variation, the treated and untreated local instrumental variable components bound diagonal marginal responses and hence the marginal treatment effect from above or below. With discrete variation, average potential outcomes are additionally assumed to move in a known direction with resistance, extending local response bounds to the full population. The analytical bounds are explicit and require neither copula specification nor functional set optimization; an optional refinement imposes all observed discrete outcome levels.",
+      "summary_zh": "【金融经济学】我们研究了这样一类工具变量：它们与潜在的治疗抵抗性无关，但在不同类型的抵抗性内部仍与潜在结果存在关联。已知的方向性限制为平均处理效应提供了上限和下限。在连续变异的情况下，经过处理的和未处理的局部工具变量成分会分别从上方或下方限制边际响应，从而界定边际处理效应的范围。在离散变异的情况下，还假设平均潜在结果会随着抵抗性的变化而朝某个已知方向变化，这使得局部响应的界限能够扩展到整个总体。这些分析界限是明确的，无需指定copula函数或进行函数集优化；作为一种可选的改进措施，可以纳入所有观察到的离散结果水平。。研究方法：工具变量、优化方法。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Managing AI risk: an insurance perspective",
+      "authors": [
+        "Ofelia Bonesini",
+        "Alessandro Doldi",
+        "Beatrice Ongarato"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-10",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.17089v1",
+      "cited_by_count": 0,
+      "abstract": "As artificial intelligence systems are increasingly being deployed in high-stakes settings, understanding how the risks associated with their use can be managed and transferred has become a key challenge. In this paper, we propose an insurance-theoretic framework for addressing AI risk through a Stackelberg game between an insurer and an insured agent. Both agents assess the risk carried by AI-dependent losses through convex risk measures. We establish general conditions for the existence of equilibria. We then apply our framework to an explicit model. For such a model, we explicitly characterize the optimal insurance coverage and operational choices. In addition, we examine how insurance and operational decisions shape the resulting arrangements through numerical examples.",
+      "summary_zh": "【风险管理与衍生品】随着人工智能系统越来越多地应用于高风险场景，如何管理和转移与其使用相关的风险已成为一个关键挑战。在本文中，我们提出了一个基于保险理论的框架，通过保险公司与被保险代理人之间的斯塔克伯格博弈（Stackelberg game）来应对人工智能风险。双方均使用凸风险度量来评估由人工智能引发的损失所带来的风险。我们确立了均衡存在的一般性条件，并将该框架应用于一个具体的模型。对于该模型，我们明确地描述了最优的保险覆盖范围和运营决策。此外，我们还通过数值示例探讨了保险和运营决策如何影响最终的安排。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "The Impact of Institutional Opening-Up on Firms’ Total Factor Productivity: Evidence from China’s Pilot Free Trade Zones",
+      "authors": [
+        "Yun-Xing Zhao"
+      ],
+      "venue": "Journal of Economics and Public Finance",
+      "published_date": "2026-12-08",
+      "doi_url": "https://doi.org/10.22158/jepf.v12n4p39",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297475553",
+      "cited_by_count": 0,
+      "abstract": "Advancing high-level opening-up and steadily expanding institutional opening-up in rules, regulations, management, and standards is a core issue in building a new system of an open economy in the new era. As a “testing ground” for institutional opening-up, pilot free trade zones (PFTZs) provide a distinctive institutional environment for improving firms’ total factor productivity (TFP). Treating the phased establishment of PFTZ pilots as a quasi-natural experiment, this study uses panel data for Chinese A-share listed firms on the Shanghai and Shenzhen stock exchanges and employs a staggered difference-in-differences (DID) model to examine the effect of institutional opening-up on firms’ TFP and its underlying mechanisms. We find that PFTZ pilots significantly increased the TFP of firms within the zones. This finding remains robust after replacing the TFP measure, lagging the explanatory variable by one period, excluding samples affected by the COVID-19 pandemic, and conducting parallel trend and placebo tests. Mechanism tests indicate that institutional opening-up promotes TFP growth through two channels: increasing firms’ sustainable growth capacity and alleviating firms’ financing constraints. Heterogeneity analysis shows that the productivity effect is concentrated in the eastern region, firms with strong risk resistance, and growth-stage and mature-stage firms, whereas firms in the central and western regions and Northeast China, as well as firms in the decline stage, have not yet benefited significantly. This study provides micro-level causal evidence on how institutional opening-up can promote high-quality firm development and offers policy implications for the differentiated expansion of PFTZs and the diffusion of institutional innovation.",
+      "summary_zh": "【资产定价】推进高水平对外开放，并在规则、法规、管理及标准等方面稳步扩大制度开放，是构建新时代开放型经济新体制的核心议题。作为制度开放的“试验场”，自由贸易试验区（PFTZs）为提升企业全要素生产率（TFP）提供了独特的制度环境。本研究将自由贸易试验区建设的阶段性进程视为一种准自然实验，利用上海证券交易所和深圳证券交易所A股上市公司的面板数据，采用分阶段差异-差异（DID）模型来分析制度开放对企业TFP的影响及其作用机制。研究发现，自由贸易试验区显著提升了区内企业的TFP。即使在更换TFP衡量指标、将解释变量滞后一期处理、排除受新冠肺炎疫情影响的样本，以及进行平行趋势检验和安慰剂检验后，这一结论依然成立。机制分析表明，制度开放通过两条途径促进TFP增长：一是增强企业的可持续发展能力，二是缓解企业的融资约束。异质性分析显示，生产率提升效应主要体现在东部地区、抗风险能力较强的企业，以及处于成长阶段和成熟阶段的企业；而中部和西部地区、东北地区的企业，以及处于衰退阶段的企业尚未显著受益。本研究提供了关于制度开放如何促进高质量企业发展的微观层面因果证据，并为自由贸易试验区的差异化布局及制度创新的推广提...。研究方法：双重差分、自然实验、面板数据、实验方法。",
+      "topics": [
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "THE EFFECT OF NPF, BOPO, AND FDR ON FINANCIAL STABILITY: EVIDENCE FROM ISLAMIC COMMERCIAL BANKS WITH VARYING BUSINESS MODELS IN INDONESIA (2020–2024)",
+      "authors": [
+        "Aminda Helfa",
+        "Rachmania Nurul Fitri Amijaya"
+      ],
+      "venue": "Airlangga International Journal of Islamic Economics and Finance",
+      "published_date": "2026-12-06",
+      "doi_url": "https://doi.org/10.20473/aijief.v9i02.89472",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297404272",
+      "cited_by_count": 0,
+      "abstract": "Economic fluctuations during the Covid-19 pandemic have significantly impacted the financial stability of Islamic Commercial Banks in Indonesia. This study investigates the influence of Non-Performing Financing (NPF), Operating Costs to Operating Income (BOPO), and Financing to Deposit Ratio (FDR) on the financial stability (Z-Score) of three Indonesian Islamic Commercial Banks selected through purposive sampling to represent distinct business models: Bank Muamalat Indonesia (an independent, pioneer Islamic bank), Bank Mega Syariah (a bank affiliated with a large conglomerate ecosystem), and Bank BTPN Syariah (a bank specializing in productive micro-financing). Using quarterly panel data from 2020–2024 (60 observations) and a Fixed Effects Model with cluster-robust standard errors (selected via the Chow and Hausman tests), the results at the 10% significance level show that NPF and FDR have a significant negative effect on Z-Score, while BOPO has no significant effect. These findings suggest that the financial stability of Islamic commercial banks is driven more by financing risk and liquidity management than by operational efficiency alone.\nKeywords: Financial Stability; Sharia Commercial Bank; NPF; BOPO; FDR.",
+      "summary_zh": "【银行与信贷】。论文标题：THE EFFECT OF NPF, BOPO, AND FDR ON FINANCIAL STABILITY: EVIDENCE FROM ISLAMIC COMMERCIAL BANKS WITH VARYING BUSINESS MODELS IN INDONESIA (2020–2024)。摘要概述：该研究围绕「Economics、Business」相关议题展开，属于银行与信贷方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：面板数据、固定效应。",
+      "topics": [
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Implementation of White Box Testing in Android Based Learning Media",
+      "authors": [
+        "Iwan Setiawan",
+        "Riza Kartina"
+      ],
+      "venue": "Jurnal Ilmiah Informatika dan Komputer",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.69533/informatech.volume3number2.691",
+      "openalex_url": "https://openalex.org/W7236015311",
+      "cited_by_count": 0,
+      "abstract": "This research is motivated by the fact that computer instruction at MTs Ishlahul Ummah remains conventional, which diminishes student motivation and comprehension. The research problem focuses on how to implement and test the logical structure of code within an Android-based learning tool. A qualitative descriptive approach was employed, utilizing observation, interviews, documentation, and a literature review. Additionally, White Box Testing specifically using 'flutter test' was applied to evaluate the application's core functions. The test results indicate that all testing phases successfully executed the sequences of source code statements across various program logic paths. Nevertheless, these findings require further evaluation to anticipate potential hidden logic errors that might arise under more complex conditions. The study concludes that the application of White Box Testing effectively verifies the validity of the program's internal code structure, rendering this Android-based learning tool a suitable resource for supporting interactive computer education for students.",
+      "summary_zh": "【金融经济学】本研究的动机在于：Ishlahul Ummah师范学校的计算机教学方法仍然较为传统，这降低了学生的学习积极性和理解能力。研究的核心问题在于如何在一个基于Android的学习工具中实现并测试代码的逻辑结构。研究采用了定性描述方法，包括观察、访谈、文档记录以及文献综述。此外，还特别应用了“Flutter测试”这种白盒测试技术来评估该应用程序的核心功能。测试结果显示，所有测试阶段均成功执行了各种程序逻辑路径中的源代码语句序列。然而，这些发现仍需进一步评估，以预测在更复杂条件下可能出现的潜在逻辑错误。研究结论认为，白盒测试的有效应用验证了程序内部代码结构的正确性，使得这款基于Android的学习工具成为支持学生互动式计算机教育的合适工具。。",
+      "topics": [
+        "Computer science",
+        "White-box testing",
+        "White box",
+        "Rendering (computer graphics)",
+        "Source code"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Enacted New York City Local Law Lowers the Personal Income Tax Credit on the Proportionate Share of the Unincorporated Business Tax Credit for Certain High-Income Resident Taxpayers",
+      "authors": [
+        "Mark H. Levin"
+      ],
+      "venue": "CPA Publisher",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.67283/cpapub-ac1668f8",
+      "openalex_url": "https://openalex.org/W7239751613",
+      "cited_by_count": 0,
+      "abstract": "New York City Local Law No. 133 of 2026 reduces the personal income tax credit available to certain city residents for their share of the Unincorporated Business Tax (UBT) paid by their businesses. Effective for taxable years beginning on or after January 1, 2026, the law phases the credit down from 23% as city taxable income rises above $1 million, reaching 15% at $1.25 million. This article explains the revised credit calculation, illustrates its effect at different income levels, and examines how retroactive application may affect 2026 estimated tax payments. It also considers related residency issues for taxpayers who maintain a New York City residence and claim nonresident status.",
+      "summary_zh": "【银行与信贷】2026年纽约市地方法规第133号降低了某些城市居民可享受的个人所得税抵免额度，这些抵免额度与他们所在企业缴纳的非公司制企业税（UBT）有关。该法规自2026年1月1日起生效，随着城市应税收入的增加，个人所得税抵免比例逐步下调：当应税收入超过100万美元时，抵免比例从23%降至15%；当应税收入达到125万美元时，抵免比例进一步降至15%。本文详细解释了修订后的抵免计算方法，分析了该法规在不同收入水平下的实际影响，并探讨了追溯适用对该年度预估税款的影响。同时，文章还涉及了那些在纽约市拥有住所但仍申报非居民身份的纳税人的相关居住问题。。",
+      "topics": [
+        "Taxable income",
+        "State income tax",
+        "Business",
+        "Income tax",
+        "Tax credit"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Classification of Skipjack Tuna (Katsuwonus Pelamis) Freshness Quality Using Gray Level Co-Occurrence Matrix Texture Features and K-Nearest Neighbor on Digital Images",
+      "authors": [
+        "Sunarto Taliki",
+        "Sudirman Melangi",
+        "Kartika Chandra Pelangi",
+        "Moh. Effendi Lasulika",
+        "Zulfrianto Yusrin Lamasigi"
+      ],
+      "venue": "Jurnal Ilmiah Informatika dan Komputer",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.69533/informatech.volume3number2.775",
+      "openalex_url": "https://openalex.org/W7243351767",
+      "cited_by_count": 0,
+      "abstract": "This study examines the use of digital image texture to distinguish fresh and rotten skipjack tuna (Katsuwonus pelamis). The experiments documented in the source study used 90 training images (45 per class) and ten test images (five per class). The implemented workflow comprises grayscale conversion, Gaussian smoothing, Otsu thresholding, region extraction, Gray Level Co-Occurrence Matrix (GLCM) descriptors and K-Nearest Neighbor (KNN) classification. Eight reported parameter configurations yielded accuracies of 40–80%, calculated as the proportion of correctly classified test images. The highest observed accuracy was 80% (8/10) at K = 4, a direction of 90° and a distance of four pixels; the lowest was 40% (4/10) at K = 2, 90° and two pixels. Repeated testing and independent validation were not documented. The findings suggest preliminary feasibility, but the small test set, uncertain specimen independence and segmentation difficulties preclude conclusions about practical reliability.",
+      "summary_zh": "【金融科技】本研究探讨了利用数字图像纹理来区分新鲜和腐烂的鲣鱼（Katsuwonus pelamis）的方法。原始研究中使用的实验数据包括90张训练图像（每类45张）和10张测试图像（每类5张）。所采用的处理流程包括灰度转换、高斯平滑处理、Otsu阈值分割、区域提取、灰度共生矩阵（GLCM）特征提取以及K近邻（KNN）分类算法。通过测试不同参数组合，准确率范围为40%至80%，该准确率是指正确分类的测试图像所占的比例。其中，当K值为4、方向为90°、距离为4像素时，准确率最高，达到80%（10张测试图像中有8张正确分类）；而当K值为2、方向为90°、距离为2像素时，准确率最低，仅为40%（10张测试图像中有4张正确分类）。研究中未提及重复测试和独立验证的过程。研究结果表明该方法在理论上是可行的，但由于测试样本数量较少、样本之间的独立性难以保证以及分割过程中存在困难，因此目前尚无法对其实际应用可靠性做出明确结论。。研究方法：实验方法。",
+      "topics": [
+        "Artificial intelligence",
+        "Grayscale",
+        "Co-occurrence matrix",
+        "Pattern recognition (psychology)",
+        "Mathematics"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Capital Structure as a Bridge: ESG, Liquidity, and Size in Relation to the Value of Energy Firms",
+      "authors": [
+        "Sindi Nurfitriya",
+        "Nora Ria Retnasih"
+      ],
+      "venue": "Jurilma",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.69533/jurilma.volume3number2.765",
+      "openalex_url": "https://openalex.org/W7244080653",
+      "cited_by_count": 0,
+      "abstract": "Energy company value fluctuates because of its dependence on commodity prices and growing sustainability demands; however, findings on the determinants of this value remain inconsistent. This study examines how ESG disclosure, liquidity, and firm size affect value. The study also examines how ESG disclosure, liquidity, and firm size affect value indirectly through capital structure. Liquidity and firm size negatively affect capital structure; firm size also negatively affects firm value, while liquidity has no significant direct effect. This resulted in 105 observations, which were chosen using sampling. The analysis uses a two-equation panel data regression model and the Sobel test. The results indicate that ESG disclosure has no effect on capital structure or on value. Capital structure also does not link ESG disclosure to firm value. Capital structure affects firm value and helps explain the impact of both liquidity and firm size. These findings suggest that disclosure volume alone does not confer advantages such as easier access to financing or higher valuations from creditors and investors. Therefore, companies must ensure their debt matches their cash flow. They have to maintain liquidity. They have to use their assets as efficiently as possible. At the same time, investors, creditors, and regulators must ensure sustainability reports provide reliable information. They have to ensure these reports are similar to companies' financial reports.",
+      "summary_zh": "【公司金融】能源公司的价值会因其对商品价格的依赖以及日益增长的可持续性要求而波动；然而，关于影响其价值因素的研究结果并不一致。本研究探讨了环境、社会和治理（ESG）信息披露、流动性以及公司规模如何影响公司价值，同时也分析了这些因素如何通过资本结构间接影响公司价值。研究发现，流动性和公司规模会对资本结构产生负面影响，而公司规模也会对公司价值产生负面影响，但流动性本身对价值没有显著的直接影响。研究共选取了105个观测样本，并采用了双方程面板数据回归模型及Sobel检验进行分析。结果表明，ESG信息披露对资本结构或公司价值均无显著影响；资本结构也无法将ESG信息披露与公司价值直接联系起来。资本结构实际上会影响公司价值，并有助于解释流动性和公司规模对公司价值的综合影响。这些发现表明，仅靠信息披露本身并不能为公司带来诸如更便捷的融资渠道或更高的估值等优势。因此，企业必须确保其债务规模与现金流相匹配，保持良好的流动性，并尽可能高效地利用资产。同时，投资者、债权人和监管机构也应确保可持续性报告提供可靠的信息，并确保这些报告与公司财务报表保持一致。。研究方法：面板数据、回归分析。",
+      "topics": [
+        "Capital structure",
+        "Market liquidity",
+        "Panel data",
+        "Enterprise value",
+        "Business"
+      ],
+      "source": "openalex"
+    }
+  ]
+}
