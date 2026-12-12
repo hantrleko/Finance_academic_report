@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-12",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、金融科技（1 篇）、国际贸易（1 篇）。方法上以调查数据、实验方法为主。来源分布：arXiv（4 篇）、OpenAlex（3 篇）、SSRN（3 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Fuel Subsidy Law and Budgetary Resilience to Geopolitical Oil Shocks in Nigeria, Ghana and Senegal",
+      "authors": [
+        "Muhammad Auwal Sule"
+      ],
+      "venue": "Legal Systems Justice and Governance in Contemporary Society",
+      "published_date": "2026-12-12",
+      "doi_url": "https://doi.org/10.52909/lsjg.v1i4.435",
+      "openalex_url": "https://openalex.org/W7224766009",
+      "cited_by_count": 0,
+      "abstract": "Purpose: This study examines how geopolitical oil price shocks, particularly the Russia and Ukraine war and the 2026 United States and Iran conflict, affect fuel subsidy law, domestic energy pricing and budgetary resilience in Nigeria, Ghana and Senegal. \nResearch methodology: A qualitative documentary design was adopted. Petroleum legislation, pricing regulations, budget information, official government statements, IMF country assessments and international energy market reports were analysed thematically around legal authority, price transmission, fiscal consequences and social protection. \nResults: The three countries distribute the same external shock in different ways. Nigeria has moved towards market pricing under the Petroleum Industry Act 2021, yet the expected subsidy savings have not fully reached the budget. Ghana applies a prescribed pricing formula but still introduced a temporary price intervention in 2026. Senegal retains administrative price ceilings and estimated that energy subsidies could have reached CFAF 1,069 billion in 2026 without price adjustment, compared with CFAF 250 billion in the approved budget. \nConclusions: Open ended fuel subsidies tend to convert temporary geopolitical shocks into lasting fiscal liabilities. Legally transparent, fiscally bounded and socially targeted interventions provide a more resilient path for all three countries. \nLimitations: The study relies on secondary documents and does not include interviews, household surveys or econometric estimation. The 2026 shock was still unfolding during the analysis. \nContributions: The article proposes a comparative legal and fiscal framework built on fiscal ceilings, activation thresholds, sunset clauses, targeted social transfers and regional coordination within ECOWAS.",
+      "summary_zh": "【金融经济学】**研究目的**：本研究探讨地缘政治因素引发的油价波动（尤其是俄罗斯与乌克兰战争以及2026年美国与伊朗的冲突）对尼日利亚、加纳和塞内加尔的燃料补贴政策、国内能源定价体系及财政抵御能力的影响。  \n\n**研究方法**：采用定性文献分析方法，重点分析了石油相关法律法规、价格调控措施、预算数据、政府官方声明、国际货币基金组织（IMF）的国家评估报告以及国际能源市场报告，从法律授权、价格传导机制、财政影响和社会保障等方面进行系统梳理。  \n\n**研究结果**：三国在应对相同的外部冲击时采取了不同的措施：  \n- 尼日利亚依据《2021年石油工业法》逐步推进市场化定价机制，但预期的补贴削减效果尚未完全体现在预算中；  \n- 加纳虽然实施了固定的价格公式，但在2026年仍采取了临时价格干预措施；  \n- 塞内加尔继续维持行政价格上限，据估计若不调整价格，2026年的能源补贴支出可能高达10690亿西非法郎（CFAF），而预算中仅安排了2500亿西非法郎的补贴资金。  \n\n**研究结论**：无限制的燃料补贴容易导致地缘政治冲击转化为长期的财政负担。具有法律透明度、财政约束力且目标明确的干预措...。研究方法：调查数据。",
+      "topics": [
+        "Subsidy",
+        "Geopolitics",
+        "Economics",
+        "Energy subsidies",
+        "Shock (circulatory)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Traditional Agro-Based Markets and Rural Economic Transformation: A Case Study of Bangladesh's Largest Date Molasses Market",
+      "authors": [
+        "Md. Rezaul"
+      ],
+      "venue": "British Journal of Arts and Humanities",
+      "published_date": "2026-12-12",
+      "doi_url": "https://doi.org/10.34104/bjah.02609100918",
+      "openalex_url": "https://openalex.org/W7242580784",
+      "cited_by_count": 0,
+      "abstract": "The agro-based marketplaces are traditional marketplaces that integrate the rural production with the economy by organizing the processing, transport, trading, and consumption of the products. The study examines the date molasses market at Sarojganj in Chuadanga, south of Bangladesh, which has been reported in published studies as the country's largest date molasses market. It examines the role of the market in supporting rural development through aggregation, seasonal jobs, value chain coordination, linkages to faraway customers, etc. The study adopts a qualitative document-based case-study approach based on a literature search of previous studies on Sarojganj, cultivation of date palm, rural livelihood and value chain development without conducting new interview or observation. Based on the available information, Sarojganj is not only a point of sale but also a chain where the tree owners, date-palm tappers (gachis), processors, intermediates, distributors, transportation providers, and retailers are involved. The volume estimates published for the five previous seasons (2017-2018 to 2021-2022) indicate a lot of movement, but also volatility. Some of the challenges include reduced productive palms, lack of trained tappers, unequal bargaining power, adulteration issues, seasonal fluctuations and few public pricing and household benefits data. The report argues that expansion of markets is not sufficient for inclusive development. Tree regeneration, more equitable and transparent trading, cost-effective food-safety standards, appropriate food storage and handling, producer organisation and reliable market information are all required for more long-term profits. The narrative illustrates the potential of traditional markets to be a locally-based, but outward-looking, organisation in rural Bangladesh.",
+      "summary_zh": "【金融经济学】基于农业的市场是一种传统市场形式，它通过组织产品的加工、运输、交易和消费，将农村生产与经济体系紧密联系在一起。本研究聚焦于孟加拉国南部楚阿丹加地区（Chuadanga）的萨罗杰甘杰（Sarojganj）枣蜜市场，该市场在已发表的研究中被认定为该国最大的枣蜜交易中心。研究探讨了该市场在推动农村发展方面的作用，包括通过集中采购促进农产品流通、创造季节性就业机会、协调产业链各环节、以及与远方客户的联系等。研究采用了定性文献分析的方法，基于以往关于萨罗杰甘杰、枣椰树种植、农村生计及产业链发展的研究成果，而未进行新的访谈或实地观察。根据现有资料，萨罗杰甘杰不仅是一个简单的销售场所，更是一个涉及枣椰树所有者、采蜜工人（gachis）、加工商、中间商、分销商、运输商和零售商等多方主体的复杂产业链。过去五个销售季节（2017-2018至2021-2022年）的销量数据显示市场交易活跃，但同时也存在价格波动较大的问题。研究指出的挑战包括枣椰树产量下降、采蜜工人缺乏专业培训、买卖双方议价能力不平等、产品掺假现象以及相关数据（如公共定价信息、农户收益数据）的匮乏。报告认为，仅依靠市场扩张不足以实现包容...。",
+      "topics": [
+        "Livelihood",
+        "Consumption (sociology)",
+        "Production (economics)",
+        "Business",
+        "Value (mathematics)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Cryptocurrency–Technology Subsector Linkages in Asia-Pacific: Quantile Evidence on Post-COVID Regime Reconfiguration",
+      "authors": [
+        "Keng Fei Low",
+        "Shahrin Saaid Bin Shaharuddin",
+        "Mohd Edil Abd Sukor"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.2139/ssrn.7398353",
+      "openalex_url": "https://openalex.org/W7207865728",
+      "cited_by_count": 0,
+      "abstract": "This study examines whether cryptocurrency–technology-subsector linkages in Asia-Pacific are reconfigured across Pre-COVID, COVID, and Post-COVID historical regimes. Focusing on software, hardware, and semiconductor returns, the analysis applies quantile regression and pairwise bootstrap regime-difference tests to assess whether cryptocurrency associations differ across return states and market environments. The results indicate that these linkages are regime-sensitive, subsector-specific, and distributionally heterogeneous. The strongest evidence appears in the Post-COVID period, suggesting reconfiguration rather than a simple return to pre-pandemic association structures. Bitcoin-return associations become more adverse in several Post-COVID lower and median technology-return states, whereas Ethereum exhibits more supportive associations across selected subsectors. Bitcoin trading-volume growth is generally less favourable, consistent with a trading-intensity signal that may reflect liquidity pressure, speculative turnover, or capital rotation rather than benign digital-asset expansion. Software shows the clearest post-pandemic reconfiguration, hardware displays a more fragile and channel-specific profile, and semiconductors exhibit a filtered pattern shaped by industrial-cycle and supply-chain-sensitive exposure. The study contributes to cryptocurrency–equity research by showing that cryptocurrency variables should be interpreted as regime-sensitive portfolio-risk signals whose implications depend on technology subsector, return-state location, and historical market environment.",
+      "summary_zh": "【金融科技】本研究探讨了亚太地区加密货币与技术子行业之间的关联关系在疫情前、疫情期间及疫情后三个历史阶段是否发生了变化。通过分析软件、硬件和半导体行业的收益数据，研究者运用分位数回归及成对自举法（pairwise bootstrap）来评估这些关联关系在不同收益状态和市场环境下的差异。研究结果表明，这些关联关系具有制度敏感性、子行业特异性，并存在显著的分布差异。其中，疫情后的变化最为显著，表明相关关系并非简单地恢复到疫情前的状态。在疫情后某些技术收益较低或处于中位水平的子行业中，比特币的收益表现更为不利；而以太坊在部分子行业中的收益表现则较为稳健。比特币的交易量增长趋势普遍不理想，这可能反映了流动性压力、投机行为或资本流动的变化，而非数字资产市场的良性发展。软件行业在疫情后展现出最明显的关联关系重构；硬件行业的关联关系较为脆弱，且受特定市场渠道的影响；半导体行业的关联模式则受到经济周期和供应链因素的制约。该研究为加密货币与股票市场的相关性研究提供了新的见解，指出加密货币指标应被视为受制度因素影响的组合风险信号，其具体含义取决于技术子行业、收益状态以及历史市场环境。。研究方法：回归分析。",
+      "topics": [
+        "Econometrics",
+        "Economics",
+        "Quantile",
+        "Cryptocurrency",
+        "Quantile regression"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation",
+      "authors": [
+        "Chun Liu",
+        "Wei Hao",
+        "Huo Zheng Xiang",
+        "Huang Gao Shuang",
+        "Zhu Lin Lin"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-10",
+      "doi_url": "https://doi.org/10.2139/ssrn.7541394",
+      "openalex_url": "https://openalex.org/W7214766087",
+      "cited_by_count": 0,
+      "abstract": "Image geolocation aims to infer the geographic location of an image by exploiting visual and semantic cues embedded in the scene. Recent advances in large vision-language models (LVLMs) have enabled generative geolocation through multimodal understanding and textual reasoning. However, existing LVLM-based approaches optimize location predictions solely at the output level, lacking explicit mechanisms to shape latent representations according to the continuous and hierarchical structure of geographic space. This may lead to geographically inconsistent feature distributions, where spatially close locations are not necessarily represented nearby in the latent space. To address this issue, we propose GeoSACRL, a spatially-aware contrastive representation learning framework that aligns LVLM latent representations with real-world geography for image geolocation. GeoSACRL integrates two key components: a geographic contrastive learning module and a topology-aware GRPO optimization strategy. The former explicitly structures LVLM representations by introducing distance-aware soft supervision and reward-aware representation weighting, encouraging the latent space to preserve real-world geographic relationships. The latter further optimizes structured localization outputs via a composite reward function that integrates format consistency, administrative hierarchy, and continuous spatial distance feedback, providing coarse-to-fine supervision for geographic prediction. Together, the two components jointly enhance both latent geographic consistency and output-level localization accuracy. Extensive experiments on three benchmarks, including IM2GPS3K, YFCC4K, and MP16-Reason-Test, demonstrate that GeoSACRL consistently outperforms retrieval-free and SFT-based baselines. Further analysis verifies that the learned latent representations exhibit stronger alignment with real-world geographic distances, confirming the effectiveness of explicitly incorporating spatial topology into LVLM-based geolocation. The code will be posted at:\\url{https://github.com/littlecattt/GeoSACRL.git}",
+      "summary_zh": "【金融经济学】。论文标题：Spatially-Aware Contrastive Representation Learning for Robust LVLM-Based Image Geolocation。摘要概述：该研究围绕「Geolocation、Computer science、Artificial intelligence」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：实验方法、优化方法。",
+      "topics": [
+        "Geolocation",
+        "Computer science",
+        "Artificial intelligence",
+        "Representation (politics)",
+        "Feature learning"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Coarse Learning in Markov Decision Problems",
+      "authors": [
+        "Aviman Satpathy"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-10",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.17088v1",
+      "cited_by_count": 0,
+      "abstract": "We study coarse Q-learning in finite communicating Markov decision processes. A decision maker partitions state-action pairs into similarity classes and updates the chosen class's valuation using its realized reward and the discounted continuation value she assigns to the next menu. Her stochastic choices shape both the observations she pools today and the states she learns from tomorrow. We derive continuous-time dynamics for valuations and class visit frequencies. Their steady states are precisely the smooth Markov valuation equilibria, which exist at every finite sensitivity. In equilibrium, valuations guide choices, and each valuation equals the expected dynamic payoff conditional on choosing its class under the stationary state distribution those choices induce. As exploration vanishes, a rarely chosen class is assessed where the combined rarity of reaching a state and choosing the class is lowest. This can sustain both adoption and non-adoption of a profitable technology, since infrequent trials primarily reveal what the technology pays a novice. Under self-correcting feedback, as when overtime improves the performance of subsequent regular shifts, learning converges almost surely to a unique equilibrium. In a three-state economy, learning can instead approach a cycle almost surely despite a unique equilibrium. Greater patience can lower long-run reward and, in a two-state job market, destabilize a unique equilibrium and give rise to an attracting cycle. Even when the coarse representation admits the Bellman-optimal policy, learning with a more informative diagnostic can worsen patient outcomes by concentrating home visits on patients already in a flare, and a public benchmark can become less informative about the skills LLMs bring to training as an AI lab learns to fine-tune to it.",
+      "summary_zh": "【金融经济学】我们研究了在有限通信马尔可夫决策过程中的粗粒度Q学习机制。决策者将状态-动作对划分为不同的相似性类别，并根据实际获得的奖励以及其为下一个选项分配的折现延续价值来更新所选类别的估值。其随机选择不仅决定了当前可观察到的数据，也影响了未来能够学习到的状态。我们推导出了估值和类别访问频率的连续时间动态模型；这些模型的稳态正是所谓的“平滑马尔可夫估值均衡”，且在任何有限的敏感性水平下都存在。在均衡状态下，估值会指导决策行为，每个估值都等于在相应状态分布下选择该类别时预期的动态收益。随着探索行为的减少，决策者会倾向于评估那些被较少选择的类别——因为达到该状态以及选择该类别的难度都相对较低。这种机制既可能导致某种有利可图的技术被采纳，也可能导致其被放弃；因为较少的尝试次数主要揭示了该技术对新手而言的实际价值。在具有自我纠正机制的情况下（例如，加班能够提升后续常规工作的绩效），学习过程几乎必然会收敛到一个唯一的均衡状态。然而，在包含三个状态的经济环境中，即使存在唯一均衡，学习过程也可能趋向于形成一个循环。过高的耐心水平可能会降低长期收益；而在包含两个状态的工作市场中，这种耐心反而可能破坏原有的均...。研究方法：随机过程、均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Social influence and collective wisdom in sequential estimation",
+      "authors": [
+        "Marina Kontalexi",
+        "Alexandros Gelastopoulos",
+        "Pantelis P. Analytis"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-10",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.17048v1",
+      "cited_by_count": 0,
+      "abstract": "Social influence is widely believed to undermine collective wisdom in sequential decision making, yet so far we lack a theoretical account of when it does so in estimation settings. Here, we develop a general framework for studying how the aggregate signal shown to people affects the accumulation of collective wisdom in sequential estimation. We prove that social systems displaying the mean of previous responses converge to a unique equilibrium, and collective performance is no worse than if people answered independently. By contrast, social systems displaying the median are path-dependent with a continuum of possible equilibria, the size of which depends only on the proportion of people who copy the signal. We test a set of new predictions for social systems displaying the median using data from a large-scale experiment on crowd wisdom covering 399 estimation tasks. We find that in settings where many people copy the observed median, the social system converges quickly to an equilibrium response and collective performance deteriorates substantially compared with independent responses. We then propose a simple correction that preserves both the social signal and collective performance, namely excluding from the displayed signal the responses of people who simply copied the signal. Our framework allows for arbitrary continuous rules by which people combine their own belief with the social signal and can be extended to other aggregation metrics.",
+      "summary_zh": "【金融经济学】社会影响普遍被认为会削弱人们在序列决策中的集体智慧，然而到目前为止，我们尚缺乏关于在估计情境中这种影响具体何时发生的理论解释。在此，我们构建了一个通用框架，用于研究向人们展示的汇总信号如何影响集体智慧在序列估计过程中的积累。我们证明了：当社会系统展示先前回答的平均值时，系统会收敛到一个唯一的平衡状态，且集体表现不会比人们独立作答时更差。相比之下，当社会系统展示中位数时，其表现具有路径依赖性，可能存在多个平衡状态，这些平衡状态的数量仅取决于模仿该信号的人的比例。我们利用一项涵盖399项估计任务的大规模群体智慧实验数据，验证了这一框架中关于中位数展示情况的一系列新预测。研究发现，在许多人都模仿观察到的中位数的情境下，社会系统会迅速收敛到一个平衡状态，而集体表现相较于独立作答时显著下降。为此，我们提出了一种简单的修正方法：从展示的信号中剔除那些仅仅模仿信号的人的回答。我们的框架允许人们根据任意连续的规则将个人信念与社会信号相结合，并且可以扩展到其他类型的汇总指标分析中。。研究方法：实验方法、均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Living tariff tool for gig workers: A cross-state and cross-sector analysis in India",
+      "authors": [
+        "J. S. Bhagavathi",
+        "Jisha S. Kumar"
+      ],
+      "venue": "Journal of Accounting, Finance, Economics, and Social Sciences",
+      "published_date": "2026-12-05",
+      "doi_url": "https://doi.org/10.62458/jafess11jbk23",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297334322",
+      "cited_by_count": 0,
+      "abstract": "Purpose: This study examines whether minimum hourly living tariffs for gig workers differ significantly across Indian regions and gig sectors.\nMethodology: The study randomly selected five regions in India from the 2024 e-Shram registration tiers. Descriptive statistics and one-way ANOVA were used to analyze WageIndicator India Living Tariff data (INR/hour) across the delivery (low-skilled), ride-hailing (medium-skilled), and freelancing (high-skilled) sectors.\nFindings: Regional tariff gaps were small. High dispersion in delivery (M = 281.19–285.88; SD = 94.35–94.91) and ride-hailing (M = 316.15–318.91; SD = 50.31), driven by vehicle and role differences, yielded non-significant inter-state variation (F(4, 15) = 0.002, p > 0.999; F(4, 10) = 0.0017, p > 0.999; H1, H3 unsupported). Conversely, freelancers (M = 143.56–146.08; SD = 1.10–1.16) showed minimal dispersion, revealing a significant regional difference (F(4, 15) = 3.68, p = 0.028; H2 supported), with the lowest value in Madhya Pradesh.\nImplications: States should establish gig-worker welfare boards, regional living-wage benchmarks (especially for freelancers), localized e-Shram drives, and portable social security. Platforms should adopt asset-adjusted rate cards that separate pay from vehicle expenses, set floors for idle time, and establish baseline freelance rates.\nOriginality: Combining e-Shram stratification with WageIndicator benchmarks delivers a cross-state, skill-stratified evaluation that goes beyond national averages and single-city studies.\nLimitations and Directions for future research: Limited to five regions, 11 roles, and secondary data, future studies should cover all regions of India, more sectors, and empirical field data.",
+      "summary_zh": "【国际贸易】**目的：** 本研究探讨印度不同地区及不同零工行业中的最低小时生活费用是否存在显著差异。\n\n**方法论：** 从2024年的e-Shram注册层级中随机选取了五个印度地区，利用描述性统计方法和单因素方差分析（one-way ANOVA）来分析WageIndicator India提供的生活费用数据（单位：印度卢比/小时），涵盖配送（低技能）、网约车（中等技能）和自由职业（高技能）三个行业。\n\n**研究结果：** 地区间的费用差异较小。配送行业（平均值：281.19–285.88印度卢比/小时；标准差：94.35–94.91印度卢比）和网约车行业（平均值：316.15–318.91印度卢比/小时；标准差：50.31印度卢比）的费用分散度较高，这种差异主要由车辆类型和岗位性质引起，因此各州之间的费用差异不显著（F(4, 15) = 0.002, p > 0.999；F(4, 10) = 0.0017, p > 0.999；H1、H3假设不成立）。相比之下，自由职业者的费用分散度较低（平均值：143.56–146.08印度卢比/小时；标准差：1.10–1.16印度卢比），显示出显著的...。",
+      "topics": [
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Determinants of foreign direct investment in an oil-rich host country: A short-run and long-run approach for Nigeria",
+      "authors": [
+        "Abdulaziz Abubakar Galadima",
+        "Usman Zanna",
+        "Tijjani Adam Waziri",
+        "Bilkisu Auwal Zigau"
+      ],
+      "venue": "Computational Finance & Economics",
+      "published_date": "2026-12-06",
+      "doi_url": "https://doi.org/10.68171/j.cofeco.2026.29",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297341178",
+      "cited_by_count": 0,
+      "abstract": "This study examines the determinants of foreign direct investment (FDI) inflows in Nigeria from 1981 to 2023 using annual time-series data. It estimates linear ARDL and error-correction models, NARDL asymmetry specifications, and FMOLS/DOLS robustness estimates, alongside unit-root and structural-break analyses and sub-period comparisons. The results indicate that oil-price movements, inflation and exchange-rate changes are associated with short-run FDI dynamics, while market size, infrastructure, institutional quality and trade openness are important long-run correlates. NARDL estimates suggest that negative oil-price movements are associated with larger adverse FDI responses than positive movements are associated with gains. The analysis uses aggregate FDI inflows and therefore cannot identify sector-specific investment or establish that inflows represent diversification away from extractive activities. In addition, the baseline model does not estimate interaction effects between oil prices and institutional or macroeconomic variables. The findings are interpreted as conditional associations rather than definitive causal effects. The study underscores the importance of strengthening structural conditions and managing commodity-price exposure to support sustained foreign investment.",
+      "summary_zh": "【金融经济学】本研究利用1981年至2023年的年度时间序列数据，探讨了尼日利亚外国直接投资（FDI）流入的决定因素。研究采用了线性ARDL模型、误差修正模型（NARDL模型）、FMOLS/DOLS方法进行稳健性检验，并结合单位根检验和结构突变分析以及子时期比较。研究结果表明，油价波动、通货膨胀和汇率变化对短期FDI流动具有显著影响，而市场规模、基础设施质量、制度环境以及贸易开放度则是长期影响FDI的重要因素。NARDL模型的分析显示，油价下跌对FDI的负面影响大于油价上涨带来的正面影响。由于本研究使用的是总体FDI流入数据，因此无法识别特定行业的投资流向，也无法确定FDI流入是否代表了从资源开采行业向其他行业的多元化转移。此外，基线模型未考虑油价与制度变量或宏观经济变量之间的交互作用。研究结果应被视为条件性关联，而非确定的因果关系。研究强调了改善基础设施条件和管理商品价格风险对于吸引和维持外国投资的重要性。。",
+      "topics": [
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Enhancing Natural Rubber Production in the District of Karbi Anglong through Innovative Cultivation Techniques and Climate-Resilient Practices",
+      "authors": [
+        "Ferdowsi Kawchar",
+        "Parbin Sultana"
+      ],
+      "venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
+      "published_date": "2026-12-12",
+      "doi_url": "https://doi.org/10.51583/ijltemas.2026.151100137",
+      "openalex_url": "https://openalex.org/W7244406647",
+      "cited_by_count": 0,
+      "abstract": "Natural rubber from Hevea brasiliensis underpins tyre, healthcare, and manufacturing industries, yet India produces only about 63% of the 1.43 million tonnes it consumes. This study examines how innovative cultivation techniques and climate-resilient practices can raise rubber productivity in Karbi Anglong, a hilly, non-traditional growing district of Assam. A desk-based, comparative mixed-methods design combined a structured literature synthesis with analysis of official statistics, satellite-based inventories, and published agronomic trials; no primary field trials or grower surveys were conducted. Derived indicators show that India’s average yield fell from 1,796 to 1,482 kg/ha between 2005–06 and 2022–23 (about 1.1% a year) while tappable area expanded by 66%. Assam’s 2022–23 yield per tapped hectare (about 1,313 kg) was 11.4% below the national average, and Karbi Anglong held 22.9% of Assam’s mapped plantations and 24.4% of its suitable wasteland, or 6,052 hectares. Winter cold depressed yields by 8–40% across clones in north-east India. Evidence supports cold-tolerant clone selection, intercropping during immaturity, moisture conservation, remote-sensing-guided planning, and extension services. An illustrative scenario suggests that planting the mapped wasteland could add roughly 8,000–9,000 tonnes annually at full tapping, but sensitivity analysis shows that output falls to about 5,300–6,900 tonnes at the tapped shares observed in Assam and nationally, and that gross field value ranges from about INR 0.8 to 2.2 billion across the yields, tapped shares, and prices tested. Realising these gains depends on land governance under the Sixth Schedule, credit and market access, price stability, and biosecurity. Coordinated capacity building, targeted incentives, farmer extension support, biosecurity vigilance, and long-term replicated field research, supported by grower surveys and cost–benefit analysis, on cold-tolerant clones, moisture conservation, and intercropping systems are recommended.",
+      "summary_zh": "【绿色金融与可持续发展】巴西橡胶树（Hevea brasiliensis）所产的天然橡胶是轮胎、医疗保健和制造业的重要原料，然而印度仅生产了其国内消耗量（143万吨）的约63%。本研究探讨了在阿萨姆邦（Assam）的卡比安格朗（Karbi Anglong）地区——一个地形崎岖、非传统的橡胶种植区——如何通过创新的种植技术和适应气候变化的措施来提高橡胶产量。研究采用了基于文献的综合分析、官方统计数据、卫星监测结果以及已发表的农学试验等混合方法，但未进行实地试验或对种植者进行调查。数据显示，2005-2006年度至2022-2023年度期间，印度的平均橡胶产量从每公顷1,796公斤下降至1,482公斤（年降幅约为1.1%），尽管可采割面积增加了66%。2022-2023年度，阿萨姆邦的橡胶产量（每公顷约1,313公斤）比全国平均水平低11.4%；卡比安格朗地区占阿萨姆邦橡胶种植面积的22.9%，以及适宜种植橡胶的荒地的24.4%（共计6,052公顷）。在印度东北部地区，冬季低温导致橡胶产量减少了8%至40%。研究结果表明，选择耐寒橡胶品种、在橡胶树未成熟期间进行间作、实施水分保持措施、利用遥感技术进行规划以...。研究方法：调查数据。",
+      "topics": [
+        "Hectare",
+        "Agricultural economics",
+        "Production (economics)",
+        "Productivity",
+        "Yield (engineering)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Structural Macroeconomics with AI Agents",
+      "authors": [
+        "Antonio Coppola",
+        "Andreas Schaab"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-08",
+      "doi_url": "https://doi.org/10.2139/ssrn.7067438",
+      "openalex_url": "https://openalex.org/W7171647176",
+      "cited_by_count": 0,
+      "abstract": "We propose a method for simulating structural macroeconomic models in which the rational expectations decision rule is replaced by the forward pass of a large language model. Holding the economic environment fixed—the same states, information, budget constraints, and feasibility conditions—we substitute the optimizing policy of a rational household with that of a frozen, pre-trained language model, which we call an AI agent, inside a canonical incomplete markets, life-cycle model of consumption and saving. Benchmarked against the model's own rational-expectations solution, frontier language models jointly reproduce a range of empirical consumption puzzles that the rational benchmark misses: a marginal propensity to consume that is large and declines with the size of the income shock, excess sensitivity of consumption to anticipated income changes, a discrete drop in spending at the exhaustion of unemployment benefits, and a failure to smooth consumption across the retirement income drop. Each of these regularities has separately motivated a tuned departure from the rational benchmark; AI agents match them simultaneously in a single calibrated economy, with no parameter fit to any of them. Because the two benchmarks face an identical environment and differ only in the decision rule, the gap between them captures the behavioral content of replacing optimization with a language model. Decomposing this gap, we find that it does not reflect distorted beliefs but rather a failure to act on them: a cognitive wedge between beliefs and actions.",
+      "summary_zh": "【劳动经济学】我们提出了一种模拟结构化宏观经济模型的方法，在该方法中，理性预期决策规则被大型语言模型的预测功能所替代。在保持经济环境不变的情况下（即相同的状态、信息、预算约束和可行性条件），我们将理性家庭的优化决策行为替换为预先训练好的语言模型的决策行为，这种语言模型被我们称为“AI代理”。该模型基于一个标准的不完全市场与生命周期框架，用于描述消费和储蓄行为。通过与模型自身基于理性预期的结果进行对比，前沿语言模型能够共同解释一系列理性预期模型无法解释的实证消费现象：边际消费倾向较高且会随着收入冲击的增大而下降；消费对预期收入变化的过度敏感；失业救济金耗尽时支出突然减少；以及退休后收入下降时消费行为未能得到平滑调整。这些现象各自都促使我们调整模型参数以偏离理性预期模型；而AI代理能够在无需对任何单一参数进行拟合的情况下同时解释所有这些现象。由于两种模型面临相同的环境，仅决策规则不同，因此它们之间的差异反映了用语言模型替代传统优化决策机制所带来的行为变化。进一步分析这一差异，我们发现其并非源于信念的扭曲，而是源于信念与实际行动之间的脱节——即认知层面的障碍。。研究方法：模型校准、大语言模型、优化方法。",
+      "topics": [
+        "Economics",
+        "Rational expectations",
+        "Consumption (sociology)",
+        "Marginal propensity to consume",
+        "Unemployment"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Comment on \"Recursive Preferences, Correlation Aversion, and the Temporal Resolution of Uncertainty\"",
+      "authors": [
+        "Thomas Meissner",
+        "Maximilian L. Schmitt"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-10",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.16969v1",
+      "cited_by_count": 0,
+      "abstract": "Stanca (2026) argues that recursive preferences imply correlation aversion when they exhibit a uniform preference for early resolution of uncertainty and their risk adjustment has nondecreasing relative risk aversion. We provide a counterexample using Epstein-Zin preferences and lotteries with three possible consumption levels. Starting from an i.i.d. lottery, we apply two correlation-increasing transformations that preserve the marginal distribution of consumption in each period. The first lowers utility but the second raises it, which violates correlation aversion. We then identify the step in Stanca's proof where the argument does not go through. The proof joins the value functions of successive transformations into one function and treats its derivative as absolutely continuous. In our example, this derivative jumps from positive to negative where two transformations meet. Finally, we show that the result holds when consumption takes only two values.",
+      "summary_zh": "【金融经济学】斯坦卡（Stanca，2026）认为，当递归偏好表现出对不确定性尽早解决的统一偏好，并且其风险调整具有非递减的相对风险厌恶时，这种偏好就蕴含着对相关性的厌恶。我们使用爱泼斯坦-津（Epstein-Zin）偏好模型以及具有三种可能消费水平的彩票来提供一个反例。从一个独立同分布（i.i.d.）的彩票模型出发，我们应用了两种能够增加相关性的转换规则，同时保持每个时期消费的边际分布不变。第一种转换规则降低了效用水平，而第二种转换规则则提高了效用水平，这与相关性厌恶的假设相矛盾。随后，我们指出了斯坦卡论证中存在问题的地方：他在将连续转换过程中的价值函数合并为一个整体函数时，错误地假设该函数的导数是绝对连续的。在我们的例子中，当两种转换规则发生作用时，该导数的值会从正数突然变为负数。最后，我们证明了即使在消费只有两种可能值的情况下，这一结论仍然成立。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Transaction Fragmentation and Pricing-Regime Choice in Cocoa Procurement: A Theoretical Analysis of Processing-Time Constraints",
+      "authors": [
+        "Haruka Nagamori",
+        "Kazuhiko Nishimura"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-10",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.16857v1",
+      "cited_by_count": 0,
+      "abstract": "Motivated by field observations of wet cocoa procurement in Uganda, this paper examines how transaction fragmentation affects a buyer's choice between uniform and quality-differentiated procurement pricing. The model compares two given price schedules under processing-time and quantity constraints. Although differentiated pricing reduces procurement expenditure per unit, its additional processing requirements can reduce procurement capacity and generate an opportunity cost.   Holding total potential supply and realized quality composition constant, the continuous approximation establishes that the profit advantage of differentiated pricing per unit procured under uniform pricing is non-increasing in transaction fragmentation. Under additional conditions, a unique regime-switching threshold exists. Uniform pricing can be strictly preferred even in the absence of additional fixed monetary costs. When transactions are indivisible, however, the profit ranking can reverse more than once.   These results identify transaction structure and processing capacity as potential determinants of procurement pricing regimes. Even when quality differences are identifiable, a change in the size and number of incoming transaction units can alter the buyer's preferred pricing regime without changing total potential supply. The field observations motivate this mechanism, which remains to be tested empirically.",
+      "summary_zh": "【金融经济学】本文基于对乌干达湿可可采购过程的实地观察，探讨了交易碎片化如何影响买家在统一定价与差异化定价之间的选择。模型在加工时间和数量限制的条件下，比较了两种定价方案。虽然差异化定价能够降低单位采购成本，但其额外的加工需求可能会降低采购能力并产生机会成本。在总潜在供应量和实际质量构成保持不变的情况下，研究表明：在单位采购量相同的情况下，差异化定价的利润优势随着交易碎片化的增加而趋于减弱。在某些特定条件下，存在一个明确的制度转换阈值——即使不存在额外的固定货币成本，买家也可能更倾向于选择统一定价。然而，当交易不可分割时，利润排序可能会多次发生变化。这些结果表明，交易结构和加工能力是影响采购定价方式的潜在因素。即使质量差异显而易见，采购单位的数量和规模的变化也可能改变买家偏好的定价方式，而无需改变总潜在供应量。这一机制的提出源于实地观察结果，未来仍需通过实证研究进行验证。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    }
+  ]
+}
