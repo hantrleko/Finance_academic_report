@@ -1,99 +1,89 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "count": 12,
   "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（3 篇）、货币政策与宏观经济（1 篇）。方法上以模型校准、实验方法为主。来源分布：OpenAlex（5 篇）、arXiv（4 篇）、Semantic Scholar（2 篇）。其中 1 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、绿色金融与可持续发展（2 篇）、资产定价（1 篇）。方法上以机器学习、GARCH 波动率模型为主。来源分布：SSRN（7 篇）、arXiv（2 篇）、Semantic Scholar（2 篇）。",
   "insights": {},
   "papers": [
     {
-      "title": "Dış Borcun Ekonomik Büyüme Üzerindeki Etkisi: Gelişmekte Olan Ülkeler Analizi",
+      "title": "Inflammation-lipid metabolism biomarker-based machine learning models for predicting postoperative pulmonary metastasis in colorectal cancer",
       "authors": [
-        "Burak UĞUR",
-        "Ayşe Eryer",
-        "Oğuz Ciğerlioğlu"
+        "Yan-Yuan Du",
+        "Yu-Ming Liu",
+        "Fang Rui-ying",
+        "Hong-Gang Zheng"
       ],
-      "venue": "Karadeniz Ekonomi Araştırmaları Dergisi",
-      "published_date": "2026-12-13",
-      "doi_url": "https://doi.org/10.71233/kared.2054631",
-      "openalex_url": "https://openalex.org/W7250710138",
+      "venue": "World Journal of Gastroenterology",
+      "published_date": "2026-12-14",
+      "doi_url": "https://doi.org/10.3748/wjg.121708",
+      "openalex_url": "https://openalex.org/W7163169312",
       "cited_by_count": 0,
-      "abstract": "Bu çalışmada 9 gelişmekte olan ülke (Arjantin, Brezilya, Çin, Hindistan, Endonezya, Meksika, Rusya, Güney Afrika ve Türkiye) için dış borcun uzun dönemde ekonomik büyüme üzerindeki etkisi 1994-2022 dönemi kapsamında incelenmiştir. Westerlund ve Edgerton (2007) LM Bootstrap eşbütünleşme testi ve AMG tahmincisiyle elde edilen bulgular, dış borç oranının ekonomik büyümeyi negatif ve anlamlı biçimde etkilediğini, istihdam oranının ise ekonomik büyüme üzerinde pozitif ve anlamlı bir etkiye sahip olduğunu göstermektedir. Ülke bazlı sonuçlarda katsayı ve anlamlılık düzeyinde farklı bulguların elde edildiği görülmektedir.",
-      "summary_zh": "【金融经济学】本研究考察了1994至2022年间，外债对9个发展中国家（阿根廷、巴西、中国、印度、印度尼西亚、墨西哥、俄罗斯、南非和土耳其）长期经济增长的影响。Westerlund和Edgerton（2007）使用LM Bootstrap协整检验及AMG估计方法得出的结果表明，外债比率对经济增长具有负面且显著的影响，而就业率则对经济增长具有正面且显著的作用。在不同国家中，相关系数及其显著性水平存在差异。。",
+      "abstract": "BACKGROUND\n                  Colorectal cancer (CRC) ranks third in global incidence and second in cancer-related mortality. The lung is the second most common distant metastatic site, and pulmonary metastasis substantially worsens long-term survival. Although tumor-associated inflammation and lipid metabolic reprogramming synergistically drive the metastatic cascade, systematic integration of these biomarkers into predictive models remains limited. Whether preoperative routine hematological indices alone can achieve preliminary risk stratification - particularly before pathological results become available or in resource-limited primary care settings - has not been systematically investigated.\n                  AIM\n                  To develop and validate an interpretable machine learning model integrating inflammation-lipid metabolism biomarkers for CRC pulmonary metastasis prediction.\n                  METHODS\n                  A total of 1246 CRC patients from two centers were enrolled. The development cohort was split 7:3 into training (n  = 621) and internal validation (n  = 267) sets; an external cohort (n  = 358) independently assessed generalizability. Sixteen candidate predictors spanning demographics (5), systemic inflammatory indices (8), and lipid metabolism indices (3) were incorporated via  a four-layer progressive feature combination strategy. Fourteen machine learning algorithms and three ensemble strategies (Soft Voting, Weighted Voting, Stacking) were systematically evaluated, with SHapley Additive exPlanations (SHAP) analysis applied for multilevel interpretability.\n                  RESULTS\n                  Progressive modeling demonstrated incrementally improved performance with sequential introduction of inflammatory and lipid metabolism features. LightGBM achieved the best individual performance [area under the curve (AUC) = 0.7507, 95% confidence interval: 0.6872-0.8157]. Ensemble methods further enhanced performance; Weighted Voting attained the highest internal validation AUC (0.7513) and maintained robust external generalization (AUC = 0.7112, Brier = 0.1850). SHAP global analysis identified lymphocyte-to-C-reactive protein ratio (LCR), body mass index (BMI), and apolipoprotein B-to-apolipoprotein A1 ratio as the top three predictors, indicating that inflammatory-immune balance, metabolic status, and lipoprotein dysregulation constitute core dimensions driving risk prediction. Dependence plots revealed key thresholds (LCR &lt; 0.5, BMI &gt; 25) informing potential clinical risk stratification.\n                  CONCLUSION\n                  This multimodal inflammation-lipid metabolism model effectively predicts CRC pulmonary metastasis risk, with cross-center transportability confirmed through external validation. SHAP analysis supports the model's clinical credibility and biological plausibility. All predictors are obtainable through routine clinical testing without specialized equipment, enabling deployment in primary care settings. The model has been implemented as an interactive web application for individualized risk assessment and visual decision support.",
+      "summary_zh": "【金融经济学】**背景**  \n结直肠癌（CRC）的全球发病率排名第三，癌症相关死亡率排名第二。肺部是最常见的远处转移部位，肺转移会显著降低患者的长期生存率。尽管肿瘤相关的炎症和脂质代谢重编程在转移过程中起着协同作用，但这些生物标志物在预测模型中的系统整合仍较为有限。目前尚未系统研究术前常规血液学指标是否能够单独实现初步的风险分层——尤其是在病理结果尚未出来或在资源有限的一级医疗机构中。  \n\n**目的**  \n开发并验证一个可解释的机器学习模型，该模型整合了炎症和脂质代谢生物标志物，用于预测结直肠癌的肺转移。  \n\n**方法**  \n共纳入了来自两个中心的1246名CRC患者。研究数据分为7:3的比例，分别用于训练集（n = 621）和内部验证集（n = 267）；外部验证集（n = 358）用于评估模型的泛化能力。通过四层渐进式特征组合策略，纳入了16个候选预测因子，包括人口统计学特征（5个）、系统性炎症指标（8个）和脂质代谢指标（3个）。系统评估了14种机器学习算法和3种集成方法（软投票、加权投票、堆叠），并使用SHapley Additive Explanations（SHAP）分析来...。研究方法：机器学习。",
       "topics": [
-        "Economics",
-        "Economy",
-        "Economic forecasting",
-        "Period (music)",
-        "Humanities"
+        "Medicine",
+        "Colorectal cancer",
+        "Internal medicine",
+        "Oncology",
+        "Metastasis"
       ],
       "source": "openalex"
     },
     {
-      "title": "Deep Learning-Based Fake News Detection Using Natural Language Processing",
+      "title": "Pricing the sale of engineering businesses: an event study of the Volkswagen divestment programme, 2025 to 2026",
       "authors": [
-        "Ashmita Ghongade, Shrikant Panchagade",
-        "Ram Deshpande Pawan Bhasme",
-        "Swapnil Kumbhare Sameer Khadse",
-        "Vaibhav Gadkari"
-      ],
-      "venue": "International Journal of Advanced Research in Science Communication and Technology",
-      "published_date": "2026-12-13",
-      "doi_url": "https://doi.org/10.48175/ijarsct-41823",
-      "openalex_url": "https://openalex.org/W7250716147",
-      "cited_by_count": 0,
-      "abstract": "False and misleading text now travels across news portals, messaging services and social platforms faster than manual fact-checking can follow. This paper presents the design of a web-based screening tool that accepts a headline, claim or article body and estimates whether its wording resembles texts labelled as reliable or as misleading in a training corpus. The classifier is a RoBERTa transformer fine-tuned for sequence classification; it is served through a Flask REST interface to a React.js front end, with optional MongoDB persistence and an optional connection to a fact-check search service for supporting references. Alongside the design, we synthesize recent literature on lexical, recurrent, convolutional, transformer and hybrid detectors, and we compare the accuracy figures their authors report. We point out why many of those figures are not directly comparable, because of differences in datasets, label definitions, split procedures and the risk of duplicate or source leakage. We then specify an evaluation protocol based on accuracy, precision, recall, F1-score, a confusion matrix and optional calibration analysis, to be carried out on a held-out test set. The system is positioned as a decision-support aid and not as a verdict on truth. No experimental performance result is claimed in this version of the paper.",
-      "summary_zh": "【金融经济学】目前，虚假和具有误导性的信息通过新闻门户、消息服务和社交平台传播的速度远远超过了人工事实核查的跟进速度。本文介绍了一种基于网络的筛查工具的设计，该工具可以接收新闻标题、声明或文章内容，并判断其表述是否与训练语料库中标记为可靠或具有误导性的文本相似。该分类器采用经过微调的RoBERTaTransformer模型进行序列分类处理，通过Flask REST接口与React.js前端应用程序进行交互，支持可选的MongoDB数据存储功能，并可连接事实核查搜索服务以获取相关参考信息。在介绍该工具设计的同时，我们还综述了近期关于词汇模型、循环模型、卷积模型、Transformer模型以及混合模型检测器的研究文献，并对比了各研究者报告的准确率数据。我们指出了这些数据之间难以直接比较的原因，包括数据集差异、标签定义不一致、数据划分方法的不同以及可能存在的数据重复或来源泄露问题。随后，我们提出了一套评估方案，该方案基于准确率、精确度、召回率、F1分数和混淆矩阵等指标，并可选地进行校准分析，所有评估均在独立测试集上进行。该工具旨在作为决策辅助工具使用，而非对事实的最终判定。本文当前版本并未提供任何实...。研究方法：模型校准、Transformer 模型、实验方法。",
-      "topics": [
-        "Computer science",
-        "Transformer",
-        "Classifier (UML)",
-        "Information retrieval",
-        "Confusion"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Predictive Behavioral Trajectories: A Multimodal Deep Learning Framework for Early Detection of Mental Health Risks in Philippine Primary Education",
-      "authors": [
-        "Juvenal S. Dalimeg",
-        "Juliano, Juliana G.",
-        "Ruby G. Briones",
-        "Lina M. Lucas",
-        "Argie D. Maderas"
+        "Armin Kajevic"
       ],
       "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-08",
-      "doi_url": "https://doi.org/10.2139/ssrn.7807484",
-      "openalex_url": "https://openalex.org/W7248870954",
+      "published_date": "2026-12-14",
+      "doi_url": "https://doi.org/10.2139/ssrn.7769139",
+      "openalex_url": "https://openalex.org/W7248813451",
       "cited_by_count": 0,
-      "abstract": "Traditional mental health monitoring in early childhood relies predominantly on retrospective self-reports, periodic observer-rated checklists, and reactive clinical referrals. In low- and middle-income educational ecosystems like the Philippines, these static screening protocols systematically fail to capture the subtle, non-linear progression of emotional distress prior to overt academic or behavioral breakdown. This study formulates, evaluates, and operationally validates a novel computational framework—Predictive Behavioral Trajectories—synthesizing Bronfenbrenner’s Bioecological Systems Theory (Process-Person-Context-Time [PPCT] Model) with temporal multimodal deep learning, Explainable Artificial Intelligence (XAI), and cybernetic action research to enable early socio-emotional vulnerability detection across primary education. The investigation was executed across public elementary schools in Department of Education (DepEd) Region III (Central Luzon) using a multi-stage stratified cluster sampling design (N = 2,450 Key Stage 1 and Key Stage 2 primary learners across urban, semi-urban, and rural school districts) combined with an expert validation panel (n = 85 Master Teachers, School Counselor Associates, Guidance Advocates, and Child Protection Coordinators). The computational architecture integrates heterogeneous, non-invasive data streams—encompassing daily microattendance fluctuation indices (ΔA), academic task engagement metrics (Ea), teacher-observed non-verbal behavioral distress logs (Bs), and socio-ecological context indicators—into a unified vector space. Dynamic trajectory modeling was operationalized using Time-Aware Long ShortTerm Memory (T-LSTM) networks to resolve irregularly sampled temporal intervals alongside Graph Attention Networks (GAT) to parameterize relational socio-ecological dependencies. To guarantee diagnostic transparency and operational accountability under the Philippine Data Privacy Act of 2012 (RA 10173) and DepEd Child Protection Policy (DO No. 40, s. 2012), the architecture embeds KernelSHAP feature attribution mapping alongside Monte Carlo Dropout Bayesian uncertainty calibration (ơ 2 ). Empirical model evaluations via 10-fold stratified cross-validation demonstrated that the temporal multimodal GAT/T-LSTM architecture achieved superior predictive discrimination (AUC-ROC = 0.942, Sensitivity = 0.918, Specificity = 0.926, F1-Score = 0.922, and Mean Absolute Trajectory Error MATE = 0.048) compared to static baseline models (Logistic Regression AUC-ROC = 0.714; Random Forest AUC-ROC = 0.825; DeLong test p &amp;lt; .001). Inter-rater diagnostic concordance between XAI-generated SHAP feature profiles and independent expert clinical evaluations yielded strong operational reliability (k = 0.842, p &amp;lt; .001). A two-way mixed ANOVA across a two-cycle quasi-experimental time-series window (T0 → T1 → T2) revealed a statistically significant interaction effect (F2 , 4896} = 114.38, p &amp;lt; .001, ηₚ² = .182) following the deployment of XAI-guided cybernetic intervention loops (5-minute SEL pauses, counselor-led restorative circles, and parent-school accountability loops), demonstrating marked post-intervention socio-emotional stabilization and academic reengagement. This research establishes a paradigm shift in educational data analytics and campus child protection, proving that ethically governed, privacy-preserving, and explainable deep learning can transition primary school mental health infrastructure from reactive crisis response toward predictive, human-in-the-loop, and preventative institutional care.",
-      "summary_zh": "【风险管理与衍生品】传统的幼儿心理健康监测主要依赖于回顾性的自我报告、定期的观察者评分清单以及被动的临床转诊。在菲律宾等低收入和中等收入的教育环境中，这些静态的筛查方法无法系统地捕捉到在明显的学业或行为问题出现之前情绪困扰的微妙、非线性的发展过程。本研究提出了一种新的计算框架——预测行为轨迹（Predictive Behavioral Trajectories），该框架结合了Bronfenbrenner的生物生态系统理论（Process-Person-Context-Time [PPCT]模型）、时间多模态深度学习（time multimodal deep learning）、可解释人工智能（Explainable Artificial Intelligence, XAI）和控制论行动研究（cybernetic action research），以实现小学阶段的早期社会情感脆弱性检测。研究在教育部（DepEd）第三区（中吕宋岛）的公立小学中进行，采用了多阶段分层集群抽样设计（共2,450名第一关键阶段和第二关键阶段的小学生，来自城市、半城市和农村学区），并邀请了85位专家进行验证（包括85名资深教师...。研究方法：回归分析、贝叶斯方法、蒙特卡洛模拟、模型校准、深度学习、随机森林、实验方法。",
+      "abstract": "Between December 2025 and September 2026 the Volkswagen Group announced the sale of a majority of Italdesign to UST, an exclusive arrangement to sell 51 percent of Everllence to Bain Capital with expected proceeds of about 7.4 billion euros, the agreement to transfer 70 percent of IAV to Accenture, and a reported plan for further divestments. This paper measures the returns around those disclosures with a design fixed before any return was computed: logarithmic daily total returns, a market model estimated once on the 250 trading days ending 20 trading days before the first event, the STOXX Europe 600 Automobiles and Parts as the primary benchmark, and Patell, Boehmer-Musumeci-Poulsen, exact sign and rank tests, a randomisation test on the observed calendar spacing and a placebo distribution. The three primary announcements produce a mean cumulative abnormal return over the three day window of minus 1.60 log points, with a Patell statistic of minus 1.45, a Boehmer-Musumeci-Poulsen t of minus 0.84 and one positive reaction out of three. Over the five days after the event the mean is minus 4.61 log points, the Patell statistic is minus 2.96 and the BMP t is minus 1.32. The randomisation test gives a two sided p value of 0.205, and the observed mean lies at the 17.6th percentile of all three day windows between 2017 and 2024. Six post hoc extensions bound the inference. The minimum detectable effect with three events is 6.20 log points at 80 percent power, four times the observed mean. A broad peer comparison shows that the Everllence reaction of minus 4.49 log points was 3.53 log points worse than the mean of 23 European manufacturers and suppliers, but Volkswagen ranked sixth of 24 and the exact rank p is 0.25; among nine European vehicle makers it ranked third of 10, and only among the German firms was it the most negative. The gap lies at the 6.3rd percentile of all three day gaps in 2025 and 2026, which is suggestive but not significant at five percent. A GARCH(1,1) model raises the daily volatility at Everllence from 1.10 to 1.88 log points and lowers the event level z from minus 2.36 to minus 1.38. The pre-specified constant variance test rejects and the post hoc GARCH model does not; the paper reports both variance models and does not choose between them. A specification curve of 128 designs produces a negative mean in every case, but no three event design rejects on the BMP test. A Bayesian posterior with priors of 1, 3 and 5 log points places the probability of a negative mean between 0.70 and 0.81 and includes zero in every 95 percent credible interval. The annual record is also weaker than it first appears: between 9 December 2025 and 20 November 2026 the preference share lost 41.4 percent in simple terms, the sector lost 21.7 percent, and the relative drift is minus 28.96 log points with a t statistic of minus 1.62. The drift is not significant at five percent and is not unusual relative to peers: BMW lost 45.1 percent, Mercedes-Benz 38.4 percent and BYD 36.4 percent over the same period. A benchmark audit shows that an earlier version of the paper used a health care exchange traded fund in place of the automobile sector fund; the correction moves the beta from 0.292 to 0.965 and the drift from minus 64.45 to minus 28.96 log points. The earlier conclusion does not survive. The paper's contribution is a transparent case study of what a small event set can and cannot identify, and a benchmark audit checklist for event studies.",
+      "summary_zh": "【资产定价】在2025年12月至2026年9月期间，大众集团宣布将Italdesign的大部分股权出售给UST；同时达成了一项独家协议，将Everllence的51%股权出售给Bain Capital，预计收益约为74亿欧元；还同意将IAV的70%股权转让给Accenture，并有进一步减持的计划。本文通过预先设定的设计方法来评估这些公告带来的市场回报：使用对数日总回报指标、在首个事件发生前250个交易日内进行一次市场模型估算、以STOXX Europe 600 Automobiles and Parts指数作为主要基准，并采用Patell、Boehmer-Musumeci-Poulsen检验方法、对观察到的时间间隔进行随机化检验以及使用安慰剂分布进行分析。结果显示：这三个主要公告在三天时间窗口内的平均累积异常回报为-1.60对数点，Patell统计量为-1.45，Boehmer-Musumeci-Poulsen统计量为-0.84，仅有1次市场反应为正向。事件发生后的五天内，平均异常回报为-4.61对数点，Patell统计量为-2.96，Boehmer-Musumeci-Poulsen统计量...。研究方法：GARCH 波动率模型、贝叶斯方法。",
       "topics": [
-        "Artificial intelligence",
-        "Computer science",
-        "Operationalization",
-        "Machine learning",
-        "Deep learning"
+        "Event study",
+        "Mathematics",
+        "Abnormal return",
+        "Event (particle physics)",
+        "Value (mathematics)"
       ],
       "source": "ssrn"
     },
     {
-      "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+      "title": "Semantic Coherence, Linguistic Readability, and Stock Performance: An Integrated Neurosemantic Approach to Strategic Messaging",
       "authors": [
-        "Scott Cunningham",
-        "Jane Barker",
-        "William Hitchcock",
-        "Bharat Venkat",
-        "Lief Esbenshade"
+        "Luca Magni"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-13",
+      "doi_url": "https://doi.org/10.2139/ssrn.7173758",
+      "openalex_url": "https://openalex.org/W7172381622",
+      "cited_by_count": 0,
+      "abstract": "This paper integrates explicit measures of linguistic readability with the Complementary Semantic Distance Index (CSDI), developed within Learnable Theory (Magni, Marchetti, &amp;amp; Alharbi, 2023), to form the Integrated Composite Clarity Index (ICCI). Drawing on a dataset of 65 US corporations across 10 industry sectors, we show that the ICCI outperforms the CSDI alone in predicting organizational excess stock returns (R² = 0.183 vs. 0.137; p &amp;lt; 0.001). A quadratic regression reveals a significant inverted-U relationship between ICCI scores and excess returns (R² = 0.230), indicating that an optimal level of linguistic clarity maximizes firm value and that excessive simplification erodes it. Sector-level analyses confirm that the effect is strongest in Narrative-Dependent industries. We interpret the ICCI as a proxy for symbolic intelligence, a latent organizational capability linking neurosemantic coherence to surface linguistic accessibility, with direct implications for communication strategy, investor relations, and AI-assisted language analysis.",
+      "summary_zh": "【金融经济学】本文将语言可读性的量化指标与“可学习理论”（Learnable Theory）中提出的“互补语义距离指数”（Complementary Semantic Distance Index，CSDI，Magni, Marchetti, & Alharbi, 2023）相结合，构建了“综合清晰度指数”（Integrated Composite Clarity Index，ICCI）。基于涵盖10个行业领域的65家美国企业的数据集，研究发现ICCI在预测企业超额股票回报方面的表现优于单独使用CSDI（R² = 0.183 vs. 0.137；p < 0.001）。二次回归分析显示ICCI得分与超额回报之间存在显著的倒U型关系（R² = 0.230），表明语言清晰度达到某一最佳水平时能够最大化企业价值，而过度简化反而会损害企业价值。行业层面的分析进一步证实，这种效应在“依赖叙事表达”的行业中最为显著。我们将ICCI视为一种“符号智能”的代理指标，这种潜在的组织能力将神经语义的连贯性与语言的可访问性联系起来，对沟通策略、投资者关系以及人工智能辅助的语言分析具有直接的现实意义。。研究方法：回归分析。",
+      "topics": [
+        "CLARITY",
+        "Proxy (statistics)",
+        "Linguistics",
+        "Readability",
+        "Stock (firearms)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "A Base-Anchored Representation of Fitted Loss Models",
+      "authors": [
+        "Ariel Balter"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-10",
+      "published_date": "2026-12-11",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.16805v1",
+      "openalex_url": "http://arxiv.org/abs/2612.18974v1",
       "cited_by_count": 0,
-      "abstract": "AI agents can now write code to analyze an empirical research question and produce a report. We tested the consistency of AI agents' reports and whether features of the agent's environment can steer its methods and results. We ran Opus 4.6 and Opus 5 agents 3,200 times, estimating minimum wage effects on employment under 16 conditions. Two identical Opus 5 runs report the same estimate 1 percent of the time, against 31 percent for Opus 4.6. A difference in difference methods guide cut Opus 4.6's use of two-way fixed effects (TWFE) from every trial to 3-13 percent, but adding other contextual cues restored it to 85-97 percent. To make sense of the many estimates that AI agents can produce, researchers should make their target estimand and the basis for specification choices explicit, documenting how reported results were selected from a multiverse of potential analytic strategies.",
-      "summary_zh": "【金融经济学】人工智能代理现已能够编写代码来分析实证研究问题并生成报告。我们测试了人工智能代理生成报告的一致性，以及代理所处环境中的某些因素是否会影响其分析方法和结果。我们让Opus 4.6和Opus 5代理在16种不同条件下运行了3200次实验，以评估最低工资对就业的影响。在两次完全相同的Opus 5代理运行中，只有1%的情况下得出相同的估计结果；而Opus 4.6的这一比例仅为31%。差异分析法将Opus 4.6在每次实验中默认使用双向固定效应（TWFE）的比例从100%降低到了3-13%，但通过添加其他背景信息后，这一比例又回升到了85-97%。为理解人工智能代理可能产生的众多估计结果，研究人员应明确自己的目标估计量以及模型设定的依据，并详细记录报告结果是如何从多种潜在的分析策略中选出的。。研究方法：固定效应。",
+      "abstract": "Modern loss models produce predictions through increasingly diverse fitting methods and internal representations. But a useful actuarial interpretation requires consistent definitions of baseline risk, individual rating effects, and interactions. A model's own terms do not, in general, supply these, because different allocations among main effects and interactions (i.e. different coding schemes) can give identical predictions. We show that when a model is combined with a chosen base level, the anchored functional decomposition provides an exact and unique set of rate relativities, each of which depends only on its own variables, is neutral whenever any of them is at base, and requires no reference portfolio. We suggest that the resulting relativity functions provide common objects for inspecting and comparing fitted models across model families. Relativities read directly from GLM coefficients in which the fitted model already satisfies the base conditions are a special case. In general, the base-anchored functions evaluated for a given policy are the actual rate relativities, which supports their use in existing rating plans and regulatory review. We give a constructive derivation and discuss the limits imposed by interaction order and model support.",
+      "summary_zh": "【金融经济学】现代损失模型通过日益多样化的拟合方法和内部表示机制来生成预测结果。然而，为了进行有效的精算解读，需要明确界定基线风险、个体评级效应以及这些效应之间的交互作用。通常情况下，模型本身并不提供这些定义，因为主要效应与交互作用之间的不同分配方式（即不同的编码方案）可能会产生相同的预测结果。我们指出，当模型与某个选定的基准水平相结合时，基于基准的功能分解能够提供一组精确且唯一的费率相对性指标；这些指标仅依赖于模型自身的变量，在任何一项指标处于基准水平时都保持中性，并且无需参考任何特定的投资组合。我们认为，这些相对性指标为跨不同模型家族比较拟合结果提供了统一的分析工具。从广义线性模型（GLM）系数中直接得出的相对性指标属于特殊情况（因为此时拟合模型已经满足基准条件）。总体而言，针对特定保险产品评估得出的基于基准的相对性指标才是真正的费率相对性指标，这为它们在现有评级体系和监管审查中的应用提供了支持。我们提出了这些相对性指标的推导方法，并讨论了交互作用顺序及模型结构对结果的影响。。",
       "topics": [
         "Economics",
         "Finance"
@@ -101,17 +91,18 @@
       "source": "arxiv"
     },
     {
-      "title": "Shopping Agents and the Monetization of Marketplaces",
+      "title": "Workplace Injury Risk and the Gender Wage Gap",
       "authors": [
-        "Peter Achim"
+        "Francesco Del Prato",
+        "Salvatore Lattanzio"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-10",
+      "published_date": "2026-12-11",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.16755v1",
+      "openalex_url": "http://arxiv.org/abs/2612.18808v1",
       "cited_by_count": 0,
-      "abstract": "Independent shopping agents enable consumers to bypass sponsored placements while continuing to transact on a marketplace. We study how a marketplace that earns advertising revenue and transaction commissions responds to this change in shopping behavior. As comparison becomes more prevalent, the marketplace raises its common commission, increasing the prices paid by all consumers. When agents with a common adoption cost induce additional but incomplete comparison, every consumer is worse off, including those who adopt. The marketplace may exclude agents of intermediate effectiveness, yet accommodate sufficiently effective agents as it becomes able to recover revenue through transaction commissions. Commission regulation can restore the consumer benefits of agent access while inducing the marketplace to exclude a socially valuable technology.",
-      "summary_zh": "【金融经济学】独立购物代理使消费者能够在继续通过市场进行交易的同时，避开那些由广告商赞助的推荐内容。我们研究了以广告收入和交易佣金为盈利来源的市场对此类购物行为变化的反应。随着比较行为的日益普遍，市场会提高其常规佣金标准，从而导致所有消费者支付的费用增加。当那些采用独立购物代理的消费者需要额外进行（但并不全面的）产品比较时，所有消费者的处境都会变差，包括那些已经采用该代理的消费者本身。尽管市场可能会排斥那些效果一般的代理，但它仍会接纳那些效果较好的代理，因为这样它可以通过交易佣金来弥补收入损失。通过佣金监管，可以在保障消费者因使用代理而获得便利的同时，促使市场淘汰那些具有社会价值但可能带来负面影响的创新技术。。",
+      "abstract": "Men suffer workplace injuries far more often than women. Is part of the gender wage gap compensation for this risk? Using Italian worker, firm, and injury data, we estimate two-way fixed effects models of pay and injuries across firms and broad occupations and decompose employer-occupation pay into pay-schedule and allocation components. Riskier jobs pay more, similarly for men and women, and workplace safety explains 5 percent of the employer-occupation pay gap or 2 percent of the overall gender wage gap, almost entirely through allocation.",
+      "summary_zh": "【风险管理与衍生品】男性在工作场所受伤的频率远高于女性。这种性别工资差距是否部分是对男性所承担工作风险的补偿呢？我们利用意大利的工人、企业及工伤数据，构建了涵盖不同企业和广泛职业的工资与工伤之间的双向固定效应模型，并将雇主与职业之间的工资差异分解为工资结构（即工资构成）和工资分配两个部分。研究发现，高风险工作带来的更高薪酬在男性和女性中都普遍存在；同时，工作场所的安全因素解释了雇主与职业之间工资差异的5%，以及整个性别工资差距的2%，其中大部分差异源于工资分配的不平等。。研究方法：固定效应。",
       "topics": [
         "Economics",
         "Finance"
@@ -119,142 +110,147 @@
       "source": "arxiv"
     },
     {
-      "title": "When subadditivity becomes a problem: Coherent risk measures and optimal futures hedging with background risk",
+      "title": "Environmental performance and institutional quality in BRICS+: a threshold analysis of green finance effectiveness",
       "authors": [
-        "Mario Brandtner"
+        "M. Nach",
+        "R. Ncwadi"
       ],
-      "venue": "Decisions in Economics and Finance",
-      "published_date": "2026-12-12",
-      "doi_url": "https://doi.org/10.1007/s10203-026-00611-7",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:297591881",
+      "venue": "BRICS Journal of Economics",
+      "published_date": "2026-12-09",
+      "doi_url": "https://doi.org/10.3897/brics-econ.7.e178523",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297553726",
       "cited_by_count": 0,
-      "abstract": "Abstract\n                  In this paper, we analyze standard futures hedging problems with and without background risk under law invariant coherent risk measures. While previous literature motivates the use of these risk measures by referring to their consistent axiomatic foundation, our findings raise doubts on the fit of the coherence axioms for hedging purposes. If perfect hedging is possible (i.e., the futures contract exactly matches the maturity and the underlying of the commodity to be sold), we find an all-or-nothing decision: either the hedger chooses full coverage, or there is infinite speculation if the futures market exhibits a sufficient level of normal backwardation and contango, respectively. This restrictive pattern is induced by the coherence axioms of translation invariance and positive homogeneity. We further consider an extended hedging problem in which an additional independent background risk arises. In the presence of this background risk, the speculative component in both normal backwardation and contango markets is counterintuitively increasing rather than decreasing; that is, under law invariant coherent risk measures, background risks induce risk-shifting. This problematic incentive can be directly attributed to the landmark subadditivity axiom. Likewise, we find more instead of less speculation if a basis risk arises.",
-      "summary_zh": "【风险管理与衍生品】摘要  \n在本文中，我们分析了在法律不变的一致性风险度量下，存在与不存在背景风险时的标准期货对冲问题。尽管以往的文献通过强调这些风险度量的一致性公理基础来论证其使用的合理性，但我们的研究结果对一致性公理在对冲应用中的适用性提出了质疑。如果可以实现完美对冲（即期货合约的到期日与待售商品的到期日及标的资产完全匹配），那么对冲者将面临一种非此即彼的决策：要么选择完全对冲；要么在期货市场出现足够程度的正常反向溢价或正向溢价时，投机行为将无限增加。这种限制性现象是由一致性公理中的平移不变性和正齐次性所导致的。我们进一步考虑了一个包含额外独立背景风险的对冲问题。在这种背景下，无论是正常反向溢价市场还是正向溢价市场中的投机成分都呈现出反直觉的上升趋势；也就是说，在法律不变的一致性风险度量下，背景风险会引发风险转移。这种问题性的激励效应可直接归因于关键的次可加性公理。同样地，如果出现基差风险，投机行为也会增加而非减少。。",
+      "abstract": "Green financing is gaining momentum in developing and emerging economies, such as those in the BRICS+ group. However, its effectiveness is still being debated, as various studies have reported conflicting results regarding the environmental impact of green financing. This study addresses the ‘moderation puzzle’ by empirically identifying the threshold at which an institutional quality index (IQ) determines whether green finance, proxied by international green finance inflows, becomes an effective decarbonization tool, as measured by CO₂ emissions per capita. Using a balanced panel of eight BRICS+ countries from 2002 to 2020, we examine the dynamic effects of green finance on two environmental outcomes: a reduction in CO₂ emissions and the adoption of renewable energy, as measured by the proportion of energy that comes from renewable sources. Our methodology incorporates a panel ARDL model to analyse long-term effects, and a two-step fixed-effect threshold procedure to test for nonlinear effects. The results show that international green finance inflows lower CO\n 2\n emissions, but only when the IQ index is above a critical threshold. Below this threshold, green finance exhibits a positive and statistically significant effect on CO\n 2\n emissions, indicating capital misallocation or inefficiency under weak governance. Above the threshold, however, the effect reverses and becomes significantly negative. In contrast to CO₂ emissions reductions, the adoption of renewable energy does not appear to have a threshold effect in terms of IQ. Our findings reveal an asymmetry: while institutional thresholds enable financial mechanisms to support initiatives that reduce carbon emissions, these mechanisms alone are insufficient to trigger a broader systemic shift towards renewable energy systems. This study addresses a significant knowledge gap by providing empirical evidence of the minimum IQ level required for green financing to deliver environmental benefits in BRICS countries. We help to determine this crucial threshold by clarifying the ‘institutional quality puzzle’ for policymakers. Our findings suggest that improving governance and institutional quality must precede the strategic scaling up of green finance to ensure success in both economic and environmental terms.",
+      "summary_zh": "【绿色金融与可持续发展】绿色金融在发展中国家和新兴经济体（如金砖国家+集团）中正逐渐兴起。然而，其有效性仍存在争议，因为多项研究得出了关于绿色金融环境影响的不同结论。本研究通过实证方法探讨了“调节效应之谜”，即确定一个制度质量指数（IQ）的临界值，该指数能够决定以国际绿色金融流入为代理的绿色金融是否能够成为有效的脱碳工具（以人均二氧化碳排放量作为衡量标准）。我们使用了2002年至2020年间八个金砖国家+国家的平衡面板数据，分析了绿色金融对两个环境结果的动态影响：二氧化碳排放量的减少以及可再生能源的采用情况（以可再生能源占能源总量的比例来衡量）。研究方法包括使用面板ARDL模型分析长期效应，并采用两步固定效应阈值程序来检测非线性效应。结果表明，只有当制度质量指数（IQ）超过某个临界值时，国际绿色金融流入才能有效降低二氧化碳排放量；在该临界值以下，绿色金融反而会对二氧化碳排放产生正向且具有统计显著性的影响，这表明在治理能力较弱的情况下可能存在资本配置不当或效率低下问题。而超过这一临界值后，绿色金融的效应会逆转并变得显著为负。与二氧化碳排放量的减少不同，可再生能源的采用似乎并不受制度质量指数的影响。我们的研...。",
       "topics": [
+        "Environmental Science",
         "Economics"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "Dynamic Interactions Between Economic Policy Uncertainty and Inflation Across Business Cycles",
+      "title": "Islamic Esg And Sustainable Finance: A Narrative Literature Review Of Esg Principles And Shariah Values",
       "authors": [
-        "Marie Bidan",
-        "Roman Mestre"
+        "Mohammad Noorizzuddin Nooh"
       ],
-      "venue": "International Journal of Finance & Economics",
-      "published_date": "2026-12-07",
-      "doi_url": "https://doi.org/10.1002/ijfe.70346",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:297458104",
+      "venue": "Bengkulu International Conference on Economics, Management, Business and Accounting (BICEMBA)",
+      "published_date": "2026-12-08",
+      "doi_url": "https://doi.org/10.33369/bicemba.3.2026.1262",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297604176",
       "cited_by_count": 0,
-      "abstract": "This paper examines the dynamic relationship between Economic Policy Uncertainty (EPU) and inflation in Europe within a time–frequency framework. Using wavelet coherence and phase‐difference analysis, we characterise the strength, sign, and geometric configuration of their co‐movement across multiple horizons. We then estimate frequency‐specific logit models to explain the lead–lag structure, constituting the main methodological contribution of the paper. Results show that the direction of temporal precedence is horizon‐dependent. At short and medium horizons, it reverses frequently and is significantly shaped by coherence intensity and phase geometry (synchronisation). At long horizons, it becomes almost invariant, shifting at most twice over the sample, which precludes the estimation of a model of its reversals but is itself the informative object: a configuration that does not switch over a quarter of a century is what a relationship governed by slow‐moving institutional and expectation‐formation determinants looks like in the phase domain. These findings highlight the importance of horizon‐specific policy responses and provide new evidence on the structural and cyclical determinants of inflation–uncertainty interactions.",
-      "summary_zh": "【货币政策与宏观经济】本文在时频框架下研究了欧洲经济政策不确定性（EPU）与通货膨胀之间的动态关系。通过小波相干性和相位差分析，我们描述了这两种变量在多个时间尺度上的共动特征（包括共动的强度、方向及几何形态）。随后，我们构建了特定频率的对数模型来解释它们之间的领先-滞后关系，这是本文的主要方法论贡献。研究结果表明，时间先后顺序的规律具有时间尺度的依赖性：在短期和中期时间尺度上，这种顺序会频繁发生变化，并且受到相干性强度和相位几何结构（即同步性）的显著影响；而在长期时间尺度上，这种顺序几乎保持不变，整个样本期间仅发生两次变化。由于这种变化频率较低，我们无法建立其反转规律的模型，但这种不变的顺序本身蕴含了重要信息——即在一个四分之一个世纪的时间跨度内，如果某种关系模式始终未发生改变，那么这种关系很可能受到制度因素和预期形成机制等缓慢变化因素的支配。这些发现强调了针对不同时间尺度制定具体政策反应的重要性，并为理解通货膨胀与政策不确定性相互作用的结构性和周期性决定因素提供了新的证据。。",
+      "abstract": "The growing importance of environmental, social and governance (ESG) considerations in sustainable finance discussions has coincided with an increased focus on the ethical obligations of Islamic finance related to justice, stewardship, trust and social welfare. While there appears to be a logical connection between these two areas of thought regarding their common focus on ethical issues, the translation of such shared ethical values into consistent practice by financial institutions remains inconsistent. Using a narrative literature review to critically analyze and integrate existing conceptual and empirical literature on ESG, Islamic finance and Maqasid al-Shariah, this study finds that a narrative methodology is most suitable for understanding the broad scope of research in these areas. This methodology is particularly relevant as the literature covers a variety of conceptual, qualitative and quantitative evidence that cannot be fully comprehended via a single narrowly defined effect question. In order to identify literature relevant to ESG principles, Shariah values, Islamic financial institutions, sustainable instruments and implementation challenges; the literature was selected purposively and then organized thematically. Bibliometric analysis or systematic-review claims were not utilized to organize the evidence. The synthesis of the evidence reveals significant normative convergence, especially with respect to social responsibility and governance, but less consistency in integrating environmental objectives into operations. Additionally, the synthesis identifies continued obstacles related to measurement, disclosure, regulatory alignment, and institutional capacity. While green sukuk, Islamic social finance, and Shariah-compliant ESG investment offer potential avenues for practical application; however, their sustainability claims require transparent indicators and credible assessment of impacts. Therefore, this study concludes that developing Islamic ESG as a Maqasid-informed approach will help complement universal ESG concerns while preserving its unique ethical foundation. To advance knowledge in this area, future research should focus on validating indicators, comparing institutional practices, and longitudinally assessing sustainability outcomes.",
+      "summary_zh": "【绿色金融与可持续发展】在可持续金融讨论中，环境、社会和治理（ESG）因素的重要性日益凸显，与此同时，人们对伊斯兰金融在正义、责任管理、信任和社会福利方面的伦理义务也给予了更多关注。尽管这两个领域在关注伦理问题方面存在逻辑上的联系，但金融机构将这些共同的伦理价值观转化为一致的实际行动的效果仍不尽如人意。本研究采用叙事性文献综述的方法，对有关ESG、伊斯兰金融以及伊斯兰教法（Maqasid al-Shariah）的现有概念性和实证性文献进行了批判性分析并加以整合，发现叙事性方法论是理解这些领域广泛研究的最佳工具。这种方法尤其适用，因为相关文献涵盖了多种概念性、定性和定量证据，而这些证据无法通过单一的、狭义定义的研究问题来完全把握。为了筛选出与ESG原则、伊斯兰教法价值观、伊斯兰金融机构、可持续金融工具及实施挑战相关的文献，研究者对文献进行了有目的的选取并按主题进行了分类。在文献整理过程中并未使用计量书目分析或系统评价的方法。证据的综合分析显示，在社会责任和治理方面存在显著的规范趋同现象，但在将环境目标融入机构运营方面的一致性较低。此外，研究还指出了在测量、信息披露、监管协调以及机构能力方面仍存在的障碍。虽...。",
       "topics": [
+        "Environmental Science",
+        "Business",
         "Economics"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "Beyond Apparent Consensus: An Attrition-Aware Framework for q-Rung Orthopair Fuzzy Multi-Criteria Group Decision Making",
+      "title": "Beyond Spin: Automated Homogenisation and the Case for Engineered Friction",
       "authors": [
-        "Felix Nes Mabel M",
-        "Subramanian Petchimuthu",
-        "B. Palpandi"
+        "Luca Magni"
       ],
-      "venue": "International Scientific Spectrum",
+      "venue": "SSRN Electronic Journal",
       "published_date": "2026-12-13",
-      "doi_url": "https://doi.org/10.66972/iscis202745",
-      "openalex_url": "https://openalex.org/W7250716366",
+      "doi_url": "https://doi.org/10.2139/ssrn.7359098",
+      "openalex_url": "https://openalex.org/W7204527797",
       "cited_by_count": 0,
-      "abstract": "Group decision making usually assumes that the experts who finish a consensus process are those who started it. When experts with divergent opinions withdraw, agreement can rise although no opinion has changed. This paper proposes an attrition-aware consensus framework for multi-criteria group decision making with q-rung orthopair fuzzy information. The framework models divergence-driven dropout, defines a consensus-inflation index that compares observed agreement with agreement reconstructed from the leavers' last recorded evaluations, and derives a tight attrition-robustness margin showing which pairwise rankings remain valid if those evaluations have since drifted. The framework is illustrated by selecting a snakebite-mortality-reduction strategy for a rural district in India, using author-constructed evaluations. After three of eight experts leave, observed consensus rises from 0.9253 to 0.9411 and crosses the acceptance threshold of 0.94; among all 56 possible three-expert exits, only this one does so. The remaining panel ranks workforce training clearly first, whereas the full panel scores antivenom stocking and workforce training almost equally (0.2316 and 0.2314); the margin shows that the order of these two strategies holds only for drift below 0.00013. An inverse-probability-weighting fallback fails to remove the inflation. The results suggest that every expert's evaluations should be archived and that consensus inflation and ranking robustness should be reported whenever experts leave a panel.",
-      "summary_zh": "【金融经济学】群体决策通常假定完成共识过程的专家正是最初参与决策的那些专家。当持有不同意见的专家退出后，尽管整体意见并未发生变化，但达成共识的可能性反而会增加。本文提出了一种考虑专家流失因素的多标准群体决策共识框架，该框架采用了q-梯级正交对模糊信息（q-rung orthopair fuzzy information）进行建模。该框架能够模拟因意见分歧导致的专家退出现象，定义了一个“共识膨胀指数”（consensus-inflation index），用于比较实际达成的共识程度与根据退出专家最后提供的评估结果重新计算出的共识程度，并确定了一个“抗流失鲁棒性边界”（attrition-robustness margin），用以判断在专家评估结果发生变化后哪些排序结果仍然有效。通过以印度某农村地区的蛇咬致死率降低策略为例进行说明，使用作者构建的评估数据进行了验证：在8位专家中有3位退出后，实际达成的共识程度从0.9253上升至0.9411，超过了0.94的接受阈值；在所有56种可能的3位专家退出情况中，仅此一种情况符合预期。剩余的专家小组明确将劳动力培训列为最优先策略，而全体专家对毒液储备和劳动...。",
+      "abstract": "Institutional writing, corporate memos, press releases, official statements, increasingly reads as if one system wrote all of it. This essay argues that large language models are a real cause of that sameness, not because anyone programmes them to write blandly, but because they are built to pick whichever words appear most often in similar writing, which is a mechanical way of avoiding anything unusual. Drawing on existing research into how institutions use language to hold onto power, on the organisational learning literature's account of why organisations protect their own blind spots, and on George Orwell's classic essay on political language, the essay argues that these systems remove the one thing that used to slow this drift down: a person, choosing their own words, occasionally choosing an honest one instead of a safe one. It then develops Learnable Theory's account of the linguistic exorcism (Magni, 2024): a noun-adjective pairing that installs a new orientation by suppressing a noun's own semantic field, and a five-step procedure for verifying, against three public criteria, when the suppressed content genuinely resists a frame's own logic rather than merely reflecting the analyst's projection. The essay checks this procedure against real evidence three times rather than asserting it: once by measuring how words relate to each other in meaning, once by measuring what an actual language model considers likely, reporting honestly that the two measurements disagree and using that disagreement to sharpen the argument rather than hide it, and once by actually prompting a real, smaller language model to generate exorcisms itself, reported as a preliminary observation rather than a settled result. The essay then runs the full procedure on its own opening sentence, and closes by asking what a language model can and cannot do with the test itself, arguing that the honest limit is narrower, and more interesting, than a flat impossibility.",
+      "summary_zh": "【金融经济学】机构性写作（如公司备忘录、新闻稿、官方声明等）越来越呈现出一种“统一风格”的特征，仿佛所有这些文本都是由同一个系统生成的。本文认为，造成这种一致性的真正原因是大型语言模型（LLMs）。这并非因为有人特意编程让它们使用平淡无奇的措辞，而是因为这些模型被设计成会自动选择在类似文本中出现频率最高的词汇，从而以机械的方式避免使用任何与众不同的表达方式。本文借鉴了关于机构如何利用语言来维持权力的研究、组织学习理论中关于组织为何会掩盖自身盲点的观点，以及乔治·奥威尔关于政治语言的经典论述，指出正是这些语言模型消除了曾经能够减缓这种趋势的因素——即人类自主选择词汇的能力（尤其是选择诚实而非安全表达的能力）。\n\n文章进一步发展了“可学习理论”（Learnable Theory，Magni, 2024）中的相关概念，提出了一种通过“名词-形容词搭配”来改变语言表达方向的机制：这种搭配会抑制名词原有的语义范围，从而引导语言表达朝着新的方向发展。文章还提出了一种五步验证方法，依据三个公开标准来判断被抑制的词汇内容是否真正违背了某种语言框架的逻辑（而非仅仅是分析师的主观投射）。为了验证这一方法的可靠性，...。研究方法：大语言模型。",
       "topics": [
-        "Pairwise comparison",
-        "Fuzzy logic",
-        "Ranking (information retrieval)",
-        "Robustness (evolution)",
-        "Group decision-making"
+        "Argument (complex analysis)",
+        "Government (linguistics)",
+        "Object (grammar)",
+        "Epistemology",
+        "Computer science"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     },
     {
-      "title": "External Pay Comparisons, Dual Professional Roles, and Performance Pay Caps: A Three-Tier Total Rewards Framework for Faculty in China’s Public Medical and Health Vocational Colleges",
+      "title": "Not Every Contradiction Is a Lie: A Falsifiability-Based Test for Distinguishing Structural Tension from Cognitive Projection",
       "authors": [
-        "Zhongli Cao"
+        "Luca Magni"
       ],
-      "venue": "International Journal of Asian Social Science Research",
+      "venue": "SSRN Electronic Journal",
       "published_date": "2026-12-13",
-      "doi_url": "https://doi.org/10.70267/ijassr.v3n7.130136",
-      "openalex_url": "https://openalex.org/W7250717470",
+      "doi_url": "https://doi.org/10.2139/ssrn.7364846",
+      "openalex_url": "https://openalex.org/W7204648259",
       "cited_by_count": 0,
-      "abstract": "Faculty motivation in China’s public medical and health vocational colleges may be influenced by external pay comparisons, dual professional roles, and institutional constraints on performance pay. Drawing on equity theory, expectancy theory, and multitask principal–agent theory, this conceptual study proposes a three-tier total rewards framework comprising foundational, performance-based, and developmental rewards. The framework connects income stability with perceived fairness, contribution recognition with performance–reward contingencies, and professional development with anticipated career benefits. Three theoretical propositions specify how external pay comparisons, incomplete performance measurement, and performance pay constraints may influence reward mechanisms and allocation decisions. Rather than treating developmental opportunities as substitutes for adequate monetary compensation, the framework emphasizes the complementary functions of different reward components. Its contribution lies in integrating established motivational mechanisms with the institutional conditions of public vocational education. The proposed relationships remain empirically untested.",
-      "summary_zh": "【金融经济学】中国公立医疗卫生职业学院的教师激励机制可能受到外部薪酬比较、双重职业角色以及绩效薪酬制度约束的影响。本研究基于公平理论、期望理论及多任务委托代理理论，提出了一个包含基础性奖励、绩效性奖励和发展性奖励的三层次综合奖励框架。该框架将收入稳定性与感知的公平性相联系，将贡献认可与绩效-奖励之间的关联性相结合，同时将职业发展与预期的职业收益相联系。三个理论命题阐述了外部薪酬比较、不完善的绩效评估机制以及绩效薪酬限制如何影响奖励机制和分配决策。该框架并未将发展性机会视为充足货币补偿的替代品，而是强调了不同奖励组成部分之间的互补作用。其创新之处在于将已建立的激励机制与公立职业教育的制度环境相结合。目前，这些理论关系尚未经过实证检验。。",
+      "abstract": "Confidence is a poor guide to whether a claimed contradiction is real. This paper addresses a specific analytic problem: given two apparent contradictions, one between a religious text and a set of encoded prophecies, one between a corporate marketing claim and a car's physical emissions, how can an analyst determine, before further argument is invested, which is a genuine structural tension and which is an artefact of the analyst's own search procedure? The cognitive literature on heuristics and biases (Tversky &amp;amp; Kahneman, 1974) and on apophenia, the disposition to perceive patterns in noise (Conrad, 1958; Kapur, 2003), explains why humans generate spurious contradictions but does not supply a public test for telling a spurious one from a genuine one. This paper applies such a test, Learnable Theory's own three-condition instrument for verifying a claimed Inverse Difference (Magni, Marchetti, &amp;amp; Alharbi, 2023; Magni, 2026), non-contrariety, structural necessity, and observable frame collapse, and grounds each condition independently in an existing external literature, Weick's (1995) account of organisational sensemaking for structural necessity and Goffman's (1974) frame analysis for frame collapse, rather than resting the test on Learnable Theory's own internal consistency alone; the test's underlying logic also draws on Popper's (1959) falsifiability principle without treating falsifiability itself as the paper's subject. The test is applied to two paired cases: the 1994 Bible code controversy, which fails it, and the Volkswagen emissions scandal, analysed through peer-reviewed organisational research (Fey et al., 2023; Rhodes, 2016; Kaptein, 2015), which passes it. The paper argues that both cases share a specific statistical vulnerability, data dredging, and that an active control condition is what strips that vulnerability away in each domain.",
+      "summary_zh": "【金融经济学】信心并不能可靠地判断所谓的矛盾是否真实存在。本文探讨了一个具体的分析问题：面对两个表面上的矛盾——一个是宗教文本与一组编码预言之间的矛盾，另一个是企业营销声明与汽车实际排放数据之间的矛盾——分析师如何在进一步深入讨论之前，判断出哪一个确实是结构性矛盾，哪一个只是分析过程中产生的假象？关于启发式思维与偏见（Tversky & Kahneman, 1974）以及人们在噪声中识别模式倾向（Conrad, 1958; Kapur, 2003）的认知研究，解释了人类为何会产生虚假的矛盾，但并未提供一种方法来区分虚假矛盾与真实矛盾。本文应用了一种验证方法，即Learnable Theory提出的三条件检验框架（Magni, Marchetti, & Alharbi, 2023; Magni, 2026），该框架包括“非对立性”（non-contrariety）、“结构必要性”（structural necessity）以及“可观察的框架崩溃”（observable frame collapse）三个标准。这些标准的理论依据分别来自外部文献：Weick（1995）关于组织意义构建的理论以及Go...。",
       "topics": [
-        "Equity (law)",
-        "Expectancy theory",
-        "Vocational education",
-        "Dual (grammatical number)",
-        "Merit pay"
+        "Spurious relationship",
+        "Contradiction",
+        "Heuristics",
+        "Falsifiability",
+        "Argument (complex analysis)"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     },
     {
-      "title": "Intergenerational Justice in Islamic Financial Jurisprudence: A Juristic Study Considering Maqāṣid al-Sharīʿah",
+      "title": "Mind the Gap: Symbolic Coherence and the Boundary Conditions of the Complementary Semantic Distance Index",
       "authors": [
-        "Hamza Abed Al-Karim Hammad"
+        "Luca Magni"
       ],
-      "venue": "Journal of Nusantara Economy",
+      "venue": "SSRN Electronic Journal",
       "published_date": "2026-12-13",
-      "doi_url": "https://doi.org/10.66325/nusantaraeconomy.v5i2.409",
-      "openalex_url": "https://openalex.org/W7250717614",
+      "doi_url": "https://doi.org/10.2139/ssrn.7365901",
+      "openalex_url": "https://openalex.org/W7204839189",
       "cited_by_count": 0,
-      "abstract": "This study aims to establish a comprehensive jurisprudential and teleological foundation for the theory of intergenerational justice and to examine its implications in light of the objectives of Islamic law (maqāṣid al-Sharīʿah). It also seeks to extrapolate the practical manifestations of this concept within Islamic jurisprudence, focusing particularly on financial and economic dimensions to demonstrate how Islamic law safeguards the rights of future generations. Adopting an inductive-analytical methodology, the research surveys classical jurisprudential texts and analyses their teleological underpinnings to construct an Islamic conceptual framework for intergenerational justice, while deducing practical applications across Islamic legal domains by linking essential Sharia objectives with cross-generational rights. The study arrives at several key findings: intergenerational justice is an authentic Sharia principle deeply rooted in the overarching objectives of Islamic law rather than a modern or exogenous construct; the principle of istikhlāf (human vicegerency) obligates present generations to conserve resources for the benefit of posterity; a close relationship connects intergenerational justice with the five essential objectives (al-ḍarūriyyāt al-khams); and numerous practical manifestations appear in Islamic jurisprudence—especially in natural resource governance, restrictions on reviving barren land (iḥyāʾ al-mawāt), the prohibition of environmental harm, and the prohibition of ribā (usury)—all of which balance present needs against future interests. Scientifically, the study bridges classical jurisprudence with contemporary developmental discourse, offering a Maqāṣid-based perspective on sustainable development and the green economy. It concludes that Islamic Sharia provides an integrated model of intergenerational justice that goes beyond secular frameworks by tying material interests to ethical and legal obligations, thereby reinforcing human stewardship in preserving the earth for successive generations.",
-      "summary_zh": "【金融经济学】本研究旨在为代际正义理论建立全面的法理基础和目的论依据，并从伊斯兰法（Maqāṣid al-Sharīʿah）的目标出发探讨其内涵。同时，研究还试图梳理这一概念在伊斯兰法中的具体体现，尤其关注金融和经济领域，以阐明伊斯兰法如何保障后代的权益。通过归纳分析的方法，本研究查阅了经典法理学文献，分析了其中的目的论思想，构建了一个关于代际正义的伊斯兰概念框架，并通过将伊斯兰法的基本原则与跨代权利联系起来，推导出其在各个法律领域的实际应用。研究得出以下主要结论：代际正义是根植于伊斯兰法根本目标的真实原则，而非现代构建的概念；“代际代理”（istikhlāf）原则要求当代人为后代保存资源；代际正义与伊斯兰法的五大基本目标（al-ḍarūriyyāt al-khams）密切相关；在伊斯兰法中存在诸多代际正义的实践体现，尤其是在自然资源管理、禁止开垦贫瘠土地（iḥyāʾ al-mawāt）、禁止环境破坏以及禁止高利贷（ribā）等方面，这些规定均体现了对当代需求与未来利益的平衡。从科学角度来看，本研究将古典法理学与当代发展理论相结合，从伊斯兰法的目的论视角出发探讨了可持续发展和绿色经济的问题。研...。研究方法：调查数据。",
+      "abstract": "Two firms in the same pilot sample score identically on the Complementary Semantic Distance Index (CSDI), a measure of coherence between a firm's vision and mission statements, yet realise opposite excess stock returns over the same window: Johnson &amp;amp; Johnson beats its benchmark by 36.5 percentage points; Nike misses its benchmark by 87.5. A third firm, Visa, scores near the sample floor and still posts a positive return. This paper formalises the CSDI's theoretical grounding, in Wierzbicka's (1996) semantic-primitives programme, in Meyer and Rowan's (1977) account of symbolic decoupling, and in the signaling, legitimacy, and cognitive-consistency traditions the instrument's originating study draws on (Magni, 2026), and specifies the study's sampling, coding, and benchmarking procedure in full. Across the pilot sample of 65 large-capitalisation US firms, CSDI is significantly associated with excess return (r = +0.370, p = 0.002), an association that survives a two-part robustness programme, conservative reclassification of ambiguous cases and a 10,000-trial Monte Carlo perturbation test, while resting on single-coder classification and a cross-sectional design that leaves reverse causation live as an interpretation. The paper develops two boundarycondition hypotheses to explain why coherence is informative for some firms and not others, a communication-competence confound and a macro-shock override, and situates the CSDI relative to the existing literatures on organisational identity, textual analysis of corporate communication, and content-analysis methodology. The paper then tests the CSDI's cross-cultural extension in Healthcare, the sector where the instrument's predictive pattern is theorised to be strongest, examining two major European healthcare companies, Novo Nordisk and AstraZeneca, as candidates. Neither maintains, in its own primary sources, the paired, separately labelled vision-and-mission dyad the instrument's construction presupposes, a negative result reported here as a genuine boundary condition on the instrument's scope rather than a data-collection obstacle to be worked around, and the two companies fracture in structurally different ways, one fusing vision and mission into a single sentence, the other dispersing them across business units, worth distinguishing for any future cross-cultural application. A closing section considers, briefly and speculatively, whether the same boundary-condition logic has any bearing on consistency-based reliability signals used elsewhere, including in large-language-model hallucination detection, and is explicit about why that extension is not yet established.",
+      "summary_zh": "【金融经济学】在同一试点样本中的两家公司，在用于衡量公司愿景与使命声明一致性的“互补语义距离指数”（CSDI）上的得分相同，但在同一时间窗口内却实现了截然相反的超额股票回报：强生公司（Johnson & Johnson）的超额回报比基准高出36.5个百分点；耐克公司（Nike）的超额回报则低于基准87.5个百分点。第三家公司Visa的CSDI得分接近样本最低水平，但仍实现了正回报。本文从Wierzbicka（1996）的语义原语理论、Meyer和Rowan（1977）关于符号解耦的论述，以及该指标的原始研究所借鉴的信号传递、合法性及认知一致性理论（Magni, 2026）出发，系统阐述了CSDI的理论基础，并详细说明了研究的抽样、编码和基准设定方法。在涵盖65家美国大型上市公司的试点样本中，CSDI与超额回报之间存在显著正相关（r = +0.370, p = 0.002）；这种相关性在经过双重稳健性检验、对模糊案例的保守重新分类以及10,000次蒙特卡洛扰动测试后依然成立。尽管研究基于单一编码者的分类方法和横截面设计，仍不排除存在反向因果关系的可能性。本文提出了两个边界条件假设，以解释为何一致...。研究方法：横截面分析、蒙特卡洛模拟。",
       "topics": [
-        "Islam",
-        "Sharia",
-        "Jurisprudence",
-        "Sociology",
-        "Law"
+        "Benchmarking",
+        "Coherence (philosophical gambling strategy)",
+        "Econometrics",
+        "Artificial intelligence",
+        "Computer science"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     },
     {
-      "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+      "title": "The Temporal Signature of the Inverse Difference: A Structural Account of the Action-Inaction Asymmetry in Regret",
       "authors": [
-        "Sam Flanders"
+        "Luca Magni"
       ],
-      "venue": "arXiv",
-      "published_date": "2026-12-10",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.16331v1",
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-13",
+      "doi_url": "https://doi.org/10.2139/ssrn.7368479",
+      "openalex_url": "https://openalex.org/W7204956439",
       "cited_by_count": 0,
-      "abstract": "In 2026, vulnerability disclosures multiplied as AI-assisted search spread, while AI coding promised software nearly free for anyone to build; we find neither apocalypse nor paradise. In our model attackers and defenders share one discovery capability, early users' incidents produce the repairs that protect later users, and we compare environments differing only in that capability. Software in use stays safe if repair keeps pace. When fixes ship as fast as flaws are found, more capable attackers compress incidents into a component's early life and lifetime losses grow only logarithmically in capability; when rollout or fix capacity does not scale, losses grow in proportion to capability. For new components the wave arrives before any repairs exist. Above a launch cutoff nobody adopts without a sponsor, and the attack surface that can launch bottom-up shrinks in proportion to capability. A sponsor's audit bill has a finite ceiling, but many worthwhile components never launch, because hardening costs too much for small audiences or because nobody captures enough value to pay. The second reason weighs more when attacks need a target pool, a condition we derive from attackers' costs of using what they find. We calibrate from vulnerability-lifetime data and state eight predictions.",
-      "summary_zh": "【公司金融】2026年，随着人工智能辅助搜索的普及，漏洞披露的数量急剧增加；同时，人工智能编程技术使得几乎任何人都能免费开发软件。然而，我们并未看到世界走向末日，也未见到理想中的乌托邦。在我们的模型中，攻击者和防御者共享相同的漏洞发现能力，早期用户的漏洞报告促进了后续用户的防护措施。我们比较了仅在漏洞发现能力上存在差异的不同环境。只要修复工作能够及时跟进，正在使用的软件就能保持安全。当修复速度与漏洞发现速度同步时，能力更强的攻击者会将攻击行为集中在软件的早期阶段，从而导致其整个生命周期内的损失仅以对数级别增长；而当软件发布或修复能力无法扩展时，损失则会与攻击者的能力成正比增加。对于新发布的组件而言，攻击浪潮会在任何修复措施出现之前就已到来。如果超过某个发布截止日期，没有赞助商支持，将没有人会采用这些组件；此外，能够自下而上发起攻击的攻击面也会随着攻击者能力的提升而相应缩小。赞助商的审计费用存在上限，但许多有价值的组件最终未能上市，要么是因为加固成本过高，无法吸引小规模用户群体，要么是因为其带来的价值不足以覆盖相关成本。当攻击需要依赖特定目标群体时（这一情况源于攻击者利用所发现漏洞的成本），后...。研究方法：模型校准。",
+      "abstract": "Regret follows a well-documented temporal pattern: actions generate more pain in the short term, but inactions generate more pain in the long term (Gilovich &amp;amp; Medvec, 1994). This pattern has been robustly replicated and psychologically explained through mechanisms including differential availability of repair narratives, the cognitive accessibility of counterfactuals, and asymmetric emotional dampening (Gilovich &amp;amp; Medvec, 1995; Kahneman &amp;amp; Miller, 1986; Zeelenberg &amp;amp; Pieters, 2007). What this literature has not supplied is a structural account of why the asymmetry takes this specific temporal shape rather than some other pattern equally consistent with a general claim that people dislike missed opportunities. This paper develops such an account using Learnable Theory's stratified ontology of Real, Actual, Empirical, and Learnable strata (the LEBO stratification) and its existing formalisation of the Umbra Cone and the Inverse Difference, previously developed to explain the co-implication of regret with choice itself in an analysis of Kierkegaard's Either/Or (companion work, this series). The paper's central claim is that an enacted choice migrates from the Learnable stratum into the Actual and Empirical strata, generating real feedback that regret-regulation processes can act upon and that erodes idealisation over time, while an unenacted alternative remains permanently confined to the Learnable stratum, denying those same processes any empirical content to work with. This asymmetry in stratification access, not a difference in the intrinsic emotional weight of action versus inaction, is proposed as the structural mechanism generating the documented temporal pattern. The paper introduces a formal construct, stratification depth, as a more granular and independently testable alternative to the field's prevailing binary action-inaction distinction, and extends the model to strategic decision-making in organisations, where foreclosed alternatives, abandoned mergers, unentered markets, unmade hires, are subject to the identical structural asymmetry.",
+      "summary_zh": "【金融经济学】后悔遵循一种已被充分记录的时间模式：短期内，行动会带来更多的痛苦；而长期来看，不作为反而会带来更大的痛苦（Gilovich & Medvec, 1994）。这一模式已被多次验证，并通过多种心理机制得到解释，包括修复性叙述的可获得性差异、反事实思维的认知可及性以及情感调节的不对称性（Gilovich & Medvec, 1995; Kahneman & Miller, 1986; Zeelenberg & Pieters, 2007）。然而，现有研究尚未从结构层面解释为何这种不对称性会呈现出特定的时间形态，而非其他同样符合“人们厌恶错失机会”这一普遍观点的形态。本文利用“可学习理论”（Learnable Theory）中关于“现实（Real）、“实际（Actual）”、“经验（Empirical）”和“可学习（Learnable）”这三个层次的分类框架（即LEBO分层体系），以及该理论先前提出的“Umbra Cone”和“Inverse Difference”概念（这些概念用于分析克尔凯郭尔哲学中的“非此即彼”命题，属于本系列研究的配套内容），来阐释这一现象。本文的核心观点是：当一...。",
       "topics": [
-        "Economics",
-        "Finance"
+        "Regret",
+        "Asymmetry",
+        "Mathematics",
+        "Inverse",
+        "Stratification (seeds)"
       ],
-      "source": "arxiv"
+      "source": "ssrn"
     },
     {
-      "title": "Optimal time to sell a stock in the presence of gap, default and volatility risks",
+      "title": "Below the Threshold: Affective Gating and a Revision of Complementary Semantics",
       "authors": [
-        "Aleksandar Mijatović",
-        "Martijn R. Pistorius",
-        "Dante Mata"
+        "Luca Magni"
       ],
-      "venue": "arXiv",
-      "published_date": "2026-12-10",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.16306v1",
-      "cited_by_count": 0,
-      "abstract": "Consider a small investor who holds a stock that is subject to default risk and seeks to identify the optimal time to sell the asset in the sense of minimizing the ``prophet's drawdown'', which is the ratio of the ultimate maximum of the stock price at the time default and the value of the stock price at the moment of sale. Assuming that default occurs at a constant rate and that at the moment of default there is a random recovery value, we solve this stochastic optimisation problem explicitly in the case the log-price of the stock prior to default is modelled by a general spectrally negative Lévy process. We provide an algorithm for the computation of the optimal exercise policy in terms of the Lévy measure, volatility and drift parameters of the Lévy process and apply this algorithm to a number of widely used models in the literature.",
-      "summary_zh": "【风险管理与衍生品】考虑一位小型投资者，他持有某只存在违约风险的股票，并希望确定出售该资产的最优时机，以最小化“先知回撤”（prophet's drawdown）——即股票在违约时的最高价格与出售时的价格之间的比率。假设违约以恒定速率发生，并且在违约时存在一个随机的恢复价值，我们在股票违约前的对数价格由一个具有谱负特性的Lévy过程建模的情况下，明确地解决了这个随机优化问题。我们提出了一种算法，用于根据Lévy测度、Lévy过程的波动率和漂移参数来计算最优执行策略，并将该算法应用于文献中广泛使用的多种模型。。研究方法：随机过程。",
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-13",
+      "doi_url": "https://doi.org/10.2139/ssrn.7453678",
+      "openalex_url": "https://openalex.org/W7212454215",
+      "cited_by_count": 5,
+      "abstract": "A companion article, the Rebound Test against J-space (Magni, 2026c), proposed that Complementary Semantics' claim should be broadened from the euphemism-specific case to a fully general one: every common noun's complementary affordances defocus into the Umbra Cone regardless of evaluative charge, with the euphemism-specific case demoted to a special instance of the general one. That conclusion rested on a small, four-domain item bank without a direct statistical contrast between neutral affordance pairs and pairs of mere association. This article reports a properly powered re-test of that broader claim, ten item pairs per condition (evaluative, neutral affordance, mere co-occurrence) with three sentence templates each, ninety base-rebound comparisons in total. The general claim does not survive the re-test: neutral affordance pairs are statistically indistinguishable from mere co-occurrence, while evaluative pairs alone produce a strong, Bonferroni-significant effect, in the direction opposite to the one the rebound mechanism predicted. A revised H1 (corpus dominance) finds no relationship; a revised H2 (independently normed affective valence) predicts rebound magnitude significantly across all thirty pairs; a revised H3 shows that evaluative-versus-neutral category, not a continuous cost measure, carries the explanatory weight. Read together, these results argue for retracting Complementary Semantics' general, motivation-indifferent claim and restating it as affect-gated: structural coexistence of complementary affordances is necessary but not sufficient for the Umbra Cone dynamic, which activates in proportion to affective charge. This revision brings the mechanism back inside the Theory's own vocabulary of prepositional focusing and defocusing, in preference to the borrowed ironic-process account, and converges 1 with unpublished work on a Law of Generation for the Umbra Cone (Magni &amp;amp; Marchetti, in preparation), which independently proposes a threshold condition for when a cone forms at all.",
+      "summary_zh": "【金融经济学】一篇配套文章《针对J空间的“反弹效应”研究》（Magni, 2026c）提出，应将“互补语义学”的理论主张从仅适用于委婉语的特殊情况扩展为普遍适用的理论：无论词语具有何种评价色彩，所有普通名词所具有的互补意义特征都会分散到“阴影锥”（Umbra Cone）中，而委婉语的特殊情况仅是这一普遍规律的特例。该结论基于一个包含四个领域的小型语料库，但并未对中性意义特征对与单纯共现关系进行直接的统计对比。本文对这一更广泛的主张进行了重新检验，每种情况设置了十组词语对（分别包含具有评价色彩的意义特征对、中性意义特征对以及单纯共现关系对），每组使用三种句子模板，共计进行了九十个基础“反弹效应”比较实验。结果证明，这一普遍主张并不成立：中性意义特征对在统计上与单纯共现关系对没有显著差异；而仅包含评价色彩的意义特征对则产生了显著的“Bonferroni效应”，但其方向与“反弹效应”机制的预测相反。修订后的H1假设（语料库主导性）未能验证这一理论；修订后的H2假设（独立标准化的感情价值）发现所有三十组词语对之间的“反弹效应”强度存在显著差异；修订后的H3假设表明，是“评价色彩”与“中性意义特征”之间...。",
       "topics": [
-        "Economics",
-        "Finance"
+        "Affordance",
+        "Sentence",
+        "Contrast (vision)",
+        "Preference",
+        "Psychology"
       ],
-      "source": "arxiv"
+      "source": "ssrn"
     }
   ]
 }
