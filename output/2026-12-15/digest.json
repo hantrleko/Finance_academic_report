@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-15",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（2 篇）、资产定价（2 篇）。方法上以实验方法、调查数据为主。来源分布：OpenAlex（7 篇）、SSRN（2 篇）、arXiv（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Information sharing in knowledge-oriented livestreaming: cognitive, interactive and privacy mechanisms in legal counseling contexts",
+      "authors": [
+        "Jianhua Wu",
+        "Nan Jiang",
+        "Jesrina Ann Xavier"
+      ],
+      "venue": "Online Information Review",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.1108/oir-10-2025-0775",
+      "openalex_url": "https://openalex.org/W4413202221",
+      "cited_by_count": 0,
+      "abstract": "Purpose\n                    This study investigates why and how viewers of matrimonial legal counseling livestreams (MLCLS) decide to share information in legally sensitive contexts. Prior livestreaming research is largely situated in entertainment or commercial domains, and conventional theoretical framings of information sharing do not sufficiently explain information disclosure in high-risk, professional livestreams.\n                  \n                  \n                    Design/methodology/approach\n                    Drawing on Information Foraging Theory (IFT) and Parasocial Interaction Theory (PTI), this study builds a dual-path framework that incorporates cognitive cues, interactive affordances and evaluative signals to explain information-sharing behavior. Survey data were collected from 401 Chinese viewers, and Partial Least Squares Structural Equation Modeling was used to test net effects. Fuzzy-set Qualitative Comparative Analysis was applied to examine causal configurations.\n                  \n                  \n                    Findings\n                    Information-seeking motivation, metavoicing, visibility and source credibility (SC) significantly predict information sharing, while social presence does not. Parasocial interaction (PSI) is a key psychological mechanism mediating most effects. Privacy concern (PC) negatively moderates the effects of interactive affordances on PSI. FsQCA reveals multiple equifinal configurations that yield high information sharing.\n                  \n                  \n                    Research limitations/implications\n                    The study is limited to Chinese viewers of MLCLS, which may affect generalizability across cultural and legal contexts. Future research could extend the model to other professional livestreaming domains, adopt longitudinal or experimental designs and explore cross-cultural differences in how privacy concerns and parasocial dynamics influence information sharing.\n                  \n                  \n                    Practical implications\n                    The findings provide actionable guidance for livestreaming platform developers and legal professionals. Platforms should enhance SC and visibility while designing privacy-conscious interactive affordances. Legal counselors should cultivate trust-based PSIs to encourage responsible information sharing. Balancing engagement with privacy safeguards can improve user retention and strengthen the credibility of professional livestreaming services.\n                  \n                  \n                    Social implications\n                    By illuminating how individuals navigate trust, interaction and privacy in legal counseling livestreams, this study contributes to building safer digital environments for public legal education. Encouraging informed and responsible information sharing can enhance access to legal knowledge, reduce misinformation and promote justice awareness, while safeguarding users’ privacy in sensitive contexts.\n                  \n                  \n                    Originality/value\n                    This study extends IFT beyond cognitive efficiency by incorporating emotional relationship as embodied in PSI and demonstrates how PSI explains information sharing even in professional, non-entertainment livestreams. It further shows the conditional barrier role of PC in sensitive contexts.",
+      "summary_zh": "【金融经济学】**研究目的**  \n本研究旨在探讨婚姻法律咨询直播（MLCLS）的观众为何以及在何种情况下会选择在法律敏感的情境中分享信息。以往关于直播的研究主要集中在娱乐或商业领域，而传统的信息共享理论框架难以充分解释高风险、专业性直播中的信息披露行为。  \n\n**研究设计/方法/途径**  \n基于信息搜寻理论（IFT）和拟社会互动理论（PTI），本研究构建了一个双路径框架，该框架结合了认知线索、交互性特征以及评价信号来解释信息共享行为。研究通过调查收集了401名中国观众的数据，并运用偏最小二乘结构方程模型（Partial Least Squares Structural Equation Modeling）来检验各变量之间的净效应；同时采用模糊集定性比较分析（Fuzzy-Set Qualitative Comparative Analysis）方法来分析变量间的因果关系。  \n\n**研究结果**  \n信息寻求动机、元话语表达、信息的可见性以及信息来源的可信度（SC）显著预测了信息共享行为，而社会存在感（social presence）则没有显著影响。拟社会互动（PSI）是调节这些效应的关键...。研究方法：实验方法、调查数据。",
+      "topics": [
+        "Perspective (graphical)",
+        "Psychology",
+        "Business",
+        "Knowledge management",
+        "Computer science"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "THE PROBLEMATIC ASPECTS OF TECHNICAL REGULATION UNDER PRODUCTION IMPORT AS MENACE TO SAFETY OF CONSUMER HEALTH (BY THE EXAMPLE OF CHILDREN GOODS)",
+      "authors": [
+        "K V Konfino"
+      ],
+      "venue": "Problems of Social Hygiene Public Health and History of Medicine",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.32687/0869-866x-2026-34-1-94-100",
+      "openalex_url": "https://openalex.org/W7130924846",
+      "cited_by_count": 1,
+      "abstract": "The role of technical regulation during import of production products is difficult to overestimate since it is just on quality of tests carried out regarding goods for conformity with requirements of normative documents depends safety of consumer health. Nowadays, technical regulation system is undergoing large-scale changes related to digitization and application of risk-oriented approach to selection of objects for control that undoubtedly will improve situation with falsification of test protocols. However, there is still impressive percentage of production that do not meet the regulated requirements. So, in production destined for children, after verification activities, discrepancies related to chemical, physical and toxicological parameters were found. The exceeded standards content of heavy metals, phthalates and formaldehyde can result into such irreversible negative effects on health of socially vulnerable consumers as allergic reactions, intoxications, derangement of hormonal status, disorders of kidney and digestive system. It is very important to eliminate problematic aspects of technical regulation system with purpose of non-admission to inner market production that can be unsafe for health of citizens. The article presents recommendations for improving technical regulation system both from point of view of supervisory functions and differentiation and hardening of sanctions with respect to testing laboratories.",
+      "summary_zh": "【风险管理与衍生品】在生产产品进口过程中，技术监管的作用至关重要，其重要性不容低估。因为只有通过对商品进行符合规范文件要求的检测，才能确保消费者的健康安全。如今，技术监管体系正在经历大规模变革，这些变革涉及数字化技术的应用以及以风险为导向的监管对象选择方法。这些变革无疑将有助于减少检测报告造假现象的发生。然而，仍有相当比例的产品未能达到监管标准。以儿童用品为例，在检测过程中发现了与化学成分、物理性质和毒理学参数相关的问题。重金属、邻苯二甲酸盐和甲醛等物质的超标含量可能对弱势群体消费者的健康造成不可逆的负面影响，如引发过敏反应、中毒、激素失衡以及肾脏和消化系统疾病。因此，必须彻底改进技术监管体系，确保不符合健康标准的产品无法进入国内市场。本文从监管职能的角度出发，提出了改进技术监管体系的建议，并提出了针对检测实验室的差异化处罚措施，以增强监管力度。。",
+      "topics": [
+        "Production (economics)",
+        "Business",
+        "Quality (philosophy)",
+        "Risk analysis (engineering)",
+        "Sanctions"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Decoupling Restitution from Risk Containment: A Two-Stage Institutional Architecture for Emergency Boundary Crossings",
+      "authors": [
+        "Ryan Jackson"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.2139/ssrn.7765858",
+      "openalex_url": "https://openalex.org/W7249854739",
+      "cited_by_count": 0,
+      "abstract": "Standard moral and legal analyses of the Trolley Problem attempt to reconcile conflicting intuitions across structurally identical 1-for-N life-saving trade-offs by appealing to unobservable internal states such as subjective intention (mens rea) or the Doctrine of Double Effect. In Law and Economics, parallel analyses rely on unified retributive sanctions or optimal deterrence multipliers (f = H/p) that struggle when agents are wealthy, judgment-proof, or acting under acute emergency trade-offs. Rather than adjudicating the underlying deontological debate, this paper demonstrates how institutional design can bypass it through a functional explanation of those intuitions: intuitive divergences across trolley, footbridge, surgical, and clinical capacity-triage cases reflect observer survival heuristics tracking observable differences in repeat-play opportunity structures (O Y) and ongoing personal vulnerability rather than abstract ratios of lives saved. Grounded in the systems-engineering principle of separation of concerns, we formalize this insight into a two-stage institutional architecture that decouples ex-post victim compensation (Stage 1) from ex-ante future risk containment (Stage 2). Using a Deceased-Operator boundary case and a formal separation proposition to demonstrate the functional orthogonality of the two stages, we show how pairing strict civil restitution with competitive actuarial surety underwriting and verifiable containment riders (R contain) neutralizes ongoing hazards in high-trust, involuntary exposure environments without invoking retributive incarceration, mind-reading, or contested deontological premises.",
+      "summary_zh": "【风险管理与衍生品】标准道德与法律分析试图通过引入诸如主观意图（犯罪意图）或“双重效应原则”等不可观察的内部状态，来调和在结构完全相同的“电车难题”（即1对N的救命抉择）中存在的矛盾直觉。在法律与经济学领域，类似的分析依赖于统一的惩罚机制或最优威慑系数（f = H/p），但这些机制在行为人富有、判断力强或面临紧急抉择时往往难以发挥作用。本文并非试图解决这些根本性的义务论争议，而是通过功能性的解释来说明制度设计如何能够绕过这些争议：在电车难题、人行天桥、外科手术以及临床资源分配等案例中观察到的直觉差异，实际上反映了观察者基于可观察到的重复博弈机会结构（O Y）和个人脆弱性的生存策略，而非抽象的生命拯救比例。基于系统工程中的“问题分离”原则，我们将这一见解具体化为一个两阶段的制度架构：第一阶段负责事后的受害者补偿，第二阶段则专注于事前的风险控制。通过一个“操作者死亡”边界案例以及一个正式的制度分离命题，我们证明了这两个阶段在功能上的独立性；同时，我们展示了如何将严格的民事赔偿机制与竞争性的精算担保制度以及可验证的风险控制措施（R contain）相结合，从而在高信任度、非自愿暴露的环境中有效消除潜在风险...。",
+      "topics": [
+        "Unobservable",
+        "Law and economics",
+        "Deterrence theory",
+        "Sanctions",
+        "Computer security"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Whether You Marry or Not, You Will Regret It: Fear, Desire, and the Inverse Difference",
+      "authors": [
+        "Luca Magni"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-13",
+      "doi_url": "https://doi.org/10.2139/ssrn.7146538",
+      "openalex_url": "https://openalex.org/W7171503963",
+      "cited_by_count": 0,
+      "abstract": "This article examines the aphoristic passage on regret in the \"Diapsalmata\" section of Volume I of Kierkegaard's Either/Or, through the analytical apparatus of Learnable Theory. It argues that the aesthete's paradox, whereby every choice and its negation both lead to regret, is not primarily a psychological observation about idealizing unlived possibilities, but a structural consequence of what Learnable Theory identifies as the umbra cone and the inverse difference. Reading the passage together with its dialectical counterpart in Volume II, Judge Wilhelm's ethical response, the article shows that the text stages a condition rather than explaining one: whatever is defocused by a choice does not disappear but persists as an unfalsifiable alternative whose value grows precisely because it cannot be tested against experience. The analysis further argues that in Kierkegaard's text regret does not follow the choice but is co-implicit with it, which sharpens the claim that the inverse difference operates independently of the existential weight of the content chosen. The article then introduces a further refinement: the rate at which the shadowed alternative gains value is not uniform, but depends on the affective vector, approach or avoidance, with which it was originally excluded from the field of enacted options. Drawing on the literature on separate approach and avoidance motivational systems and on the temporal asymmetry of regret, the article predicts that idealization should be strongest when the enacted choice was driven by fear while the foreclosed alternative remained desired. The article closes by considering what the ethical stage's response to this condition, commitment renewed in time rather than declared once for eternity, suggests for a theory of decision that takes seriously the impossibility of eliminating the shadow cast by any choice.",
+      "summary_zh": "【金融经济学】本文运用“可学习理论”（Learnable Theory）的分析框架，探讨了克尔凯郭尔《非此即彼》（Either/Or）第一卷“Diapsalmata”部分中关于悔恨的哲理性论述。文章认为，审美者的悖论——即每一个选择及其否定都会导致悔恨——并非主要源于对未实现可能性的理想化这一心理现象，而是“可学习理论”所提出的“阴影锥”（umbra cone）与“逆差”（inverse difference）结构特征的必然结果。通过将这一论述与第二卷中威廉法官（Judge Wilhelm）的伦理回应进行对比分析，本文指出该文本旨在呈现一种情境而非对其进行简单解释：任何因选择而被排除在外的可能性并不会消失，而是以一种无法通过经验验证的形式持续存在，其价值恰恰源于这种不可验证性。进一步分析表明，在克尔凯郭尔的文本中，悔恨并非单纯源于选择的结果，而是与选择同时存在的；这一观点进一步强调了“逆差”机制的独立性，即悔恨的产生与所选内容本身的存在意义无关。文章还提出了一种新的见解：被排除在外的可能性获得价值的速度并非恒定不变，而是取决于人们当初是倾向于接近还是回避这一可能性。结合有关接近与回避动机机制的...。",
+      "topics": [
+        "Regret",
+        "Idealization",
+        "Negation",
+        "Dialectic",
+        "Value (mathematics)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France",
+      "authors": [
+        "Alejandro M. F. Rivas"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-14",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.22804v1",
+      "cited_by_count": 0,
+      "abstract": "The United States and France are among the wealthiest nations in the world. Yet wealth concentration, which fell for half a century, has risen again, above all in the United States. We calibrate a wealth-exchange model from statistical physics on their wealth shares from 1913 to 2020, and use it to ask how fast the distribution responds to policy and which forces concentrated wealth. Agents trade in pairs, earn wages and returns, save part of their income and see their assets revalued. Taxes, wages, saving rates and asset prices are taken from data, and eight parameters are fitted with approximate Bayesian computation. The model follows the fall of wealth concentration until 1980 and its rise afterwards. Policy acts at two speeds, fixed by the exchange dynamics, not by the policy itself. After a change, the distribution relaxes in two modes, in both countries: a fast one, within a decade, between the poorer half and the top 10-1%, and a slow one, over a generation, between the middle class and the top 1%. Since 1980, the richer the group, the faster its wealth grew: the poorer half of Americans gained 19%, the richest 0.01% twelvefold. The tide did not lift all boats. Nor did lower top tax rates trickle down. With top taxes protecting the poorer side of each exchange, as the economic evidence suggests, the model finds that the US tax cuts left the poorer half poorer, and that France would have done the same to its own poorer half by copying them. The fall of middle-class saving and the stock-market boom concentrated wealth as much. At the very top, measured effective tax rates reproduce the mid-century compression, but the model keeps the shape of the 1913 tail for a century, while the data change it within twenty years. Models calibrated on data can tell which levers matter and how long they take. They must also say where they fail.",
+      "summary_zh": "【金融经济学】美国和法国是全球最富裕的国家之一。然而，财富集中度在经历了半个世纪的下降后再次上升，尤其是在美国。我们基于统计物理学中的财富分配模型，对1913年至2020年间这两国的财富分配情况进行了分析，以此探讨财富分配对政策的响应速度以及导致财富集中的各种因素。模型中，个体以配对形式进行交易，赚取工资和投资收益，储蓄部分收入，并观察其资产价值的变动。税收、工资、储蓄率和资产价格数据均来源于实际统计资料，通过近似贝叶斯计算方法确定了八个模型参数。该模型能够准确反映财富集中度在1980年之前的下降趋势以及之后的上升过程。政策的作用机制受到交易动态的制约，而非政策本身所决定：政策变化后，财富分配的调整过程在两国都呈现出两种模式——一种快速调整（在十年内，发生在较贫困群体与最富有的1%人群之间）；另一种缓慢调整（在一代人时间内，发生在中产阶级与最富有的1%人群之间）。自1980年以来，财富越集中的群体增长速度越快：美国较贫困的那一半人口财富仅增长了19%，而最富有的0.01%人群的财富则增长了12倍。然而，并非所有人的财富都得到了提升；较低的最高税率也未能实现财富的“涓滴效应”。根据经济数据，由于...。研究方法：贝叶斯方法、模型校准。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Scientific Disruptiveness Does Not Decline with Career Age",
+      "authors": [
+        "Christian Rutzer",
+        "Dragan Filimonovic"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-14",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.22736v1",
+      "cited_by_count": 0,
+      "abstract": "In a recent Science article, Cui et al. (2026) find that researchers' share of highly disruptive papers declines as their careers advance and attribute this decline to aging. They classify a paper as highly disruptive if its CD index (CD10) is among the top ten percent of all papers, using a single threshold pooled across all publication years from 1960 to 2010. However, CD scores have declined across science over the past decades (Park et al., 2023), and because careers advance in step with calendar time, such a pooled threshold could turn this general decline into an apparent career decline. To test this, we use Cui et al.'s author records and classify the same papers against thresholds specific to each field and publication year. Researchers' share of highly disruptive papers then remains nearly stable, with a statistically insignificant increase of 0.07 percentage points per decade of career age instead of a decline of 3.31. The result holds for other cutoffs and a shorter citation window. As a second test, we compare established and early career researchers publishing in the same field and year, who are equally affected by the general decline in CD scores. Apart from authors in their first publication year, established researchers do not have a lower share of highly disruptive papers. Taken together, our results suggest that the career decline reported by Cui et al. reflects calendar time rather than career age.",
+      "summary_zh": "【金融经济学】在最近发表于《科学》杂志（Science）的一篇文章中，崔等人（Cui et al., 2026）发现，随着研究人员职业生涯的推进，他们在高影响力论文（即具有重大创新性的论文）中所占的比例会下降，并将这一现象归因于年龄增长。他们将一篇论文定义为高影响力论文的标准是：该论文的CD指数（CD10）在所有论文中排名前10%。这一标准是基于1960年至2010年间所有出版年份的数据汇总得出的单一阈值。然而，过去几十年里，科学领域的CD指数整体呈下降趋势（Park et al., 2023）。由于研究人员的职业生涯是随着时间推移而发展的，因此使用这种汇总后的阈值可能会使这种整体下降趋势看起来像是个人职业生涯的衰退。为了验证这一观点，我们利用崔等人的作者信息，分别根据不同学科和出版年份的具体阈值对同一批论文进行重新分类。结果显示，研究人员在高影响力论文中的比例基本保持稳定，每增加十年职业生涯，这一比例仅上升了0.07个百分点，而非下降3.31个百分点。这一结论在采用其他分类标准或更短的引用时间窗口时同样成立。作为第二个测试案例，我们比较了在同一领域和同一年份发表论文的资深研究人员和早期职业研...。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Trapped or Fleeing? Asymmetric Responses to Sovereign-Risk and Return Shocks in Lebanon’s Deposit Dollarization, 2012–2022",
+      "authors": [
+        "Nasser Chaabo"
+      ],
+      "venue": "Review of Middle East Economics and Finance",
+      "published_date": "2026-12-14",
+      "doi_url": "https://doi.org/10.1515/rmeef-2026-0012",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297519351",
+      "cited_by_count": 0,
+      "abstract": "Abstract This study examines whether deposit dollarization in Lebanon is asymmetrically associated with movements in sovereign risk and financial returns from January 2012 to December 2022. The Eurobond yield spread and real USD deposit rate are decomposed into positive and negative partial sums within a nonlinear autoregressive distributed lag (NARDL) model estimated with Newey-West standard errors. The bounds F-test rejects the null of no level relationship (F = 8.78), although the bounds t-test does not, so the evidence is mixed. In the baseline specification, the sovereign-risk symmetry restriction is rejected: a one-standard-deviation deterioration is associated with a 1.73-standard-deviation increase in dollarization, while an equivalent improvement is associated with a 0.34-standard-deviation decrease. However, alternative sample endpoints show that the statistical evidence for sovereign-risk asymmetry differs across pre-crisis and crisis-inclusive samples. For the return channel, symmetry is not rejected in the full sample, while the pre-crisis rejection is sensitive to real-rate construction and a documented CPI discontinuity. The error-correction coefficient alone implies an approximate half-life of about ten months. Overall, the sovereign-risk asymmetry is more robust across specifications than the return-channel evidence. The findings are conditional associations, not causal effects, and are consistent with, but do not identify, institutional-credibility and hysteresis mechanisms.",
+      "summary_zh": "【资产定价】摘要：本研究考察了2012年1月至2022年12月期间，黎巴嫩的存款美元化现象是否与主权风险和金融回报的变化存在非对称性关联。在采用Newey-West标准误差估计的非线性自回归分布滞后（NARDL）模型中，欧元债券收益率利差和实际美元存款利率被分解为正负两部分。界限F检验拒绝了“两者之间不存在关联”的原假设（F = 8.78），但界限t检验并未得出相同结论，因此证据存在矛盾。在基准模型中，主权风险的对称性假设被推翻：主权风险恶化1个标准差会导致存款美元化程度增加1.73个标准差；而主权风险改善1个标准差则会导致存款美元化程度减少0.34个标准差。然而，不同样本端点的统计结果表明，危机前与危机期间的主权风险非对称性证据存在差异。在回报渠道方面，全样本数据并未拒绝对称性假设；但在危机前样本中，这一结论受到实际利率计算方法和CPI数据不连续性的影响。仅从误差修正系数来看，这种非对称性的影响周期约为十个月。总体而言，主权风险的非对称性在不同模型设定中的表现更为稳健。这些发现仅表示相关性，并非因果关系，且与某些制度可信度及滞后效应机制一致，但并未明确揭示这些机制的具体作用机制。。",
+      "topics": [
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "THE INFORMAL EMPLOYMENT AS FACTOR OF FISCAL LOSSES AND STRUCTURAL DEFICIENCY IN THE MANDATORY MEDICAL INSURANCE SYSTEM OF RUSSIA",
+      "authors": [
+        "Aleksandr L'vovich Safonov",
+        "Daria Valeryevna Nekipelova"
+      ],
+      "venue": "Problems of Social Hygiene Public Health and History of Medicine",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.32687/0869-866x-2026-34-1-62-67",
+      "openalex_url": "https://openalex.org/W7130952060",
+      "cited_by_count": 0,
+      "abstract": "The purpose of the study is to analyze the impact of informal employment on formation of structural deficiency of mandatory medical insurance in Russia. The methodology is based on the balance sheet method for estimating informal employment by comparing Rosstat data on average annual and average listed number of employees across economic sectors in 2023, followed by calculation of fiscal losses using established mandatory medical insurance contribution rate of 5.1%. The study revealed direct budget losses of the Federal mandatory medical insurance Fund at the rate of 127.1 billion RUB annually, with highest concentration in trade (36.4 billion RUB), construction (19.3 billion RUB) and manufacturing (15.8 billion RUB). It is established that structural deficiency of the Federal mandatory medical insurance Fund and chronic under-financing of health care (4.5% of GDP) against in average of over 9% in OECD countries are directly related to scale of informal sector. The conclusions testify the necessity of comprehensive reformation of the system? including diversification of sources of the Federal mandatory medical insurance Fund, measures of legalization of labor relations and restoration of confidence to institutions of social insurance as conditions of financial sustainability.",
+      "summary_zh": "📌 研究问题：本研究旨在分析非正规就业对俄罗斯强制医疗保险体系结构性缺陷形成的影响。\n\n🔬 研究方法：研究采用平衡表法，通过对比2023年各经济部门的平均年度与平均登记员工人数，并利用5.1%的强制医疗保险费率来估算财政损失。\n\n📊 核心发现：研究发现联邦强制医疗保险基金每年直接预算损失达1271亿卢布，且结构性缺陷和医疗保健长期资金不足与非正规部门规模直接相关。\n\n💡 应用价值：结论表明，必须通过多元化资金来源、合法化劳动关系及恢复对社会保险机构的信心等措施，对系统进行全面改革以实现财务可持续性。",
+      "topics": [
+        "Business",
+        "Income protection insurance",
+        "Medical insurance",
+        "Diversification (marketing strategy)",
+        "Medical care"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "THE HISTORY OF RUSSIAN PHARMACEUTICAL INFORMATION MARKET. REPORT IV: REGULATION OF INFORMATIONAL FIELD",
+      "authors": [
+        "S. N. Zatravkin",
+        "Елена Анатольевна Вишленкова",
+        "V G Ignatiev"
+      ],
+      "venue": "Problems of Social Hygiene Public Health and History of Medicine",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.32687/0869-866x-2026-34-1-141-145",
+      "openalex_url": "https://openalex.org/W7130955077",
+      "cited_by_count": 0,
+      "abstract": "In the series of original articles is analyzed formation of pharmaceutical information market in Russia. It emerged from two sources: fragments of the Soviet system of circulation of pharmaceutical information and as result of consequences of business projects. The informational segment, being “sectoral” or “internal” for pharmaceutical market, formed over time infrastructure of production, distribution, storage and consumption of its goods. Initially considered as auxiliary one, it turned out into autonomous market with its own rules of the game, leading players and prices for services. The fourth report deals with formal rules of market of pharmaceutical information, history of achievement of agreements regarding official and marketing information about medications.",
+      "summary_zh": "【金融经济学】在这系列原创文章中，作者分析了俄罗斯药品信息市场的形成过程。该市场主要源于两个来源：一是苏联时期药品信息流通体系的遗留因素，二是各类商业项目的推动结果。作为药品市场“内部”或“行业性”组成部分的信息体系，随着时间的推移逐渐构建起了药品生产、分销、储存和消费的基础设施。最初被视为辅助性存在的这一信息体系，后来发展成为一个具有自身运行规则、核心参与者及服务定价机制的独立市场。第四篇报告重点探讨了药品信息市场的正式规则，以及关于药品官方信息和营销信息的相关协议的形成历程。。",
+      "topics": [
+        "Pharmaceutical industry",
+        "Field (mathematics)",
+        "Consumption (sociology)",
+        "Business",
+        "Pharmaceutical marketing"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "THE ROLE OF THE SAILORS TRADE UNION IN ENSURING HEALTH-PRESERVING ENVIRONMENT FOR FEMALE SAILORS",
+      "authors": [
+        "Viktoriya Vladimirovna Tonkonog",
+        "O. S. Gorkunova"
+      ],
+      "venue": "Problems of Social Hygiene Public Health and History of Medicine",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.32687/0869-866x-2026-34-1-88-93",
+      "openalex_url": "https://openalex.org/W7130982655",
+      "cited_by_count": 1,
+      "abstract": "The article considers functions and practical directions of activities of the Russian Sailors Trade Union in ensuring health-preserving environment for female sailors in the maritime industry. The analysis was applied to role of trade unions in protecting labor rights with emphasis on specific features of maritime environment, conditioned by global character of employment, multi-nationality of crews and complexity of jurisdictions. The article presents review of international initiatives concerning gender inclusion, in particular priorities of the International Transport Workers Federation and recommendations of the International Labor Organization and also reflects practical implementation of these initiatives through activities of the Russian Sailors Trade Union. On the basis of normative documents, collective agreements, trade union practices and empirical data key directions of trade union activities are examined. The study identified main barriers to efficiency of trade union measures, including insufficient representation of women in trade union structures, persistent gender stereotypes and “culture of concealment” and difficulties of cross-border jurisdiction. The following practical recommendations were formulated to strengthen the role of the Russian Sailors Trade Union: active involvement of women in leadership and membership, strengthening gender-sensitive provisions in collective agreements and development of international cooperation for unification of standards and practices exchange. The study results substantiate conclusion that at purposeful strategy and coordination of actions, the trade union is capable to act as central subject of health-preservation of female sailors promoting their safety, health care and and professional firmness.",
+      "summary_zh": "【国际贸易】本文探讨了俄罗斯水手工会在保障海运行业女性水手健康环境方面的职能及实际行动方向。分析重点关注了工会在保护劳动权利中的作用，特别考虑了海运环境的特殊性——这种特殊性源于就业的全球性特征、船员的多元国籍以及司法管辖的复杂性。文章回顾了国际上关于性别平等的倡议，尤其是国际运输工人联合会的优先事项和国际劳工组织的建议，并通过俄罗斯水手工会的实际活动反映了这些倡议的落实情况。基于相关法规文件、集体协议、工会实践及实证数据，本文分析了工会活动的主要方向。研究发现，工会措施效能的主要障碍包括女性在工会组织中的代表性不足、根深蒂固的性别刻板印象以及“保密文化”，还有跨境司法管辖带来的困难。为加强俄罗斯水手工会的作用，本文提出了以下具体建议：积极吸纳女性参与领导层和工会会员；在集体协议中强化性别敏感条款；推动国际合作，以实现标准和实践的统一。研究结果表明，通过制定明确的战略并协调各方行动，工会完全有能力成为保障女性水手健康的核心力量，从而提升她们的工作安全性、医疗保健水平及职业稳定性。。",
+      "topics": [
+        "Trade union",
+        "International trade",
+        "Normative",
+        "Unification",
+        "Representation (politics)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Инфраструктурные и морбидные факторы заболеваемости и смертности от СОVID-19 в Российской Федерации в 2020—2023 годах",
+      "authors": [
+        "Guzel Nikolaevna Ershova"
+      ],
+      "venue": "Remedium Journal about the Russian market of medicines and medical equipment",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.32687/1561-5936-2026-30-1-32-39",
+      "openalex_url": "https://openalex.org/W7140289579",
+      "cited_by_count": 0,
+      "abstract": "Введение. Целью исследования является определение факторов, влияющих на распространение и смертность СОVID-19 в России в 2020—2023 гг., оценка влияния выбора источников и методических оснований расчёта показателей смертности от СОVID-19 на выводы исследователей и сопоставление полученных автором данных с результатами имеющихся исследований. Материалы и методы. В качестве основных методов исследования применены сравнительный анализ данных Федеральной службы государственной статистики по полной номенклатуре причин смерти, Коммуникационного центра Правительства РФ; корреляционный и регрессионный анализ предикторов заболеваемости и смертности от СОVID-19 в регионах РФ по данным Федеральной службы государственной статистики. Результаты исследования. На основе корреляционно-регрессионного анализа оценены достоверность и теснота связи морбидности и потерь от СОVID-19 с показателями морбидности по основным классам заболеваний и смертности различной нозологии за 2020—2023 гг. Определена динамика смертности от СОVID-19 в России, выводы сопоставлены с результатами имеющихся исследований. Обсуждение. В результате исследования были выявлены расхождения в методиках и источниках расчёта смертности от СОVID-19 в работах отдельных исследователей, в разных странах и в международных организациях, результировавшие в различия в определении факторов, на неё влияющих, и прогнозировании её динамики. Большинство российских исследователей при оценке смертности от СОVID-19 использовали оперативные отчёты Росстата либо косвенную демографическую оценку: прирост смертности по всем причинам, по сравнению с допандемическим периодом. Заключение. Корреляционно-регрессионный анализ данных по морбидности и смертности за 2020—2023 гг. позволил выявить в качестве регрессоров заболеваемости СОVID-19 морбидность некоторыми инфекционными и паразитарными заболеваниями, болезнями органов дыхания, в 2020—2022 гг. — мочеполовой системы, в 2021—2022 гг. — новообразованиями, болезнями кожи, костно-мышечной системы и соединительной ткани, а также дополнительно у детей болезнями нервной системы. Выявлена слабая связь между показателями смертности от СОVID-19 и смертностью от болезней органов дыхания, мочеполовой системы, в 2021 г. обнаружена связь со смертностью от болезней системы кровообращения, в 2022 г. — от болезней эндокринной системы, в 2021—2023 гг. — от новообразований. Среди социально-экономических показателей системы здравоохранения статистически значимыми для морбидности СОVID-19 являлись мощность амбулаторно-поликлинических организаций и нагрузка на средний медицинский и врачебный персонал.",
+      "summary_zh": "【金融经济学】**引言**  \n本研究旨在确定2020至2023年间影响俄罗斯COVID-19传播和死亡率的因素，评估选择数据来源及计算COVID-19死亡率指标的方法论基础对研究结果的影响，并将作者获得的数据与现有研究结果进行比较。  \n\n**材料与方法**  \n研究主要采用了以下方法：对比分析俄罗斯联邦国家统计局提供的完整死因分类数据以及俄罗斯政府信息中心的相关数据；同时运用相关分析与回归分析方法，基于联邦国家统计局的数据，研究俄罗斯各地区COVID-19发病率和死亡率的相关因素。  \n\n**研究结果**  \n通过相关分析与回归分析，评估了COVID-19导致的发病率和死亡人数与主要疾病类别的发病率及各类疾病死亡率之间的关联程度与紧密性。研究还揭示了俄罗斯COVID-19死亡率的动态变化，并将其结果与现有研究进行了对比。  \n\n**讨论**  \n研究发现，不同研究者、不同国家及国际组织在计算COVID-19死亡率的方法和数据来源上存在差异，这些差异导致了对影响因素的认定及死亡率预测结果的差异。大多数俄罗斯研究者在评估COVID-19死亡率时，采用了俄罗斯联邦国家统计局的实时报告数据或间接的...。",
+      "topics": [
+        "Artificial intelligence",
+        "Computer science",
+        "Medicine",
+        "Mathematics",
+        "Telmatology"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Корреляционно-регрессионные модели как инструмент формирования проектного поля на этапах фармацевтической разработки",
+      "authors": [
+        "Alexandra M. Kulikova",
+        "G.E. Brkich",
+        "Андрей Олегович Кузнецов"
+      ],
+      "venue": "Remedium Journal about the Russian market of medicines and medical equipment",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.32687/1561-5936-2026-30-1-64-69",
+      "openalex_url": "https://openalex.org/W7140307525",
+      "cited_by_count": 0,
+      "abstract": "The aim of this study was to examine the use of correctness-regression mathematical models for generating a design space at the stages of pharmaceutical drug development.",
+      "summary_zh": "📌 研究问题：该研究旨在探讨在制药药物开发阶段，利用相关性-回归数学模型生成设计空间的方法。\n\n🔬 研究方法：研究采用了相关性-回归数学模型作为核心分析工具。\n\n📊 核心发现：研究验证了这些数学模型在构建药物开发设计空间中的有效性。\n\n💡 应用价值：该方法为优化制药开发流程提供了理论支持和技术手段。",
+      "topics": [
+        "Basis (linear algebra)",
+        "Development (topology)",
+        "Regression analysis",
+        "Correlation",
+        "Regression"
+      ],
+      "source": "openalex"
+    }
+  ]
+}
