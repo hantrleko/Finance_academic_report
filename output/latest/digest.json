@@ -1,119 +1,251 @@
 {
-  "date": "2026-12-16",
-  "count": 5,
-  "source_used": "openalex(15)+ssrn(15)+semantic_scholar(15)",
+  "date": "2026-12-17",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 5 篇论文。研究方向主要集中在金融经济学（3 篇）、风险管理与衍生品（2 篇）。方法上以随机过程、机器学习为主。来源分布：OpenAlex（4 篇）、Semantic Scholar（1 篇）。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、劳动经济学（2 篇）、国际贸易（1 篇）。方法上以实验方法、随机过程为主。来源分布：OpenAlex（5 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。",
   "insights": {},
   "papers": [
     {
-      "title": "Dijitalleşme ve Platform Ekonomisinin Yiyecek-İçecek İşletmelerine Etkisi: Bayburt Yiyecek İçecek İşletmeleri Örneği",
+      "title": "Sensor Fusion Integrity for Automated Parking: Cross-domain Clock Synchronization Between Ultrasonic and Vision Systems",
       "authors": [
-        "Hami Ünlü"
+        "Ahsanul Karim"
       ],
-      "venue": "Turk Turizm Arastirmalari Dergisi",
-      "published_date": "2026-12-16",
-      "doi_url": "https://doi.org/10.26677/tr1010.2025.1606",
-      "openalex_url": "https://openalex.org/W4417406683",
-      "cited_by_count": 3,
-      "abstract": "Çevrimiçi  yemek  sipariş  uygulamalarının  ortaya  çıkması  ve  yiyecek  içecek  işletmelerinin  bu uygulamalara   hızlı   bir   şekilde   uyum   sağlaması   insanların   evlerine   yemek   sipariş   verme alışkanlığını  artırmıştır.  İnsanların  bu  uygulamaları  yoğun  bir  şekilde  kullanmaya  başlaması işletmelerin  iş  akışlarını,  ekonomik  durumlarını  ve  istihdam  politikalarını  etkilemiştir.  Bu çalışma  ile  çevrimiçi  yemek  sipariş  uygulamalarının  yiyecek  içecek  işletmeleri  üzerindeki etkilerinin  belirlenmesi  amaçlanmıştır.  Bu  amaç  doğrultusunda  Bayburt  ilinde  yer  alan  on  üç yiyecek  içecek  işletmesi  ile  görüşülmüş  ve  hazırlanan  yarı  yapılandırılmış  görüşme  formu  ile araştırma verileri elde edilmiştir. Elde edilen veriler MAXQDA programına aktarılmış ve içerik analizine  tabi  tutulmuştur.  İçerik analizi  sonucunda  dört  kategori  ve  bu  kategoriler  altında  on beş temanın toplandığı belirlenmiştir. Araştırmanın kategorileri pazar kaynaklı motivasyonlar, operasyonel akış, talep yönetimi ve fiyat düzeyi şeklinde isimlendirilmiştir. Çalışma sonucunda müşterinin bu uygulamalara talebinin yüksek olduğu, bu uygulamalarının işletmelerin iş akışını etkilediği ve ekonomik açıdan kâr ve zarar durumlarının oluşturduğu belirlenmiştir.",
-      "summary_zh": "【金融经济学】在线餐饮订购应用程序的出现，以及餐饮企业对这些应用程序的快速适应，极大地增加了人们在家中订购餐食的习惯。人们开始大量使用这些应用程序，这对企业的运营流程、经济状况和就业政策产生了影响。本研究旨在探讨在线餐饮订购应用程序对餐饮企业的影响。为此，研究人员与巴伊布尔特省（Bayburt）的13家餐饮企业进行了访谈，并通过设计的半结构化访谈问卷收集了数据。收集到的数据被导入MAXQDA软件进行内容分析。分析结果显示，数据可归纳为四个主要类别，这些类别下又包含了15个具体主题。这些类别分别为：市场驱动的动机、运营流程、需求管理以及价格水平。研究结果表明，消费者对这些应用程序的需求非常高，这些应用程序确实改变了企业的运营方式，并在经济上带来了盈利或亏损的后果。。",
+      "venue": "European Journal of Electrical Engineering and Computer Science",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.24018/ejece.2025.9.6.19771",
+      "openalex_url": "https://openalex.org/W7163986225",
+      "cited_by_count": 0,
+      "abstract": "Automated parking systems rely heavily on sensor fusion to ensure precise and secure vehicle control by integrating data from vision systems and ultrasonic sensors. A major challenge in such systems is maintaining temporal alignment across these sensor domains, as clock misalignment can lead to delayed actuation and inaccurate perception. This study addresses cross-domain clock synchronization to enhance the temporal integrity of sensor fusion. Using Precision Time Protocol version 2 (PTPv2) over Automotive Ethernet, the proposed method synchronizes clocks across domains with an accuracy of ±50 μs. A real-time hardware-in-the-loop (HIL) testbed was developed, comprising ultrasonic arrays and vision systems embedded within a vehicular network. Experimental results show that PTPv2 synchronization significantly reduces fusion latency (12.5 ms vs. 38.7 ms), improves object detection accuracy (96.3% vs. 78.5%), and minimizes inter-sensor offset (mean  T = 42 μs vs. 312 μs). In contrast, unsynchronized systems exhibited increased localization errors and inconsistent outputs in dynamic parking scenarios. These findings confirm that the temporal coherence required for reliable multi-sensor fusion is achieved through cross-domain synchronization via PTPv2, offering a scalable solution to enhance the responsiveness and dependability of next-generation automated parking systems.",
+      "summary_zh": "【金融经济学】自动化停车系统高度依赖传感器融合技术，通过整合视觉系统和超声波传感器的数据来实现精确且安全的车辆控制。这类系统面临的一个主要挑战是保持不同传感器域之间的时间同步性，因为时钟不同步可能导致执行动作延迟和感知结果不准确。本研究致力于解决跨传感器域的时钟同步问题，以提高传感器融合的时间完整性。该方法采用基于汽车以太网的精确时间协议（Precision Time Protocol，PTPv2）来实现不同域之间的时钟同步，其同步精度可达±50微秒。研究人员构建了一个实时硬件在环（Hardware-in-the-Loop，HIL）测试平台，该平台包含嵌入在车辆网络中的超声波传感器阵列和视觉系统。实验结果表明，PTPv2同步技术显著降低了融合延迟（从38.7毫秒降至12.5毫秒），提高了物体检测的准确性（从78.5%提升至96.3%），并减少了传感器之间的偏差（平均偏差从312微秒降至42微秒）。相比之下，未同步的系统在动态停车场景下会出现定位误差增加和输出结果不一致的问题。这些发现证实，通过PTPv2实现的跨传感器域同步能够确保多传感器融合所需的时间一致性，为提升下一代自动化停车系统的响应速...。研究方法：实验方法。",
       "topics": [
-        "Political science",
+        "Real-time computing",
+        "Computer science",
+        "Ultrasonic sensor",
+        "Sensor fusion",
+        "Synchronization (alternating current)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Intersectoral Collisions of the Martial Law Regime: Problems of Requisition and Labor Duties",
+      "authors": [
+        "Галицкая Наталья Владимировна"
+      ],
+      "venue": "Military juridical journal",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.18572/2070-2108-2026-6-14-17",
+      "openalex_url": "https://openalex.org/W7221610698",
+      "cited_by_count": 0,
+      "abstract": "The article analyzes the legal gaps and conflicts arising from the application of the martial law regime\nin the Russian Federation. The study focuses on the regulatory vacuum concerning property requisition and\nthe drafting of citizens for compulsory labor duties. The aim of this research is to develop specific proposals\nfor improving civil and labor legislation, aimed at eliminating regulatory gaps concerning property requisition\nand the mobilization of citizens for compulsory labor duties under martial law. Based on an analysis of the Civil\nCode of the Russian Federation, the Labor Code of the Russian Federation, and the Federal Constitutional\nLaw “On Martial Law”, the study reveals the absence of implementation mechanisms for blanket legal norms,\nwhich poses a threat to property rights and economic stability. The article formulates specific proposals\nfor amending sectoral legislation to eliminate legal uncertainty.",
+      "summary_zh": "【劳动经济学】本文分析了俄罗斯联邦实施戒严制度所引发的法律漏洞与冲突。研究重点关注财产征用以及公民被征召从事强制劳动的相关规定中的监管空白。研究的目的是提出具体建议，以完善民事和劳动立法，从而消除戒严状态下财产征用及公民强制劳动方面的法律漏洞。通过对《俄罗斯联邦民法典》《俄罗斯联邦劳动法》以及《关于戒严的联邦宪法法》的深入分析，研究发现这些法律规范缺乏相应的实施机制，这严重威胁了公民的财产权和经济稳定。文章提出了修改相关行业立法的具体建议，以消除法律上的不确定性。。",
+      "topics": [
+        "Requisition",
+        "Legislation",
+        "Martial law",
+        "Law",
+        "Civil code"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "What Makes an Original? Paintings and Their AI Reinterpretations under Formal Metrics and LLM Judges",
+      "authors": [
+        "Enrique Hernández‐Orallo"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.2139/ssrn.7615257",
+      "openalex_url": "https://openalex.org/W7222145041",
+      "cited_by_count": 0,
+      "abstract": "Multimodal language models can now generate convincing images of paintings from a short text. We ask what, measurable from the image alone, distinguishes an original painting from an AI reinterpretation of it. We build a paired corpus of 60 Western paintings (1305--1992), balanced across four genres, and 240 reinterpretations generated by ChatGPT and Gemini from textual descriptions, without access to the original image. We compare originals and AI versions with 21 objective formal parameters from computational aesthetics, grouped under five artistic criteria, and with a blind evaluation in which Claude and ChatGPT rate each image, judge whether it is AI-generated and try to identify the painting, with and without web access. Formally, originals and reinterpretations are statistically equivalent: their scores (62.61 and 62.60 out of 80) differ by less than one point (90\\% confidence), and only color harmony and stroke coherence differ consistently. A third difference, in spectral slope, vanishes when the AI images are slightly blurred to simulate reproduction. These differences classify single images poorly but identify the original among its five versions in 73\\% of paintings. The language models rate originals higher, but this advantage is mostly associated with recognizing the painting: unrecognized originals score only about 3 points above their AI versions, AI versions mistaken for the famous work gain about 20 points, and web search confirms rather than corrects these misidentifications. As far as can be measured from the image, an original is distinguished less by its form than by its identity and history.",
+      "summary_zh": "【金融经济学】多模态语言模型如今能够根据简短的文本生成逼真的绘画图像。我们试图探究：仅从图像本身出发，哪些可量化的特征能够区分原画与人工智能对其的重新诠释。我们构建了一个包含60幅西方绘画（创作时间介于1305年至1992年之间）的对比语料库，这些绘画涵盖了四种不同的艺术流派；同时，我们还收集了240幅由ChatGPT和Gemini根据文本描述生成的重新诠释作品（这些模型在生成过程中并未接触到原画）。我们使用21个来自计算美学的客观评价指标对这些作品进行了对比，这些指标被归类为五个艺术标准；此外，我们还进行了盲评实验：让Claude和ChatGPT对每幅图像进行评分，判断其是否为人工智能生成，并尝试识别出原画（实验过程中允许或不允许使用网络资源）。从统计结果来看，原画与人工智能生成的版本在评分上几乎无差异（分别为62.61分和62.60分，满分为80分），两者之间的差距不到1分（置信度为90%）；唯一存在显著差异的方面是色彩和谐性与笔触连贯性。当人工智能生成的图像被轻微模糊以模拟复制效果时，第三个差异（即光谱斜率）也随之消失。尽管这些差异在单独评估图像时效果不佳，但在73%的案例中，它们仍能够...。",
+      "topics": [
+        "Painting",
+        "Reinterpretation",
+        "Artificial intelligence",
+        "Point (geometry)",
+        "Computer science"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "The Importance and Limitations of Sustainability Reporting: Establishing a Global Baseline for Financial Materiality",
+      "authors": [
+        "Robert G. Eccles",
+        "Kerstin Lopatta",
+        "Shivaram Rajgopal"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-14",
+      "doi_url": "https://doi.org/10.2139/ssrn.7828780",
+      "openalex_url": "https://openalex.org/W7251857809",
+      "cited_by_count": 0,
+      "abstract": "&lt;div&gt;\n In roughly five years, sustainability reporting moved from a field of competing voluntary frameworks into institutions: the International Sustainability Standards Board (ISSB), endorsed by securities regulators in July 2023, and the European Union’s Corporate Sustainability Reporting Directive (CSRD). This paper argues that standards are necessary but not sufficient.\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n They are necessary because comparability, reliability, and a common language are preconditions for every use of the information that depends on comparison. Without them, investors cannot price what they cannot compare, regulators cannot build on incomparable data, and even the benchmarks of nongovernmental organizations (NGOs) depend on standardized disclosure.\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n They are not sufficient because disclosure changes corporate behavior through two channels, and each needs something disclosure does not supply. It must enter the routine decisions of users who can impose a consequence, or reach managers whose attention is tied to decisions, resources, and pay. Drawing on Fung, Graham, and Weil’s account of when transparency works, we compare the two users of sustainability information. Investors use it for returns, in a relationship built on ownership and governed by dense rules on information. Nongovernmental organizations and other stakeholders use it for accountability, in a relationship built on being affected and governed by almost none. For investors the chain from disclosure to consequence is incomplete but rests on an established infrastructure of markets, governance, and intermediaries. For accountability users it usually lacks its last link. Campaigns can change conduct, but they rarely draw on routine reports, and in the durable cases we examine, mortgage lending and toxic releases, a regulator with decision rights stood behind the users. Reporting is therefore often asked to do what also requires regulation.\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n From this analysis we argue for a global baseline for financial materiality. The financial reporting precedent shows that two regimes came to be accepted without reconciliation when they served the same users for the same purpose within comparable systems of audit and enforcement, and that interoperability, a mapping exercise, falls short of equivalence, the acceptance of one jurisdiction’s standard by another. A global baseline for financial materiality exists when the major jurisdictions that require sustainability reporting, the European Union among them, accept reporting under the ISSB standards as satisfying their requirements for financially material information. Impact reporting may be required alongside it, as in the European Union, but not inside it. EU law as now written does not permit this, and we identify the provisions that would have to change. We develop the argument through the history of the standards, a textual comparison of IFRS S1 and the general requirements of the European Sustainability Reporting Standards (ESRS 1), the evidence on costs, information overload, artificial intelligence, and tradeoffs, and the case of carbon, which shows the principle that runs through the paper: disclosure works when it arrives in the unit, and at the place, where a user who can act makes a decision.\n&lt;/div&gt;\n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n Use of AI: The argument of this paper rests on decades of research, writing, and standard-setting work by its three authors on corporate reporting, financial accounting, and sustainability standards, much of it cited here. In preparing the paper, the authors used AI tools (Anthropic's Claude, OpenAI's ChatGPT, Google's Gemini, and Perplexity). Claude drafted text under the authors' direction, working from their prior writing and instructions, and the tools were also used for literature search, source checking, and adversarial review of drafts. The authors determined the argument, checked the sources against the original documents, revised the text, and take full responsibility for the content. Claude's drafting extended to every section of the text; the other tools were used for literature search, source checking, and review, not to draft the paper's text.\n&lt;/div&gt;",
+      "summary_zh": "【国际贸易】。论文标题：The Importance and Limitations of Sustainability Reporting: Establishing a Global Baseline for Financial Materiality。摘要概述：该研究围绕「Sustainability、Materiality (auditing)、Transparency (behavior)」相关议题展开，属于国际贸易方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Sustainability",
+        "Materiality (auditing)",
+        "Transparency (behavior)",
+        "Sustainability reporting",
+        "Accounting"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Inverse Comparative Statics",
+      "authors": [
+        "Mark Whitmeyer"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-16",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.26926v1",
+      "cited_by_count": 0,
+      "abstract": "An agent takes an action from a linearly ordered set, evaluating uncertainty by a functional that is monotone in certain payoffs. I assume various classical comparative statics patterns--e.g. for payoffs with increasing differences, optimal actions increase in first-order stochastic dominance--and show that they impose significant further structure on preferences.",
+      "summary_zh": "【金融经济学】代理人从一组线性有序的选项中选择行动，并通过一个在某些收益情况下单调递增的函数来评估不确定性。我假设了各种经典的比较静态学规律（例如，当收益差异逐渐增大时，最优选择会遵循一阶随机优势原则），并证明这些规律进一步对代理人的偏好结构产生了重要影响。。研究方法：随机过程。",
+      "topics": [
         "Economics",
-        "Business",
-        "Work (physics)",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Policy-Tree Descendant Algorithm for Solving Consumption-Saving Problems with a Safety Net",
+      "authors": [
+        "Wending Liu",
+        "Fedor Iskhakov"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-16",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.26923v1",
+      "cited_by_count": 0,
+      "abstract": "This paper develops a new algorithm for solving life-cycle consumption--saving problems that feature social insurance in the form of an exogenous consumption floor. Despite the proliferation of this setup in the literature, the fact that such safety-net programs render the dynamic optimization problem non-convex and the optimal consumption policy discontinuous is generally overlooked. Applicable to a class of piecewise-affine consumption--saving models, the policy-tree descendant (PTD) algorithm developed in this paper accurately tracks the discontinuity points of the policy function and computes it using a graph-theoretic representation without the need to discretize the state space. In a series of simulation exercises, we compare the performance of the PTD algorithm to the existing endogenous grid methods for non-convex dynamic optimization problems. Being grid-free, PTD pays its computational cost per simulated path rather than per parameter configuration. Apart from the cost of numerical integration, PTD's computational cost does not grow with the dimension of the exogenous state space. In our experiments the accuracy of the PTD solver matches the endogenous grid benchmarks, while in the empirically relevant regime of heterogeneous agents---few simulated paths per parameter configuration---the PTD methods can be more than two orders of magnitude faster.",
+      "summary_zh": "【金融经济学】本文提出了一种新的算法，用于解决包含社会保险（以外部消费下限形式体现）的生命周期消费-储蓄问题。尽管这类机制在文献中已被广泛研究，但人们往往忽视了社会保障计划会导致动态优化问题变得非凸以及最优消费策略出现不连续性这一事实。该算法适用于一类分段线性消费-储蓄模型，通过引入“策略树后代”（Policy-Tree Descendant, PTD）算法，能够准确追踪策略函数的不连续点，并利用图论方法进行计算，而无需对状态空间进行离散化处理。在一系列仿真实验中，我们将PTD算法的性能与现有的内生网格方法进行了对比。由于PTD算法不依赖于网格结构，其计算成本是按每条仿真路径计算的，而非按每个参数配置计算；此外，其计算成本不会随着外部状态空间维度的增加而增加。实验结果表明，PTD算法的准确性与内生网格方法相当；而在实际应用中（即异质代理人情况下，每个参数配置对应的仿真路径较少时），PTD算法的运行速度可快两个数量级以上。。研究方法：数值模拟、实验方法、优化方法。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Demography, Migration, and Labor Markets in Türkiye in the 2000s: Los Rios Profundos (Deep Rivers)",
+      "authors": [
+        "Hakan Ercan"
+      ],
+      "venue": "Review of Middle East Economics and Finance",
+      "published_date": "2026-12-11",
+      "doi_url": "https://doi.org/10.1515/rmeef-2026-0018",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297589848",
+      "cited_by_count": 0,
+      "abstract": "Abstract Turkey entered the 2000s amid a severe banking and macroeconomic crisis. The subsequent recovery was interrupted by the 2008 global financial crisis, making labor market trends difficult to interpret. During this period, a large share of employment remained in agriculture; rural-to urban migration continued, and most migrants had relatively low levels of human capital. As a result, informality persisted, while female and overall labor force participation rates fell to among the lowest in the OECD. Consequently, Turkey was unable to fully benefit from its demographic window of opportunity, and future social security challenges became increasingly visible. Globally, migration in the 2000s was largely understood as an economically motivated movement from the Global South to the North. In the 2010s, however, the Arab Spring and the Syrian civil war brought 4.5 million Syrian refugees to Turkey, permanently affecting its labor market. These developments also delayed recognition of a deeper structural phenomenon: climate-induced migration. In the 2020s, COVID-19 triggered new migration waves from Latin America to the north, further overshadowing climate migration. Yet climate-driven migration represents a long-term structural trend rather than a temporary shock. Events such as the Arab Spring and COVID 19 have accelerated and made these dynamics more visible. Today, three major forces shape global migration and labor markets. First, demographic pressure – rapid population growth and underemployment in the Global South – continues to drive migration. Second, global warming is expected to increase migration from vulnerable regions as rising temperatures undermine agricultural production and water resources. Third, Industry 4.0 is transforming labor markets by eliminating many medium-skilled jobs while increasing productivity. Historical experience suggests that the gains from this productivity growth may be distributed unevenly. Together, demographic pressure, climate change, and technological transformation are likely to intensify labor market pressures and international migration. Although Industry 4.0 has the potential to improve living standards broadly, historical evidence indicates a significant risk that wealth and power will once again become increasingly concentrated. Current trends, therefore, provide little basis for confidence in a more equitable future.",
+      "summary_zh": "【劳动经济学】摘要：土耳其在21世纪初陷入了严重的银行业和宏观经济危机之中。随后的经济复苏因2008年的全球金融危机而中断，这使得劳动力市场的发展趋势变得难以预测。在这一时期，大部分就业仍然集中在农业领域；农村向城市的迁移持续进行，且大多数迁移者的劳动力素质相对较低。因此，非正规就业现象依然存在，女性及整体劳动力的参与率降至经合组织国家中的最低水平之一。结果，土耳其未能充分利用其人口红利，未来的社会保障挑战日益凸显。从全球范围来看，21世纪的迁移主要表现为来自发展中国家的经济驱动型流动。然而，2010年的“阿拉伯之春”和叙利亚内战导致450万叙利亚难民涌入土耳其，对当地劳动力市场产生了长期影响。这些事件也延缓了对另一个更深层次结构性现象的关注——即由气候变化引发的迁移。进入2020年代后，新冠疫情又引发了从拉丁美洲向北方的新一轮迁移潮，进一步掩盖了气候变化导致的迁移问题。但实际上，气候变化驱动的迁移是一个长期存在的结构性趋势，而非短暂性的冲击。诸如“阿拉伯之春”和新冠疫情这样的事件只是加速了这一趋势并使其更加显性。如今，有三股主要力量正在塑造全球的迁移和劳动力市场：首先，人口压力（发展中国家的...。",
+      "topics": [
+        "Sociology",
+        "Economics",
+        "Geography"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "The Center of the World Economy: Past, Present, and Future",
+      "authors": [
+        "Jeffrey D. Sachs"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36105#fromrss",
+      "cited_by_count": 0,
+      "abstract": "Where is the center of the world economy, and how has it moved? This paper computes the geographic centers of world output, population and land on the sphere, distinguishing the center of mass, the Fréchet mean and the geodesic median, and adds a transport-cost center, the Weber point on a land–sea network with ports, chokepoints and Arctic ice. In 2026, on gridded purchasing-power-parity output, the geodesic median lies on the Russia–Kazakhstan border between Troitsk and Kostanay (about 54°N, 63°E). It is a broad plateau rather than a point, and the Fréchet mean departs from it only as an artifact of squared distance on a sphere. When overland carriage costs more than about 1.4 times sea carriage, the transport optimum leaves the continental interior for the Suez crossroads, recasting Mackinder's Heartland against Mahan's sea power as the value of a single parameter; pricing the value of time places today's ratio near that threshold. Historically, the center lay in or near India until about 1750, reached the Tarim Basin around 1820, was pulled west to the North Sea by 1950, has returned east to the Urals, and under convergence moves toward the Persian Gulf by 2100.",
+      "summary_zh": "【金融经济学】世界经济的中心究竟在哪里？它又是如何变化的？本文计算了全球产出、人口和土地在球面上的地理中心位置，区分了质心（center of mass）、弗雷歇均值（Fréchet mean）以及测地线中位数（geodesic median），并在此基础上引入了一个基于运输成本的中心点——韦伯点（Weber point）。该点位于包含港口、咽喉要道和北极冰层的陆海交通网络上。根据2026年的数据（以购买力平价计算），测地线中位数位于俄罗斯与哈萨克斯坦的边境上，具体在特罗伊茨克（Troitsk）和科斯塔奈（Kostanay）之间（大约北纬54°、东经63°）。这一中心区域实际上是一个广阔的高原地带，而非一个精确的点；弗雷歇均值之所以与之有所偏离，只是由于在球面上计算距离时采用了平方距离的公式所致。当陆地运输成本超过海上运输成本的1.4倍时，最佳运输路线会从内陆地区转向苏伊士运河枢纽。这一变化重新诠释了麦金德（Mackinder）提出的“心脏地带”理论，将其与马汉（Mahan）的海洋强国理论联系起来，通过时间价值来衡量这一转变的临界点。从历史角度来看，世界经济的中心在1750年之前一直位于印度或...。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "Optimal Dose Stretching Under Vaccine Supply Constraints",
+      "authors": [
+        "Michael Kremer",
+        "Christopher M. Snyder",
+        "Witold Więcek"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36111#fromrss",
+      "cited_by_count": 0,
+      "abstract": "The urgency to quell an epidemic by vaccinating a large population as quickly as possible can lead to shortages, which can be alleviated with fractional doses. Using a tractable model capturing the essence of more complex epidemiological studies, we show how the optimal dose varies with the scarcity of supplies, shape of the dose-response function, and extent of side effects and other vaccination costs. Quantitative results from a dynamic epidemiological model, allowing mortality and disease transmission to vary by age, calibrated to Covid-19 parameters, suggests fractional dosing can reduce mortality under full doses by as much as 28%.",
+      "summary_zh": "【金融经济学】为尽快控制疫情而大规模接种疫苗的紧迫性可能导致疫苗供应短缺，而分剂量接种可以缓解这一问题。我们利用一个能够捕捉复杂流行病学研究核心特征的简化模型，展示了最佳接种剂量如何受到疫苗供应短缺程度、剂量-反应函数形态以及副作用和其他接种成本的影晌。基于动态流行病学模型的定量分析（该模型允许死亡率和疾病传播率随年龄变化，并根据新冠病毒的实际情况进行了参数校准）表明，分剂量接种可将全剂量接种方案下的死亡率降低多达28%。。研究方法：模型校准。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "Cultural Heritage as a Factor of Economic Development of Russian Regions",
+      "authors": [
+        "Лела Васильевна Чхутиашвили"
+      ],
+      "venue": "Culture management economics and law",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.18572/2070-2159-2026-4-30-34",
+      "openalex_url": "https://openalex.org/W7222141571",
+      "cited_by_count": 0,
+      "abstract": "The article analyzes how cultural heritage sites (monuments, museums, and historical centers) affect the\neconomic performance of a region, including GDP growth, job creation, and tourism and small business\ndevelopment. The author examines how cultural heritage can drive economic growth and the measures\ntaken to integrate it into the regional economic system.",
+      "summary_zh": "【资产定价】本文分析了文化遗产地（如纪念碑、博物馆和历史中心）如何影响一个地区的经济表现，包括GDP增长、就业创造以及旅游业和小型企业的发展。作者探讨了文化遗产如何推动经济增长，以及为将其融入区域经济体系所采取的措施。。",
+      "topics": [
+        "Cultural heritage",
+        "Tourism",
+        "Cultural heritage management",
+        "Industrial heritage",
         "Economy"
       ],
       "source": "openalex"
     },
     {
-      "title": "From pixels to prevention: Can artificial intelligence transform the endoscopic management of colorectal neoplasia?",
+      "title": "Tax Incentives for the Export of High-Technology Products: VAT and Corporate Income Tax Mechanisms",
       "authors": [
-        "Muhammad Abdul Haseeb Khan",
-        "Abdullah Saeed",
-        "Hafiz Hanzala Tufail",
-        "Bakhtiar Ameer Tahir",
-        "Ehtezaz Khan Ali Zai"
+        "Ilya A. Aksenov"
       ],
-      "venue": "World Journal of Gastrointestinal Endoscopy",
-      "published_date": "2026-12-16",
-      "doi_url": "https://doi.org/10.4253/wjge.127023",
-      "openalex_url": "https://openalex.org/W7222440078",
+      "venue": "Taxes",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.18572/1999-4796-2026-4-2-4",
+      "openalex_url": "https://openalex.org/W7224755179",
       "cited_by_count": 0,
-      "abstract": "In this literature narrative review of artificial intelligence (AI) technologies for colorectal endoscopy (PubMed/MEDLINE, EMBASE, and Cochrane Library, January 2015 to June 2026, with supplementary hand-searching), the “pixels-to-prevention” paradigm - image interpretation → detection → characterization → clinical decision → treatment quality → surveillance → prevention - is employed to examine whether the well-evidenced performance characteristics of AI can actually be tied to effective cancer prevention rather than merely listing out the different types of applications of AI that were reported in previous reviews. Colorectal cancer prevention is strongly connected to colonoscopy but is limited by lesion miss rates, endoscopist variability, and interpretation of the results into management. Computer-aided detection enhances the adenoma detection rates and reduces the lesion miss rate, but the higher adenoma detection rates is just a surrogate and does not directly contribute to cancer prevention: AI-assisted colonoscopy prefers the detection of diminutive and non-neoplastic lesions rather than advanced neoplasms. This review traces the evolution from computer-aided detection to computer-aided characterization and optical diagnosis, highlighting their recent applications for quality control of resection, prediction of recurrence development, and individualized surveillance based on risk stratification where we distinguish advances in metrics of performance from clinical utility (interval colorectal cancer, unneeded resections, surveillance burden). The review considers the questions related to the problem of false positives, algorithm bias, dataset variability, lack of external validation, automation bias, interpretability, workflow, and regulation. Asking ourselves how intelligent endoscopy could help us going beyond the discovery of lesions through the use of artificial intelligence, we propose an agenda for research that focuses on validation and patient outcome.",
-      "summary_zh": "【金融经济学】在这篇关于人工智能（AI）技术在结直肠内镜检查中应用的文献综述中（数据来源包括PubMed/MEDLINE、EMBASE和Cochrane Library，时间范围为2015年1月至2026年6月，并进行了补充的手动检索），我们采用了“从图像识别到预防”的研究范式——即通过图像解读、病变检测、特征分析、临床决策、治疗质量评估、随访监测最终实现疾病预防——来探讨AI技术是否能够真正发挥其在癌症预防中的作用，而不仅仅是列举以往研究中提到的各种AI应用场景。结直肠癌的预防与结肠镜检查密切相关，但其效果受到病变漏诊率、内镜医师操作差异以及结果解读对治疗决策影响的限制。计算机辅助检测技术提高了腺瘤的检出率并降低了病变漏诊率，但较高的腺瘤检出率仅是一种间接指标，并不能直接促进癌症的预防；实际上，AI辅助的结肠镜检查更倾向于发现微小或非肿瘤性病变，而非晚期肿瘤。本文回顾了从计算机辅助检测到计算机辅助特征分析再到光学诊断的技术发展历程，重点介绍了这些技术在质量控制、复发风险预测以及基于风险分层的个性化随访监测方面的最新应用，并分析了各项技术指标在临床实用性（如减少结直肠癌复发间隔、避免不必要的切...。",
+      "abstract": "The article examines the tax mechanisms used to stimulate exports of high-tech products in Russia\nbetween 2016 and 2024 through the zero VAT rate and corporate income tax incentives. It shows that\nthe shift to electronic confirmation of the zero VAT rate from 1 January 2024 and the reduction of the\ndesk-audit period to one month for compliant exporters accelerated the return of working capital, while\nthe increased deduction coefficient for R&amp;D expenses, the investment tax credit and the near-zero income\ntax rate for accredited IT companies in 2022–2024 created additional incentives for knowledge-intensive\nproduction. The VAT and income tax mechanisms are found to address different tasks — price neutrality\nof exports and investment attractiveness — and therefore require coordinated use. Directions for further\nsimplification of administration and for extending tax neutrality to the export of digital services are identified.",
+      "summary_zh": "【银行与信贷】本文研究了2016年至2024年间俄罗斯为刺激高科技产品出口所采用的税收机制，这些机制主要包括零增值税率（VAT）和企业所得税优惠政策。研究发现，自2024年1月1日起将零增值税率的确认方式改为电子化方式，以及将合规出口企业的审计周期缩短至一个月，有效加快了企业流动资金的回笼速度；此外，2022至2024年间对研发费用的税收抵扣比例提高、投资税收抵免政策的实施，以及对获得认证的IT企业实行接近零的企业所得税率，进一步激发了知识密集型产业的发展。研究表明，增值税和所得税这两种税收机制分别服务于不同的目标——出口产品价格的中立性和吸引投资——因此需要协同使用。文章还提出了进一步简化税收管理流程、并将税收中性政策扩展至数字服务出口领域的方向。。",
       "topics": [
-        "Artificial intelligence",
-        "Pixel",
-        "Computer vision",
-        "Medicine",
-        "Computer science"
+        "Value-added tax",
+        "Indirect tax",
+        "Ad valorem tax",
+        "State income tax",
+        "Tax credit"
       ],
       "source": "openalex"
     },
     {
-      "title": "Beyond the Linear Lens: Time-Varying Impacts of Oil Prices and Oil Rents on the Algerian Economy",
+      "title": "Land Tax — a \"Minefield\" for Business. How Can Business Navigate Global Changes in Rules and Regulations?",
       "authors": [
-        "Boubekeur Baba"
+        "Alexei A. Shestemirov"
       ],
-      "venue": "Review of Middle East Economics and Finance",
-      "published_date": "2026-12-11",
-      "doi_url": "https://doi.org/10.1515/rmeef-2026-0008",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:297519266",
+      "venue": "Taxes",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.18572/1999-4796-2026-4-16-20",
+      "openalex_url": "https://openalex.org/W7224773311",
       "cited_by_count": 0,
-      "abstract": "Abstract This study conducts a comprehensive analysis of the time-varying impact of oil prices and oil rents on the Algerian economy. The analysis of stochastic volatility shows that the short-term uncertainty notably increases following prolonged declines in oil prices, whereas the volatilities of monetary variables and the inflation rate have fallen markedly over time, especially following the banking crisis. The impulse response analysis reveals substantial time variation in the dynamic effects of oil prices and oil rents. In addition, most macroeconomic variables often respond differently to these shocks, demonstrating that oil price and oil rent shocks have different propagation mechanisms. However, external variables, namely the real effective exchange rate and foreign reserves, respond in broadly similar ways to both shocks. The responses of the external variables to both shocks are significantly weaker after the banking crisis. Contrary to the Dutch Disease hypothesis, the study finds a predominantly negative response of the real effective exchange rate to oil price and oil rent shocks. Industrial production responds negatively to oil rent shocks during the oil price boom. Based on this evidence, the study argues that the Dutch-Disease framework may not be sufficient as a standalone explanation for the resource-curse phenomenon in Algeria. Therefore, the Algerian case requires consideration of policy, institutional, and structural channels to explain this phenomenon.",
-      "summary_zh": "【风险管理与衍生品】摘要：本研究全面分析了油价和石油租金对阿尔及利亚经济的影响及其随时间的变化规律。随机波动性分析表明，在油价长期下跌后，短期不确定性显著增加；而货币变量和通货膨胀率的波动性则随着时间的推移显著下降，尤其是在银行业危机之后。脉冲响应分析揭示了油价和石油租金动态效应的显著时间差异。此外，大多数宏观经济变量对这些冲击的反应各不相同，表明油价和石油租金冲击的传导机制存在差异。然而，外部变量（即实际有效汇率和外汇储备）对这两种冲击的反应方式大体相似，且银行业危机后这些变量的反应明显减弱。与“荷兰病”假说相反，研究发现实际有效汇率对油价和石油租金冲击的反应主要是负面的。在油价上涨期间，工业生产对石油租金冲击呈负响应。基于这些证据，本研究认为“荷兰病”框架不足以单独解释阿尔及利亚的资源诅咒现象，因此需要考虑政策、制度和结构因素来解释这一现象。。研究方法：随机过程。",
+      "abstract": "The article analyses one of the most conflict-prone elements of corporate taxation in Russia — the\nmultiplying coefficients applied to land tax under paragraph 15 of Article 396 of the Tax Code of the\nRussian Federation. The author examines the normative model governing coefficients 2 and 4 applicable to land plots acquired for housing construction and demonstrates how the 2020 reform, which deprived\ncommercially used individual housing construction plots of the preferential 0.3% rate, produced a systemic\ncollision between the tax rate and the multiplying coefficient. Particular attention is paid to Resolution of the\nConstitutional Court of the Russian Federation of 21 July 2026 No. 52-P in the case of Korner Kazan LLC,\nwhich for the first time recognised such a collision as a source of legal uncertainty, and to the temporal limits\nof that resolution. Drawing on case law and clarifications issued by the Federal Tax Service and the Ministry\nof Finance, the author identifies typical managerial errors made by businesses when applying the coefficients\nand proposes a practical tax-compliance algorithm, including maintaining a register of land assets, tracking\nstatutory deadlines, and documenting the actual use of land. The material is intended for executives, lawyers,\ntax consultants and accountants of companies holding land plots for housing construction.",
+      "summary_zh": "【金融经济学】本文分析了俄罗斯企业税收中最为容易引发争议的要素之一——即《俄罗斯联邦税法》第396条第15款规定的土地税乘数系数。作者研究了适用于用于住宅建设的土地地块的系数2和系数4的规范体系，并阐述了2020年的税收改革（该改革取消了商业用途住宅建设用地地块的0.3%优惠税率）如何导致税率与乘数系数之间出现系统性冲突。文章特别关注了俄罗斯联邦宪法法院2026年7月21日第52-P号决议在Korner Kazan LLC案件中的裁决，该裁决首次将此类冲突认定为法律不确定性的来源，并指出了该决议的有效期限。通过借鉴判例法以及联邦税务局和财政部的相关说明，作者指出了企业在应用这些系数时常见的管理失误，并提出了一套实用的税收合规操作流程，包括建立土地资产登记册、监控法定截止日期以及记录土地的实际使用情况。本文适用于持有用于住宅建设的土地地块的企业的管理层、律师、税务顾问和会计师。。",
       "topics": [
-        "Economics"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "title": "Artificial intelligence in gastrointestinal endoscopy: Current applications, clinical impact, and future perspectives",
-      "authors": [
-        "Mirza Kovačević",
-        "Asmira Ljuca",
-        "Jasmina Smajić",
-        "Selma Sijerčić",
-        "Ferid Krupic"
-      ],
-      "venue": "World Journal of Gastrointestinal Endoscopy",
-      "published_date": "2026-12-16",
-      "doi_url": "https://doi.org/10.4253/wjge.127031",
-      "openalex_url": "https://openalex.org/W7225103110",
-      "cited_by_count": 0,
-      "abstract": "Artificial intelligence (AI) is increasingly transforming gastrointestinal (GI) endoscopy by supporting lesion detection, characterization, and clinical decision-making. This narrative review summarizes current evidence on AI-assisted GI endoscopy, focusing on clinical applications, diagnostic performance, implementation challenges, and future directions. Machine learning and deep learning underpin computer-aided detection systems that identify suspicious lesions and computer-aided diagnosis systems that support their characterization. In colorectal cancer screening, the reviewed evidence highlights improvements in adenoma detection and the potential of AI to support optical diagnosis of colorectal polyps. In upper GI endoscopy, promising applications include the detection of Barrett’s esophagus-associated neoplasia, early gastric cancer, and other premalignant lesions. Integration with image-enhanced endoscopy further supports real-time tissue characterization and risk stratification. Beyond lesion recognition, AI applications extend to procedural planning, quality assessment, and clinical decision support. Across these applications, data quality, external validation, and algorithm transparency remain central considerations when interpreting diagnostic performance and assessing clinical applicability. The review therefore emphasizes that successful implementation requires both technical development and careful evaluation within clinical workflows, alongside appropriate ethical and regulatory oversight. AI has substantial potential to advance precision endoscopy; however, its contribution to improved patient outcomes requires further clinical evaluation.",
-      "summary_zh": "【金融经济学】人工智能（AI）正在通过支持病变检测、特征分析以及临床决策制定，不断改变胃肠道（GI）内镜检查的技术。本综述总结了当前关于AI辅助胃肠道内镜检查的相关证据，重点探讨了其临床应用、诊断性能、实施挑战及未来发展方向。机器学习和深度学习是计算机辅助检测系统（用于识别可疑病变）以及计算机辅助诊断系统（用于辅助病变特征分析）的技术基础。在结直肠癌筛查领域，现有研究显示AI在腺瘤检测方面取得了显著进展，并有望辅助医生对结直肠息肉进行光学诊断。在上消化道内镜检查中，AI的应用前景包括识别巴雷特食管相关肿瘤、早期胃癌及其他癌前病变；与图像增强内镜技术的结合进一步提升了实时组织特征分析及风险分层的准确性。除了病变识别之外，AI的应用还扩展到了手术计划制定、质量评估及临床决策支持等领域。在所有这些应用场景中，数据质量、外部验证以及算法透明度仍是评估诊断性能和临床适用性的关键因素。因此，该综述强调，要实现AI技术的成功应用，不仅需要技术上的持续发展，还需要在临床工作流程中进行细致的评估，并确保相应的伦理和监管规范得到遵守。尽管AI在推动精准内镜检查方面具有巨大潜力，但其对改善患者预后的实际效果仍需通过...。研究方法：机器学习、深度学习。",
-      "topics": [
-        "Medicine",
-        "Narrative review",
-        "Transparency (behavior)",
-        "Clinical Practice",
-        "Endoscopy"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "The use of artificial intelligence in medical scientific publication: progress or risk?",
-      "authors": [
-        "Kaspar Felix Bachmann",
-        "Michael Paul Casaer",
-        "Annika Reintam Blaser"
-      ],
-      "venue": "Current Opinion in Clinical Nutrition & Metabolic Care",
-      "published_date": "2026-12-16",
-      "doi_url": "https://doi.org/10.1097/mco.0000000000001286",
-      "openalex_url": "https://openalex.org/W7250211989",
-      "cited_by_count": 0,
-      "abstract": "Purpose of review\n                    The increase in submissions combined with a shrinking pool of reviewers strains the peer-review process. Whereas its structure has changed little over more than 50 years, generative artificial intelligence has entered this process in an uncontrolled way. The use of artificial intelligence facilitates the production of manuscripts and reviews and can be neither effectively prohibited nor reliably detected. We discuss the risks and opportunities of this development.\n                  \n                  \n                    Recent findings\n                    Current data indicate that language models are useful screening instruments for inconsistencies, incomplete reporting, and, when connected to a bibliographic database, nonexistent references, but, as judges of quality, they are lenient, overconfident, susceptible to hidden instructions, and unable to assess novelty or clinical relevance. Artificial intelligence-assisted reviews may favour manuscripts written with artificial intelligence; fabricated references escape expert review; and machine-generated reviews may recommend unnecessary analyses. Safe use requires that users can verify the output.\n                  \n                  \n                    Summary\n                    We propose a hypothetical process that combines artificial intelligence capabilities with direct human judgement. We appeal for action to reshape the peer-review process now, while decades of pre-artificial intelligence reviewing expertise are still available; timing matters more than technical details. A joint effort of publishers, editors and reviewers is needed for the next generation of researchers.",
-      "summary_zh": "【风险管理与衍生品】**综述目的**  \n随着投稿数量的增加以及审稿人资源的减少，同行评审过程面临着巨大压力。尽管同行评审的结构在过去的50多年里变化不大，但生成式人工智能却以一种难以控制的方式进入了这一流程。人工智能的应用虽然提高了论文和评审工作的效率，但既无法被有效禁止，也无法被可靠地检测出来。本文探讨了这一发展的风险与机遇。\n\n**最新研究进展**  \n现有数据显示，语言模型在识别论文中的逻辑矛盾、信息缺失以及参考文献缺失方面具有较高的筛查能力；然而，当它们被用于评估论文质量时，这些模型往往过于宽容、缺乏自信，且容易受到隐藏指令的影响，同时无法准确判断论文的创新性或临床价值。人工智能辅助的评审过程可能会偏袒使用人工智能撰写的论文；伪造的参考文献可能逃脱专家的审查；而机器生成的评审意见可能会建议进行不必要的分析。为了确保人工智能的安全使用，用户必须能够验证其输出结果。\n\n**总结**  \n我们提出了一种将人工智能能力与人类直接判断相结合的理想评审流程。我们呼吁各方立即采取行动，对同行评审流程进行改革——尤其是在人工智能出现之前的几十年间积累的丰富评审经验仍然可用的背景下。此时，时机比技术细节更为...。",
-      "topics": [
-        "Novelty",
-        "Artificial intelligence",
-        "Process (computing)",
-        "Computer science",
-        "Applications of artificial intelligence"
+        "Paragraph",
+        "Normative",
+        "Statutory law",
+        "Cadastre",
+        "Business"
       ],
       "source": "openalex"
     }
