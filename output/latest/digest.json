@@ -1,93 +1,108 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "count": 12,
   "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（10 篇）、银行与信贷（1 篇）、房地产金融（1 篇）。方法上以实验方法、机器学习为主。来源分布：OpenAlex（4 篇）、arXiv（4 篇）、NBER（2 篇）。其中 3 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、收入分配与福利（2 篇）、银行与信贷（2 篇）。方法上以随机过程、结构模型为主。来源分布：OpenAlex（5 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 1 篇命中顶级期刊白名单。",
   "insights": {},
   "papers": [
     {
-      "title": "Sistem Presensi Pengenalan Wajah Berbasis Web Menggunakan Algoritma MTCNN dan FaceNet",
+      "title": "BIST Sürdürülebilirlik Endeksinin Statik ve Dinamik Bağlantılılığı: Diebold–Yılmaz Yaklaşımı",
       "authors": [
-        "Pascal Aimar Fawwaz",
-        "Gilang Saputra",
-        "Andra Fishabegti",
-        "Rachmat Adi Purnama",
-        "Veti Apriana"
+        "Fatmanur Oral"
       ],
-      "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
-      "published_date": "2026-12-18",
-      "doi_url": "https://doi.org/10.58602/jaiti.v4i4.444",
-      "openalex_url": "https://openalex.org/W7225871196",
+      "venue": "Journal of Business Research - Turk",
+      "published_date": "2026-12-19",
+      "doi_url": "https://doi.org/10.20491/isarder.2025.2166",
+      "openalex_url": "https://openalex.org/W4417525122",
       "cited_by_count": 1,
-      "abstract": "The development of web-based attendance systems using face recognition offers an alternative to conventional attendance methods. This study aims to develop a web-based student attendance system that utilizes face detection and face recognition techniques to facilitate the attendance recording process. The system integrates Multi-task Cascaded Convolutional Networks (MTCNN) for face detection and FaceNet for facial feature extraction and identity verification. The system is designed to identify registered students and record their attendance through a web interface. System functionality is evaluated using black-box testing, while face recognition performance is assessed through verification experiments. The proposed system is expected to improve the efficiency of attendance recording and reduce the potential for attendance fraud. The results of the implementation and evaluation are used to assess the feasibility of applying face recognition technology to web-based student attendance systems.",
-      "summary_zh": "【金融经济学】基于人脸识别的网络考勤系统的开发为传统的考勤方式提供了一种替代方案。本研究旨在开发一种基于网络的学生考勤系统，该系统利用人脸检测和人脸识别技术来简化考勤记录流程。该系统结合了多任务级联卷积网络（MTCNN）进行人脸检测，以及FaceNet进行面部特征提取和身份验证。系统通过网页界面识别已注册的学生并记录他们的考勤情况。系统功能通过黑盒测试进行评估，而人脸识别性能则通过验证实验进行评估。所提出的系统有望提高考勤记录的效率，并降低考勤作弊的可能性。实施和评估的结果用于评估将人脸识别技术应用于基于网络的学生考勤系统的可行性。。研究方法：实验方法。",
+      "abstract": "Amaç –Sürdürülebilir finansın piyasa temelli göstergeleri olan ESG endekslerinin geleneksel piyasalarla ilişkilerinin analizi giderek önem kazanmaktadır. Bu çalışma, Türkiye’nin ESG göstergesi niteliğindeki BIST Sürdürülebilirlik Endeksi (XUSRD) ile yerel hisse (BIST 100), küresel hisse (S&amp;P 500), küresel ESG ölçütü  (MSCI  World  ESG  Leaders)  ve  emtialar  (Brent  petrol,  altın)  arasındaki  statik  ve  dinamik bağlantılılığı ölçmeyi amaçlamaktadır.Yöntem –5  Ocak  2015–26  Mart  2025  dönemine  ait  günlük  veriler  kullanılarak  Diebold–Yılmaz bağlantılılık yöntemi ile hem statik hem dinamik bağlantılılık analizleri yapılmıştır. Toplam, yönlü ve net bağlantılılık ölçüleri ile zaman içinde değişen bağlantılılık göstergeleri elde edilmiştir.Bulgular –Statik  bağlantılılık  sonuçları  (TCI  ≈  %38,6)  ağ  içi  etkileşimin  orta  düzeyde  olduğunu göstermektedir. S&amp;P 500 ve küresel ESG net yayıcı, Brent ve altın net alıcıdır. XUSRD ve BIST 100 yakın-nötr bir profil sergilemekte ve aralarında güçlü çift yönlü bağ bulunmaktadır. COVID-19 ve 2022 enerji şoku  dönemlerinde  bağlantılılık  belirgin  artmakta,  özellikle  hisse  bloklarında  çeşitlendirme  imkânı daralmaktadır. Normalleşme fazlarında ise TCI yeniden orta banda dönmektedir.Tartışma –Bulgular, XUSRD’nin fiyat-alıcı bir yapıda olduğunu, yerel hisse döngüsünden henüz anlamlı ölçüde ayrışmadığını ve küresel yayıcılara duyarlı kaldığını göstermektedir. Altın çoğu dönemde tampon rolü  oynarken,  Brent’in  etkisi  rejime  bağlı  ve  sınırlıdır.  Sakin rejimlerde  sınırlı  da  olsa  çeşitlendirme olanağının  bulunduğu  ancak  stres  dönemlerinde  hisse  bloklarında  senkronizasyonun  artmasına  ve çeşitlendirme alanının daraldığı görülmektedir. Sonuçlar BIST Sürdürülebilirlik endeksi portföylerde tek başına ayrıştırıcı bir faktör olmadığını, yerel hisse ile birlikte ve küresel yayıcılar erken uyarı göstergesi kabul edilerek yönetilmesi gerektiğini göstermektedi",
+      "summary_zh": "【收入分配与福利】**目的**  \n可持续金融的基于市场的指标——ESG指数与传统市场之间的关系分析日益受到重视。本研究旨在衡量土耳其的ESG指数（BIST可持续性指数，XUSRD）与本地股票（BIST 100）、全球股票（S&P 500）、全球ESG基准（MSCI World ESG Leaders）以及大宗商品（布伦特原油、黄金）之间的静态及动态关联性。  \n\n**方法**  \n本研究使用了2015年1月5日至2025年3月26日的日度数据，采用Diebold-Yılmaz关联性方法对静态和动态关联性进行了分析。通过计算总关联性、方向性关联性和净关联性指标，以及随时间变化的关联性指标，得出了相关结论。  \n\n**结果**  \n静态关联性分析结果显示（TCI ≈ 38.6%），网络内部互动处于中等水平。S&P 500和全球ESG指数具有净输出效应，而布伦特原油和黄金则具有净输入效应。XUSRD与BIST 100呈现出接近中性的关联性特征，并之间存在强烈的双向互动。在COVID-19疫情和2022年能源危机期间，关联性显著增强，尤其是股票板块内的多元化机会受到限制。在市场恢复正常阶段，TCI指数重...。",
       "topics": [
-        "Attendance",
-        "Computer science",
-        "Facial recognition system",
-        "Artificial intelligence",
-        "Feature extraction"
+        "Engineering",
+        "Welfare economics",
+        "Economics",
+        "Economy",
+        "Bond"
       ],
       "source": "openalex"
     },
     {
-      "title": "Formulation of a Weighted Scoring Model Based on Forensic Medical Examination Data as a Decision Support for Prioritizing Sexual Violence Cases",
+      "title": "Kurumsal Sosyal Sorumluluk Faaliyetlerinde Kadın Teması: BIST 100 de Yer Alan Bankalar Üzerine Bir İnceleme",
       "authors": [
-        "Syifaurachman Syifaurachman",
-        "Stefanus Satrio Wasono",
-        "Ragil Nur Iman",
-        "Yosia Simbolon"
+        "Hümeyra TAŞÇIOĞLU"
       ],
-      "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
-      "published_date": "2026-12-18",
-      "doi_url": "https://doi.org/10.58602/jaiti.v4i4.436",
-      "openalex_url": "https://openalex.org/W7225885740",
+      "venue": "Journal of Business Research - Turk",
+      "published_date": "2026-12-19",
+      "doi_url": "https://doi.org/10.20491/isarder.2025.2159",
+      "openalex_url": "https://openalex.org/W4417525152",
       "cited_by_count": 0,
-      "abstract": "Recent empirical studies highlight that post-factum clinical forensic records in sexual violence cases remain underutilized, leaving emergency case handling heavily dependent on intuitive or first-come, first-served administrative practices that delay critical interventions. This study aims to formulate and validate an automated decision support model utilizing the Simple Additive Weighting (SAW) algorithm to structure medicolegal data into an objective priority-ranking mechanism for case handling. Practically, this framework enables public hospitals and victim protection units to optimize scarce emergency resources, safeguard golden hours for medical prophylaxis, and execute immediate safe-house evacuations. The research method extracted five clinical-forensic criteria—victim age vulnerability, physical and or genital trauma severity, perpetrator relationship, reporting delay, and toxicological or weapon threats from 50 de-identified clinical forensic records, normalized through linear cost-benefit functions weighted by forensic specialists. The results demonstrate robust algorithmic stability across varying weight scenarios, with Spearman's rank correlation reaching  and , alongside an empirical expert concordance of  () that successfully categorized 22% of cases into Emergency Handling Priority I. The research completely meets the expected computational precision and validity, confirming that the model provides a transparent handling prioritization mechanism. However, further multi center trials and integration with natural language processing tools are needed to automate textual feature extraction in larger hospital settings.",
-      "summary_zh": "【金融经济学】近期的大量实证研究表明，在性暴力案件中，事后形成的临床法医记录仍未得到充分利用，导致紧急情况的处理严重依赖于直觉判断或“先到先服务”的行政惯例，从而延误了关键的干预措施。本研究旨在构建并验证一种自动化决策支持模型，该模型采用简单加性权重（Simple Additive Weighting, SAW）算法对法医数据进行整理，形成一个客观的优先级排序机制，以指导案件处理。在实际应用中，这一框架能够帮助公立医院和受害者保护机构优化有限的紧急资源，确保医疗干预的最佳时机，并立即实施安全转移措施。研究方法从50份经过去标识处理的临床法医记录中提取了五个关键指标：受害者年龄与脆弱性、身体或生殖器创伤的严重程度、施暴者与受害者的关系、报案延迟情况，以及毒理学证据或武器威胁因素，并通过法医专家制定的线性成本效益函数对这些指标进行了标准化处理。研究结果显示，该算法在不同权重设置下均表现出较高的稳定性（Spearman等级相关系数达到……），同时专家评估的共识度也表明该模型能够将22%的案件正确归类为“紧急处理优先级I”。研究结果完全符合预期的计算精度和有效性要求，证明了该模型能够提供一个透明的案件...。",
+      "abstract": "Amaç –Araştırmanınamacı, Borsa İstanbul (BIST) 100 endeksinde yer alan bankaların kurumsal sosyal sorumluluk (KSS) faaliyetleri kapsamında gerçekleştirdikleri kadın temalı uygulamaları analiz etmektir. Bu kapsamda, Carroll’un dört boyutlu KSS modeli esas alınarak bankaların bu faaliyetleri nasıl yapılandırdığı ortaya konulmaktadır.Yöntem –Çalışmada,  Türkiye’de  BİST  100’dekibüyük  ölçekli  bankalardan  kamuya  açık sürdürülebilirlik raporları, entegre faaliyet raporları, insan kaynakları politikaları ve kurumsal sosyal sorumluluk kapsamında yayımladıkları belgelerde yer alan kadın temalı içerikler, Carroll’un dört boyutlu  modeli (ekonomik,  yasal,  etik  ve  gönüllü  sorumluluklar)  çerçevesinde  içerik  analizi yöntemiyle incelenmiştir. BIST 100 endeksinde yer alan 12 bankaya ait bu belgeler sistematik biçimde analiz edilmiş, verilerin kodlanması ve tematik kategorilere ayrılması süreci MAXQDA yazılımı kullanılarak gerçekleştirilmiştir.Bulgular–Analiz sonuçlarına göre, kadın temalı KSS uygulamaları en yoğun şekilde etik ve yasal sorumluluk  boyutlarında  yer  almaktadır  Etik  sorumluluklar  kapsamında  çeşitlilik,  eşitlik  ve kapsayıcılık politikalarının geliştirilmesi belirgin şekilde öne çıkarken, yasal sorumluluklarda cinsiyet eşitliği mevzuatına uyum, taciz ve şiddet karşıtı kurum içi düzenlemeler ve ayrımcılıkla mücadele uygulamaları  dikkat  çekmektedir.  Ekonomik  ve  gönüllü  sorumluluklar  açısından  ise  kadın girişimcilere  yönelik  finansal  destek  programları,  mentorluk  girişimleri,  finansal  okuryazarlık faaliyetleri ve kadın STK’larıyla gerçekleştirilen sosyal katkı projeleri göze çarpmaktadır.Tartışma –Elde  edilen  bulgular,  Türkiye’deki  büyük  ölçekli  bankaların  kadın  temalı  KSS uygulamalarını stratejik ve bütüncül bir yaklaşımla ele aldığını göstermektedir. Bu durum, KSS politikalarının sadece kurumsal imajla sınırlı kalmadığını, toplumsal cinsiyet eşitliği odaklı dönüşüm sürecine katkı sunduğunu ortaya koymaktadır. Çalışmanın vakaları bankacılık sektöründe kadın temalı KSS uygulamalarını Carroll’un dört boyutlu modeli temelinde inceleyen araştırmaların sınırlı olması nedeniyle, literatüre anlamlı bir katkı sunmaktadır",
+      "summary_zh": "【银行与信贷】**研究目的**  \n本研究旨在分析伊斯坦布尔证券交易所（BIST 100指数）中所列银行在企业社会责任（CSR）框架下开展的女性相关实践。为此，本研究以Carroll提出的四维CSR模型为基础，探讨这些银行是如何具体实施这些实践的。  \n\n**研究方法**  \n研究选取了土耳其BIST 100指数中的大型银行，通过对其公开的可持续性报告、综合活动报告、人力资源政策以及与企业社会责任相关的文件中的女性相关内容进行内容分析，运用Carroll的四维模型（经济责任、法律责任、道德责任和自愿责任）进行评估。这些文件来自BIST 100指数中的12家银行，数据分析过程采用了MAXQDA软件进行数据编码和主题分类。  \n\n**研究结果**  \n分析结果显示，女性相关的企业社会责任实践主要集中在道德责任和法律责任层面。在道德责任方面，银行着重推动多样性、平等性和包容性政策的制定；在法律责任方面，合规性、反骚扰和反暴力内部规定以及反歧视措施尤为突出。在经济责任和自愿责任方面，银行倾向于为女性创业者提供金融支持、开展导师计划、提升金融素养活动，并与女性非政府组织合作开展社会公益项目。  \n\n**...。",
       "topics": [
-        "Weighting",
-        "Concordance",
-        "Computer science",
-        "Decision support system",
-        "Empirical research"
+        "Business administration",
+        "Political science",
+        "Business",
+        "Management",
+        "Welfare economics"
       ],
       "source": "openalex"
     },
     {
-      "title": "Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States",
+      "title": "Governance Without Mind-Reading: A Unified Two-Stage Architecture for Law, Risk Containment, and Automated Systems",
       "authors": [
-        "Foster Dompreh"
+        "Ryan Jackson"
       ],
       "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-14",
-      "doi_url": "https://doi.org/10.2139/ssrn.6859459",
-      "openalex_url": "https://openalex.org/W7165119991",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.2139/ssrn.7824858",
+      "openalex_url": "https://openalex.org/W7252416811",
       "cited_by_count": 0,
-      "abstract": "While central bank communication is a primary policy tool, quantifying the stance from qualitative FOMC text remains a significant challenge. Existing methods face a critical trade-off between the accuracy of manual coding and the scalability of machine learning. To bridge this gap, I introduce the Monetary Policy Stance Index (MPSI), a hybrid NLP framework that integrates domain-specific keywords with fine-tuned FinBERT transformers. Using an information-theoretic approach, I derive optimal weights for signal aggregation, ensuring the framework is theoretically grounded in Taylor Rule prescriptions while accurately capturing nuanced communication in FOMC meetings and Chair speeches (2020 Q1-2026 Q1).&amp;nbsp;\n&lt;div&gt;\n Validating MPSI on 168 unique Federal Reserve documents, I find that it: (i) achieves r = 0.689 (p &amp;lt; 0.001) correlation with the Federal Funds Rate (FFR), explaining 47.5% of FFR variance and outperforming existing text-based benchmarks by 17-67%; (ii) Granger-causes future FFR changes up to 3 months ahead (F = 8.42, p &amp;lt; 0.001), confirming predictive power beyond public macroeconomic data; and (iii) generates economically significant market impact, with a 10-point MPSI surprise increasing 2-year Treasury yields by 42.3 bps. Furthermore, MPSI clarity reduces term premia by 18 bps per 10-point signal strength which improves bond market functioning and lowers sovereign borrowing costs.\n&lt;/div&gt;",
-      "summary_zh": "【银行与信贷】尽管中央银行的沟通是主要的政策工具，但从定性的联邦公开市场委员会（FOMC）声明中量化其立场仍是一项重大挑战。现有方法在手动编码的准确性与机器学习的可扩展性之间面临着关键的权衡。为了解决这一难题，我提出了货币政策立场指数（MPSI），这是一个结合了领域特定关键词和经过微调的FinBERTTransformer的混合自然语言处理（NLP）框架。通过信息论方法，我为信号聚合确定了最优权重，确保该框架在理论上有依据（遵循泰勒法则），同时能够准确捕捉FOMC会议和主席演讲中的细微沟通内容（2020年第一季度至2026年第一季度）。\n\n通过对168份独特的美联储文件进行验证，我发现：（i）MPSI与联邦基金利率（FFR）之间的相关性达到r = 0.689（p < 0.001），解释了FFR波动的47.5%，其表现优于现有的基于文本的基准指标17%至67%；（ii）MPSI能够预测未来3个月内的FFR变化（格兰杰因果关系检验结果F = 8.42，p < 0.001），表明其预测能力超出了公共宏观经济数据的范围；（iii）MPSI能够产生具有经济意义的市场影响：MPSI每上升10个单位，2年期...。研究方法：机器学习、Transformer 模型、自然语言处理。",
+      "abstract": "Modern legal and regulatory systems suffer from chronic complexity, adjudicative friction, and doctrinal fragmentation because they rely on unified post-hoc sanctions (S = M + D) conditioned on unobservable internal states such as criminal mens rea, tort negligence and foreseeability, contractual \"meeting of the minds,\" and algorithmic intent. Overloading a single sanction to compensate victims and deter future harm simultaneously creates an irreducible institutional dilemma across human, corporate, and autonomous agents. Synthesizing a unified research program across emergency ethics, criminal law, tort, contract, autonomous artificial intelligence, and cybersecurity, this paper presents a complete formal specification for governance without mind-reading. Grounded in the systems-engineering principle of separation of concerns, the architecture partitions legal governance into two orthogonal stages: Stage 1 (Ex-Post Causal Accounting) enforces strict compensatory restitution and enrichment disgorgement (M = max(sum L_j, G_A) + C_enforce, D = 0) whenever an observable physical, property, or disclosure boundary is crossed (Delta B_j &amp;gt; 0 or not Psi_info); Stage 2 (Ex-Ante Actuarial Risk Containment) routes forward-looking hazard (Delta P_hazard &amp;gt; theta_threshold) through competitive private underwriters (U_k), unmitigated blast-radius collateralization (C_unmitigated), and verifiable technical containment riders (R_contain). We establish a Master Separation Theorem demonstrating how criminal, tort, and contract doctrines collapse into a single two-phase adjudicative pipeline and extend natively to govern autonomous AI and modern digital infrastructure—without punitive deadweight loss, bureaucratic micromanagement, or centralized coercive monopolies.",
+      "summary_zh": "【风险管理与衍生品】现代法律与监管体系长期存在复杂性、司法摩擦以及理论体系的分裂问题，这主要是由于这些体系依赖于统一的、事后的制裁措施（S = M + D），而这些制裁措施又基于一些难以观测的内部因素，如犯罪者的主观意图（mens rea）、侵权行为中的过失、可预见性、合同双方的一致性（“meeting of the minds”），以及算法的运行意图。试图通过单一制裁措施同时实现对受害者的补偿和对未来危害的预防，会在个人、企业和自主实体层面引发无法解决的制度困境。本文综合了紧急伦理学、刑法、侵权法、合同法、自主人工智能和网络安全等领域的研究成果，提出了一种无需“读心”的治理框架。该框架基于系统工程中的“职责分离”原则，将法律治理过程划分为两个相互独立的阶段：第一阶段（事后因果问责）在出现可观测的物理边界、财产损失或信息泄露情况时（Delta B_j > 0 或 Psi_info 不成立），强制实施严格的赔偿与损失返还（M = max(sum L_j, G_A) + C_enforce, D = 0）；第二阶段（事前风险控制）通过竞争性的私人保险机构（U_k）、未减轻的爆炸范围风险控制措施（C_un...。",
       "topics": [
-        "Monetary policy",
-        "Treasury",
-        "Surprise",
-        "Open market operation",
-        "CLARITY"
+        "Law and economics",
+        "Corporate governance",
+        "Punitive damages",
+        "Computer security",
+        "Unobservable"
       ],
       "source": "ssrn"
     },
     {
-      "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+      "title": "The Algorithm at the Front Door: How CWS-CARES Could Restrict Child Welfare Practice",
       "authors": [
-        "José Ignacio Hernández"
+        "Robert Brewer"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.2139/ssrn.7798923",
+      "openalex_url": "https://openalex.org/W7252438623",
+      "cited_by_count": 0,
+      "abstract": "On December 7, 2026, California replaced its child welfare case management system statewide with CWS-CARES, a $1.711 billion platform built to the federal CCWIS standard, with no phased rollout and no parallel run. Embedded in the new system — carried over from the legacy system and rebuilt into its workflows — is the Structured Decision Making suite: a screening tool, a safety assessment, and an actuarial risk assessment that sorts families by the statistical probability of future harm. This paper, built entirely from public records, argues that embedding those instruments in a mandatory statewide platform changes their practical force in ways no one has publicly debated: a guide becomes a gate, discretion migrates upstream from the worker to the tool's designers, and the space for professional judgment narrows — measurably, structurally, and largely invisibly. Drawing on the published record from Allegheny County and on research on automation bias, selective adherence, and deskilling, the paper names eight restriction mechanisms, from required-field compulsion and override visibility to record definition and release-cycle rigidity, and proposes six governance instruments: publishing the tools' governance file, revalidating the actuarial assessment on a stated cadence, publishing aggregate override statistics, protecting documented disagreement, closing record-definition gaps in public, and reporting workaround retirement as a practice metric. \n&lt;div&gt;\n &lt;br&gt;\n&lt;/div&gt;\n&lt;div&gt;\n AI-use disclosure: This paper was drafted with the assistance of generative AI under the author's direction and review. The author verified all sources and claims against the public record and takes responsibility for the analysis.\n&lt;/div&gt;",
+      "summary_zh": "【收入分配与福利】。论文标题：The Algorithm at the Front Door: How CWS-CARES Could Restrict Child Welfare Practice。摘要概述：该研究围绕「Discretion、Welfare、Corporate governance」相关议题展开，属于收入分配与福利方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Discretion",
+        "Welfare",
+        "Corporate governance",
+        "Computer science",
+        "Front (military)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+      "authors": [
+        "Erwan Chartier",
+        "Matthias Ehrhardt"
       ],
       "venue": "arXiv",
       "published_date": "2026-12-17",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.29377v1",
+      "openalex_url": "http://arxiv.org/abs/2612.29093v1",
       "cited_by_count": 0,
-      "abstract": "Kuhn-Tucker demand models, such as the multiple discrete-continuous extreme value (MDCEV) model, require the analyst to fix the baseline utility a priori, and a misspecification carries over to predicted demand, corners, elasticities and welfare. This paper proposes the discrete-continuous choice neural network (DCC-NN), which adds a neural network shared across goods to the baseline utility of the MDCEV and keeps its likelihood, error term and budget constraint, hence its corner probabilities and compensating variation, so that it nests the MDCEV. It is compared with the MDCEV on eight synthetic datasets and three observed datasets (UK time use, Canadian recreation and Chilean food expenditure), each with a pseudo-synthetic twin. Where only the baseline utility of the MDCEV is misspecified, the DCC-NN recovers 77% to 91% of the log-likelihood that the MDCEV loses against the true model on the synthetic and pseudo-synthetic data, and estimates the baseline utility, welfare and elasticities more accurately. Where the MDCEV is correctly specified, no network is selected. On the observed data, the DCC-NN fits better on time use and food expenditure, by 0.0359 and 0.0508 per observation, is not distinguished on recreation, and gives nearly the same welfare and elasticities where prices vary. Under additive separability and i.i.d. Gumbel errors, the DCC-NN hence complements the MDCEV where the baseline utility is uncertain.",
-      "summary_zh": "【金融经济学】库恩-塔克（Kuhn-Tucker）需求模型，例如多离散-连续极值（MDCEV）模型，要求分析者事先确定基准效用。如果基准效用设定不准确，将会影响到预测的需求量、拐点位置、弹性系数以及福利水平。本文提出了离散-连续选择神经网络（DCC-NN）这一新方法：它在MDCEV模型的基准效用基础上加入了一个跨商品共享的神经网络结构，同时保留了该模型的似然函数、误差项和预算约束条件，从而确保了模型对关键参数（如拐点概率和补偿性变化）的准确估计。通过八个合成数据集以及三个真实数据集（英国时间利用数据、加拿大休闲活动数据和智利食品支出数据）的对比实验，发现当仅MDCEV模型的基准效用设定错误时，DCC-NN能够恢复77%至91%的模型对数似然值（相对于真实模型而言），并且能够更精确地估计基准效用、福利水平及弹性系数；而在基准效用设定正确的情况下，DCC-NN与MDCEV模型并无显著差异。在真实数据集上，DCC-NN在时间利用数据和食品支出数据上的拟合效果优于MDCEV模型（分别提高了0.0359和0.0508个单位）。在休闲活动数据上，两种模型的拟合结果没有显著差异；而在价格变动的情况下，DCC...。研究方法：神经网络。",
+      "abstract": "Structural models of emission trading systems determine the price of a carbon allowance based on market fundamentals, such as electricity demand, fuel prices, and cumulative emissions. Because the emission rate depends on the allowance price via the merit order of power generation, the allowance price is the solution to a fully coupled forward--backward stochastic differential equation (FBSDE). Equivalently, it solves a nonlinear, degenerate parabolic partial differential equation (PDE) in several state variables with a discontinuous terminal condition. Grid-based solvers suffer from the curse of dimensionality, and standard physics-informed neural networks (PINNs) tend to overshoot and undershoot near the terminal discontinuity. We propose an Alternating FBSDE--PINN Algorithm (AFPA) that uses two representations of the same pricing problem. The PINN enforces the local differential form of the PDE, and a deep FBSDE solver simulated by Monte Carlo provides pathwise estimates based on the probabilistic representation. These two neural networks are alternately trained and coupled through mutual consistency terms. In particular, the Monte Carlo estimates enter the PINN loss as a probabilistic consistency regularization, and we show that Monte Carlo noise in these estimates does not bias the minimizer of the expected regularization term. Collocation points concentrated near the discontinuity and an exact boundary condition at the emission cap complete the method. Numerical experiments on fully coupled benchmark FBSDEs with known solutions show that the Monte Carlo supervision reduces the PINN error at the initial state and along the trajectories by a factor of up to five, and that each coupling direction improves the receiving network when the emitting network is the more accurate one.",
+      "summary_zh": "【绿色金融与可持续发展】排放交易系统的结构模型根据市场基本因素（如电力需求、燃料价格和累计排放量）来确定碳配额的价格。由于排放率通过发电的优先顺序与配额价格相关联，因此配额价格实际上是一个完全耦合的随机微分方程（FBSDE）的解。等价地，该问题也可以用一个具有非线性特征、退化形式的抛物型偏微分方程（PDE）来描述，并且该方程在多个状态变量上具有不连续的终端条件。基于网格的求解方法会受到维数灾难的影响，而传统的物理信息神经网络（PINNs）在处理终端不连续性时容易出现过度估计或低估的问题。我们提出了一种交替FBSDE-PINN算法（AFPA），该算法同时利用同一定价问题的两种不同表示方式：PINN负责处理PDE的局部微分形式，而通过蒙特卡洛模拟的深度FBSDE求解器则基于概率表示提供路径上的估计值。这两种神经网络通过相互一致性项进行交替训练和耦合。具体而言，蒙特卡洛估计值被作为概率一致性正则化项纳入PINN的损失函数中，我们证明了这些估计值中的蒙特卡洛噪声不会对期望正则化项的最小化过程产生偏差。该方法还通过在不连续点附近布置配置点以及在排放上限处设置精确的边界条件来进一步完善模型。通过对具有已知解的完全耦...。研究方法：结构模型、蒙特卡洛模拟、神经网络、实验方法、随机过程。",
       "topics": [
         "Economics",
         "Finance"
@@ -95,21 +110,17 @@
       "source": "arxiv"
     },
     {
-      "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+      "title": "The Estimated Benhabib-Bisin-Luo Model Has No Stationary Wealth Distribution",
       "authors": [
-        "R. Maria del Rio-Chanona",
-        "Pedro Aldighieri",
-        "Julian Jacobs",
-        "Mihai Codreanu",
-        "Alex Imas"
+        "Alexis Akira Toda"
       ],
       "venue": "arXiv",
       "published_date": "2026-12-17",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.29231v1",
+      "openalex_url": "http://arxiv.org/abs/2612.29086v1",
       "cited_by_count": 0,
-      "abstract": "The rapid speed of AI advancement raised concerns about whether the labor market can adapt quickly enough. In this paper, we examine how students are adjusting their career expectations and university study choices in recent years. We combine PISA (Programme for International Student Assessment) surveys from more than 50 countries, recording detailed demographics and occupations 15-year-olds expect to hold at age 30, with public data on undergraduate applications from 20 countries. Since 2022, teenagers' career expectations have moved away from AI-exposed occupations, falling 6% to 9% per standard deviation of exposure. In particular, we find a sizable decline in Computer Science and IT, and increases towards occupations in engineering, law, healthcare and skilled trades. The changes in expectations out of Computer Science are led by richer students and boys. Changes in university applications are lagging expectations: AI exposure tracks broad shifts less strongly than in PISA, but evidence from 2025 and 2026 suggests students are moving toward less AI-exposed degrees consistent with their beliefs. For example, in 2026, application shares in Computer Science fell by around a fifth relative to 2022, alongside rising demand for Engineering. These results suggest that entry-level workers adjust their human capital decisions in response to a changing economy. They also point to a new source of disparity: if more well-off students adjust earliest, and if these shifts align with future labor demand, the uneven adaptation could widen socioeconomic inequalities.",
-      "summary_zh": "【金融经济学】人工智能技术的快速发展引发了人们对劳动力市场能否快速适应的担忧。在本文中，我们研究了近年来学生如何调整他们的职业期望和大学专业选择。我们结合了来自50多个国家的PISA（国际学生评估项目）调查数据（这些数据详细记录了15岁学生预计在30岁时从事的职业），以及20个国家的本科招生数据。自2022年以来，青少年对人工智能相关职业的兴趣显著下降——每增加一个标准差的人工智能接触程度，他们对这类职业的兴趣就会减少6%至9%。尤其是计算机科学和信息技术专业的吸引力大幅下降，而工程学、法律、医疗保健以及技术类职业的吸引力则有所上升。在计算机科学专业兴趣的变化中，富裕家庭的学生和男性的影响更为显著。大学专业选择的变化滞后于职业期望的变化：虽然人工智能接触程度对大学专业选择的影响不如PISA调查中的那么明显，但2025年和2026年的数据表明，学生们正倾向于选择与自身认知相符的、较少涉及人工智能的专业。例如，2026年申请计算机科学专业的学生比例相比2022年下降了约五分之一，与此同时，对工程学专业的需求却在增加。这些结果表明，初级劳动者会根据经济环境的变化来调整自身的人力资本投资决策。这些变化...。研究方法：调查数据。",
+      "abstract": "Benhabib, Bisin, and Luo (2019) estimate a model of wealth inequality and social mobility by matching moments of its stationary wealth distribution. I prove that, at their estimates, this distribution does not exist. Because the rich consume a vanishing share of their wealth, sufficiently wealthy dynasties grow without bound, and almost every dynasty eventually becomes that wealthy. Normalizing by aggregate wealth does not help: aggregate wealth grows faster than the wealth of a typical dynasty, so the top 1 percent wealth share converges to 100 percent. The stationary model moments that they match therefore do not exist.",
+      "summary_zh": "【金融经济学】Benhabib、Bisin和Luo（2019年）通过匹配其稳态财富分布的某些特征来构建了一个关于财富不平等与社会流动性的模型。然而我证明了，在他们所估计的参数条件下，这样的稳态财富分布实际上是不存在的。由于富人消耗的财富比例极低，因此足够富有的家族能够无限地积累财富，最终几乎所有家族都会变得极其富有。即使对总财富进行归一化处理也无济于事：总财富的增长速度超过了普通家族的财富增长速度，从而导致最富有的1%人群的财富占比逐渐上升至100%。因此，他们所匹配的那些稳态模型特征实际上并不存在。。",
       "topics": [
         "Economics",
         "Finance"
@@ -117,38 +128,57 @@
       "source": "arxiv"
     },
     {
-      "title": "Measuring the Usefulness of Earnings Announcement for Uninformed Investors—Evidence From Option Market",
+      "title": "Present-Value Operator Rotations in Amortization Vector Spaces",
       "authors": [
-        "Yu-Shi Wang",
-        "Bharat Sarath",
-        "Yu-Bin Li"
+        "Fabricio Danel Matias",
+        "J. S. Ardenghi"
       ],
-      "venue": "International Journal of Finance & Economics",
+      "venue": "Quantum Economics and Finance",
       "published_date": "2026-12-14",
-      "doi_url": "https://doi.org/10.1002/ijfe.70347",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:297770539",
+      "doi_url": "https://doi.org/10.1177/29767032261513775",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:297731775",
       "cited_by_count": 0,
-      "abstract": "In this study, we develop a straightforward measure derived from the options trading to quantify the informational value of earnings announcements to uninformed investors. Inspired by previous theoretical work from Kim and Verrecchia and empirical findings by Patell and Wolfson, our measure aims to capture two advantages that informed traders have over naïve investors. We conduct a series of validity tests, and show that our measure can significantly predict the subsequent stock liquidity, the idiosyncratic risk, the intensity of informed trading, the insiders' abnormal trading profits and the analysts' response. Additional comparative analyses demonstrate that our measure outperforms the earnings response coefficient across multiple dimensions. Overall, our newly proposed measure effectively highlights the central role of earnings announcements in promoting a more equitable trading environment and can be widely applied.",
-      "summary_zh": "【金融经济学】在本研究中，我们基于期权交易机制开发了一种简便的量化指标，用于衡量盈利公告对信息不足的投资者所具有的信息价值。该指标的构思受到了Kim和Verrecchia先前理论研究的启发，同时也借鉴了Patell和Wolfson的实证研究成果。我们的目标在于捕捉知情交易者相较于天真投资者所拥有的两大优势。通过一系列有效性测试，我们验证了该指标能够有效预测后续股票流动性、个股特异性风险、知情交易的活跃程度、内幕人士的非正常交易利润以及分析师的反应。进一步的比较分析表明，该指标在多个评估维度上的表现均优于传统的盈利反应系数。总体而言，我们提出的这一新指标有效地突显了盈利公告在促进公平交易环境方面的重要作用，并具有广泛的应用前景。。",
+      "abstract": "The vector-space formulation of amortization systems allows rotations of the orthonormal loan basis, generating alternative payment schedules. In its original form, this construction preserves the ordinary trace of the payment operator, corresponding to total nominal repayment, but not necessarily the borrower’s Internal Rate of Return. We reformulate the rotation procedure by applying the orthogonal transformation to the present-value operator rather than to the nominal payment operator. This preserves the discounted trace and therefore keeps the effective loan cost fixed. After the rotation, a nominal payment schedule is recovered by capitalizing each diagonal present-value component to its corresponding period. This produces flexible repayment schedules that preserve the Internal Rate of Return while allowing total nominal payment to change. Explicit formulas are derived for two and three payment periods, showing how rotation angles tune installments without changing the loan’s present value. We distinguish between geometric dispersion induced by rotation of present-value components and genuine financial risk, introduced only after specifying a stochastic repayment capacity and tail-risk measures such as Value at Risk and Expected Shortfall. Finally, an SO(\n M\n ) commutator expression is obtained for arbitrary\n M\n , showing how rotations fail to commute with discounting.",
+      "summary_zh": "【金融经济学】摊销系统的向量空间表述允许对正交化的贷款基础进行旋转，从而生成不同的还款计划。在其原始形式中，这种构造能够保持还款运算符的常规“迹”（trace），即总名义还款额，但并不一定能反映借款人的内部收益率（Internal Rate of Return）。我们通过将正交变换应用于现值运算符而非名义还款运算符来重新设计旋转过程。这样做可以保留折现后的“迹”，从而确保实际贷款成本保持不变。旋转完成后，通过将每个对角线上的现值分量资本化到相应的期间，即可恢复名义还款计划。这种做法能够生成灵活的还款计划，在允许总名义还款额变化的同时仍保持内部收益率不变。我们为两个和三个还款周期推导出了具体的计算公式，展示了旋转角度如何在不改变贷款现值的情况下调整每期还款额。我们区分了由现值分量旋转引起的几何分散（geometric dispersion）与真正的金融风险（genuine financial risk）——后者仅在明确了随机还款能力以及风险度量指标（如风险价值Value at Risk和预期亏损Expected Shortfall）之后才会出现。最后，我们得到了一个适用于任意矩阵M的SO(M)对...。研究方法：随机过程。",
       "topics": [
         "Economics",
-        "Business"
+        "Mathematics"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "The [Christmas]times They Are A-Changin’",
+      "title": "Khawf, Huzn and Sakinah in Islamic finance",
       "authors": [
-        "Michał Myck",
-        "Daniel S. Hamermesh"
+        "Michele Trifiletti"
+      ],
+      "venue": "Emirati Journal of Business, Economics, & Social Studies",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.54878/cgavs438",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:293919881",
+      "cited_by_count": 0,
+      "abstract": "This article analyses the way in which Islamic finance incorporates certain psychological and emotional states known in Islamic thought, namely khawf (fear and apprehension in the face of the unknown future) and huzn (sadness and regret for choices made in the past), within a system of welldefined norms and operational structures. This methodology is compared with that of traditional finance and behavioral finance, stating that the Islamic approach proposes a structurally different solution to economic precariousness. The study adopts a qualitative conceptual methodology that combines Qur'anic textual analysis, regulatory examination of Islamic finance standards issued by the Organization of Accounting and Auditing for Islamic Financial Institutions (AAOIFI) and the Islamic Financial Services Board (IFSB), and contextual analysis of macrofinancial data from international institutions. The focus is on institutional design rather than causal inference. The analysis shows that Islamic finance institutionalizes khawf and huzn as economic constraints through prohibitions of gharar and ribā, risk-sharing, and zakāt. In contrast, conventional finance monetizesfear and regret via debt and risk transfer, while behavioral finance remains primarily descriptive. This article contributes to the literature conceptualizing Islamic finance as a normative institutionalization of behavioral insights and promoting sakinah (tranquillity) as a systemic goal of financial design. The study is conceptual and does not empirically test causal relationships. Selected principles of Islamic finance can inform ethical screening, debt regulation, and financial consumer protection frameworks. By structurally addressing debt-related uncertainty and distress, Islamic finance contributes to financial well-being and social stability",
+      "summary_zh": "【金融经济学】本文分析了伊斯兰金融如何将伊斯兰教义中某些心理与情感状态（即“khawf”：对未知未来的恐惧与忧虑；“huzn”：对过去所作选择的悲伤与懊悔）融入其明确的规范与运作体系之中。该方法论与传统金融及行为金融进行了对比，指出伊斯兰金融为应对经济不确定性提供了截然不同的解决方案。研究采用定性概念分析方法，结合《古兰经》文本解读、伊斯兰金融机构会计与审计组织（AAOIFI）及伊斯兰金融服务委员会（IFSB）制定的金融标准规范，以及对国际机构发布的宏观金融数据的分析。研究的重点在于制度设计本身，而非因果关系的推导。研究表明，伊斯兰金融通过禁止高利贷（gharar）和利息（ribā）、风险共担机制以及天课（zakāt）等手段，将“khawf”与“huzn”内化为经济层面的约束因素。相比之下，传统金融通过债务和风险转移来将恐惧与懊悔转化为货币价值；而行为金融则主要停留在描述性分析层面。本文有助于将伊斯兰金融视为一种基于行为学原理的规范制度安排，并将“sakinah”（内心的平静与安宁）作为金融设计的根本目标。该研究属于理论性探讨，未对因果关系进行实证验证。伊斯兰金融的某些原则可为道德审查、债务监...。研究方法：因果推断。",
+      "topics": [
+        "Economics",
+        "Philosophy"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+      "authors": [
+        "Paul Gompers",
+        "Will Gornall",
+        "Steven N. Kaplan",
+        "Ilya A. Strebulaev"
       ],
       "venue": "NBER Working Papers",
       "published_date": "",
       "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36112#fromrss",
+      "openalex_url": "https://www.nber.org/papers/w36114#fromrss",
       "cited_by_count": 0,
-      "abstract": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas Day. Poland shows a sharp drop in religious activities, including at Christmastime. The biggest change in both countries is in TV-watching, which decreased in Poland, increased in the U.S. at Christmas. Americans now spend more time during Christmas Week with non-resident family members; the social nature of Christmas in Poland changed little relative to a comparison week. Christmas in the U.S. has essentially become a secular public holiday, a focal point for spending time with friends and family. Time use over Christmas in Poland has moved in the same direction.",
-      "summary_zh": "【金融经济学】我们利用来自波兰（2003年、2023年）和美国（2003-2007年、2021-2025年）的数据来研究圣诞节期间的时间使用情况。这两个国家的数据使得这项研究成为可能。在两国中，尽管官方宣称宗教信仰普遍存在，但在圣诞节期间人们用于宗教活动的实际时间都非常少：波兰为每天16分钟，美国为每天8分钟。与美国的其他非节日期间相比，这一数据没有变化，即使在圣诞节当天也是如此。波兰的宗教活动明显减少，包括在圣诞节期间的活动。两国最大的变化都体现在看电视上——波兰的电视观看时间减少了，而美国的电视观看时间增加了。如今，美国人在圣诞节期间会花更多时间与居住在外的家庭成员团聚；相比之下，波兰的圣诞节在社交性质上几乎没有变化。美国的圣诞节已经基本上变成一个世俗的公共假期，成为与朋友和家人共度时光的焦点。波兰的圣诞节时间使用情况也呈现出相同的趋势。。",
+      "abstract": "We survey 1,234 institutional venture capitalists (VCs) at 1,076 firms in 2026 and compare their answers to those of the 885 institutional VCs at 681 firms we surveyed in 2016. Using the framework in Kaplan and Strömberg (2001), we examine how VCs’ practices in pre-investment screening, structuring investments, and post-investment monitoring and advising have changed. Of the 61 comparable outcomes examined across the two surveys, 30 changed significantly, with some VC practices changing substantially since 2016. VCs close deals faster, perform less due diligence, target smaller ownership stakes, are more founder-friendly on control rights but less flexible on redemption rights, and engage less in post-investment value-add. Most of these changes also occur within the firms that answered both surveys. At the same time, core findings from 2016 remain unchanged: VCs see the management team as more important than business-related characteristics, rate deal selection as the most important source of value, and rarely use discounted cash flow techniques. We also document VCs’ use of artificial intelligence, their views on AI startup valuations, and the importance of secondary exits.",
+      "summary_zh": "【金融经济学】我们在2026年调查了1,076家公司的1,234位机构风险投资家（VC），并将他们的回答与2016年调查的681家公司的885位机构风险投资家的回答进行了比较。基于Kaplan和Strömberg（2001）提出的框架，我们研究了风险投资家在投资前筛选、投资结构设计以及投资后监控与咨询方面的实践变化。在两次调查中对比的61个可比较指标中，有30个指标发生了显著变化，其中一些风险投资家的做法自2016年以来发生了重大改变。如今，风险投资家完成交易的速度更快，进行的尽职调查较少，倾向于持有较小的股权比例，在控制权方面对创始人更为友好，但在赎回权方面灵活性降低，并且在投资后增值方面的参与度也有所减少。这些变化主要发生在同时参与了两次调查的公司中。与此同时，2016年的核心发现依然未变：风险投资家认为管理团队比业务相关因素更为重要，将项目筛选视为价值创造的最关键环节，且很少使用折现现金流估值方法。此外，我们还记录了风险投资家对人工智能的应用情况、他们对AI初创企业估值的看法，以及二次退出（即通过出售已投资企业获得回报）的重要性。。研究方法：调查数据。",
       "topics": [
         "Economics",
         "Finance"
@@ -156,114 +186,68 @@
       "source": "nber"
     },
     {
-      "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity?",
+      "title": "Borsa İstanbul da Halka Arzların Fiyat Performansının Analizi (2021-2023)",
       "authors": [
-        "Karen J. Ye",
-        "Anya Samek",
-        "Keith Yoder",
-        "Jean Decety",
-        "Ali Hortaçsu",
-        "John A. List"
+        "Murat KUTLAR",
+        "Sıtkı Sönmezer"
       ],
-      "venue": "NBER Working Papers",
-      "published_date": "",
-      "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36113#fromrss",
-      "cited_by_count": 0,
-      "abstract": "Early childhood programs impact test scores, but do they also affect brain activity, and how do these neural changes impact future skills? To study these questions, we use a field experiment that randomized children to preschool or to a control group for one year. Following the intervention, we simultaneously collected data on children’s neural activity during academic and executive functioning tasks using electroencephalography (EEG). Compared to children in the control group, children assigned to preschool had greater brain activity related to executive functioning. Further, this activity was predictive of academic skills, particularly in math, up to four years after the intervention.",
-      "summary_zh": "【金融经济学】早期儿童教育项目确实会对孩子的考试成绩产生影响，但它们是否也会影响大脑活动呢？这些神经变化又如何影响孩子未来的能力呢？为了解答这些问题，我们进行了一项实地实验，将儿童随机分配到学前教育组或对照组，并持续观察一年。实验结束后，我们利用脑电图（EEG）技术同时记录了儿童在学术任务和执行功能任务中的大脑活动情况。与对照组儿童相比，被分配到学前教育组的儿童在执行功能相关的大脑活动更为活跃。此外，这种活跃度在干预后的四年内仍能预测他们的学术表现，尤其是在数学方面。。研究方法：随机实验、实验方法、田野实验。",
+      "venue": "Journal of Business Research - Turk",
+      "published_date": "2026-12-19",
+      "doi_url": "https://doi.org/10.20491/isarder.2025.2140",
+      "openalex_url": "https://openalex.org/W4417525154",
+      "cited_by_count": 1,
+      "abstract": "Amaç –Bu çalışma, 2021-2023 yılları arasında Borsa İstanbul’da (BİST) ilk kez halka arz edilen firmaların kısa dönem fiyat performanslarını ve bu performansa etki eden faktörleri incelemeyi amaçlamaktadır. Çalışmanın ana odağı BIST’te düşük fiyatlama (underpricing) olgusunun varlığını test ederek kısa dönem getirileri etkileyen firma, halka arz ve piyasa temelli değişkenleri analiz etmektir.Yöntem–Firmaların kısa dönem fiyat performansı, ilk işlem günü ile 5, 15, 30 ve 60 günlük getirilerin BIST 100 endeksine göre anlamlı farklılık gösterip göstermediği açısından Tek Örneklemli Wilcoxon İşaretli Sıra Testi ile analiz edilmiştir. Performansı etkileyen değişkenler, izahname verileri, k-ortalamalar kümeleme algoritması ve medyan değerlerine göre gruplandırılmıştır. Değişken grupları arasındaki farklar Kruskal-Wallis ve Mann-Whitney U testleriyle incelenmiştir.Bulgular–Araştırma kapsamında analiz edilen dönemlerde BİST’te gerçekleşen ilk halka arzların kısa vadede anlamlı pozitif getiriler sağladığı tespit edilmiştir. Sonuçlar, BİST’in yarı güçlü formda etkin olmadığını ortaya koymaktadır. Kısa dönem getirilerinin, firmave sektör temelli faktörler ile piyasa koşullarından da etkilendiği belirlenmiştir. Bu sonuçlar, literatürdeki mevcut çalışmalarla büyük ölçüde uyumludur.Tartışma–Bulgular, ilk halka arz süreçlerinde doğru fiyatlama ve stratejik değerlendirmelerin önemini vurgulamaktadır. Çalışma, BİST’te yoğun halka arz dönemlerine ilişkin çok boyutlu ampirik bir analiz sunmakta ve yöntemsel açıdan kümeleme yaklaşımını kullanarak kısa dönem performans dinamiklerine yeni bir perspektif getirmektedir. Bu yönüyle çalışmanın yöntem ve bulgularının hem literatüre katkı sağlaması hem de yatırımcılar ile düzenleyici otoriteler için karar destek aracı işlevi görmesi beklenmektedir. Ayrıca sonraki çalışmalarda, halka arz sonuçlarını etkileyen temel faktörleri belirlemek amacıyla makine öğrenmesi teknikleri de kullanılabilir.",
+      "summary_zh": "【金融经济学】**研究目的**  \n本研究旨在探讨2021至2023年间在伊斯坦布尔证券交易所（BİST）首次公开上市的公司（IPOs）的短期股价表现及其影响因素。研究的重点在于验证BIST市场上是否存在股价低估（underpricing）现象，并分析公司特征、IPO过程以及市场因素对短期收益的影响。\n\n**研究方法**  \n通过单样本Wilcoxon符号秩检验（Single-Sample Wilcoxon Signed Rank Test），分析了这些公司在首次交易日及随后5天、15天、30天和60天的股价表现是否与BIST 100指数存在显著差异。影响股价表现的因素根据招股说明书数据、k-均值聚类算法（k-means clustering）以及中位数进行分类，并利用Kruskal-Wallis检验和Mann-Whitney U检验来分析不同因素组之间的差异。\n\n**研究结果**  \n研究发现，在研究期间，BIST上首次公开上市的公司在短期内实现了显著的正面收益。研究结果表明，BIST的定价机制并未发挥预期的“半强有效”（semi-strong form）作用。此外，短期收益还受到公司自身特...。",
       "topics": [
         "Economics",
-        "Finance"
-      ],
-      "source": "nber"
-    },
-    {
-      "title": "Disentangling the Effects of Data Augmentation and Fine-Tuning in Herbal Plant Image Classification",
-      "authors": [
-        "Titik Misriati",
-        "Riska Aryanti",
-        "Siti Marlina",
-        "Sarifah Agustiani",
-        "Henny Leidiyana"
-      ],
-      "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
-      "published_date": "2026-12-18",
-      "doi_url": "https://doi.org/10.58602/jaiti.v4i4.454",
-      "openalex_url": "https://openalex.org/W7225900487",
-      "cited_by_count": 0,
-      "abstract": "Image-based herbal plant identification requires reliable evaluation to distinguish improvements attributable to model architecture, data augmentation, and fine-tuning. This study investigated these factors through a controlled comparison of EfficientNetV2-B0, ResNet-50, and MobileNetV3-Small using 3,500 images from ten herbal plant classes. An image audit combined exact-content hashing, perceptual-similarity screening, and recorded pair decisions to construct image groups before partitioning. The resulting training, validation, and test sets contained 2,450, 530, and 520 images, respectively, with no detected overlap between recorded groups or identical image content. Each architecture was evaluated under four scenarios combining augmentation and backbone fine-tuning, with three random seeds, yielding 36 experimental runs. Performance was assessed using classification metrics, paired ablation contrasts, confusion matrices, parameter counts, and inference latency. Fine-tuning consistently improved macro-F1, whereas augmentation reduced performance with frozen backbones and produced modest improvements after fine-tuning. ResNet-50 with augmentation and fine-tuning achieved the highest mean accuracy of 99.29% and macro-F1 of 99.30%, although its numerical advantage over EfficientNetV2-B0 did not establish statistical superiority. MobileNetV3-Small achieved 98.47% macro-F1 with approximately 1.53 million parameters, supporting further investigation for resource-constrained applications. These findings demonstrate that augmentation effectiveness depends on the adaptation strategy and provide guidance for selecting herbal-image classifiers.",
-      "summary_zh": "【金融经济学】基于图像的草本植物识别需要可靠的评估方法，以区分模型架构、数据增强和微调所带来的改进效果。本研究通过对比EfficientNetV2-B0、ResNet-50和MobileNetV3-Small三种模型在3500张来自十个草本植物类别的图像上的表现，来探讨这些因素的影响。在数据预处理阶段，采用了精确内容哈希、感知相似性筛选以及记录的图像配对决策方法对图像进行分组。最终得到的训练集、验证集和测试集分别包含2450张、530张和520张图像，且各组图像之间不存在重叠或完全相同的图像内容。每种模型均在四种不同的数据增强与模型主干网络微调组合方案下进行了测试（每种方案使用三个随机种子），共计进行了36次实验。性能评估指标包括分类准确率、配对消融对比结果、混淆矩阵、参数数量以及推理延迟等。实验结果表明，微调显著提升了模型的整体性能（宏观F1分数）；而数据增强在模型主干网络固定不变的情况下反而降低了性能，但在微调后能够带来小幅度的性能提升。其中，结合数据增强和微调的ResNet-50模型取得了最高的平均准确率（99.29%）和宏观F1分数（99.30%），但其相对于EfficientNetV...。研究方法：实验方法。",
-      "topics": [
-        "Artificial intelligence",
-        "Pattern recognition (psychology)",
-        "Image (mathematics)",
-        "Contextual image classification",
-        "Computer science"
+        "Business",
+        "Business administration",
+        "Wilcoxon signed-rank test",
+        "Test (biology)"
       ],
       "source": "openalex"
     },
     {
-      "title": "Analisis Sentimen dan Perbandingan Kualitas Aplikasi E-Government Indonesia Menggunakan Multinomial Naive Bayes",
+      "title": "Türkiye Bankacılık Sektörünün Beceri İhtiyaçlarının Analizi: Bulanık DEMATEL Uygulaması",
       "authors": [
-        "Fransisco Fransisco",
-        "Endang Wahyudi",
-        "Jimmi Jimmi"
+        "Adem Altay"
       ],
-      "venue": "Journal of Artificial Intelligence and Technology Information (JAITI)",
-      "published_date": "2026-12-18",
-      "doi_url": "https://doi.org/10.58602/jaiti.v4i4.426",
-      "openalex_url": "https://openalex.org/W7225909230",
+      "venue": "Journal of Business Research - Turk",
+      "published_date": "2026-12-19",
+      "doi_url": "https://doi.org/10.20491/isarder.2025.2148",
+      "openalex_url": "https://openalex.org/W4417525157",
       "cited_by_count": 0,
-      "abstract": "Arus transformasi digital menuntut instansi pemerintah untuk menyediakan sistem e-government yang berkualitas. Namun, stigma negatif masyarakat terhadap platform digital sektor publik masih sering dijumpai pada kolom komentar Google Play Store. Penelitian ini bertujuan untuk melakukan analisis komparatif terhadap persepsi publik mengenai kualitas lima aplikasi e-government populer di Indonesia, yaitu Mobile JKN, Access by KAI, SIGNAL-SAMSAT, Identitas Kependudukan Digital (IKD), dan PLN Mobile. Data diperoleh melalui teknik web scraping sebanyak 4.979 ulasan pengguna pada bulan Juni 2026. Melalui pendekatan klasifikasi biner, ulasan berlabel netral dieliminasi. Tahapan preprocessing teks yang diimplementasikan meliputi case folding, cleansing, normalisasi menggunakan kamus Colloquial Indonesian Lexicon, stopword removal, tokenizing, dan stemming berbantuan pustaka Sastrawi, yang menghasilkan dataset akhir sebanyak 4.686 ulasan bersih. Fitur tekstual diekstraksi menggunakan metode pembobotan Term Frequency–Inverse Document Frequency (TF-IDF), kemudian diklasifikasikan menggunakan algoritma Multinomial Naive Bayes dengan rasio data splitting sebesar 80% untuk data latih dan 20% untuk data uji. Studi ini juga menerapkan Aspect-Based Sentiment Analysis (ABSA) berbasis pencocokan kata kunci induktif untuk memetakan keluhan pengguna ke dalam indikator teknis standar kualitas perangkat lunak ISO 25010. Hasil eksperimen menunjukkan model berhasil membukukan akurasi sebesar 91,79%, dengan precision sebesar 92% dan recall 98% pada kelas positif, serta precision 92%, recall 75%, dan F1-score 83% pada kelas negatif. Temuan ABSA mengonfirmasi bahwa fungsionalitas login merupakan akar permasalahan utama pada mayoritas aplikasi, sementara PLN Mobile meraih sentimen positif tertinggi (99,1%). Hasil riset ini diharapkan mampu menyediakan instrumen evaluasi empiris bagi pembuat kebijakan dalam merevitalisasi ekosistem pelayanan publik digital secara terarah.",
-      "summary_zh": "【金融经济学】数字化转型的浪潮要求政府机构提供高质量的电子政务系统。然而，在Google Play Store的评论区中，公众对公共部门数字平台的负面看法依然普遍存在。本研究旨在对比分析公众对印度尼西亚五款热门电子政务应用程序（Mobile JKN、Access by KAI、SIGNAL-SAMSAT、Digital Identity (IKD)和PLN Mobile）质量的看法。数据通过网络爬虫技术收集，共获取了2026年6月的4,979条用户评论。在处理过程中，中立评语被剔除。文本预处理步骤包括数据合并、清洗、使用《Colloquial Indonesian Lexicon》进行标准化处理、去除停用词、分词以及借助Sastrawi库进行词干提取，最终得到4,686条有效评论。文本特征通过词频-逆文档频率（TF-IDF）方法提取，随后利用多项式朴素贝叶斯算法进行分类，训练数据与测试数据的比例分别为80%和20%。研究还采用了基于关键词匹配的方面情感分析（Aspect-Based Sentiment Analysis, ABSA）方法，将用户反馈映射到ISO 25010软件质量标准的技术指标...。研究方法：情绪分析。",
+      "abstract": "Amaç –Bu çalışmanın amacı, Türkiye bankacılık sektöründe istihdam edilecek personelin sahip olması gereken becerileri insan kaynakları bakış açısıyla belirlemek ve bu beceriler arasındaki öncelik ilişkilerini analiz etmektir. Araştırma, dijital dönüşüm ve finansal inovasyonların hız kazandığı günümüz koşullarında bankaların stratejik insan kaynağı planlamasına bilimsel dayanak sağlamayı hedeflemektedir.Yöntem –Çalışmada iki aşamalı bir yöntem izlenmiştir. İlk aşamada, bankacılık sektöründe gerekli görülen beceriler ve kriterler uzman görüşleriyle değerlendirilmiş; Lawshe temelli Kapsam Geçerlilik Oranı (KGO) ve Kapsam Geçerlilik İndeksi (KGİ) yöntemleriyle ölçek geçerliliği sağlanmıştır. İkinci aşamada, geçerliliği onaylanan boyutlar Bulanık DEMATEL yöntemiyle analiz edilerek boyut ve kriterler arasındaki nedensellik ilişkileri ile ağırlık düzeyleri hesaplanmıştır.Bulgular–Analiz sonuçlarına göre, “Görev performansı” en yüksek ağırlığa sahip ana boyut olarak belirlenmiştir.  “Kişisel–entelektüel  gelişime  açıklık”,  “Akademik  bilgi”  ve  “Teknolojiye  uyum” etkileyen (gönderici) faktörler olarak; “Görev performansı” ve “Kurumsal entegrasyon” ise etkilenen (alıcı)  faktörler  olarak  tanımlanmıştır.  Kriter  düzeyinde  iletişim  becerileri,  bireysel  performans, mevzuat bilgisi, bilgi işlem teknolojisi etkinliği ve örgütsel bağlılık öne çıkan unsurlardır.Tartışma –Elde  edilen  bulgular,  bankacılık  sektöründe  dijital  becerilerin,  analitik  düşünme yeteneğinin ve risk yönetimi bilgisinin stratejik önemini ortaya koymaktadır. Sonuçlar, üniversite müfredatlarının dijital bankacılık, finansal analitik ve teknolojik uyum alanlarında güçlendirilmesi gerektiğini ve sektör–üniversite iş birliklerinin insan kaynağı kalitesini artırmada belirleyici rol oynayacağını göstermektedir",
+      "summary_zh": "【银行与信贷】**目的**  \n本研究旨在从人力资源的角度出发，确定土耳其银行业招聘人员应具备的技能，并分析这些技能之间的优先级关系。在数字化转型和金融创新加速发展的背景下，本研究旨在为银行的战略人力资源规划提供科学依据。  \n\n**方法**  \n本研究采用了分阶段的方法。第一阶段，通过专家意见评估了银行业所需的技能和标准，并利用基于Lawshe的方法（范围有效性比率KGO和范围有效性指数KGI）验证了测量工具的可靠性。第二阶段，对经过验证的技能维度运用模糊DEMATEL方法进行分析，以确定各维度与标准之间的因果关系及权重水平。  \n\n**结果**  \n分析结果显示，“任务绩效”是权重最高的主要维度；“个人智力发展意识”“学术知识”以及“技术适应性”被视为影响员工能力的因素（即“发送方”因素）；而“任务绩效”和“组织融合”则被视为受这些因素影响的因素（即“接收方”因素）。在标准层面，沟通能力、个人绩效、法规知识、信息技术应用能力以及组织忠诚度是较为关键的要素。  \n\n**讨论**  \n研究结果表明，在银行业中，数字技能、分析思维能力和风险管理知识具有重要的战略意义。研究结果提示，需要加强大学课...。",
       "topics": [
-        "Computer science",
-        "Naive Bayes classifier",
+        "Psychology",
+        "Political science",
+        "Business administration",
         "Humanities",
-        "Artificial intelligence",
-        "Data pre-processing"
+        "Business"
       ],
       "source": "openalex"
     },
     {
-      "title": "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies",
+      "title": "The Impact of Globalization on Competitive Strategies of Tourism and Hotel Enterprises in Turkiye: A Qualitative Study",
       "authors": [
-        "Bernardo Alves Furtado",
-        "Gustavo L. Rocha Lima",
-        "João Victor L. de Vasconcelos"
+        "İsa UĞUR"
       ],
-      "venue": "arXiv",
-      "published_date": "2026-12-17",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.29189v1",
+      "venue": "Journal of Business Research - Turk",
+      "published_date": "2026-12-19",
+      "doi_url": "https://doi.org/10.20491/isarder.2025.2145",
+      "openalex_url": "https://openalex.org/W4417525159",
       "cited_by_count": 0,
-      "abstract": "Brazil's federal government sets the budget of Minha Casa Minha Vida (MCMV), its social housing programme, in each budget cycle. MCMV buys new dwellings for low-income families, and its purchases also pay builders and their workers, change prices and rents and attract migrants. We ask what happens to a metropolitan area when the federal government raises MCMV's budget for five years, and which effects remain after the budget returns to its earlier level. We answer with PolicySpace3, an agent-based model of a Brazilian metropolitan economy. Each run represents one metropolitan area. Its families, firms, builders, a bank and municipal governments trade goods, labour, dwellings, rentals and credit in markets that span the whole metropolitan area, and dwellings and firms are located in the Census weighting areas of its municipalities. Firms produce in the twelve sectors of the national input-output table at its most aggregated level. MCMV pays builders for the dwellings it commissions, so its money enters the same accounts as any other purchase of construction. The model starts from the 2010 Census and runs the metropolitan areas of Brazil's 27 capitals with one set of parameters, and we compare its levels in 2010-2022 with observed data. In the policy test MCMV's budget rises from 0.09% to 0.25% of the metropolitan area's GDP a year in 2026-2030 and returns to 0.09% from 2031. Under the higher budget each metropolitan area gains dwellings, more and smaller families and owners among its poorest families, and it keeps these gains after 2030. After 2030 the dwellings outside the programme cost slightly less. Construction jobs return to the reference level by 2034, and most of the extra money leaves the metropolitan area through imports and profits paid to owners outside it. With PolicySpace3 a policymaker can compare housing budgets by their effects on families, places and jobs.",
-      "summary_zh": "【房地产金融】巴西联邦政府在每个预算周期内确定其社会住房计划“Minha Casa Minha Vida”（MCMV）的预算。该计划为低收入家庭购买新住房，其支出不仅用于购房，还用于支付建筑商及其工人的工资、调整房价和租金，并吸引移民。我们研究了当联邦政府连续五年增加MCMV预算时大都市区会发生什么变化，以及预算恢复到原有水平后这些变化会持续多久。我们使用PolicySpace3这一基于代理的巴西大都市经济模型来回答这些问题。该模型模拟了一个大都市区的运行情况，其中包含家庭、企业、建筑商、银行和地方政府，它们在覆盖整个大都市区的市场中交易商品、劳动力、住房、租金和信贷；住房和企业均位于各市政区的普查权重范围内。企业在全国投入产出表的12个产业部门中进行生产。MCMV通过支付建筑商来获取住房，其资金流向与普通建筑采购相同。模型以2010年的人口普查数据为起点，使用一组参数模拟了巴西27个首都大都市区的运行情况，并将2010至2022年的模拟结果与实际观测数据进行了对比。在政策测试中，MCMV的预算在2026至2030年间每年占大都市区GDP的比例从0.09%增加到0.25%，随后从2031年起恢...。",
+      "abstract": "Purpose –The  aim  of  this  study  is  to  reveal  the  positive  and  negative  effects  of  the  globalization process  on  Turkish  tourism  and  the  strategies  adopted  by  hotel  businesses  to  gain  competitive advantage in this processbased on qualitative data analysis.Design/methodology/approach –In the study, the data obtained through semi-structured interviews from  qualitative  methods  were  analyzed  with  MAXQDA  software  and  a  thematic  framework  was created. In this context, interviews were conducted with academicians, tourism vocational teachers, hotel  managers,  sector  representatives,  who  are  experts  in  their  fields,  with  a  sample  of  20 participants.Results–The research findings reveal that globalization has had positive effects on Turkish tourism such  as  technological  development,  increasing  numbers  of  tourists  and  improvement  in  service quality  and  employment  on  the  one  hand,  and  negative  consequences  such as  environmental destruction, cultural transformation, economic dependency and devaluation of labour on the other. On  the  other  hand,  it  reveals  that  hotel  businesses  have  developed  multidimensional  strategies  to achieve success in the global competitive environment. These strategies are concentrated in areas such as  digitalization,  people-oriented  service  delivery,  employment  of  qualified  personnel,  innovative marketing,   social   responsibility,   cultural   sensitivity,   international   cooperation   and   publicly supported audits.Discussion –It is understood that the effects of globalisation on the tourism sector include not only economic but also social, cultural, environmental and political dimensions.  Tourism businesses are making   strategic   adaptations   in   areas   such   as   digital   transformation,   cultural   authenticity, sustainability and international integration in order to survive in a global competitive environment. This  situation  shows  that  the  globalisation  process  is  not  only  a  threat  but  also  offers  strategic opportunities.The results of the research emphasise the  importance of regional differences and in-depth analyses at the enterprise level in future studies. The findings of this study provide guidance for  policymakers  and  tourism  managers  to  design  sustainable  strategies  that  balance  global competitiveness  with  local  authenticity,  support  qualified  workforce  development,  and  promote environmentally responsibleand culturally sensitive practices in the hospitality sector.",
+      "summary_zh": "【国际贸易】**研究目的**：本研究旨在通过定性数据分析，揭示全球化进程对土耳其旅游业产生的正面与负面影响，以及酒店企业为在此过程中获得竞争优势所采取的策略。\n\n**研究方法/设计**：本研究采用定性研究方法，通过半结构化访谈收集数据，并利用MAXQDA软件对数据进行分析，构建了一个主题框架。访谈对象包括学者、旅游行业教师、酒店管理者及行业专家，共计20名参与者。\n\n**研究结果**：研究发现，全球化对土耳其旅游业产生了积极影响，如推动技术发展、增加游客数量、提升服务质量及就业机会；但同时也带来了负面后果，如环境破坏、文化变迁、经济依赖性增强以及劳动力价值下降。此外，酒店企业为在全球竞争环境中取得成功，制定了多维度策略，这些策略主要集中在数字化、以客户为中心的服务提供、招聘高素质员工、创新营销、社会责任、文化敏感性、国际合作以及公开监督等方面。\n\n**讨论**：全球化对旅游业的影响不仅体现在经济层面，还涉及社会、文化、环境及政治等多个方面。旅游企业正在数字化转型、文化传承、可持续性发展及国际融合等领域进行战略调整，以适应全球竞争环境。这一现象表明，全球化进程既是挑战，也蕴含着战略机遇。研究结...。",
       "topics": [
-        "Economics",
-        "Finance"
+        "Globalization",
+        "Tourism",
+        "Business",
+        "Sustainability",
+        "Marketing"
       ],
-      "source": "arxiv"
-    },
-    {
-      "title": "The size of permutation-calibrated specification tests under heteroscedasticity, and a sign-flip remedy",
-      "authors": [
-        "Marcell Molnár",
-        "Zoltán Madari"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-17",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.29139v1",
-      "cited_by_count": 0,
-      "abstract": "Residual-based specification tests are often calibrated by permuting residuals, which is exact when the residuals are exchangeable. For tests that project held-out residuals onto a direction learned from the other half of the sample, and for fixed-dimensional quadratic statistics such as spline sieves, we give the limiting size of this calibration under heteroscedasticity in closed form. The size exceeds the nominal level by an amount determined by how the test direction, or the test features, covary with the conditional variance. The amount can be estimated, with a standard error, from the data at hand, and a local-power expansion shows that the same factor distorts the power of the permutation test. Calibration by random sign flips removes the problem: it needs no variance model and is asymptotically valid under the heteroscedastic conditional-mean null, provided no single held-out observation dominates the direction, a condition that can be checked. In simulations both the theory and its plug-in estimate match the observed sizes, and diabetes progression data illustrate the diagnostic.",
-      "summary_zh": "【金融经济学】基于残差的规格检验通常通过排列残差来进行校准，当残差具有可交换性时，这种校准方法是精确的。对于那些将保留的残差投影到从样本另一半中学习到的方向上的检验，以及对于固定维度的二次统计量（如样条筛选方法），我们在异方差性条件下给出了这种校准方法的极限规模，并给出了其封闭形式的表达式。该校准结果的偏差量取决于检验方向或检验特征与条件方差的协变关系。这一偏差量可以根据现有数据通过标准误差进行估计；局部功效展开表明，同样的因素也会影响排列检验的功效。通过随机改变残差的符号来进行校准可以解决这一问题：这种方法不需要方差模型，并且在异方差性条件下（假设条件均值为零）是渐近有效的，前提是没有任何一个保留的观测值主导了所关注的方向——这一条件是可以检验的。在模拟研究中，理论结果及其插值估计与实际观察到的检验规模相符；糖尿病进展数据进一步验证了这种校准方法的诊断价值。。研究方法：数值模拟、模型校准。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
+      "source": "openalex"
     }
   ]
 }
