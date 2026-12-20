@@ -1,178 +1,158 @@
-# 金融经济学每日文献速递（2026-12-19）
+# 金融经济学每日文献速递（2026-12-20）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、收入分配与福利（2 篇）、银行与信贷（2 篇）。方法上以随机过程、结构模型为主。来源分布：OpenAlex（5 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 1 篇命中顶级期刊白名单。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（2 篇）、国际贸易（1 篇）。方法上以随机实验、模型校准为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。
 
-## 1. BIST Sürdürülebilirlik Endeksinin Statik ve Dinamik Bağlantılılığı: Diebold–Yılmaz Yaklaşımı
+## 1. Artificial intelligence in medical education: Conceptual framework for competency, diligence, directions, and phased practical curriculum development
 - 来源：openalex
-- 作者：Fatmanur Oral
-- 期刊/来源：Journal of Business Research - Turk
-- 发表日期：2026-12-19
-- 引用数：1
-- 主题：Engineering, Welfare economics, Economics, Economy, Bond
-- 链接：[DOI](https://doi.org/10.20491/isarder.2025.2166) [链接](https://openalex.org/W4417525122)
+- 作者：Sunil Jain, Prem Kamal Jain, Vishal Marwaha
+- 期刊/来源：World Journal of Methodology
+- 发表日期：2026-12-20
+- 引用数：0
+- 主题：Conceptual framework, Computer science, Artificial intelligence, Curriculum, Development (topology)
+- 链接：[DOI](https://doi.org/10.5662/wjm.118029) [链接](https://openalex.org/W7163149196)
 
-**中文摘要（自动生成）**：【收入分配与福利】**目的**  
-可持续金融的基于市场的指标——ESG指数与传统市场之间的关系分析日益受到重视。本研究旨在衡量土耳其的ESG指数（BIST可持续性指数，XUSRD）与本地股票（BIST 100）、全球股票（S&P 500）、全球ESG基准（MSCI World ESG Leaders）以及大宗商品（布伦特原油、黄金）之间的静态及动态关联性。  
+**中文摘要（自动生成）**：【金融经济学】医学数据，包括组学数据和电子病历，正在呈指数级增长，必须在临床实践中得到有效利用。人工智能（AI）似乎是改善医疗保健的一个有前景的解决方案。这迫切需要将AI融入医学教育中。基于对当前进展的分析，我们提出了一个涵盖五个方面的AI能力框架：适当的AI评估、针对性治疗、进展监测、预防性应用以及专业标准。基于能力的医学教育为各个领域提供了一种有效的、以结果为导向的策略。我们通过认知、情感和心理运动这三个能力领域的具体例子来详细阐述这一理念。医学教育应在将AI整合到临床实践中发挥引领作用。每个国家都需要一个高级别的指导和管理机构来确保AI的发展符合规范和伦理要求。这一机构可以设立为“AI医学学院：卓越中心”。我们提出了一种“六步（6Ps）分阶段方法”来制定课程体系，该方法基于系统理论：问题识别；实用的学习者需求评估；相关的教育目标；计划的教学策略；实际的实施；以及通过评估和反馈来监测进展。计划的教学策略遵循“5B”原则，这些原则基于美国医学院协会（Association of American Medical Colleges）所划分的教育活动类别。实际的实施则遵循埃里克森（Ericsso...。
+
+## 2. Retromode imaging for quantitative mapping and phenotypic characterization of subretinal Drusenoid deposits in age-related macular degeneration: A multimodal methodological study
+- 来源：openalex
+- 作者：Ramesh Venkatesh, Prathiba Hande, Vighnesh Shetty, Gaurav Malwe, Deepika Chennapura Parameswarappa
+- 期刊/来源：World Journal of Methodology
+- 发表日期：2026-12-20
+- 引用数：0
+- 主题：Remote sensing, Geology, Optometry, Medicine, Cartography
+- 链接：[DOI](https://doi.org/10.5662/wjm.121613) [链接](https://openalex.org/W7165570424)
+
+**中文摘要（自动生成）**：【金融经济学】**背景**  
+视网膜下玻璃膜疣样沉积物（Subretinal drusenoid deposits, SDDs）是年龄相关性黄斑变性（Age-related macular degeneration, AMD）的一种独特表现类型，与疾病进展风险增加相关。然而，由于不同面成像方式的灵敏度存在差异，准确量化SDD的负荷仍然具有挑战性。  
+
+**目的**  
+评估反向模式扫描激光检眼镜（Retromode scanning laser ophthalmoscopy, RM-SLO）在检测、量化及表征SDDs方面的作用，并将其性能与传统面成像方式进行分析比较。  
 
 **方法**  
-本研究使用了2015年1月5日至2025年3月26日的日度数据，采用Diebold-Yılmaz关联性方法对静态和动态关联性进行了分析。通过计算总关联性、方向性关联性和净关联性指标，以及随时间变化的关联性指标，得出了相关结论。  
+这项横断面观察性成像研究纳入了通过光学相干断层扫描（Optical coherence tomography, OCT）确诊为SDDs的眼部样本。研究采用了多种成像技术，包括多色反射成像、蓝光/绿光反射成像、红外反射成像（Infrared reflectance, IR）、眼底自发荧光成像（Fundus autofluorescence, FAF）以及RM-SLO。病变区域由两名经过培训的评估者手动标...。研究方法：横截面分析。
 
-**结果**  
-静态关联性分析结果显示（TCI ≈ 38.6%），网络内部互动处于中等水平。S&P 500和全球ESG指数具有净输出效应，而布伦特原油和黄金则具有净输入效应。XUSRD与BIST 100呈现出接近中性的关联性特征，并之间存在强烈的双向互动。在COVID-19疫情和2022年能源危机期间，关联性显著增强，尤其是股票板块内的多元化机会受到限制。在市场恢复正常阶段，TCI指数重...。
-
-## 2. Kurumsal Sosyal Sorumluluk Faaliyetlerinde Kadın Teması: BIST 100 de Yer Alan Bankalar Üzerine Bir İnceleme
-- 来源：openalex
-- 作者：Hümeyra TAŞÇIOĞLU
-- 期刊/来源：Journal of Business Research - Turk
-- 发表日期：2026-12-19
-- 引用数：0
-- 主题：Business administration, Political science, Business, Management, Welfare economics
-- 链接：[DOI](https://doi.org/10.20491/isarder.2025.2159) [链接](https://openalex.org/W4417525152)
-
-**中文摘要（自动生成）**：【银行与信贷】**研究目的**  
-本研究旨在分析伊斯坦布尔证券交易所（BIST 100指数）中所列银行在企业社会责任（CSR）框架下开展的女性相关实践。为此，本研究以Carroll提出的四维CSR模型为基础，探讨这些银行是如何具体实施这些实践的。  
-
-**研究方法**  
-研究选取了土耳其BIST 100指数中的大型银行，通过对其公开的可持续性报告、综合活动报告、人力资源政策以及与企业社会责任相关的文件中的女性相关内容进行内容分析，运用Carroll的四维模型（经济责任、法律责任、道德责任和自愿责任）进行评估。这些文件来自BIST 100指数中的12家银行，数据分析过程采用了MAXQDA软件进行数据编码和主题分类。  
-
-**研究结果**  
-分析结果显示，女性相关的企业社会责任实践主要集中在道德责任和法律责任层面。在道德责任方面，银行着重推动多样性、平等性和包容性政策的制定；在法律责任方面，合规性、反骚扰和反暴力内部规定以及反歧视措施尤为突出。在经济责任和自愿责任方面，银行倾向于为女性创业者提供金融支持、开展导师计划、提升金融素养活动，并与女性非政府组织合作开展社会公益项目。  
-
-**...。
-
-## 3. Governance Without Mind-Reading: A Unified Two-Stage Architecture for Law, Risk Containment, and Automated Systems
+## 3. Bayes TurboQuant
 - 来源：ssrn
-- 作者：Ryan Jackson
+- 作者：Nicholas G. Polson, Vadim Sokolov
 - 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-15
+- 发表日期：2026-12-18
 - 引用数：0
-- 主题：Law and economics, Corporate governance, Punitive damages, Computer security, Unobservable
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7824858) [链接](https://openalex.org/W7252416811)
+- 主题：Mathematics, Applied mathematics, Algorithm, Bayesian probability, Covariance
+- 链接：[DOI](https://doi.org/10.2139/ssrn.6970818) [链接](https://openalex.org/W7169623935)
 
-**中文摘要（自动生成）**：【风险管理与衍生品】现代法律与监管体系长期存在复杂性、司法摩擦以及理论体系的分裂问题，这主要是由于这些体系依赖于统一的、事后的制裁措施（S = M + D），而这些制裁措施又基于一些难以观测的内部因素，如犯罪者的主观意图（mens rea）、侵权行为中的过失、可预见性、合同双方的一致性（“meeting of the minds”），以及算法的运行意图。试图通过单一制裁措施同时实现对受害者的补偿和对未来危害的预防，会在个人、企业和自主实体层面引发无法解决的制度困境。本文综合了紧急伦理学、刑法、侵权法、合同法、自主人工智能和网络安全等领域的研究成果，提出了一种无需“读心”的治理框架。该框架基于系统工程中的“职责分离”原则，将法律治理过程划分为两个相互独立的阶段：第一阶段（事后因果问责）在出现可观测的物理边界、财产损失或信息泄露情况时（Delta B_j > 0 或 Psi_info 不成立），强制实施严格的赔偿与损失返还（M = max(sum L_j, G_A) + C_enforce, D = 0）；第二阶段（事前风险控制）通过竞争性的私人保险机构（U_k）、未减轻的爆炸范围风险控制措施（C_un...。
+**中文摘要（自动生成）**：【风险管理与衍生品】我们发现旋转采样方法（Fishman和Huang，1983年提出）是一种随机最优量化器：其O(1/n²)的方差与Zador（1982年提出的）n点量化误差率相匹配；通过消除随机相位因素，可以得到确定性的贝叶斯量化器。我们将这一发现应用于广义贝叶斯计算（Generalized Bayesian Computation，gbc）框架（Polson和Sokolov，2023b、2024b；Nareklishvili、Polson和Sokolov，2025年），并将贝叶斯量化器定义为正则化Wasserstein损失的最小化器。一个核心定理表明，所有正态分布的混合后验分布（scale mixture of normals，smn），包括Polya-Gamma逻辑模型（Polson、Scott和Windle，2013年）以及Horseshoe模型（Carvalho、Polson和Scott，2010年），都存在最优的高斯-Hermite编码方案，其编码速率满足Zador提出的O(1/n²)条件。在Rⁿ空间中，Haar旋转变换能够将量化误差与协方差结构分离（定理8），从而实现了TurboQua...。研究方法：贝叶斯方法、随机实验。
 
-## 4. The Algorithm at the Front Door: How CWS-CARES Could Restrict Child Welfare Practice
+## 4. The Costs of Opportunity Realization: A Theory of Why Capital Does Not Flow to Where It Is Scarce
 - 来源：ssrn
-- 作者：Robert Brewer
+- 作者：Serkan Kara
 - 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-15
+- 发表日期：2026-12-18
 - 引用数：0
-- 主题：Discretion, Welfare, Corporate governance, Computer science, Front (military)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7798923) [链接](https://openalex.org/W7252438623)
+- 主题：Economics, Investment (military), Opportunity cost, Asset (computer security), Capital (architecture)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7683654) [链接](https://openalex.org/W7225895074)
 
-**中文摘要（自动生成）**：【收入分配与福利】。论文标题：The Algorithm at the Front Door: How CWS-CARES Could Restrict Child Welfare Practice。摘要概述：该研究围绕「Discretion、Welfare、Corporate governance」相关议题展开，属于收入分配与福利方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
+**中文摘要（自动生成）**：【金融经济学】卢卡斯悖论——即尽管资本稀缺的经济体可能具有更高的回报，但资本并未系统性地流向这些经济体——仍然是国际经济学中的一个基本谜题。本文提出了一种“机会实现成本”（Opportunity Realization Costs, ORC）理论，以解释为何具有经济吸引力的投资机会并不一定能够转化为实际的生产性投资。
 
-## 5. AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing
+该理论的核心观点是，国际资本配置不仅取决于投资的潜在回报，还取决于实现这些投资的条件。它将投资机会转化为生产性资产的过程视为一个连续的序列，这一过程受到信息获取、外国投资者与东道国之间的战略互动以及影响资本动员和项目发展的结构性约束的制约。
+
+该理论明确了机会实现成本的六个维度，并区分了投资实现的五个阶段，从机会识别到持续的生产性使用。它解释了这些维度与阶段中的各种约束如何影响投资参与度以及投资成功实现的可能性。一个正式的框架整合了这些关系，推导出理论命题，并确立了实证操作化的方法。
+
+本文提供了一种理论解释，而非基于实证数据的验证。其核心贡献在于将卢卡斯悖论的解释重点从潜在回报的地理分布转移到投资机会得以实现的条件上。事实上，一个投资机会本身并不等同于一个可以直接进行投资的现...。
+
+## 5. When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market
 - 来源：arxiv
-- 作者：Erwan Chartier, Matthias Ehrhardt
+- 作者：Difang Huang, Shuo Jiang, Boyao Wu, Xiaoyue Xu
 - 期刊/来源：arXiv
 - 发表日期：2026-12-17
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.29093v1)
+- 链接：[链接](http://arxiv.org/abs/2612.28958v1)
 
-**中文摘要（自动生成）**：【绿色金融与可持续发展】排放交易系统的结构模型根据市场基本因素（如电力需求、燃料价格和累计排放量）来确定碳配额的价格。由于排放率通过发电的优先顺序与配额价格相关联，因此配额价格实际上是一个完全耦合的随机微分方程（FBSDE）的解。等价地，该问题也可以用一个具有非线性特征、退化形式的抛物型偏微分方程（PDE）来描述，并且该方程在多个状态变量上具有不连续的终端条件。基于网格的求解方法会受到维数灾难的影响，而传统的物理信息神经网络（PINNs）在处理终端不连续性时容易出现过度估计或低估的问题。我们提出了一种交替FBSDE-PINN算法（AFPA），该算法同时利用同一定价问题的两种不同表示方式：PINN负责处理PDE的局部微分形式，而通过蒙特卡洛模拟的深度FBSDE求解器则基于概率表示提供路径上的估计值。这两种神经网络通过相互一致性项进行交替训练和耦合。具体而言，蒙特卡洛估计值被作为概率一致性正则化项纳入PINN的损失函数中，我们证明了这些估计值中的蒙特卡洛噪声不会对期望正则化项的最小化过程产生偏差。该方法还通过在不连续点附近布置配置点以及在排放上限处设置精确的边界条件来进一步完善模型。通过对具有已知解的完全耦...。研究方法：结构模型、蒙特卡洛模拟、神经网络、实验方法、随机过程。
+**中文摘要（自动生成）**：【金融经济学】一些政府限制用于训练大型语言模型的计算资源，而另一些政府则提供补贴。在何种情况下，补贴能够弥补这些限制带来的影响呢？在我们的模型中，开发者在计算资源受限的条件下选择模型规模和训练数据，随后通过应用程序编程接口（API）的价格进行竞争；而独立的服务商则按成本提供开源模型。只有当补贴能够弥补额外计算资源成本与开发者从中获得的收益之间的差距时，受限制的开发者才会调整其模型配置。市场数据无法揭示这一差距，因为仅在这一方面存在差异的开发者会选择相同的模型和价格，并且对总计算资源上限的降低做出相同的反应。训练效率相当于额外的计算资源，能够在每个计算资源缺口的情况下提升模型性能。我们利用244个API产品的数据对模型进行了校准和评估。如果剔除中国开发者所采用的某些特定架构，他们的支出份额将从19.8%降至13.2%，这相当于其计算资源使用量减少了一半。如果受限制的开发者原本就已经在计算资源使用上处于边缘状态（即计算资源使用成本接近其所能承受的极限），那么50%的补贴将使其支出份额上升至41.6%；但如果额外计算资源的成本是他们收益的两倍，补贴则不会产生任何效果。无论哪种情况，将训练效率提高一倍...。研究方法：模型校准、大语言模型。
 
-## 6. The Estimated Benhabib-Bisin-Luo Model Has No Stationary Wealth Distribution
+## 6. Variance estimation with multi-way clustering and many regressors
 - 来源：arxiv
-- 作者：Alexis Akira Toda
+- 作者：Baiyun Jing, Anna Mikusheva
 - 期刊/来源：arXiv
 - 发表日期：2026-12-17
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.29086v1)
+- 链接：[链接](http://arxiv.org/abs/2612.28905v1)
 
-**中文摘要（自动生成）**：【金融经济学】Benhabib、Bisin和Luo（2019年）通过匹配其稳态财富分布的某些特征来构建了一个关于财富不平等与社会流动性的模型。然而我证明了，在他们所估计的参数条件下，这样的稳态财富分布实际上是不存在的。由于富人消耗的财富比例极低，因此足够富有的家族能够无限地积累财富，最终几乎所有家族都会变得极其富有。即使对总财富进行归一化处理也无济于事：总财富的增长速度超过了普通家族的财富增长速度，从而导致最富有的1%人群的财富占比逐渐上升至100%。因此，他们所匹配的那些稳态模型特征实际上并不存在。。
+**中文摘要（自动生成）**：【风险管理与衍生品】我们提出了一种适用于具有多个控制变量和一般多因素聚类依赖结构的线性回归的方差估计方法。该估计量对任意控制变量集合和聚类结构均无偏，并且适用于高度不平衡的面板数据。我们的方法基于Rao的最小范数二次无偏估计（MINQUE）理论。我们推导出了MINQUE解的显式表达式，证明了该估计量可以在不需要求逆庞大矩阵的情况下高效计算，并给出了其一致性的充分条件。对于具有双向固定效应的回归模型，在独立误差、单向聚类和双向聚类情况下，我们根据观测面板的局部连通性提出了原始一致性条件。通过对放射科医生实验数据的模拟验证，发现MINQUE即使在数据稀疏且不平衡的面板中也能提供准确的推断结果，而现有的方差估计方法可能会显著低估不确定性。通过对一项随机分组试验的实证应用，我们发现所得到的标准误差会显著影响统计显著性。。研究方法：固定效应、回归分析、数值模拟、模型校准、随机实验、实验方法。
 
-## 7. Present-Value Operator Rotations in Amortization Vector Spaces
+## 7. TRADE OPENNESS, GREEN FINANCE, AND ECO-ENTREPRENEURSHIP IN AFRICA: A PROPENSITY SCORE MATCHING APPROACH
 - 来源：semantic_scholar
-- 作者：Fabricio Danel Matias, J. S. Ardenghi
-- 期刊/来源：Quantum Economics and Finance
-- 发表日期：2026-12-14
+- 作者：G. Djodjo
+- 期刊/来源：International Journal of Business and Sustainable Economics
+- 发表日期：2026-12-15
 - 引用数：0
-- 主题：Economics, Mathematics
-- 链接：[DOI](https://doi.org/10.1177/29767032261513775) [链接](https://api.semanticscholar.org/CorpusID:297731775)
+- 主题：Economics, Environmental Science
+- 链接：[DOI](https://doi.org/10.1142/s3082896126500061) [链接](https://api.semanticscholar.org/CorpusID:298083229)
 
-**中文摘要（自动生成）**：【金融经济学】摊销系统的向量空间表述允许对正交化的贷款基础进行旋转，从而生成不同的还款计划。在其原始形式中，这种构造能够保持还款运算符的常规“迹”（trace），即总名义还款额，但并不一定能反映借款人的内部收益率（Internal Rate of Return）。我们通过将正交变换应用于现值运算符而非名义还款运算符来重新设计旋转过程。这样做可以保留折现后的“迹”，从而确保实际贷款成本保持不变。旋转完成后，通过将每个对角线上的现值分量资本化到相应的期间，即可恢复名义还款计划。这种做法能够生成灵活的还款计划，在允许总名义还款额变化的同时仍保持内部收益率不变。我们为两个和三个还款周期推导出了具体的计算公式，展示了旋转角度如何在不改变贷款现值的情况下调整每期还款额。我们区分了由现值分量旋转引起的几何分散（geometric dispersion）与真正的金融风险（genuine financial risk）——后者仅在明确了随机还款能力以及风险度量指标（如风险价值Value at Risk和预期亏损Expected Shortfall）之后才会出现。最后，我们得到了一个适用于任意矩阵M的SO(M)对...。研究方法：随机过程。
+**中文摘要（自动生成）**：【国际贸易】本文研究了高贸易强度对非洲正规绿色创业发展的影响，并探讨了跨境绿色金融（GR-FIN）流动的调节作用。通过使用涵盖2015–2025年期间38个非洲国家的面板数据集（共获得336个国家-年份观测值），本研究采用了非参数倾向得分匹配（PSM）方法，并结合时间滞后结构来消除宏观经济选择偏差和同期同时性问题。在基于可观测变量进行选择的假设下，实证结果表明，在高贸易强度环境下开展绿色创业活动能够使绿色创业发展综合得分显著提升0.46至0.48分（在5%的显著性水平上）。值得注意的是，在那些能够获得高于平均水平跨境绿色金融流动的国家中，这种条件效应显著增强，从原本不显著的0.18分提升至0.72分。这些结果支持了“环境光环假说”，即贸易一体化有助于清洁技术的传播，而跨境绿色金融则成为促进当地吸收能力的重要渠道。此外，第一阶段Logit模型和制度异质性测试表明，自然资源依赖性、跨境绿色金融以及国内制度质量对这些动态过程具有显著影响。研究建议非洲政策制定者应在非洲大陆自由贸易区（AfCFTA）框架下协调消除环境商品相关的关税和非关税壁垒，同时扩大混合融资机制并加强环境治理，以促进私营部门的可持...。研究方法：倾向得分匹配、面板数据。
 
-## 8. Khawf, Huzn and Sakinah in Islamic finance
+## 8. Digital Finance and the Financing Constraints of Small and Medium-Sized Enterprises
 - 来源：semantic_scholar
-- 作者：Michele Trifiletti
-- 期刊/来源：Emirati Journal of Business, Economics, & Social Studies
-- 发表日期：2026-12-17
+- 作者：Yi-Tong Li
+- 期刊/来源：Advances in Economics, Management and Political Sciences
+- 发表日期：2026-12-15
 - 引用数：0
-- 主题：Economics, Philosophy
-- 链接：[DOI](https://doi.org/10.54878/cgavs438) [链接](https://api.semanticscholar.org/CorpusID:293919881)
+- 主题：Economics, Business, Computer Science
+- 链接：[DOI](https://doi.org/10.54254/2754-1169/2026.40063) [链接](https://api.semanticscholar.org/CorpusID:298066756)
 
-**中文摘要（自动生成）**：【金融经济学】本文分析了伊斯兰金融如何将伊斯兰教义中某些心理与情感状态（即“khawf”：对未知未来的恐惧与忧虑；“huzn”：对过去所作选择的悲伤与懊悔）融入其明确的规范与运作体系之中。该方法论与传统金融及行为金融进行了对比，指出伊斯兰金融为应对经济不确定性提供了截然不同的解决方案。研究采用定性概念分析方法，结合《古兰经》文本解读、伊斯兰金融机构会计与审计组织（AAOIFI）及伊斯兰金融服务委员会（IFSB）制定的金融标准规范，以及对国际机构发布的宏观金融数据的分析。研究的重点在于制度设计本身，而非因果关系的推导。研究表明，伊斯兰金融通过禁止高利贷（gharar）和利息（ribā）、风险共担机制以及天课（zakāt）等手段，将“khawf”与“huzn”内化为经济层面的约束因素。相比之下，传统金融通过债务和风险转移来将恐惧与懊悔转化为货币价值；而行为金融则主要停留在描述性分析层面。本文有助于将伊斯兰金融视为一种基于行为学原理的规范制度安排，并将“sakinah”（内心的平静与安宁）作为金融设计的根本目标。该研究属于理论性探讨，未对因果关系进行实证验证。伊斯兰金融的某些原则可为道德审查、债务监...。研究方法：因果推断。
+**中文摘要（自动生成）**：【金融科技】中小企业（SMEs）在实体经济中发挥着重要作用，但仍然面临融资难题。本文基于信息不对称和信贷配给理论，回顾了相关文献，探讨了中小企业融资困难的原因、数字金融可能缓解这些困难的机制，以及其中涉及的挑战和政策选择。分析指出四种潜在的机制：提升信用评估能力、降低融资成本、拓宽融资渠道以及加强风险管理。这些积极效果取决于可靠的数据、合理的借贷实践以及企业的数字化能力。然而，数据碎片化、模型风险、网络安全问题以及数字工具使用的不平等可能会限制数字金融的效力。文章建议政府、金融机构、数字平台和企业协同行动，以改善数据治理、强化风险控制，并支持中小企业的数字化转型。作为一项基于定性文献的分析，本文主要提出了合理的机制和政策优先事项，而非对因果关系进行量化估计。其结论为进一步开展关于数字金融和包容性中小企业融资的实证研究提供了基础。。
 
-## 9. How Do Venture Capitalists Make Decisions? Ten Years Later
-- 来源：nber
-- 作者：Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev
-- 期刊/来源：NBER Working Papers
-- 发表日期：
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](https://www.nber.org/papers/w36114#fromrss)
-
-**中文摘要（自动生成）**：【金融经济学】我们在2026年调查了1,076家公司的1,234位机构风险投资家（VC），并将他们的回答与2016年调查的681家公司的885位机构风险投资家的回答进行了比较。基于Kaplan和Strömberg（2001）提出的框架，我们研究了风险投资家在投资前筛选、投资结构设计以及投资后监控与咨询方面的实践变化。在两次调查中对比的61个可比较指标中，有30个指标发生了显著变化，其中一些风险投资家的做法自2016年以来发生了重大改变。如今，风险投资家完成交易的速度更快，进行的尽职调查较少，倾向于持有较小的股权比例，在控制权方面对创始人更为友好，但在赎回权方面灵活性降低，并且在投资后增值方面的参与度也有所减少。这些变化主要发生在同时参与了两次调查的公司中。与此同时，2016年的核心发现依然未变：风险投资家认为管理团队比业务相关因素更为重要，将项目筛选视为价值创造的最关键环节，且很少使用折现现金流估值方法。此外，我们还记录了风险投资家对人工智能的应用情况、他们对AI初创企业估值的看法，以及二次退出（即通过出售已投资企业获得回报）的重要性。。研究方法：调查数据。
-
-## 10. Borsa İstanbul da Halka Arzların Fiyat Performansının Analizi (2021-2023)
+## 9. Shapley-Anchored Pricing with a Purchase-Rate Discount: A Six-Asset Data-Market Benchmark
 - 来源：openalex
-- 作者：Murat KUTLAR, Sıtkı Sönmezer
-- 期刊/来源：Journal of Business Research - Turk
-- 发表日期：2026-12-19
-- 引用数：1
-- 主题：Economics, Business, Business administration, Wilcoxon signed-rank test, Test (biology)
-- 链接：[DOI](https://doi.org/10.20491/isarder.2025.2140) [链接](https://openalex.org/W4417525154)
-
-**中文摘要（自动生成）**：【金融经济学】**研究目的**  
-本研究旨在探讨2021至2023年间在伊斯坦布尔证券交易所（BİST）首次公开上市的公司（IPOs）的短期股价表现及其影响因素。研究的重点在于验证BIST市场上是否存在股价低估（underpricing）现象，并分析公司特征、IPO过程以及市场因素对短期收益的影响。
-
-**研究方法**  
-通过单样本Wilcoxon符号秩检验（Single-Sample Wilcoxon Signed Rank Test），分析了这些公司在首次交易日及随后5天、15天、30天和60天的股价表现是否与BIST 100指数存在显著差异。影响股价表现的因素根据招股说明书数据、k-均值聚类算法（k-means clustering）以及中位数进行分类，并利用Kruskal-Wallis检验和Mann-Whitney U检验来分析不同因素组之间的差异。
-
-**研究结果**  
-研究发现，在研究期间，BIST上首次公开上市的公司在短期内实现了显著的正面收益。研究结果表明，BIST的定价机制并未发挥预期的“半强有效”（semi-strong form）作用。此外，短期收益还受到公司自身特...。
-
-## 11. Türkiye Bankacılık Sektörünün Beceri İhtiyaçlarının Analizi: Bulanık DEMATEL Uygulaması
-- 来源：openalex
-- 作者：Adem Altay
-- 期刊/来源：Journal of Business Research - Turk
-- 发表日期：2026-12-19
+- 作者：Janardan Behera, Azadeh Shemshad, Bardia Khalilian
+- 期刊/来源：Systemic Analytics
+- 发表日期：2026-12-20
 - 引用数：0
-- 主题：Psychology, Political science, Business administration, Humanities, Business
-- 链接：[DOI](https://doi.org/10.20491/isarder.2025.2148) [链接](https://openalex.org/W4417525157)
+- 主题：Hindsight bias, Benchmark (surveying), Computer science, Revenue, Valuation (finance)
+- 链接：[DOI](https://doi.org/10.31181/sa44202699) [链接](https://openalex.org/W7234821223)
 
-**中文摘要（自动生成）**：【银行与信贷】**目的**  
-本研究旨在从人力资源的角度出发，确定土耳其银行业招聘人员应具备的技能，并分析这些技能之间的优先级关系。在数字化转型和金融创新加速发展的背景下，本研究旨在为银行的战略人力资源规划提供科学依据。  
+**中文摘要（自动生成）**：【行为金融】数据资产归属与挂牌价格收入之间存在关联，但属于不同的决策过程。我们构建了一种基于条件合作分配机制的定价框架，并利用红葡萄酒质量数据集（Red Wine Quality dataset）开发了一个包含六种资产的定价基准模型。该模型使用了一个包含64个交叉验证结果的岭回归效用值（ridge-regression utilities）的固定表格作为估值参考；模拟出的短视买家会根据这些效用值来购买缺失的资产。在10组各包含2000笔交易的数据流中，所采用的TrPS（Traded Price Sharing）定价策略所带来的事后收入差异为354.9 ± 11.4个价格单位，而UCB1算法的结果为415.3 ± 12.4个价格单位，静态Shapley定价方法的结果为363.2 ± 12.0个价格单位。若忽略购买率的折扣因素，这一收入差异会增加到369.1 ± 15.1个价格单位；这一结果主要反映了需求预测机制的有效性，而非联盟稳定性。基于方差目标的抽样方法在实验结果中并未显示出明显的收入优势。使用截断后的估值参考值时，系统的效率提升了约0.113个价格单位，其实现机制依赖于原始数据的标准化处...。研究方法：回归分析。
 
-**方法**  
-本研究采用了分阶段的方法。第一阶段，通过专家意见评估了银行业所需的技能和标准，并利用基于Lawshe的方法（范围有效性比率KGO和范围有效性指数KGI）验证了测量工具的可靠性。第二阶段，对经过验证的技能维度运用模糊DEMATEL方法进行分析，以确定各维度与标准之间的因果关系及权重水平。  
-
-**结果**  
-分析结果显示，“任务绩效”是权重最高的主要维度；“个人智力发展意识”“学术知识”以及“技术适应性”被视为影响员工能力的因素（即“发送方”因素）；而“任务绩效”和“组织融合”则被视为受这些因素影响的因素（即“接收方”因素）。在标准层面，沟通能力、个人绩效、法规知识、信息技术应用能力以及组织忠诚度是较为关键的要素。  
-
-**讨论**  
-研究结果表明，在银行业中，数字技能、分析思维能力和风险管理知识具有重要的战略意义。研究结果提示，需要加强大学课...。
-
-## 12. The Impact of Globalization on Competitive Strategies of Tourism and Hotel Enterprises in Turkiye: A Qualitative Study
+## 10. Privacy-Cost Cooperative Games and Prefix-Sampling Data Valuation: An Adult Benchmark Study
 - 来源：openalex
-- 作者：İsa UĞUR
-- 期刊/来源：Journal of Business Research - Turk
-- 发表日期：2026-12-19
+- 作者：Şule Bayazit Bedirhanoğlu, Kwame A. Mensah
+- 期刊/来源：Systemic Analytics
+- 发表日期：2026-12-20
 - 引用数：0
-- 主题：Globalization, Tourism, Business, Sustainability, Marketing
-- 链接：[DOI](https://doi.org/10.20491/isarder.2025.2145) [链接](https://openalex.org/W4417525159)
+- 主题：Computer science, Benchmark (surveying), Convexity, Recursion (computer science), Core (optical fiber)
+- 链接：[DOI](https://doi.org/10.31181/sa44202698) [链接](https://openalex.org/W7234864520)
 
-**中文摘要（自动生成）**：【国际贸易】**研究目的**：本研究旨在通过定性数据分析，揭示全球化进程对土耳其旅游业产生的正面与负面影响，以及酒店企业为在此过程中获得竞争优势所采取的策略。
+**中文摘要（自动生成）**：【金融经济学】我们构建了一个合作数据共享模型，该模型考虑了任务效用、简化的隐私成本以及协调费用等因素。为了保证模型的凸性和近似核心性质，需要明确界定网络价值及误差条件。通过有序前缀采样技术，可以利用公开数据揭示个体用户的边际偏好；实验中我们评估了一个模拟的交互界面。在一个包含400条估值记录和600条评估记录的样本数据集上，kNN递归算法与基于八条记录的枚举方法在结果上的一致性达到了6.9e-16的水平。当使用128种排列方式时，模拟的SecPSA方法与kNN递归算法之间的Spearman一致性为0.564 ± 0.036，而蒙特卡洛方法的一致性为0.572 ± 0.032，Data Banzhaf方法的一致性为0.605 ± 0.017。匹配排列向量方法能够完全一致地生成结果，且模拟过程中的开销仅为6–16%。目前，隐私成本和机构联盟的相关机制尚未经过验证。为了对更大规模的数据集进行审计并生成统计摘要，需要原始的效用定义、代码以及底层输出数据。。研究方法：蒙特卡洛模拟、实验方法。
 
-**研究方法/设计**：本研究采用定性研究方法，通过半结构化访谈收集数据，并利用MAXQDA软件对数据进行分析，构建了一个主题框架。访谈对象包括学者、旅游行业教师、酒店管理者及行业专家，共计20名参与者。
+## 11. Achieving explicit terminological consensus: Roles of the terminologist and expressions of agreement
+- 来源：openalex
+- 作者：Uroš Bonšek, Mojca Žagar Karer
+- 期刊/来源：Terminology Science & Research / Terminologie : Science et Recherche
+- 发表日期：2026-12-20
+- 引用数：0
+- 主题：Terminology, Agreement, Linguistics, Process (computing), Computer science
+- 链接：[DOI](https://doi.org/10.67331/tsr3) [链接](https://openalex.org/W7239836577)
 
-**研究结果**：研究发现，全球化对土耳其旅游业产生了积极影响，如推动技术发展、增加游客数量、提升服务质量及就业机会；但同时也带来了负面后果，如环境破坏、文化变迁、经济依赖性增强以及劳动力价值下降。此外，酒店企业为在全球竞争环境中取得成功，制定了多维度策略，这些策略主要集中在数字化、以客户为中心的服务提供、招聘高素质员工、创新营销、社会责任、文化敏感性、国际合作以及公开监督等方面。
+**中文摘要（自动生成）**：【金融经济学】本文探讨了在协作性术语工作中如何达成明确的术语共识，重点关注术语学家的角色以及有助于共识形成的各种同意形式。通过对斯洛文尼亚语言研究所（Fran Ramovš Institute of the Slovenian Language）在萨格勒布大学语言学与文学学院（ZRC SAZU）开展的四个词典项目中的16小时术语工作会话进行录音和转录分析，研究发现术语学家同时扮演着语言专家、术语学专家和过程协调者的多重角色。在这些角色中，术语学家不仅能够识别出共识的形成，还能积极促成共识的达成。共识的形成源于人们表达同意或不同意的各种方式（无论是明确表态还是含糊其辞），同时也与某些情况下的沉默（即没有回应）密切相关。因此，共识的达成是一个累积性的互动结果，而非某个单一的决策时刻。。
 
-**讨论**：全球化对旅游业的影响不仅体现在经济层面，还涉及社会、文化、环境及政治等多个方面。旅游企业正在数字化转型、文化传承、可持续性发展及国际融合等领域进行战略调整，以适应全球竞争环境。这一现象表明，全球化进程既是挑战，也蕴含着战略机遇。研究结...。
+## 12. Evolving Patterns of Joint Work in Terminology: A Comparison of Two Interview Studies
+- 来源：openalex
+- 作者：Elena Chiocchetti, Tanja Wissik
+- 期刊/来源：Terminology Science & Research / Terminologie : Science et Recherche
+- 发表日期：2026-12-20
+- 引用数：0
+- 主题：Terminology, Workflow, Domain (mathematical analysis), Joint (building), Computer science
+- 链接：[DOI](https://doi.org/10.67331/tsr4) [链接](https://openalex.org/W7239859229)
+
+**中文摘要（自动生成）**：📌 研究问题：本文旨在探讨过去十年间，在技术发展和工作流变化背景下，术语学家与领域专家之间联合工作的演变模式。
+
+🔬 研究方法：研究采用对比分析法，通过比较2011-2012年与2023-2025年两轮针对欧洲术语专业人士的半结构化访谈结果。
+
+📊 核心发现：研究发现领域专家主要通过“合作”而非“协作”参与术语工作流；尽管数字平台和AI工具改善了部分流程，但并未取代对人类专业知识及结果验证的需求。
+
+💡 应用价值：该研究揭示了技术进步对术语工作流的具体影响，为在术语学中平衡数字化工具与人类专家角色提供了见解。

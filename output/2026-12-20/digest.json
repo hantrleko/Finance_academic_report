@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-20",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（2 篇）、国际贸易（1 篇）。方法上以随机实验、模型校准为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Artificial intelligence in medical education: Conceptual framework for competency, diligence, directions, and phased practical curriculum development",
+      "authors": [
+        "Sunil Jain",
+        "Prem Kamal Jain",
+        "Vishal Marwaha"
+      ],
+      "venue": "World Journal of Methodology",
+      "published_date": "2026-12-20",
+      "doi_url": "https://doi.org/10.5662/wjm.118029",
+      "openalex_url": "https://openalex.org/W7163149196",
+      "cited_by_count": 0,
+      "abstract": "Medical data, including omics data and electronic medical records, are growing exponentially and must be used effectively in clinical practice. Artificial intelligence (AI) appears to be a promising solution for improving healthcare. This creates an urgent need to integrate AI into medical education. Based on an analysis of current progress, we present a conceptual framework for AI competency comprising five categories: Appropriate AI assessment, targeted treatment, progress monitoring, preventive applications, and professional standards. Competency-based medical education provides an effective outcome-based strategy across various domains. We elaborate on this expertise with examples in the three domains of competency: Cognitive, affective, and psychomotor. Medical education should lead the way in integrating AI into clinical practice. A top-level guiding and governing body is required in each country to ensure regulated and ethical progress. This could be established as an “AI Medical Academy: Centre of Excellence.” We propose curriculum development as a “six-step (6Ps phased) approach” based on systems theory: Problem identification; pragmatic learner needs assessment; pertinent educational goals; planned instructional strategies; practical implementation; and progress with evaluation and feedback. Planned instructional strategies are the “5Bs,” based on the education activity categories of the Association of American Medical Colleges. Practical implementation follows the “5Ms,” based on Ericsson’s “Theory of Expertise.” The rapid progress of AI applications suggests a steep learning curve ahead, underscoring the need for accelerated advancement.",
+      "summary_zh": "【金融经济学】医学数据，包括组学数据和电子病历，正在呈指数级增长，必须在临床实践中得到有效利用。人工智能（AI）似乎是改善医疗保健的一个有前景的解决方案。这迫切需要将AI融入医学教育中。基于对当前进展的分析，我们提出了一个涵盖五个方面的AI能力框架：适当的AI评估、针对性治疗、进展监测、预防性应用以及专业标准。基于能力的医学教育为各个领域提供了一种有效的、以结果为导向的策略。我们通过认知、情感和心理运动这三个能力领域的具体例子来详细阐述这一理念。医学教育应在将AI整合到临床实践中发挥引领作用。每个国家都需要一个高级别的指导和管理机构来确保AI的发展符合规范和伦理要求。这一机构可以设立为“AI医学学院：卓越中心”。我们提出了一种“六步（6Ps）分阶段方法”来制定课程体系，该方法基于系统理论：问题识别；实用的学习者需求评估；相关的教育目标；计划的教学策略；实际的实施；以及通过评估和反馈来监测进展。计划的教学策略遵循“5B”原则，这些原则基于美国医学院协会（Association of American Medical Colleges）所划分的教育活动类别。实际的实施则遵循埃里克森（Ericsso...。",
+      "topics": [
+        "Conceptual framework",
+        "Computer science",
+        "Artificial intelligence",
+        "Curriculum",
+        "Development (topology)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Retromode imaging for quantitative mapping and phenotypic characterization of subretinal Drusenoid deposits in age-related macular degeneration: A multimodal methodological study",
+      "authors": [
+        "Ramesh Venkatesh",
+        "Prathiba Hande",
+        "Vighnesh Shetty",
+        "Gaurav Malwe",
+        "Deepika Chennapura Parameswarappa"
+      ],
+      "venue": "World Journal of Methodology",
+      "published_date": "2026-12-20",
+      "doi_url": "https://doi.org/10.5662/wjm.121613",
+      "openalex_url": "https://openalex.org/W7165570424",
+      "cited_by_count": 0,
+      "abstract": "BACKGROUND\n                  Subretinal drusenoid deposits (SDDs) represent a distinct phenotype of age-related macular degeneration (AMD) associated with increased risk of disease progression. However, accurate quantification of SDD burden remains challenging due to variability in sensitivity across en face imaging modalities.\n                  AIM\n                  To evaluate the role of retromode scanning laser ophthalmoscopy (RM-SLO) in detecting, quantifying, and characterising SDDs and to compare its performance with conventional en face imaging modalities.\n                  METHODS\n                  This cross-sectional observational imaging study included eyes with optical coherence tomography (OCT)-confirmed SDDs. Multimodal imaging comprising multicolour, blue and green reflectance, infrared reflectance (IR), fundus autofluorescence (FAF), and RM-SLO was performed. Lesion areas were manually annotated by two masked graders and quantified. SDDs were further classified into dot and ribbon subtypes and correlated with OCT staging. Retromode-unique lesion areas were identified through spatial comparison with green reflectance and validated on OCT. Statistical analysis included Friedman test with Bonferroni correction, χ 2 test, and intraclass correlation coefficient (ICC).\n                  RESULTS\n                  Forty eyes from 23 subjects were analysed. Significant differences in lesion area were observed across modalities (χ 2 = 15.00, P  &lt; 0.001). Retromode-left-deviated detected the greatest lesion area (mean 84.02 mm2), significantly higher than each individual modality on Bonferroni-adjusted post-hoc analysis (P  &lt; 0.007). The hierarchy of lesion detection capability was: Retromode left-deviated image &gt; retromode right-deviated image &gt; green reflectance &gt; blue reflectance &gt; IR &gt; multicolour imaging &gt; FAF. RM-SLO identified an additional mean lesion area of 26.73 mm2 per eye beyond green reflectance, corresponding to early OCT changes. Ribbon-type SDDs were significantly associated with advanced OCT stages (P  = 0.0015). Interobserver agreement was excellent (ICC up to 0.95).\n                  CONCLUSION\n                  RM-SLO enables superior quantification of SDD burden, detection of subclinical disease, and phenotypic characterisation. It may improve AMD phenotyping and imaging-based risk stratification.",
+      "summary_zh": "【金融经济学】**背景**  \n视网膜下玻璃膜疣样沉积物（Subretinal drusenoid deposits, SDDs）是年龄相关性黄斑变性（Age-related macular degeneration, AMD）的一种独特表现类型，与疾病进展风险增加相关。然而，由于不同面成像方式的灵敏度存在差异，准确量化SDD的负荷仍然具有挑战性。  \n\n**目的**  \n评估反向模式扫描激光检眼镜（Retromode scanning laser ophthalmoscopy, RM-SLO）在检测、量化及表征SDDs方面的作用，并将其性能与传统面成像方式进行分析比较。  \n\n**方法**  \n这项横断面观察性成像研究纳入了通过光学相干断层扫描（Optical coherence tomography, OCT）确诊为SDDs的眼部样本。研究采用了多种成像技术，包括多色反射成像、蓝光/绿光反射成像、红外反射成像（Infrared reflectance, IR）、眼底自发荧光成像（Fundus autofluorescence, FAF）以及RM-SLO。病变区域由两名经过培训的评估者手动标...。研究方法：横截面分析。",
+      "topics": [
+        "Remote sensing",
+        "Geology",
+        "Optometry",
+        "Medicine",
+        "Cartography"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Bayes TurboQuant",
+      "authors": [
+        "Nicholas G. Polson",
+        "Vadim Sokolov"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-18",
+      "doi_url": "https://doi.org/10.2139/ssrn.6970818",
+      "openalex_url": "https://openalex.org/W7169623935",
+      "cited_by_count": 0,
+      "abstract": "We identify rotation sampling (Fishman and Huang, 1983) as a randomized optimal quantizer: its O(1/n 2) variance matches the Zador (1982) rate for n-point quantization distortion, and integrating out the random phase yields the deterministic Bayesian quantizer. We embed this observation in Generalized Bayesian Computation (gbc) (Polson and Sokolov, 2023b, 2024b; Nareklishvili, Polson, and Sokolov, 2025), characterizing the Bayesian quantizer as the minimizer of a regularized Wasserstein loss. A central theorem shows that every scale mixture of normals (smn) posterior, including the Polya Gamma logistic model (Polson, Scott, and Windle, 2013) and the horseshoe (Carvalho, Polson, and Scott, 2010), admits an optimal Gauss Hermite codebook at Zador rate O(1/n 2). In R d a Haar rotation decouples quantization error from covariance structure (Theorem 8), recovering the PolarQuant guarantee of TurboQuant (Zandieh and Mirrokni, 2026). A softmax bias-variance theorem (Theorem 10) yields a closed-form learning rate w ⋆ that improves attention-score MSE by up to 45% over TurboQuant on heavy-tailed keys.",
+      "summary_zh": "【风险管理与衍生品】我们发现旋转采样方法（Fishman和Huang，1983年提出）是一种随机最优量化器：其O(1/n²)的方差与Zador（1982年提出的）n点量化误差率相匹配；通过消除随机相位因素，可以得到确定性的贝叶斯量化器。我们将这一发现应用于广义贝叶斯计算（Generalized Bayesian Computation，gbc）框架（Polson和Sokolov，2023b、2024b；Nareklishvili、Polson和Sokolov，2025年），并将贝叶斯量化器定义为正则化Wasserstein损失的最小化器。一个核心定理表明，所有正态分布的混合后验分布（scale mixture of normals，smn），包括Polya-Gamma逻辑模型（Polson、Scott和Windle，2013年）以及Horseshoe模型（Carvalho、Polson和Scott，2010年），都存在最优的高斯-Hermite编码方案，其编码速率满足Zador提出的O(1/n²)条件。在Rⁿ空间中，Haar旋转变换能够将量化误差与协方差结构分离（定理8），从而实现了TurboQua...。研究方法：贝叶斯方法、随机实验。",
+      "topics": [
+        "Mathematics",
+        "Applied mathematics",
+        "Algorithm",
+        "Bayesian probability",
+        "Covariance"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "The Costs of Opportunity Realization: A Theory of Why Capital Does Not Flow to Where It Is Scarce",
+      "authors": [
+        "Serkan Kara"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-18",
+      "doi_url": "https://doi.org/10.2139/ssrn.7683654",
+      "openalex_url": "https://openalex.org/W7225895074",
+      "cited_by_count": 0,
+      "abstract": "&lt;p&gt;The Lucas Paradox—the observation that capital does not systematically flow from capital-abundant to capital-scarce economies despite potentially higher returns in the latter—remains a fundamental puzzle in international economics. This paper develops a theory of Opportunity Realization Costs (ORC) to explain why economically attractive investment opportunities do not necessarily become productive investments.&lt;/p&gt;\n&lt;p&gt;&lt;span&gt;The theory's central proposition is that international capital allocation depends not only on the potential returns to investment but also on the conditions governing its realization. It conceptualizes the conversion of an investment opportunity into a productive asset as a sequential process shaped by information acquisition, strategic interaction between foreign investors and host states, and structural constraints affecting capital mobilization and project development.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span&gt;The theory identifies six dimensions of Opportunity Realization Costs and distinguishes five phases of investment realization, from opportunity recognition to sustained productive use. It explains how constraints across these dimensions and phases affect investment participation and the probability of successful realization. A formal framework integrates these relationships, derives theoretical propositions, and establishes an approach to empirical operationalization.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;The paper advances a theoretical explanation rather than claiming empirical validation. Its central contribution is to shift the explanation of the Lucas Paradox from the geographical distribution of potential returns to the conditions under which investment opportunities become realizable. An investment opportunity is not an investable reality.&amp;nbsp;&lt;/p&gt;",
+      "summary_zh": "【金融经济学】卢卡斯悖论——即尽管资本稀缺的经济体可能具有更高的回报，但资本并未系统性地流向这些经济体——仍然是国际经济学中的一个基本谜题。本文提出了一种“机会实现成本”（Opportunity Realization Costs, ORC）理论，以解释为何具有经济吸引力的投资机会并不一定能够转化为实际的生产性投资。\n\n该理论的核心观点是，国际资本配置不仅取决于投资的潜在回报，还取决于实现这些投资的条件。它将投资机会转化为生产性资产的过程视为一个连续的序列，这一过程受到信息获取、外国投资者与东道国之间的战略互动以及影响资本动员和项目发展的结构性约束的制约。\n\n该理论明确了机会实现成本的六个维度，并区分了投资实现的五个阶段，从机会识别到持续的生产性使用。它解释了这些维度与阶段中的各种约束如何影响投资参与度以及投资成功实现的可能性。一个正式的框架整合了这些关系，推导出理论命题，并确立了实证操作化的方法。\n\n本文提供了一种理论解释，而非基于实证数据的验证。其核心贡献在于将卢卡斯悖论的解释重点从潜在回报的地理分布转移到投资机会得以实现的条件上。事实上，一个投资机会本身并不等同于一个可以直接进行投资的现...。",
+      "topics": [
+        "Economics",
+        "Investment (military)",
+        "Opportunity cost",
+        "Asset (computer security)",
+        "Capital (architecture)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+      "authors": [
+        "Difang Huang",
+        "Shuo Jiang",
+        "Boyao Wu",
+        "Xiaoyue Xu"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-17",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.28958v1",
+      "cited_by_count": 0,
+      "abstract": "Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, while independent hosts serve open-weight models at cost. A subsidy leaves a constrained developer's models unchanged until it covers the gap between the price of additional compute and its value to the developer. Market data do not reveal this gap, because developers that differ only in it choose the same models and prices and respond identically to a lower cap on total compute. Training efficiency acts as additional compute and improves models at every gap. We calibrate and estimate the model with data on 244 API products. Removing the sparse architectures that Chinese developers have documented would lower their spending share from 19.8% to 13.2%, about as much as halving their compute. A 50% subsidy raises the share to 41.6% if constrained developers already buy compute at the margin and has no effect if additional compute costs twice its value to them. Doubling training efficiency raises it to at least 27.8% in either case.",
+      "summary_zh": "【金融经济学】一些政府限制用于训练大型语言模型的计算资源，而另一些政府则提供补贴。在何种情况下，补贴能够弥补这些限制带来的影响呢？在我们的模型中，开发者在计算资源受限的条件下选择模型规模和训练数据，随后通过应用程序编程接口（API）的价格进行竞争；而独立的服务商则按成本提供开源模型。只有当补贴能够弥补额外计算资源成本与开发者从中获得的收益之间的差距时，受限制的开发者才会调整其模型配置。市场数据无法揭示这一差距，因为仅在这一方面存在差异的开发者会选择相同的模型和价格，并且对总计算资源上限的降低做出相同的反应。训练效率相当于额外的计算资源，能够在每个计算资源缺口的情况下提升模型性能。我们利用244个API产品的数据对模型进行了校准和评估。如果剔除中国开发者所采用的某些特定架构，他们的支出份额将从19.8%降至13.2%，这相当于其计算资源使用量减少了一半。如果受限制的开发者原本就已经在计算资源使用上处于边缘状态（即计算资源使用成本接近其所能承受的极限），那么50%的补贴将使其支出份额上升至41.6%；但如果额外计算资源的成本是他们收益的两倍，补贴则不会产生任何效果。无论哪种情况，将训练效率提高一倍...。研究方法：模型校准、大语言模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Variance estimation with multi-way clustering and many regressors",
+      "authors": [
+        "Baiyun Jing",
+        "Anna Mikusheva"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-17",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.28905v1",
+      "cited_by_count": 0,
+      "abstract": "We propose a variance estimator for linear regressions with many controls and general multi-way clustered dependence. The estimator is unbiased for arbitrary sets of controls and cluster structures and remains applicable in highly unbalanced panels. Our approach builds on Rao's minimum norm quadratic unbiased estimation (MINQUE). We derive an explicit characterization of the MINQUE solution, show that it can be computed efficiently without inverting prohibitively large matrices, and provide sufficient conditions for consistency. For regressions with two-way fixed effects, we obtain primitive consistency conditions under independent errors, one-way clustering, and two-way clustering, expressed in terms of the local connectivity of the observed panel. In simulations calibrated to an experiment with radiologists, MINQUE delivers accurate inference even in sparse, unbalanced panels, while existing variance estimators can substantially understate uncertainty. An empirical application to a cluster-randomized trial illustrates that the resulting standard errors can materially affect statistical significance.",
+      "summary_zh": "【风险管理与衍生品】我们提出了一种适用于具有多个控制变量和一般多因素聚类依赖结构的线性回归的方差估计方法。该估计量对任意控制变量集合和聚类结构均无偏，并且适用于高度不平衡的面板数据。我们的方法基于Rao的最小范数二次无偏估计（MINQUE）理论。我们推导出了MINQUE解的显式表达式，证明了该估计量可以在不需要求逆庞大矩阵的情况下高效计算，并给出了其一致性的充分条件。对于具有双向固定效应的回归模型，在独立误差、单向聚类和双向聚类情况下，我们根据观测面板的局部连通性提出了原始一致性条件。通过对放射科医生实验数据的模拟验证，发现MINQUE即使在数据稀疏且不平衡的面板中也能提供准确的推断结果，而现有的方差估计方法可能会显著低估不确定性。通过对一项随机分组试验的实证应用，我们发现所得到的标准误差会显著影响统计显著性。。研究方法：固定效应、回归分析、数值模拟、模型校准、随机实验、实验方法。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "TRADE OPENNESS, GREEN FINANCE, AND ECO-ENTREPRENEURSHIP IN AFRICA: A PROPENSITY SCORE MATCHING APPROACH",
+      "authors": [
+        "G. Djodjo"
+      ],
+      "venue": "International Journal of Business and Sustainable Economics",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.1142/s3082896126500061",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298083229",
+      "cited_by_count": 0,
+      "abstract": "This paper investigates the conditional effect of high trade intensity on the development of formal green entrepreneurship in Africa while examining the moderating role of cross-border green finance (GR-FIN) flows. Using a panel dataset of 38 African countries covering the period 2015–2025 (yielding an analytical sample of 336 country-year observations on the common support), this study applies a non-parametric Propensity Score Matching (PSM) approach embedded within a time-lagged structure to mitigate macroeconomic selection bias and contemporaneous simultaneity. Under the selection-on-observables assumption, the empirical findings reveal that operating in a high trade-intensity regime increases the composite green entrepreneurship development score by a statistically significant at the 5% level yet economically modest 0.46 to 0.48 points at ([Formula: see text]). Notably, this conditional effect quadruples, rising from a statistically insignificant 0.18 to 0.72 points; joint block-bootstrap difference [Formula: see text], in countries enjoying above-median access to GR-FIN flows. These results support the Environmental Halo hypothesis along the formal green entrepreneurial margin, suggesting that trade integration facilitates the diffusion of cleaner technologies and that GR-FIN acts as a major amplifying channel for local absorptive capacity. Furthermore, the first-stage Logit model and institutional heterogeneity tests indicate that natural resource dependence, GR-FIN, and domestic institutional quality strongly condition these dynamics. The findings imply that African policymakers should coordinate the removal of tariff and non-tariff barriers on environmental goods under the African Continental Free Trade Area (AfCFTA) with expanded blended-finance mechanisms and stronger environmental governance to foster sustainable private-sector development.",
+      "summary_zh": "【国际贸易】本文研究了高贸易强度对非洲正规绿色创业发展的影响，并探讨了跨境绿色金融（GR-FIN）流动的调节作用。通过使用涵盖2015–2025年期间38个非洲国家的面板数据集（共获得336个国家-年份观测值），本研究采用了非参数倾向得分匹配（PSM）方法，并结合时间滞后结构来消除宏观经济选择偏差和同期同时性问题。在基于可观测变量进行选择的假设下，实证结果表明，在高贸易强度环境下开展绿色创业活动能够使绿色创业发展综合得分显著提升0.46至0.48分（在5%的显著性水平上）。值得注意的是，在那些能够获得高于平均水平跨境绿色金融流动的国家中，这种条件效应显著增强，从原本不显著的0.18分提升至0.72分。这些结果支持了“环境光环假说”，即贸易一体化有助于清洁技术的传播，而跨境绿色金融则成为促进当地吸收能力的重要渠道。此外，第一阶段Logit模型和制度异质性测试表明，自然资源依赖性、跨境绿色金融以及国内制度质量对这些动态过程具有显著影响。研究建议非洲政策制定者应在非洲大陆自由贸易区（AfCFTA）框架下协调消除环境商品相关的关税和非关税壁垒，同时扩大混合融资机制并加强环境治理，以促进私营部门的可持...。研究方法：倾向得分匹配、面板数据。",
+      "topics": [
+        "Economics",
+        "Environmental Science"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Digital Finance and the Financing Constraints of Small and Medium-Sized Enterprises",
+      "authors": [
+        "Yi-Tong Li"
+      ],
+      "venue": "Advances in Economics, Management and Political Sciences",
+      "published_date": "2026-12-15",
+      "doi_url": "https://doi.org/10.54254/2754-1169/2026.40063",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298066756",
+      "cited_by_count": 0,
+      "abstract": "Small and medium-sized enterprises (SMEs) play an important role in the real economy but continue to face financing constraints. Drawing on information asymmetry and credit rationing theories, this paper reviews the literature and examines the causes of SME financing difficulties, the mechanisms through which digital finance may alleviate them, and the associated challenges and policy options. The analysis identifies four potential mechanisms: improving credit assessment, lowering financing costs, expanding financing channels, and strengthening risk management. These benefits depend on reliable data, appropriate lending practices, and firms' digital capabilities. Data fragmentation, model risk, cybersecurity concerns, and unequal access to digital tools may limit the effectiveness of digital finance. The paper proposes coordinated action by governments, financial institutions, digital platforms, and enterprises to improve data governance, strengthen risk controls, and support SME digital transformation. As a qualitative literature-based analysis, the paper identifies plausible mechanisms and policy priorities rather than estimating causal effects. Its conclusions provide a basis for further empirical research on digital finance and inclusive SME financing.",
+      "summary_zh": "【金融科技】中小企业（SMEs）在实体经济中发挥着重要作用，但仍然面临融资难题。本文基于信息不对称和信贷配给理论，回顾了相关文献，探讨了中小企业融资困难的原因、数字金融可能缓解这些困难的机制，以及其中涉及的挑战和政策选择。分析指出四种潜在的机制：提升信用评估能力、降低融资成本、拓宽融资渠道以及加强风险管理。这些积极效果取决于可靠的数据、合理的借贷实践以及企业的数字化能力。然而，数据碎片化、模型风险、网络安全问题以及数字工具使用的不平等可能会限制数字金融的效力。文章建议政府、金融机构、数字平台和企业协同行动，以改善数据治理、强化风险控制，并支持中小企业的数字化转型。作为一项基于定性文献的分析，本文主要提出了合理的机制和政策优先事项，而非对因果关系进行量化估计。其结论为进一步开展关于数字金融和包容性中小企业融资的实证研究提供了基础。。",
+      "topics": [
+        "Economics",
+        "Business",
+        "Computer Science"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Shapley-Anchored Pricing with a Purchase-Rate Discount: A Six-Asset Data-Market Benchmark",
+      "authors": [
+        "Janardan Behera",
+        "Azadeh Shemshad",
+        "Bardia Khalilian"
+      ],
+      "venue": "Systemic Analytics",
+      "published_date": "2026-12-20",
+      "doi_url": "https://doi.org/10.31181/sa44202699",
+      "openalex_url": "https://openalex.org/W7234821223",
+      "cited_by_count": 0,
+      "abstract": "Data-asset attribution and posted-price revenue are related but distinct decisions. We specify a conditional cooperative-allocation architecture and report a six-asset pricing benchmark built from the red Wine Quality dataset. A fixed table of 64 cross-validated ridge-regression utilities supplies valuation anchors; simulated myopic buyers then purchase missing assets according to noisy marginal utilities. Across ten paired streams of 2,000 arrivals, the reported TrPS policy has a fixed-grid hindsight revenue difference of 354.9 ± 11.4 price units, versus 415.3 ± 12.4 for UCB1 and 363.2 ± 12.0 for static Shapley pricing. Removing its purchase-rate discount increases that difference to 369.1 ± 15.1; this tests a demand heuristic, not coalition stability. Variance-targeted sampling has no detectable revenue advantage in the reported summary. Truncated anchors have an efficiency excess of approximately 0.113, whose mechanism requires the original normalization and stopping records. Core projection, adaptive utility retraining and strategic seller behavior are not evaluated. The results describe one simulator and a restricted hindsight comparator; original code and seed-level records remain necessary to verify sampling, pricing and inference.",
+      "summary_zh": "【行为金融】数据资产归属与挂牌价格收入之间存在关联，但属于不同的决策过程。我们构建了一种基于条件合作分配机制的定价框架，并利用红葡萄酒质量数据集（Red Wine Quality dataset）开发了一个包含六种资产的定价基准模型。该模型使用了一个包含64个交叉验证结果的岭回归效用值（ridge-regression utilities）的固定表格作为估值参考；模拟出的短视买家会根据这些效用值来购买缺失的资产。在10组各包含2000笔交易的数据流中，所采用的TrPS（Traded Price Sharing）定价策略所带来的事后收入差异为354.9 ± 11.4个价格单位，而UCB1算法的结果为415.3 ± 12.4个价格单位，静态Shapley定价方法的结果为363.2 ± 12.0个价格单位。若忽略购买率的折扣因素，这一收入差异会增加到369.1 ± 15.1个价格单位；这一结果主要反映了需求预测机制的有效性，而非联盟稳定性。基于方差目标的抽样方法在实验结果中并未显示出明显的收入优势。使用截断后的估值参考值时，系统的效率提升了约0.113个价格单位，其实现机制依赖于原始数据的标准化处...。研究方法：回归分析。",
+      "topics": [
+        "Hindsight bias",
+        "Benchmark (surveying)",
+        "Computer science",
+        "Revenue",
+        "Valuation (finance)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Privacy-Cost Cooperative Games and Prefix-Sampling Data Valuation: An Adult Benchmark Study",
+      "authors": [
+        "Şule Bayazit Bedirhanoğlu",
+        "Kwame A. Mensah"
+      ],
+      "venue": "Systemic Analytics",
+      "published_date": "2026-12-20",
+      "doi_url": "https://doi.org/10.31181/sa44202698",
+      "openalex_url": "https://openalex.org/W7234864520",
+      "cited_by_count": 0,
+      "abstract": "We formulate a cooperative data-sharing game with task utility, a stylized privacy cost and a coordination charge. Convexity and approximate core guarantees require explicit net-worth and error conditions. Ordered prefix sampling exposes individual marginals through public differences; the experiment evaluates a simulated interface. On one Adult split with 400 valuation and 600 evaluation records, a kNN recursion reportedly agrees with eight-record enumeration to 6.9e-16. At 128 permutations, simulated SecPSA has Spearman agreement 0.564 ± 0.036 with the recursion anchor, versus 0.572 ± 0.032 for Monte Carlo and 0.605 ± 0.017 for Data Banzhaf. Matched-permutation vectors reportedly agree exactly, with 6–16% simulated overhead. Privacy costs and institutional coalitions remain untested. Original utility definitions, code and seed-level outputs are required to audit the larger-pool anchor and statistical summaries.",
+      "summary_zh": "【金融经济学】我们构建了一个合作数据共享模型，该模型考虑了任务效用、简化的隐私成本以及协调费用等因素。为了保证模型的凸性和近似核心性质，需要明确界定网络价值及误差条件。通过有序前缀采样技术，可以利用公开数据揭示个体用户的边际偏好；实验中我们评估了一个模拟的交互界面。在一个包含400条估值记录和600条评估记录的样本数据集上，kNN递归算法与基于八条记录的枚举方法在结果上的一致性达到了6.9e-16的水平。当使用128种排列方式时，模拟的SecPSA方法与kNN递归算法之间的Spearman一致性为0.564 ± 0.036，而蒙特卡洛方法的一致性为0.572 ± 0.032，Data Banzhaf方法的一致性为0.605 ± 0.017。匹配排列向量方法能够完全一致地生成结果，且模拟过程中的开销仅为6–16%。目前，隐私成本和机构联盟的相关机制尚未经过验证。为了对更大规模的数据集进行审计并生成统计摘要，需要原始的效用定义、代码以及底层输出数据。。研究方法：蒙特卡洛模拟、实验方法。",
+      "topics": [
+        "Computer science",
+        "Benchmark (surveying)",
+        "Convexity",
+        "Recursion (computer science)",
+        "Core (optical fiber)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Achieving explicit terminological consensus: Roles of the terminologist and expressions of agreement",
+      "authors": [
+        "Uroš Bonšek",
+        "Mojca Žagar Karer"
+      ],
+      "venue": "Terminology Science & Research / Terminologie : Science et Recherche",
+      "published_date": "2026-12-20",
+      "doi_url": "https://doi.org/10.67331/tsr3",
+      "openalex_url": "https://openalex.org/W7239836577",
+      "cited_by_count": 0,
+      "abstract": "The article examines how explicit terminological consensus is achieved in collaborative terminology work, focusing on the role of the terminologist and the forms of agreement that contribute to consensus formation. Drawing on sixteen hours of recorded and transcribed terminology sessions conducted across four dictionary projects at the Fran Ramovš Institute of the Slovenian Language at ZRC SAZU, the analysis shows that the terminologist operates simultaneously as a linguistic expert, a terminological expert, and a process facilitator. In these roles, the terminologist not only recognises consensus as it emerges but also actively contributes to establishing it. Consensus emerges through the interplay of committal and non-committal expressions of agreement, and also through the absence of a response. It therefore constitutes a cumulative interactional achievement rather than a single moment of decision.",
+      "summary_zh": "【金融经济学】本文探讨了在协作性术语工作中如何达成明确的术语共识，重点关注术语学家的角色以及有助于共识形成的各种同意形式。通过对斯洛文尼亚语言研究所（Fran Ramovš Institute of the Slovenian Language）在萨格勒布大学语言学与文学学院（ZRC SAZU）开展的四个词典项目中的16小时术语工作会话进行录音和转录分析，研究发现术语学家同时扮演着语言专家、术语学专家和过程协调者的多重角色。在这些角色中，术语学家不仅能够识别出共识的形成，还能积极促成共识的达成。共识的形成源于人们表达同意或不同意的各种方式（无论是明确表态还是含糊其辞），同时也与某些情况下的沉默（即没有回应）密切相关。因此，共识的达成是一个累积性的互动结果，而非某个单一的决策时刻。。",
+      "topics": [
+        "Terminology",
+        "Agreement",
+        "Linguistics",
+        "Process (computing)",
+        "Computer science"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Evolving Patterns of Joint Work in Terminology: A Comparison of Two Interview Studies",
+      "authors": [
+        "Elena Chiocchetti",
+        "Tanja Wissik"
+      ],
+      "venue": "Terminology Science & Research / Terminologie : Science et Recherche",
+      "published_date": "2026-12-20",
+      "doi_url": "https://doi.org/10.67331/tsr4",
+      "openalex_url": "https://openalex.org/W7239859229",
+      "cited_by_count": 0,
+      "abstract": "Terminology work is inherently interdisciplinary and depends on effective exchanges between terminologists and domain experts. This paper examines how joint work between terminologists and domain experts has evolved over the past decade in response to technological developments and changing terminology workflows. It compares findings from two sets of semi-structured interviews conducted in 2011-2012 and 2023-2025 with terminology professionals from a range of organisations across Europe. It explores the roles of domain experts in the terminology workflow, the forms of cooperation or collaboration between terminologists and domain experts, the tools supporting joint work and the existing challenges. The findings show that domain experts are mostly involved in the terminology workflow via cooperation rather than collaboration. While digital platforms and AI tools have improved parts of the workflow over the years and may streamline joint work, they have not replaced the need for human expertise and expert validation of the results of terminology work.",
+      "summary_zh": "📌 研究问题：本文旨在探讨过去十年间，在技术发展和工作流变化背景下，术语学家与领域专家之间联合工作的演变模式。\n\n🔬 研究方法：研究采用对比分析法，通过比较2011-2012年与2023-2025年两轮针对欧洲术语专业人士的半结构化访谈结果。\n\n📊 核心发现：研究发现领域专家主要通过“合作”而非“协作”参与术语工作流；尽管数字平台和AI工具改善了部分流程，但并未取代对人类专业知识及结果验证的需求。\n\n💡 应用价值：该研究揭示了技术进步对术语工作流的具体影响，为在术语学中平衡数字化工具与人类专家角色提供了见解。",
+      "topics": [
+        "Terminology",
+        "Workflow",
+        "Domain (mathematical analysis)",
+        "Joint (building)",
+        "Computer science"
+      ],
+      "source": "openalex"
+    }
+  ]
+}
