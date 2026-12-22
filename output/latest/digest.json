@@ -1,109 +1,113 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "count": 12,
   "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（3 篇）、国际贸易（1 篇）。方法上以调查数据、均衡模型为主。来源分布：OpenAlex（3 篇）、SSRN（3 篇）、arXiv（2 篇）。其中 3 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、银行与信贷（2 篇）、保险与养老（2 篇）。方法上以实验方法、优化方法为主。来源分布：OpenAlex（4 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。",
   "insights": {},
   "papers": [
     {
-      "title": "Motivational signals and confidence formation in cross-border e-commerce: perceived usefulness as the dominant route to repurchase",
+      "title": "Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation",
       "authors": [
-        "Jeonghyeon Park",
-        "Joo Hwan Seo"
+        "Guofu Xie",
+        "Chen Zhang",
+        "Xiao Zhang",
+        "Yunsheng Shi",
+        "Ting Yao"
       ],
-      "venue": "Asia Pacific Journal of Marketing and Logistics",
-      "published_date": "2026-12-21",
-      "doi_url": "https://doi.org/10.1108/apjml-07-2026-1811",
-      "openalex_url": "https://openalex.org/W4410775729",
-      "cited_by_count": 0,
-      "abstract": "Purpose\n                    This study investigates how utilitarian and hedonic motivations shape repurchase intention in cross-border e-commerce (CBEC) through self-efficacy and perceived usefulness and explores differences between US- and China-origin platforms.\n                  \n                  \n                    Design/methodology/approach\n                    Structural equation modeling examines survey responses from 400 experienced Korean users of Amazon, iHerb, AliExpress and Shein. Analyses include competing mediation models, measurement-invariance tests, multiple-comparison corrections and platform-matched robustness checks.\n                  \n                  \n                    Findings\n                    Convenience, product quality and enjoyment predict both self-efficacy and perceived usefulness, while variety predicts perceived usefulness. Economic value has no robust incremental contribution after accounting for convenience; its negative partial association with self-efficacy reflects suppression rather than reduced confidence. Perceived usefulness is the dominant predictor of repurchase (β = 0.787), whereas self-efficacy is nonsignificant in the pooled model. Adding direct motivational paths improves model fit, but individual direct effects are not robust. Exploratory group comparisons reveal no reliable country-of-origin differences in motivational paths after correction; a self-efficacy–repurchase difference remains significant in the Amazon–AliExpress comparison but not in the pooled country comparison.\n                  \n                  \n                    Originality/value\n                    The study identifies an asymmetric confidence structure in CBEC repurchase, distinguishes price-related suppression from a negative price effect and clarifies the limits of origin-based comparisons. Signaling theory is used as an interpretive lens rather than a directly tested mechanism.",
-      "summary_zh": "【金融经济学】**研究目的**  \n本研究探讨了功利动机与享乐动机如何通过自我效能感和产品有用性来影响跨境电子商务（CBEC）中的消费者回购意愿，并分析了美国与中国平台之间的差异。  \n\n**研究设计/方法**  \n采用结构方程建模方法，分析了400名来自Amazon、iHerb、AliExpress和Shein的韩国用户的调查数据。研究内容包括竞争性中介模型分析、测量不变性检验、多重比较校正以及平台匹配的稳健性检验。  \n\n**研究结果**  \n便利性、产品品质和购买体验能够同时预测消费者的自我效能感和产品有用性，而产品多样性则主要影响产品有用性的感知。在控制了便利性因素后，经济价值对回购意愿的预测作用不再显著；其与自我效能感的负相关关系更多体现了消费者信心的抑制效应，而非信心本身的降低。产品有用性是预测回购意愿的最主要因素（β = 0.787），而在综合模型中自我效能感的预测作用不显著。加入直接动机路径后模型拟合度有所提升，但各动机路径的个体效应并不具有稳健性。通过分组比较发现，在校正后不同国家用户的动机路径不存在显著差异；在Amazon与AliExpress的对比中自我效能感对回购意愿的...。研究方法：调查数据。",
+      "venue": "Computational Linguistics",
+      "published_date": "2026-12-22",
+      "doi_url": "https://doi.org/10.1162/coli.a.671",
+      "openalex_url": "https://openalex.org/W4414969833",
+      "cited_by_count": 1,
+      "abstract": "Abstract\n                  The information needs of users are often highly varied. A key challenge is how to achieve controllable multi-objective generation while rapidly adapting to diverse user demands during test time. Existing merging-based methods fail to achieve optimal performance due to their disregard for the impacts of objectives during model tuning. Furthermore, merging-based methods implement control at the parameter level. Given the long and complex pathway from parameters to the final model output, this form of control is not direct enough and fails to obtain optimal results. Introducing control at the decoding stage offers a more direct means of guidance. However, existing methods typically aggregate the logits of multiple expert models, which heavily rely on the capacity of expert models and incur huge space overhead. To address these issues, we introduce a two-stage Merge-And-GuidE (MAGE) framework for controllable multi-objective generation that leverages model merging for guided decoding.Within the guided decoding paradigm, we first identify a critical compatibility problem between the guidance and the base model. To solve this, in the first stage, we propose dynamically constructing the base model. We begin by seeking a series of backbone models that consider the impacts of multiple objectives, obtaining a more robust base model. In the second stage, we first prepare both explicit and implicit value models.We then apply model merging to merge these value models into a unified guidance. Then, this proxy steers the decoding process of the base model obtained in the first stage. We empirically investigate the Linear Mode Connectivity (LMC) in value models, explore the relationship between model merging and prediction ensembling in both explicit and implicit value models, and analyze the effects of our merging approach on controllability. Extensive experiments demonstrate improved Pareto performance and adaptability, with controllability gains varying across tasks.",
+      "summary_zh": "【金融经济学】摘要  \n用户的信息需求往往具有高度多样性。一个关键挑战在于如何在测试过程中快速适应多样化的用户需求，同时实现可控的多目标生成。现有的基于合并的方法由于忽视了模型调优过程中各目标之间的影响，因而无法达到最佳性能。此外，这些方法仅在参数层面实施控制，而由于从参数到最终模型输出的路径漫长且复杂，这种控制方式不够直接，难以获得最优结果。在解码阶段引入控制机制可以提供更直接的指导方式。然而，现有方法通常会汇总多个专家模型的输出结果（logits），这严重依赖于专家模型的能力，并导致较大的计算开销。为了解决这些问题，我们提出了一种两阶段融合与引导（Merge-And-Guide, MAGE）框架，该框架利用模型融合来实现引导解码。在引导解码的过程中，我们首先识别了引导信息与基础模型之间的关键兼容性问题。为了解决这一问题，我们在第一阶段提出动态构建基础模型的方法：首先寻找一系列能够考虑多个目标影响的骨干模型，从而得到更加稳健的基础模型；在第二阶段，我们分别准备显式和隐式的价值模型，然后通过模型融合将这些价值模型整合为统一的指导信息，用以指导第一阶段得到的基础模型的解码过程。我们通过实验研究了...。研究方法：实验方法。",
       "topics": [
-        "Cross country",
-        "Business",
-        "E-commerce",
-        "Commerce",
-        "Advertising"
+        "Merge (version control)",
+        "Computer science",
+        "Controllability",
+        "Decoding methods",
+        "Algorithm"
       ],
       "source": "openalex"
     },
     {
-      "title": "Reimagining and Reconciling Antitrust and Access to Justice in the Political Economy",
+      "title": "Optimization frameworks and learning algorithms for discrete-time mean field games",
       "authors": [
-        "Ashley Krenelka Chase"
+        "Xin Guo",
+        "Mathieu Laurière"
       ],
-      "venue": "FIU Law Review",
-      "published_date": "2026-12-21",
-      "doi_url": "https://doi.org/10.25148/lawrev.21.2.6",
-      "openalex_url": "https://openalex.org/W4413747398",
+      "venue": "Foundations and Trends® in Optimization",
+      "published_date": "2026-12-22",
+      "doi_url": "https://doi.org/10.1108/ftopt-03-2025-0043",
+      "openalex_url": "https://openalex.org/W7225144193",
       "cited_by_count": 0,
-      "abstract": "The intersection of antitrust law and access to justice is most noticeable where concentrated control over legal information systems has created barriers that undermine both competitive markets and equitable access to the judicial system. While antitrust law traditionally focuses on market efficiency and consumer welfare, this narrow economic framework fails to address how information monopolies in the legal sector systematically exclude marginalized communities from accessing justice. The tension between data-driven innovation and market concentration is particularly acute in the legal sector, where the accumulation and control of legal information directly impacts democratic participation and the rule of law. Current antitrust enforcement, constrained by the consumer welfare standard, rarely extends beyond basic economic analysis to consider broader social justice implications. This limitation represents a fundamental mismatch between antitrust theory and the realities of information-dependent democracy. Through a political economy lens, this Article demonstrates that barriers to legal information access are not market accidents but the predictable result of institutional arrangements that treat antitrust as a neutral, efficiency-maximizing toolbox while masking its distributive choices. The narrow focus on economic competition limits interventions that could foster innovative legal service models and expand access to justice for underserved communities. Reconciling traditional antitrust goals with access to justice requires acknowledging the ideological tensions inherent in treating legal information as a commodity. Only by expanding antitrust analysis beyond consumer welfare to encompass broader democratic values can policymakers address the systematic exclusion of marginalized groups from legal representation and court access. This expanded framework would recognize that competition in legal information markets is not merely about efficiency but about preserving the foundational promise of “equal justice under law.”",
-      "summary_zh": "📌 研究问题：法律信息系统的集中控制如何阻碍竞争市场和司法公正，以及传统反垄断框架为何无法有效解决这一问题？\n\n🔬 研究方法：本文采用政治经济学视角，分析法律信息垄断作为制度安排结果的必然性，而非单纯的市场意外。\n\n📊 核心发现：当前受消费者福利标准限制的反垄断执法忽视了社会正义，且法律信息获取障碍并非市场意外，而是制度安排的必然结果。\n\n💡 应用价值：政策制定者需将反垄断分析从单纯的消费者福利扩展至更广泛的民主价值观，以解决边缘化群体",
+      "abstract": "This monograph introduces discrete-time mean field games with finite state and action spaces, emphasizing optimization formulations and learning algorithms. Starting from Markov decision processes (MDPs) and finite-player stochastic games, it develops the notion of mean field Nash equilibrium, establishes existence and uniqueness results under suitable assumptions and explains how mean field equilibria yield approximate equilibria in large finite-player games. Building on the linear programming formulation of MDPs, occupation measures and primal-dual formulations connect equilibrium computation with mathematical optimization. The monograph presents fixed-point iterations, fictitious play, online mirror descent and optimization-based methods, discussing their convergence properties and limitations. Numerical examples illustrate crowd motion, traffic routing, epidemic management and the computation of multiple equilibria. It combines examples, theoretical results and implementable algorithms, with bibliographic notes providing connections to the broader literature.",
+      "summary_zh": "【金融经济学】本专著探讨了具有有限状态和行动空间的离散时间平均场博弈，重点关注优化模型与学习算法的应用。研究从马尔可夫决策过程（MDPs）和有限玩家随机博弈出发，引入了平均场纳什均衡的概念，在适当的假设下证明了均衡的存在性与唯一性，并阐述了平均场均衡如何在大型有限玩家博弈中近似实现均衡解。通过将MDPs的线性规划模型与占优测度及原始-对偶方法相结合，该专著将均衡计算与数学优化技术联系起来。书中介绍了固定点迭代、虚拟博弈、在线镜像下降法等基于优化的算法，并分析了它们的收敛性质与局限性。通过数值实例，展示了群体运动、交通路由、流行病控制以及多均衡解的计算应用。本书融合了实例分析、理论成果与实用算法，并通过参考文献为读者提供了与相关学术研究的联系。。研究方法：随机过程、优化方法、均衡模型。",
       "topics": [
-        "Economic Justice",
-        "Politics",
-        "Political science",
-        "Political economy",
-        "Law and economics"
+        "Markov decision process",
+        "Uniqueness",
+        "Convergence (economics)",
+        "Field (mathematics)",
+        "Computation"
       ],
       "source": "openalex"
     },
     {
-      "title": "Dissociating Ownership from Control in the Defence Industry: An Analysis of 47 Companies",
+      "title": "The Valuation Hierarchy: Why Some Sectors Command Premium Multiples",
       "authors": [
-        "Romero Valiente Carlos"
+        "Soubhik Das"
       ],
       "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-19",
-      "doi_url": "https://doi.org/10.2139/ssrn.7782064",
-      "openalex_url": "https://openalex.org/W7252409456",
+      "published_date": "2026-12-21",
+      "doi_url": "https://doi.org/10.2139/ssrn.7760139",
+      "openalex_url": "https://openalex.org/W7247544279",
       "cited_by_count": 0,
-      "abstract": "The dissociation between ownership and control has been studied mainly in privately controlled companies. This paper examines it in 47 defence companies, where government intervention is widespread, by reading the documents currently in force for the twelve that, across eight jurisdictions, present some mechanism. Seven families of mechanism are identified. Three are absent from the taxonomy of control-enhancing mechanisms commissioned by the European Commission in 2007, and the golden share, a single item in that taxonomy, takes four different architectures. In three jurisdictions, a second-order instrument prevents the majority of the capital from removing some of them. Dissociation runs in both directions. The public stake in an Italian shipbuilder fell by more than six points with the instruments in its articles unchanged, and the holder of about 71 per cent of the votes in a US company has ceded their exercise to proxy holders. In short, ownership does not mean control.",
-      "summary_zh": "【金融经济学】所有权与控制权分离的现象主要在私营企业中得到研究。本文以47家国防企业为研究对象，这些企业普遍受到政府干预，并通过分析这47家企业中12家企业在八个司法管辖区实施的现行法规来探讨这一问题。研究发现存在七类不同的控制机制。其中三类机制并未被欧盟委员会在2007年制定的控制权强化机制分类体系所涵盖；而该分类体系中的“黄金股”这一机制本身也呈现出四种不同的实现形式。在三个司法管辖区，某些制度设计阻碍了大股东剥夺企业部分控制权的企图。所有权与控制权的分离现象具有双向性：例如，意大利一家造船企业的公众持股比例在相关法规未作修改的情况下下降了超过6个百分点；而在美国一家企业中，约71%的投票权实际上由代理人持有。总之，所有权并不等同于控制权。。",
+      "abstract": "Why does a dollar of earnings from a software company sell for more than a dollar of earnings from a construction contractor? This paper argues that most cross-sector valuation premiums are not premiums at all, but differences in business economics that surface in the choice of multiple. I derive a log decomposition that splits a gap in revenue multiples into a margin component and a pricing component, and apply it to twenty large US firms in AI/frontier technology and civil infrastructure. AI firms trade at 7.5 times the aggregate EV/revenue multiple of infrastructure firms, yet 92% of that gap (in logs) is explained by EBITDA margins alone; per unit of EBITDA the premium is only 17%. At the market level, the S&amp;amp;P 500 Information Technology sector ended 2026 trading at a lower forward P/E (17.3) than Industrials (21.7) or Consumer Staples (23.7), a reversal driven by a 33.6% rise in index earnings estimates rather than a fall in prices. I connect these findings to the stock market through the harmonic-mean structure of index multiples, the duration of growth sectors, and the two ways a premium can close: through prices or through earnings.",
+      "summary_zh": "【金融经济学】为什么软件公司的1美元收益能够卖出比建筑承包商更高的价格？本文认为，大多数跨行业估值溢价实际上并非真正的溢价，而是由于不同行业在商业模式和经济特性上的差异所导致的。作者提出了一种对收入倍数的对数分解方法，将这种差异分解为利润率和定价因素两部分，并将其应用于美国20家人工智能/前沿科技及民用基础设施领域的上市公司。人工智能公司的市盈率（收入倍数）为基础设施公司的7.5倍，但其中92%的差异（以对数形式表示）可以通过EBITDA利润率来解释；换句话说，每单位EBITDA所对应的溢价仅为17%。在市场层面，标普500信息技术板块在2026年末的预期市盈率（17.3）低于工业板块（21.7）和消费必需品板块（23.7），这一变化主要是由于指数盈利预期的上升（33.6%），而非股价的下跌所致。作者将这些发现与股市的运行机制联系起来，分析了指数倍数的谐波均值结构、成长行业的持续周期，以及溢价可能通过价格或收益两种方式被消除的机制。。",
       "topics": [
-        "Commission",
-        "Fell",
-        "Business",
-        "Government (linguistics)",
-        "Control (management)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "From Colonial Order to Post-Colonial Crisis: Administrative Negligence, Living Wage Deficits, Public Health Risks, and Sustainable Revival in South Asia's Tea Industry",
-      "authors": [
-        "Briste Roy"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-17",
-      "doi_url": "https://doi.org/10.2139/ssrn.7837298",
-      "openalex_url": "https://openalex.org/W7252692038",
-      "cited_by_count": 0,
-      "abstract": "South Asia's tea sector, particularly across the greater Sylhet region of Bangladesh, is undergoing a profound administrative, economic, environmental, and humanitarian crisis. While tea estates operated under strict management frameworks and maintained functional infrastructure during the British colonial era, post-colonial administrative neglect and institutional rent-seeking have pushed numerous estates toward closure. Drawing on empirical field observations across the Kamalganj and Madhabpur tea garden belts alongside a primary interview-based case study with a female tea plucker, this paper examines how a daily wage of BDT 180 fails to meet basic nutritional thresholds in an inflationary rural economy where minimum per-capita food expenses exceed BDT 7,000 monthly. Consequently, workers rely on rationed wheat flatbreads and mashed tea-leaf paste for midday sustenance, contributing to severe maternal anemia and premature mortality. Furthermore, the study investigates how sociological superstitions attributing maternal deaths to supernatural possession obscure institutional healthcare failures following the decline of estate hospitals. Beyond welfare deficits, the research evaluates the public health emergency surrounding illicit, chemically adulterated local liquor ('Chuwani') among estate youth, intergenerational educational exclusion, and ecological degradation caused by illegal shade-tree logging and unmaintained irrigation systems during dry seasons. Refuting conventional estate claims of commercial loss, the paper proposes a multi-tiered policy roadmap: scientific crop diversification (such as black pepper intercropping alongside shade trees), community-integrated eco-tourism around Madhabpur Lake, and post-colonial restorative accountability from British and Irish commercial buyers and international development agencies.",
-      "summary_zh": "【风险管理与衍生品】南亚的茶叶产业，尤其是孟加拉国西尔赫特地区，正面临严重的行政、经济、环境及人道主义危机。在英国殖民时期，茶叶种植园在严格的管理体系下运作，并保持着良好的基础设施；然而，独立后的行政疏忽和制度性寻租行为导致许多种植园被迫关闭。本文基于对卡马尔甘杰（Kamalganj）和马德哈布普尔（Madhabpur）茶叶产区的实地观察，以及与一位女性茶叶采摘工的访谈，探讨了每日180孟加拉塔卡（BDT）的工资如何在通货膨胀的农村经济中无法满足基本的营养需求——当地人均每月食品支出已超过7000孟加拉塔卡。因此，工人们只能依靠配给的小麦饼和茶叶糊作为午餐，这导致了严重的孕产妇贫血和婴儿早死问题。此外，研究还分析了将孕产妇死亡归因于超自然现象的社会迷信如何掩盖了种植园医院衰败后的医疗体系缺陷。除了福利缺失外，研究还关注了非法掺杂化学物质的当地酒类（“Chuwani”）在青年中的流行、代际教育不平等，以及非法砍伐遮荫树和干旱季节灌溉系统失修所造成的生态恶化。本文反驳了传统上关于种植园商业损失的观点，提出了多层次的政策建议：科学种植多样化（如在遮荫树下种植黑胡椒）、围绕马德哈布普尔湖开展社区生态旅游，以...。",
-      "topics": [
-        "Estate",
-        "Colonialism",
-        "Wage",
+        "Earnings before interest, taxes, depreciation, and amortization",
+        "Valuation (finance)",
         "Economics",
-        "Economy"
+        "Earnings",
+        "Multiple"
       ],
       "source": "ssrn"
     },
     {
-      "title": "Tariff Propagation and Strategic Trade Policy in Multimarket Networks",
+      "title": "Beyond the Scalar Standard Monetary Information Loss, Structural Limits, and the Case for Functional Separation",
       "authors": [
-        "Alba Ochoa",
-        "Norma Olaizola"
+        "Serkan Kara"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-18",
+      "doi_url": "https://doi.org/10.2139/ssrn.7683772",
+      "openalex_url": "https://openalex.org/W7225898933",
+      "cited_by_count": 0,
+      "abstract": "Context &amp;amp; Problem Statement: Can a single scalar money unit serve as a universal standard of value for a dynamic, multidimensional economy? Standard monetary theory treats price aggregation as an optimization task, while biophysical and ecological economics highlight the physical limits of scalar valuation. This manuscript resolves the underlying structural conflict by demonstrating that monetary information loss is mathematically enforced, not a failure of aggregation method. Core Mathematical Results (Four Independent Routes): I prove that every continuous scalar valuation function f: U ⊆ ℝⁿ → ℝ (with n ≥ 2) is non-injective on every open set, mapping economically distinct states onto identical money values. This structural limit is established independently across four complementary regularity classes: (1) The Differential Kernel (C¹ functions; rank-nullity theorem; dim ker Df(x) = n-1), (2) The Clarke Kernel (locally Lipschitz functions; generalized gradients; dim ker_C ≤ n-1), (3) The Topological Kernel (continuous functions; Borsuk-Ulam theorem; non-injectivity on all open sets), and (4) The Combinatorial Kernel (discrete price catalogs; weighted Herfindahl collision index ρ_f^disc &amp;gt; 0). Together, these four routes deliver a unified, regularity-independent \"Roof Theorem\" for scalar valuation limits. Diagnostic Tool &amp;amp; Dynamic Reinforcement: To quantify this representational blindness without arbitrary thresholds, I derive a continuous, coordinate-invariant, metric-dependent representation loss coefficient ρ_f^G ∈ [0, 1] (generalized sine in metric space G) reported as a sensitivity band over plausible metrics and direction measures μ. Furthermore, we define the mechanism of endogenous reinforcement: if a scalar valuation systematically undervalues an unpriced dimension, decisions based on it accelerate scarcity in that dimension, causing cumulative deviation ΔRep(T) to grow superlinearly. Institutional Architecture &amp;amp; Empirical Testing Agenda: From this mathematical necessity, I derive an institutional principle: the functional separation of payment (medium of exchange), measurement (objective multidimensional profile V), and valuation (normative weighting). To bridge theory and practice, we specify an ex-ante falsifiable matched-pair research design (3-year industrial supply chain comparison) under Popperian disconfirmation criteria. Core Thesis: Money is an essential coordination tool for transactions, but an incomplete information system for economic value dimensions. Functional separation makes this structural information gap visible, measurable, and empirically testable.",
+      "summary_zh": "【货币政策与宏观经济】**背景与问题陈述**：在动态的、多维的经济体系中，单一的标量货币单位能否作为通用的价值标准？传统的货币理论将价格汇总视为一个优化问题，而生物物理学和生态经济学则指出了标量价值评估的物理局限性。本文通过证明货币信息的丢失是数学上必然发生的现象，而非汇总方法的缺陷，从而解决了这一根本性的结构冲突。\n\n**核心数学结果（四条独立路径）**：我证明了对于任意连续的标量价值函数 f: U ⊆ ℝⁿ → ℝ（其中 n ≥ 2），它在每个开集上都是非单射的，即会将经济上不同的状态映射到相同的货币价值上。这一结构限制通过四个互补的规则性类别独立得到验证：  \n1. **微分核（C¹ 函数）**：秩-零定理（dim ker Df(x) = n-1）；  \n2. **克拉克核（局部利普希茨函数）**：广义梯度（dim ker_C ≤ n-1）；  \n3. **拓扑核（连续函数）**：博苏克-乌拉姆定理（在所有开集上均非单射）；  \n4. **组合核（离散价格目录）**：加权赫芬达尔碰撞指数 ρ_f^disc > 0。  \n这四条路径共同构成了一个统一的、不受规则性影响的“上限定理”，用于描述标量价...。研究方法：优化方法。",
+      "topics": [
+        "Valuation (finance)",
+        "Mathematics",
+        "Scalar (mathematics)",
+        "Mathematical economics",
+        "Probabilistic logic"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "The Optimality of the Straight-Jacket Auction",
+      "authors": [
+        "Joseph Basford",
+        "Daniele Condorelli"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-18",
+      "published_date": "2026-12-21",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.31339v1",
+      "openalex_url": "http://arxiv.org/abs/2612.34781v1",
       "cited_by_count": 0,
-      "abstract": "We study how tariffs propagate across interconnected markets when firms compete in several destinations and their production costs depend on total output. Market participation is represented as a bipartite network of firms and markets, and a tariff on a single firm--market link affects quantities across the entire network through two channels: competition within markets and cost linkages across markets. With linear demand and quadratic costs, we characterize equilibrium responses and introduce propagation centrality, a link-specific measure of the total quantity adjustment generated by a marginal tariff change. We show how network structure shapes the distribution of propagation across links and decompose the response to a tariff into own, rival, diversion, and indirect components. As the network becomes more connected, gross propagation rises but the net effect on total output falls. Propagation centrality bounds the indirect welfare effect of a tariff but determines neither its sign nor its size, and a positive tariff can raise global welfare even with homogeneous parameters. When all links remain active, global and national welfare are concave quadratic functions of tariffs, which allows us to characterize welfare-maximizing tariffs and the strategic tariff-setting game. We give a sufficient condition for a Nash equilibrium that rules out every unilateral deviation, including prohibitive tariffs that drive foreign firms out of a market, and show that, as the network grows, equilibrium tariffs may vanish or converge to a positive level, depending on its structure. Network structure shapes both how tariff shocks are transmitted and the incentives to set them.",
-      "summary_zh": "【国际贸易】我们研究了当企业在多个目的地进行竞争且其生产成本取决于总产量时，关税如何在相互关联的市场中传播。市场参与被表示为企业与市场之间的二分网络；对某一企业-市场组合征收的关税通过两个渠道影响整个网络中的交易量：一是市场内部的竞争机制，二是市场之间的成本关联。在需求为线性、成本为二次函数的情况下，我们描述了市场均衡的响应特征，并引入了“传播中心性”这一指标，用于衡量边际关税变化所引发的总量调整程度。研究表明，网络结构决定了关税传播的分布模式，并将关税的效应分解为自身影响、竞争对手影响、市场分流效应以及间接效应。随着网络连通性的增强，总传播量会增加，但对总产量的净影响会减弱。传播中心性能够限制关税的间接福利效应，但无法决定其正负或具体大小；即使在参数相同的情况下，正关税也可能提升整体福利水平。当所有市场链接都保持活跃时，全球福利与国家福利都是关税的凹二次函数，这有助于我们确定能够实现福利最大化的关税水平以及相应的战略性关税设定策略。我们提出了一个纳什均衡的充分条件，该条件排除了所有单方面偏离行为（包括将外国企业驱逐出市场的禁止性关税）；同时发现，随着网络规模的扩大，均衡关税水平可能消失或趋...。研究方法：均衡模型。",
+      "abstract": "A monopolist sells several goods to a single buyer with additive preferences and independent values uniformly distributed on the unit interval. We prove the conjecture of Giannakopoulos and Koutsoupias (2018) that the Straight-Jacket Auction maximises expected revenue for any finite number of goods, even when the seller can offer lotteries. The buyer chooses which goods to purchase and pays a posted price that depends only on how many she takes. Effective marginal prices decrease strictly while positive and are zero thereafter. We show that the optimal mechanism is unique almost everywhere. Consequently, the seller incurs no first-order revenue loss from retaining the original prices under small perturbations of the joint density of values. Our proof is entirely analytic.",
+      "summary_zh": "【金融经济学】垄断者向一位具有加性偏好且价值在单位区间上均匀分布的买家出售多种商品。我们证明了Giannakopoulos和Koutsoupias（2018年）的猜想：即使卖方可以提供抽奖机制，直筒拍卖（Straight-Jacket Auction）也能实现任何有限数量商品的预期收入最大化。买家自行选择购买的商品，并支付一个仅与其购买数量相关的价格。当购买数量为正时，商品的边际价格会持续下降；当购买数量为零时，边际价格为零。我们证明，在几乎所有情况下，最优拍卖机制都是唯一的。因此，即使价值联合分布发生微小变化，卖方也不会因维持原有价格而遭受任何一级收入损失。我们的证明完全基于分析方法。。",
       "topics": [
         "Economics",
         "Finance"
@@ -111,21 +115,19 @@
       "source": "arxiv"
     },
     {
-      "title": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences",
+      "title": "Optimal Dynamic Pricing under Price Bounds and Market Penetration Constraints: A Bass Diffusion Approach",
       "authors": [
-        "Philipp Bach",
-        "Victor Chernozhukov",
-        "Sven Klaassen",
-        "Jannis Kueck",
-        "Mara Mattes"
+        "Achraf Bouhmady",
+        "Nadia Raissi",
+        "Mustapha Serhani"
       ],
       "venue": "arXiv",
-      "published_date": "2026-12-18",
+      "published_date": "2026-12-21",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.31299v1",
+      "openalex_url": "http://arxiv.org/abs/2612.34464v1",
       "cited_by_count": 0,
-      "abstract": "Unobserved confounding threatens the credibility of causal results from observational studies. Sensitivity analysis quantifies the possible bias under explicit restrictions on the strength of the confounding. In this paper, we address two challenges that existing approaches face in complex causal settings. First, the definition and interpretation of the sensitivity parameters depend on the causal model and on the target parameter, such as the average treatment effect (ATE), the ATE on the treated (ATT) or the ATE on the untreated (ATU). Sensitivity conclusions are therefore hard to compare across targets. Second, commonly targeted causal parameters are aggregates, that is, weighted averages of effects for subgroups or periods. For aggregates across cohorts and periods, a formal derivation of the omitted variable bias and inference for the resulting bounds are missing. As a leading example, we consider event-study estimands in staggered-adoption difference-in-differences (DiD) designs and provide sensitivity bounds for violations of the parallel-trends assumption. Building on \\citet{BiasBounds}, we introduce a quasi-Gaussian calibration that summarizes selection on unobservables by a single parameter with the same interpretation for what we call treatment effect varieties, such as the ATE, the ATT and the ATU. We propose a stacking construction that yields bias bounds and inference for weighted averages of the effects of single cohorts and periods. We derive Neyman-orthogonal scores for debiased machine learning, report simulation evidence and apply the method to the effect of hospitalizations on out-of-pocket medical spending.",
-      "summary_zh": "【风险管理与衍生品】未观察到的混杂因素会威胁到观察性研究所得因果结论的可信度。敏感性分析能够在对混杂因素强度进行明确限制的情况下，量化可能存在的偏差。在本文中，我们探讨了现有方法在复杂因果关系背景下面临的两个挑战。首先，敏感性参数的定义和解释依赖于因果模型以及目标参数（如平均处理效应（ATE）、接受处理组的平均处理效应（ATT）或未接受处理组的平均处理效应（ATU））。因此，不同目标参数的敏感性结论难以进行比较。其次，常见的目标因果参数通常是聚合指标，即子群体或时间段效应的加权平均值。对于跨群体和跨时间段的聚合指标，目前尚缺乏对遗漏变量偏差的正式推导以及相应界限的推断方法。以交错采纳差异-差异（DiD）设计中的事件研究估计量为例，我们针对平行趋势假设的违反情况提供了敏感性界限。在已有研究（\\citet{BiasBounds}）的基础上，我们引入了一种准高斯校准方法，该方法通过单一参数来概括不可观测因素对结果的影响，并为平均处理效应（ATE）、接受处理组的平均处理效应（ATT）和未接受处理组的平均处理效应（ATU）等不同类型的效应提供统一的解释。我们提出了一种堆叠构建方法，用于计算单个群体和时间段效应...。研究方法：双重差分、数值模拟、模型校准、机器学习。",
+      "abstract": "We study how a monopolist should price a new durable product over its life cycle when the price must stay inside a band [P_min, P_max], set by a regulator or by market convention, and cumulative sales must reach a minimum market penetration x(T) >= eta N. Demand follows the Bass diffusion model with an exponential price response. We derive the closed-form diffusion path at a constant price and an explicit feasibility threshold for the target, prove that an optimal price path exists, and characterize it through the Pontryagin maximum principle. Because the Hamiltonian is constant along extremals, the necessary conditions are also sufficient, and the optimal price takes a feedback form in which it depends on cumulative sales only through the Bass adoption rate. Our main structural result follows: the optimal price is nondecreasing until cumulative sales reach the Bass inflection level and nonincreasing afterwards. Every optimal policy is therefore a sub-sequence of floor, rising price, ceiling, falling price and floor, and a price cut before the inflection point is never optimal. In a numerical illustration calibrated on quarterly iPhone sales, charging the ceiling throughout cannot meet a 50% penetration target. The optimal policy starts at the floor, raises the price continuously and ends at the ceiling. It earns 9.6% more than the best feasible constant price, and a single price increase from floor to ceiling achieves 99.8% of the optimal profit. The target costs 8.4% of the profit and the ceiling 0.11%.",
+      "summary_zh": "【金融经济学】我们研究了当垄断者需要将新耐用产品的价格控制在监管机构或市场惯例设定的价格区间 [P_min, P_max] 内，并且累计销售额必须达到最低市场渗透率 x(T) >= eta N 时，该垄断者应如何在整个产品生命周期内制定价格。需求遵循具有指数价格响应的 Bass 扩散模型。我们在价格恒定的情况下推导出了扩散路径的封闭形式，并明确了目标的实现可行性阈值；同时证明了最优价格路径的存在性，并通过 Pontryagin 最大值原理对其进行了描述。由于哈密顿量在极值路径上是常数，因此必要条件也是充分条件；最优价格呈现出一种反馈机制，即其仅通过 Bass 采用率来影响累计销售额。我们的主要研究发现如下：在累计销售额达到 Bass 曲线拐点之前，最优价格呈非递减趋势；达到拐点后则转为非递增趋势。因此，任何最优策略都包含“价格下限 → 价格上涨 → 价格上限 → 价格下降 → 再次价格下限”的子序列；而在拐点之前进行降价从来都不是最优选择。通过以季度 iPhone 销量数据为基准的数值模拟发现，如果始终维持价格上限，将无法实现 50% 的市场渗透率目标。最优策略应从价格下限开始，持续上调价格，...。研究方法：模型校准。",
       "topics": [
         "Economics",
         "Finance"
@@ -133,58 +135,58 @@
       "source": "arxiv"
     },
     {
-      "title": "Isolated Counties, Government Supervision and Illegal Land Transfers",
+      "title": "Capital Market Reaction to the 2025 Replacement of the Minister of Finance: An Event Study of LQ45 Banking Stocks on the Indonesia Stock Exchange",
       "authors": [
-        "Chen Feng",
-        "Ioannis Kyriakou",
-        "Cunyi Yang",
-        "Shihu Zhong",
-        "Xing-Shu Zhu"
+        "Jelita Amelia",
+        "Cristine Prestarika Lukito"
       ],
-      "venue": "International Journal of Finance & Economics",
+      "venue": "Economics & business journal :",
+      "published_date": "2026-12-18",
+      "doi_url": "https://doi.org/10.61536/escalate.v4i4.1046",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298228321",
+      "cited_by_count": 0,
+      "abstract": "Political events involving strategic economic officials can influence investor perceptions and trigger capital market reactions. The replacement of Indonesia's Minister of Finance in September 2025 raised uncertainty regarding future fiscal policy and banking sector prospects. Focusing on the banking sector, this study aims to analyze the capital market reaction to the ministerial replacement through abnormal returns and trading volume activity (TVA) among LQ45-listed banking stocks. A quantitative approach with an event study method was employed, using an eleven-trading-day event window (t-5 to t+5). From the LQ45-listed banking stocks, seven banking companies were selected through purposive sampling. Secondary data, including daily stock closing prices, Jakarta Composite Index (JCI), trading volumes, and outstanding shares, were collected through documentation. Data analysis involved the Shapiro-Wilk normality test, one-sample t-test, one-sample Wilcoxon signed-rank test, and paired-sample t-test. The results reveal significant abnormal returns on t-3, t0, t+3, and t+5, with the strongest negative reaction occurring on the announcement day at -4.1%. TVA also differed significantly before and after the event (p = 0.046). These findings highlight the banking sector's sensitivity to fiscal leadership changes and indicate that the ministerial replacement contained information that influenced investor behavior, although market responses were selective and unevenly distributed throughout the event window.",
+      "summary_zh": "【银行与信贷】涉及战略性经济官员的政治事件可能会影响投资者的看法，并引发资本市场的反应。2025年9月印度尼西亚财政部长更迭，增加了人们对未来财政政策和银行业前景的不确定性。本研究聚焦于银行业，旨在通过分析LQ45指数中银行股票的异常收益和交易量活动（TVA），来探讨市场对这一部长更迭的反应。研究采用了定量分析方法和事件研究法，设置了为期11个交易日的事件窗口（t-5至t+5）。通过目的性抽样，从LQ45指数中的银行股票中选取了7家样本公司。数据来源包括每日股票收盘价、雅加达综合指数（JCI）、交易量和流通股数等二手资料。数据分析使用了Shapiro-Wilk正态性检验、单样本t检验、单样本Wilcoxon符号秩检验和配对样本t检验。结果显示，在t-3、t0、t+3和t+5这三个时间点均出现了显著的异常收益，其中在公告日（t=0）的负面反应最为强烈，收益率为-4.1%。事件发生前后的交易量也存在显著差异（p=0.046）。这些发现表明银行业对财政领导层变动非常敏感，说明部长更迭这一事件包含了能够影响投资者行为的信息；不过市场反应具有选择性，并且在事件窗口内的分布并不均匀。。研究方法：事件研究。",
+      "topics": [
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "When Cooperation Pays: Industry‐Finance Cooperation and the Cost of Debt",
+      "authors": [
+        "Hai-Tong Li",
+        "Xin-Yue Zhang",
+        "Bo Huang",
+        "Yi-Xuan Wang"
+      ],
+      "venue": "Economics & Politics",
       "published_date": "2026-12-15",
-      "doi_url": "https://doi.org/10.1002/ijfe.70349",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298031742",
+      "doi_url": "https://doi.org/10.1111/ecpo.70084",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298088133",
       "cited_by_count": 0,
-      "abstract": "Industrial land transfers in China combine a pricing decision with a compliance decision: local governments use land to attract investment, while the central government imposes minimum prices and transfer procedures. We study whether the reach of upper‐level supervision shapes these decisions. Using industrial land transaction data and the 2007 National Standards for Minimum Transfer Prices of Industrial Land, we find that counties and districts farther from prefecture‐level cities have lower transfer prices and are more likely to transfer land below the legal minimum. After the 2007 Standards, the distance‐related price gap narrowed, but this differential response weakened over time. Higher‐ranked land remained more likely to be transferred below the legal minimum, and districts exhibited higher prices and fewer violations than counties conditional on observed controls. The evidence is consistent with a role for vertical supervision while also pointing to strategic adaptation around the legal floor.",
-      "summary_zh": "【金融经济学】中国的工业用地转让过程同时涉及价格决策和合规性决策：地方政府利用土地吸引投资，而中央政府则规定了最低转让价格和转让程序。我们研究了上级政府的监督力度是否对这些决策产生了影响。通过分析工业用地交易数据以及2007年发布的《工业用地最低转让价格国家标准》，我们发现距离地级市较远的县和区的转让价格较低，且更有可能以低于法定最低价格的方式转让土地。2007年标准实施后，这种与距离相关的价格差异有所缩小，但这种差异性反应随时间逐渐减弱。在控制其他变量后，等级较高的土地仍更有可能以低于法定最低价格的方式转让；同时，与县相比，区在转让价格方面表现更好，违规行为也更少。研究结果表明，垂直监督机制在土地转让过程中发挥了作用，同时也揭示了各方围绕法定最低价格标准所采取的战略性调整行为。。",
+      "abstract": "We investigate how industry‐finance cooperation affects firms' cost of debt. Using China's Industry‐Finance Cooperation Pilot Program as a quasi‐natural experiment, we estimate a staggered difference‐in‐differences model and find that the policy lowers debt costs. The channel evidence is consistent with improved information transparency, stronger creditor protection, and enhanced investment discipline. The reduction in debt costs is greater for firms with better local technology environments or weaker information and financing environments. The program's effects on firm value and productivity are more favorable for firms with a higher cost of debt. Our findings indicate that government‐guided cooperation improves corporate debt financing conditions.",
+      "summary_zh": "【金融经济学】我们研究了产业与金融合作如何影响企业的债务成本。以中国的产业金融合作试点项目为准自然实验对象，我们采用分阶段差异-in-differences（DID）模型进行分析，发现该政策确实降低了企业的债务成本。作用机制主要体现在信息透明度的提高、债权人保护力的增强以及企业投资纪律的改善等方面。对于那些拥有较好本地技术环境或信息与融资条件较弱的企业而言，债务成本的下降幅度更为显著。此外，该政策对企业价值和生产率的影响在债务成本较高的企业中更为积极。我们的研究结果表明，政府引导下的产业金融合作有助于改善企业的债务融资环境。。研究方法：自然实验、实验方法。",
       "topics": [
         "Economics",
-        "Political Science"
+        "Business"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "Population Aging and the Reshaping of Grassroots Employability in China",
+      "title": "Decision Assistance and Steering in Health Insurance",
       "authors": [
-        "Rong-Xuan He"
-      ],
-      "venue": "Finance & Economics",
-      "published_date": "2026-12-14",
-      "doi_url": "https://doi.org/10.61173/fe11492",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298251459",
-      "cited_by_count": 0,
-      "abstract": "Population aging is a key demographic shift of the 21st century that is affecting the functioning of labor markets all over the world. This is especially the case in China. In the context of population aging, a shrinking young and middle-aged labor force and the gradual retirement of older people from the labor market, China has implemented a structural transformation from labor abundance to inadequate employability. On the assumption of grassroots manufacturing and urban-rural service industries as case subjects, this paper analyzes the social challenges brought in by population aging, such as labor shortages and decline in productivity, manpower shortages in public services, and imbalances in the employment structure. Based on this study, it is concluded that population aging offers opportunities to reutilize senior human resources; however, it also poses challenges in terms of enterprise labor shortages, limited production capacity, overloaded grassroots governance resources, youth job mismatch, and labor rights risk. The corresponding measures are suggested, such as activation of the senior labor force, reconstruction of youth career routes, renovation of age-friendly workplaces, supplementation of the public service labor force, and standardization of flexible employment. The findings can aid enterprises to optimize employment management, public services to governments, and educational institutions to coordinate training with the needs of the industry. It also provides practical lessons on how to tackle social risks linked to employment in the context of demographic transition.",
-      "summary_zh": "📌 研究问题：人口老龄化如何重塑中国的基层就业能力，并带来哪些具体的社会挑战？\n\n🔬 研究方法：该研究以基层制造业和城乡服务业为案例对象，分析了人口老龄化带来的社会挑战。\n\n📊 核心发现：人口老龄化既提供了重新利用老年人力资源的机会，也带来了企业劳动力短缺、产能有限、基层治理资源超载及青年就业错配等挑战。\n\n💡 应用价值：研究结果有助于企业优化就业管理、公共服务部门向政府提供建议，以及教育机构协调培训与行业需求，为应对人口转型期间的就业风险提供了实用教训。",
-      "topics": [
-        "Sociology",
-        "Economics"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "title": "Who Benefits from U.S. Permitting Reform?",
-      "authors": [
-        "Kyle C. Meng",
-        "Ivan Rudik"
+        "Ian McCarthy",
+        "Evan Saltzman"
       ],
       "venue": "NBER Working Papers",
       "published_date": "",
       "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36147#fromrss",
+      "openalex_url": "https://www.nber.org/papers/w36149#fromrss",
       "cited_by_count": 0,
-      "abstract": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using prediction and stock market prices, we estimate the winners and losers of BAAJA among U.S. publicly listed firms. We find BAAJA increases the value of utilities, power generators, power equipment and construction firms, and data center firms. It also increases the value of renew-able power generators while lowering that of upstream oil and coal producers. Our findings are consistent with BAAJA spurring electric grid expansion while benefiting renewables over oil and coal.",
-      "summary_zh": "【金融经济学】2026年《两党美国可负担性和就业法案》（BAAJA）旨在通过全面改革联邦许可程序来加速美国能源基础设施的建设。这些改革的广度和复杂性使得其对能源和气候的净影响难以评估。本研究通过市场预期来分析该法案对整个能源供应链的影响。利用预测模型和股票市场价格，我们评估了美国上市公司中因该法案而受益和受损的企业。研究发现，BAAJA提升了公用事业公司、发电企业、电力设备制造商以及数据中心企业的价值；同时增加了可再生能源发电企业的价值，但降低了上游石油和煤炭生产商的价值。我们的研究结果表明，该法案促进了电网的扩张，并更有利于可再生能源的发展，而非石油和煤炭行业。。",
+      "abstract": "In many markets, consumers rely on an agent or some other intermediary to aid in decision making. The influence of such agents on consumer decisions, and the firm's influence on the behaviors of its agents, have important implications for the efficiency of these markets. In this paper, we study the welfare effects of decision assistance and firm steering in health insurance using the population of enrollments from the California Affordable Care Act (ACA) exchange from 2014 to 2019. We find that private agents improve plan choices and keep households insured, and that the welfare cost of any commission-based steering is small by comparison. Specifically, enrollees are 42% less likely to select a dominated plan when using decision assistance. We also find that firms have considerable ability to steer consumers' decisions using agent commissions, where a $1 increase in monthly commissions paid to agents shifts agent-assisted enrollment as much as a $1.44 reduction in net monthly premiums. Embedding these estimates in a structural model of insurer pricing, we weigh the welfare value of assistance against the distortion commissions introduce. Our counterfactuals suggest that removing agents without any alternative for decision assistance raises the uninsured share by 6.5 percentage points and generally lowers welfare, while replacing agents with navigators leaves coverage essentially unchanged and lowers premiums by avoiding the pass-through of commissions.",
+      "summary_zh": "【保险与养老】在许多市场中，消费者依赖代理人或其他中介机构来辅助决策。这些代理人对消费者决策的影响，以及企业对其代理人行为的影响，对这些市场的效率具有重大意义。在本文中，我们利用2014年至2019年间加州平价医疗法案（ACA）保险交易所的参保数据，研究了决策辅助与企业引导对消费者福利的影响。研究发现，私人代理人有助于改善消费者的保险计划选择，并确保家庭持续参保；相比之下，基于佣金的引导行为所带来的福利成本相对较低。具体而言，使用决策辅助服务的参保者选择劣质保险计划的可能性降低了42%。我们还发现，企业通过支付代理人佣金能够显著影响消费者的决策——每月向代理人支付的佣金每增加1美元，就能使通过代理人辅助完成的参保人数增加相当于净月保费降低1.44美元的效果。将这些估计结果纳入保险公司的定价结构模型后，我们权衡了决策辅助带来的福利价值与佣金所造成的扭曲效应。我们的反事实分析表明：如果取消代理人服务且不提供其他决策辅助方式，未参保者的比例将上升6.5个百分点，整体福利水平也会下降；而用导航员替代代理人则基本不会改变保险覆盖范围，同时由于避免了佣金的转嫁，保费还会降低。。研究方法：结构模型。",
       "topics": [
         "Economics",
         "Finance"
@@ -192,20 +194,17 @@
       "source": "nber"
     },
     {
-      "title": "On the Sharing of New Knowledge through Academic Journals",
+      "title": "Differential Impacts of Medicare, Medicaid, and Private Health Insurance",
       "authors": [
-        "Lorenzo Ductor",
-        "Marcel Fafchamps",
-        "Sanjeev Goyal",
-        "Fulin Guo"
+        "Marcus Dillender"
       ],
       "venue": "NBER Working Papers",
       "published_date": "",
       "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36148#fromrss",
+      "openalex_url": "https://www.nber.org/papers/w36150#fromrss",
       "cited_by_count": 0,
-      "abstract": "New ideas come from combining existing ones, so growth depends on whether knowledge reaches those who can use it.  We use citation networks for two million articles in six disciplines (economics, physics, mathematics, political science, sociology and psychology) over 1970–2022 to study the role of academic journals in knowledge diffusion. We establish five novel stylized facts about the role of general vs field journals in these disciplines. One, we show that general journals exhibit greater cross-fertilization: their articles are cited by a more diverse set of fields than comparable articles in field journals. Two, we establish that, in four of these disciplines, general journals offer a badge of honor: articles are more cited than comparable articles in field journals. Three, in five disciplines, top general journals are less open to other disciplines than top field journals and they tend to be less open in disciplines with stronger consensus on which journals confer standing. Four, top general journals are more influential in other disciplines than field journals. Five, multidisciplinary journals diffuse ideas more broadly across our six disciplines than general disciplinary journals, but publication in an elite multidisciplinary journal is not viewed as a signal of quality in all disciplines.",
-      "summary_zh": "【金融经济学】新思想源于对现有思想的整合，因此知识的传播与能否传递给能够利用这些知识的人密切相关。我们利用1970年至2022年间六个学科（经济学、物理学、数学、政治学、社会学和心理学）中两百万篇论文的引用网络，研究了学术期刊在知识传播中的作用。我们发现了关于综合性期刊与专业期刊在这些学科中作用的五个新规律：首先，综合性期刊具有更强的跨学科影响力——其论文被更多不同领域的学者引用；其次，在其中四个学科中，综合性期刊的文章被引用频率高于专业期刊中的同类文章；第三，在五个学科中，顶尖综合性期刊对其他学科的开放程度低于顶尖专业期刊，尤其是在那些对期刊权威性有共识的学科中这种差异更为明显；第四，综合性期刊在其他学科中的影响力大于专业期刊；最后，跨学科期刊在六个学科中的知识传播范围更广，但发表在顶级跨学科期刊上的论文并不在所有学科中都被视为高质量的代表。。",
+      "abstract": "Health insurance can affect both how much care patients receive and what that care costs, but causal evidence comparing major coverage sources is limited. Using linked administrative health care data from Colorado, this paper estimates the effects of Medicare relative to private insurance and Medicaid during medical emergencies. The results indicate that Medicare increases relative value units of care by 9.5% relative to private insurance and 12.3% relative to Medicaid. Yet relative to private insurance, Medicare reduces total health care costs by 46%, implying that Medicare’s lower prices more than offset the cost of the additional care. Relative to Medicaid, Medicare increases total costs by 27%. Medicare reduces patient out-of-pocket costs and financial risk relative to private insurance but increases them relative to Medicaid. The results show that coverage source can generate large differences in utilization and spending and that higher utilization across insurers does not necessarily lead to higher expenditures when payment rates differ substantially across insurers.",
+      "summary_zh": "【保险与养老】医疗保险既会影响患者获得的医疗服务类型，也会影响这些服务的费用。然而，比较不同医疗保险类型的因果关系的证据仍然较为有限。本文利用科罗拉多州的相关行政医疗数据，分析了在医疗紧急情况下，医疗保险（Medicare）相较于私人保险（private insurance）和医疗补助计划（Medicaid）的效应。研究结果表明，与私人保险相比，医疗保险使医疗服务的相对价值单位增加了9.5%；与医疗补助计划相比，则增加了12.3%。尽管如此，与私人保险相比，医疗保险降低了总体医疗费用的46%，这说明医疗保险较低的收费标准足以抵消额外医疗服务所带来的成本增加。而与医疗补助计划相比，医疗保险反而使总体医疗费用增加了27%。医疗保险降低了患者的自付费用和财务风险（相对于私人保险而言），但相对于医疗补助计划而言，这一效果并不明显。研究还表明，不同的医疗保险类型会导致医疗服务利用度和支出水平的显著差异；当不同保险公司的支付费率存在较大差异时，较高的医疗服务利用度并不一定会带来更高的支出。。",
       "topics": [
         "Economics",
         "Finance"
@@ -213,47 +212,48 @@
       "source": "nber"
     },
     {
-      "title": "Predictive Modeling of Dividend Behavior in High-Volatility Emerging Markets",
+      "title": "To AI or Not to AI: The Role of Artificial Intelligence in Graduate Medical Education",
       "authors": [
-        "Adedayo Ojo",
-        "Espoir Adjei"
+        "Christopher Burrows",
+        "Stephanie Bowen"
       ],
-      "venue": "Global Academic Journal of Economics and Business",
-      "published_date": "2026-12-21",
-      "doi_url": "https://doi.org/10.36348/gajeb.2023.v05i06.006",
-      "openalex_url": "https://openalex.org/W7136888856",
+      "venue": "Forum for United Leaders in Graduate Medical Education journal",
+      "published_date": "2026-12-22",
+      "doi_url": "https://doi.org/10.70785/kmst5737",
+      "openalex_url": "https://openalex.org/W7252669361",
       "cited_by_count": 0,
-      "abstract": "Emerging and frontier markets face macroeconomic volatility, currency fluctuations, liquidity issues, and inconsistent regulations, all affecting corporate payout behavior despite dividends being crucial for investor decisions, little empirical research models dividend behavior in these extreme markets. This study creates a predictive framework for dividend policy in high-volatility emerging economies, combining firm financial metrics with market instability indicators for better accuracy. Building on Zhu and Murapiro's 2021 work on Zimbabwe, it expands the framework to include broader emerging markets with macroeconomic shocks. Using a multi-year dataset from non-financial firms, the study examines how profitability, leverage, cash flow, size, liquidity, inflation, and exchange rates influence dividends. Results show unique patterns: profitability and cash flow have stronger effects, while leverage and liquidity constraints negatively impact dividends due to higher risk and limited financing. The model helps investors, analysts, and policymakers assess firm stability and payout predictability in volatile settings. It also provides a transferable framework applicable across regions like sub-Saharan Africa, South Asia, and Latin America, filling a gap in global corporate finance research. Grounded in empirical evidence and validated across markets, this work improves understanding of dividend dynamics in high-risk economies, aiding better investment, regulatory, and governance decisions.",
-      "summary_zh": "【风险管理与衍生品】新兴市场和前沿市场面临着宏观经济波动、货币汇率波动、流动性问题以及不统一的监管环境，这些因素都对企业的分红行为产生了影响。尽管分红对投资者的决策至关重要，但针对这些极端市场中的分红行为的实证研究模型却相对匮乏。本研究构建了一个预测框架，用于分析高波动性新兴经济体中的分红政策，将企业财务指标与市场不稳定指标相结合，以提高预测的准确性。在借鉴Zhu和Murapiro 2021年关于津巴布韦的研究基础上，该框架进一步扩展到了包含更多受到宏观经济冲击的新兴市场。通过分析非金融企业的多年数据，研究探讨了盈利能力、杠杆率、现金流、企业规模、流动性、通货膨胀率和汇率等因素对分红的影响。研究结果表明：盈利能力与现金流对分红的影响更为显著；而杠杆率和流动性限制则由于增加了企业风险和融资难度，对分红产生了负面影响。该模型有助于投资者、分析师和政策制定者在波动性环境中评估企业的稳定性和分红的可预测性。此外，这一框架具有普遍适用性，可应用于撒哈拉以南非洲、南亚和拉丁美洲等地区，填补了全球企业金融研究领域的空白。基于实证证据并在多个市场中得到验证，这项研究加深了人们对高风险经济体中分红动态的理解，为投资决...。",
+      "abstract": "Graduate Medical Education (GME) administration is defined by complex accreditation standards, dense documentation, and high-stakes communication. As administrative demands on coordinators, program directors, and faculty members continue to grow, Artificial Intelligence (AI) offers a powerful opportunity to improve operational efficiency and productivity. The central question in GME is not whether AI will replace healthcare professionals. It will not. Instead, the question is how AI can be used responsibly and ethically as a tool to support the essential work already being performed by GME leaders.",
+      "summary_zh": "【银行与信贷】研究生医学教育（Graduate Medical Education, GME）的管理工作受到复杂的认证标准、大量的文件处理以及高风险的沟通需求的制约。随着对协调员、项目负责人和教职员工的管理要求持续增加，人工智能（Artificial Intelligence, AI）为提升运营效率和生产力提供了强大的工具。在研究生医学教育领域，核心问题并非AI是否会取代医疗专业人员——这显然是不可能的。相反，关键在于如何以负责任和符合伦理的方式利用AI，作为辅助工具来支持GME领导者们已经在进行的重要工作。。",
       "topics": [
-        "Emerging markets",
-        "Dividend",
-        "Economics",
-        "Dividend policy",
-        "Market liquidity"
+        "Accreditation",
+        "Graduate medical education",
+        "Medical education",
+        "Artificial intelligence",
+        "Work (physics)"
       ],
       "source": "openalex"
     },
     {
-      "title": "Refactoring Tort Law: Replacing Negligence, Foreseeability, and Punitive Damages with Strict Causal Restitution and Actuarial Containment",
+      "title": "AUTOMATED FRUIT FRESH AND DAMAGE RECOGNITION USING CNN ENSEMBLE TRANSFER LEARNING",
       "authors": [
-        "Ryan Jackson"
+        "Bharath Kumar T",
+        "Deepak Prashar"
       ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-15",
-      "doi_url": "https://doi.org/10.2139/ssrn.7824758",
-      "openalex_url": "https://openalex.org/W7252438964",
-      "cited_by_count": 2,
-      "abstract": "Modern tort jurisprudence imposes massive deadweight litigation friction—exceeding $655 billion annually in the United States alone, with nearly half lost to legal fees and administrative overhead—because it conditions victim recovery on proving subjective fault, foreseeability, and breach of an ambiguous \"reasonable care\" standard while relying on arbitrary punitive damages (D &amp;gt; 0) to deter wealthy or opportunistic actors. Drawing on a two-stage institutional architecture that decouples ex-post causal accounting (Stage 1) from ex-ante actuarial risk containment (Stage 2), this paper demonstrates how tort law can abolish negligence balancing, proximate-cause mind-reading, and punitive windfalls simultaneously. In Stage 1, every non-consensual physical, property, or ledger intrusion (Delta B_j &amp;gt; 0) attaches strict compensatory restitution and enrichment disgorgement (M = max(sum L_j, G_A) + C_enforce, D = 0) directly to the causal principal without litigating fault. In Stage 2, competitive actuarial underwriters (U_k) pool baseline accidental variance (Delta P_hazard &amp;lt;= theta_threshold) into affordable coverage while pricing excess repeat-play hazard (Delta P_hazard &amp;gt; theta_threshold) via unmitigated collateralization (C_unmitigated) and verifiable technical containment riders (R_contain). We prove formal equivalence to first-best Hand precaution incentives, resolve bilateral-care comparative fault without subjective culpability, and map five foundational tort doctrines onto these two primitives—dissolving the historical tort-crime bifurcation into a single transparent specification.",
-      "summary_zh": "【资产定价】现代侵权法体系带来了巨大的诉讼摩擦成本——仅在美国，每年此类成本就超过6550亿美元，其中近一半用于支付律师费和行政开支。这一体系的运作机制要求受害者必须证明加害方的主观过错、行为的可预见性以及是否违反了模糊的“合理注意”标准，同时依赖过高的惩罚性赔偿（D > 0）来威慑富有的或机会主义的行为者。本文提出了一种两阶段制度架构，将事后的因果责任认定（第一阶段）与事前的风险控制措施（第二阶段）分开：在第一阶段，任何未经同意的物理侵害、财产损失或账目篡改行为（ΔB_j > 0）都会直接导致加害方承担严格的赔偿责任，并返还不当得利（M = max(∑L_j, G_A) + C_enforce, D = 0），无需通过诉讼来判定过错；在第二阶段，竞争性的保险机构（U_k）会将基础性的意外风险（ΔP_hazard ≤ θ_threshold）纳入可承受的保险范围，而对于高风险的重复性事件，则通过未减轻的抵押措施（C_unmitigated）和可验证的技术风险控制条款（R_contain）来定价。该框架证明了其理论与最优预防激励机制的等价性，能够在不涉及主观过错判断的情况下解决双方之间的责任归...。",
+      "venue": "Fruit Growing Research",
+      "published_date": "2026-12-22",
+      "doi_url": "https://doi.org/10.33045/fgr.v42.2026.18",
+      "openalex_url": "https://openalex.org/W7252669422",
+      "cited_by_count": 0,
+      "abstract": "Minimizing household fruit waste is a key target of Sustainable Development Goal 12.3, which aims to halve global food loss and waste by 2030. Additionally, a major cause of fruit spoilage is the inability to detect signs of early damage. This paper presents a CNN-based ensemble model for fruit freshness classification to facilitate more informed household food inventory management and waste-reduction strategies. To distinguish between healthy and damaged fruits, photos are used as input. The ensemble bottleneck features from three pre-trained networks (ResNet-50, VGG16, and DenseNet) are concatenated into a single sequence, which is then fed into linear layers. The dataset consists of six classes: Fresh Apple, Fresh Orange, Fresh Banana, Rotten Apple, Rotten Orange, and Rotten Banana. In a total of 8400 images. The efficacy of the proposed model was assessed on a Kaggle dataset, yielding an accuracy of 99.39%. The comparative results are validated against existing systems. The accuracy, precision, recall, and F-score results evaluate the classification of new and rotten fruit. To execute with more samples, CPU machines are not comfortable. Therefore, in such cases, high-end configurations are required, which may necessitate the use of GPU machines for implementation.",
+      "summary_zh": "【金融经济学】减少家庭水果浪费是可持续发展目标12.3的关键目标之一，该目标旨在到2030年将全球食物损失和浪费量减少一半。水果变质的一个主要原因是无法及时发现早期损伤的迹象。本文提出了一种基于卷积神经网络（CNN）的集成模型，用于水果新鲜度分类，以帮助家庭更科学地管理食物库存并制定减少浪费的策略。该模型以水果照片作为输入数据，将三个预训练网络（ResNet-50、VGG16和DenseNet）提取的特征进行融合处理，形成统一的特征序列，再输入到线性层中进行分类。数据集包含六类水果：新鲜苹果、新鲜橙子、新鲜香蕉、腐烂苹果、腐烂橙子和腐烂香蕉，共计8400张图片。该模型在Kaggle数据集上的测试准确率为99.39%，其性能已通过与其他现有系统进行对比验证。模型的准确率、精确度、召回率和F分数等指标均体现了其对新鲜水果和腐烂水果的有效分类能力。然而，处理大量样本时，普通的CPU硬件难以满足需求，此时可能需要使用高性能计算设备（如GPU）来提升处理效率。。",
       "topics": [
-        "Punitive damages",
-        "Tort",
-        "Actuarial science",
-        "Law and economics",
-        "Damages"
+        "Bottleneck",
+        "Computer science",
+        "Food spoilage",
+        "Key (lock)",
+        "Artificial intelligence"
       ],
-      "source": "ssrn"
+      "source": "openalex"
     }
   ]
 }

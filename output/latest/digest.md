@@ -1,158 +1,147 @@
-# 金融经济学每日文献速递（2026-12-21）
+# 金融经济学每日文献速递（2026-12-22）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（3 篇）、国际贸易（1 篇）。方法上以调查数据、均衡模型为主。来源分布：OpenAlex（3 篇）、SSRN（3 篇）、arXiv（2 篇）。其中 3 篇命中顶级期刊白名单。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、银行与信贷（2 篇）、保险与养老（2 篇）。方法上以实验方法、优化方法为主。来源分布：OpenAlex（4 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。
 
-## 1. Motivational signals and confidence formation in cross-border e-commerce: perceived usefulness as the dominant route to repurchase
+## 1. Merge and Guide: Unifying Model Merging and Guided Decoding for Controllable Multi-Objective Generation
 - 来源：openalex
-- 作者：Jeonghyeon Park, Joo Hwan Seo
-- 期刊/来源：Asia Pacific Journal of Marketing and Logistics
+- 作者：Guofu Xie, Chen Zhang, Xiao Zhang, Yunsheng Shi, Ting Yao
+- 期刊/来源：Computational Linguistics
+- 发表日期：2026-12-22
+- 引用数：1
+- 主题：Merge (version control), Computer science, Controllability, Decoding methods, Algorithm
+- 链接：[DOI](https://doi.org/10.1162/coli.a.671) [链接](https://openalex.org/W4414969833)
+
+**中文摘要（自动生成）**：【金融经济学】摘要  
+用户的信息需求往往具有高度多样性。一个关键挑战在于如何在测试过程中快速适应多样化的用户需求，同时实现可控的多目标生成。现有的基于合并的方法由于忽视了模型调优过程中各目标之间的影响，因而无法达到最佳性能。此外，这些方法仅在参数层面实施控制，而由于从参数到最终模型输出的路径漫长且复杂，这种控制方式不够直接，难以获得最优结果。在解码阶段引入控制机制可以提供更直接的指导方式。然而，现有方法通常会汇总多个专家模型的输出结果（logits），这严重依赖于专家模型的能力，并导致较大的计算开销。为了解决这些问题，我们提出了一种两阶段融合与引导（Merge-And-Guide, MAGE）框架，该框架利用模型融合来实现引导解码。在引导解码的过程中，我们首先识别了引导信息与基础模型之间的关键兼容性问题。为了解决这一问题，我们在第一阶段提出动态构建基础模型的方法：首先寻找一系列能够考虑多个目标影响的骨干模型，从而得到更加稳健的基础模型；在第二阶段，我们分别准备显式和隐式的价值模型，然后通过模型融合将这些价值模型整合为统一的指导信息，用以指导第一阶段得到的基础模型的解码过程。我们通过实验研究了...。研究方法：实验方法。
+
+## 2. Optimization frameworks and learning algorithms for discrete-time mean field games
+- 来源：openalex
+- 作者：Xin Guo, Mathieu Laurière
+- 期刊/来源：Foundations and Trends® in Optimization
+- 发表日期：2026-12-22
+- 引用数：0
+- 主题：Markov decision process, Uniqueness, Convergence (economics), Field (mathematics), Computation
+- 链接：[DOI](https://doi.org/10.1108/ftopt-03-2025-0043) [链接](https://openalex.org/W7225144193)
+
+**中文摘要（自动生成）**：【金融经济学】本专著探讨了具有有限状态和行动空间的离散时间平均场博弈，重点关注优化模型与学习算法的应用。研究从马尔可夫决策过程（MDPs）和有限玩家随机博弈出发，引入了平均场纳什均衡的概念，在适当的假设下证明了均衡的存在性与唯一性，并阐述了平均场均衡如何在大型有限玩家博弈中近似实现均衡解。通过将MDPs的线性规划模型与占优测度及原始-对偶方法相结合，该专著将均衡计算与数学优化技术联系起来。书中介绍了固定点迭代、虚拟博弈、在线镜像下降法等基于优化的算法，并分析了它们的收敛性质与局限性。通过数值实例，展示了群体运动、交通路由、流行病控制以及多均衡解的计算应用。本书融合了实例分析、理论成果与实用算法，并通过参考文献为读者提供了与相关学术研究的联系。。研究方法：随机过程、优化方法、均衡模型。
+
+## 3. The Valuation Hierarchy: Why Some Sectors Command Premium Multiples
+- 来源：ssrn
+- 作者：Soubhik Das
+- 期刊/来源：SSRN Electronic Journal
 - 发表日期：2026-12-21
 - 引用数：0
-- 主题：Cross country, Business, E-commerce, Commerce, Advertising
-- 链接：[DOI](https://doi.org/10.1108/apjml-07-2026-1811) [链接](https://openalex.org/W4410775729)
+- 主题：Earnings before interest, taxes, depreciation, and amortization, Valuation (finance), Economics, Earnings, Multiple
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7760139) [链接](https://openalex.org/W7247544279)
 
-**中文摘要（自动生成）**：【金融经济学】**研究目的**  
-本研究探讨了功利动机与享乐动机如何通过自我效能感和产品有用性来影响跨境电子商务（CBEC）中的消费者回购意愿，并分析了美国与中国平台之间的差异。  
+**中文摘要（自动生成）**：【金融经济学】为什么软件公司的1美元收益能够卖出比建筑承包商更高的价格？本文认为，大多数跨行业估值溢价实际上并非真正的溢价，而是由于不同行业在商业模式和经济特性上的差异所导致的。作者提出了一种对收入倍数的对数分解方法，将这种差异分解为利润率和定价因素两部分，并将其应用于美国20家人工智能/前沿科技及民用基础设施领域的上市公司。人工智能公司的市盈率（收入倍数）为基础设施公司的7.5倍，但其中92%的差异（以对数形式表示）可以通过EBITDA利润率来解释；换句话说，每单位EBITDA所对应的溢价仅为17%。在市场层面，标普500信息技术板块在2026年末的预期市盈率（17.3）低于工业板块（21.7）和消费必需品板块（23.7），这一变化主要是由于指数盈利预期的上升（33.6%），而非股价的下跌所致。作者将这些发现与股市的运行机制联系起来，分析了指数倍数的谐波均值结构、成长行业的持续周期，以及溢价可能通过价格或收益两种方式被消除的机制。。
 
-**研究设计/方法**  
-采用结构方程建模方法，分析了400名来自Amazon、iHerb、AliExpress和Shein的韩国用户的调查数据。研究内容包括竞争性中介模型分析、测量不变性检验、多重比较校正以及平台匹配的稳健性检验。  
+## 4. Beyond the Scalar Standard Monetary Information Loss, Structural Limits, and the Case for Functional Separation
+- 来源：ssrn
+- 作者：Serkan Kara
+- 期刊/来源：SSRN Electronic Journal
+- 发表日期：2026-12-18
+- 引用数：0
+- 主题：Valuation (finance), Mathematics, Scalar (mathematics), Mathematical economics, Probabilistic logic
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7683772) [链接](https://openalex.org/W7225898933)
 
-**研究结果**  
-便利性、产品品质和购买体验能够同时预测消费者的自我效能感和产品有用性，而产品多样性则主要影响产品有用性的感知。在控制了便利性因素后，经济价值对回购意愿的预测作用不再显著；其与自我效能感的负相关关系更多体现了消费者信心的抑制效应，而非信心本身的降低。产品有用性是预测回购意愿的最主要因素（β = 0.787），而在综合模型中自我效能感的预测作用不显著。加入直接动机路径后模型拟合度有所提升，但各动机路径的个体效应并不具有稳健性。通过分组比较发现，在校正后不同国家用户的动机路径不存在显著差异；在Amazon与AliExpress的对比中自我效能感对回购意愿的...。研究方法：调查数据。
+**中文摘要（自动生成）**：【货币政策与宏观经济】**背景与问题陈述**：在动态的、多维的经济体系中，单一的标量货币单位能否作为通用的价值标准？传统的货币理论将价格汇总视为一个优化问题，而生物物理学和生态经济学则指出了标量价值评估的物理局限性。本文通过证明货币信息的丢失是数学上必然发生的现象，而非汇总方法的缺陷，从而解决了这一根本性的结构冲突。
 
-## 2. Reimagining and Reconciling Antitrust and Access to Justice in the Political Economy
-- 来源：openalex
-- 作者：Ashley Krenelka Chase
-- 期刊/来源：FIU Law Review
+**核心数学结果（四条独立路径）**：我证明了对于任意连续的标量价值函数 f: U ⊆ ℝⁿ → ℝ（其中 n ≥ 2），它在每个开集上都是非单射的，即会将经济上不同的状态映射到相同的货币价值上。这一结构限制通过四个互补的规则性类别独立得到验证：  
+1. **微分核（C¹ 函数）**：秩-零定理（dim ker Df(x) = n-1）；  
+2. **克拉克核（局部利普希茨函数）**：广义梯度（dim ker_C ≤ n-1）；  
+3. **拓扑核（连续函数）**：博苏克-乌拉姆定理（在所有开集上均非单射）；  
+4. **组合核（离散价格目录）**：加权赫芬达尔碰撞指数 ρ_f^disc > 0。  
+这四条路径共同构成了一个统一的、不受规则性影响的“上限定理”，用于描述标量价...。研究方法：优化方法。
+
+## 5. The Optimality of the Straight-Jacket Auction
+- 来源：arxiv
+- 作者：Joseph Basford, Daniele Condorelli
+- 期刊/来源：arXiv
 - 发表日期：2026-12-21
 - 引用数：0
-- 主题：Economic Justice, Politics, Political science, Political economy, Law and economics
-- 链接：[DOI](https://doi.org/10.25148/lawrev.21.2.6) [链接](https://openalex.org/W4413747398)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.34781v1)
 
-**中文摘要（自动生成）**：📌 研究问题：法律信息系统的集中控制如何阻碍竞争市场和司法公正，以及传统反垄断框架为何无法有效解决这一问题？
+**中文摘要（自动生成）**：【金融经济学】垄断者向一位具有加性偏好且价值在单位区间上均匀分布的买家出售多种商品。我们证明了Giannakopoulos和Koutsoupias（2018年）的猜想：即使卖方可以提供抽奖机制，直筒拍卖（Straight-Jacket Auction）也能实现任何有限数量商品的预期收入最大化。买家自行选择购买的商品，并支付一个仅与其购买数量相关的价格。当购买数量为正时，商品的边际价格会持续下降；当购买数量为零时，边际价格为零。我们证明，在几乎所有情况下，最优拍卖机制都是唯一的。因此，即使价值联合分布发生微小变化，卖方也不会因维持原有价格而遭受任何一级收入损失。我们的证明完全基于分析方法。。
 
-🔬 研究方法：本文采用政治经济学视角，分析法律信息垄断作为制度安排结果的必然性，而非单纯的市场意外。
-
-📊 核心发现：当前受消费者福利标准限制的反垄断执法忽视了社会正义，且法律信息获取障碍并非市场意外，而是制度安排的必然结果。
-
-💡 应用价值：政策制定者需将反垄断分析从单纯的消费者福利扩展至更广泛的民主价值观，以解决边缘化群体
-
-## 3. Dissociating Ownership from Control in the Defence Industry: An Analysis of 47 Companies
-- 来源：ssrn
-- 作者：Romero Valiente Carlos
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-19
-- 引用数：0
-- 主题：Commission, Fell, Business, Government (linguistics), Control (management)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7782064) [链接](https://openalex.org/W7252409456)
-
-**中文摘要（自动生成）**：【金融经济学】所有权与控制权分离的现象主要在私营企业中得到研究。本文以47家国防企业为研究对象，这些企业普遍受到政府干预，并通过分析这47家企业中12家企业在八个司法管辖区实施的现行法规来探讨这一问题。研究发现存在七类不同的控制机制。其中三类机制并未被欧盟委员会在2007年制定的控制权强化机制分类体系所涵盖；而该分类体系中的“黄金股”这一机制本身也呈现出四种不同的实现形式。在三个司法管辖区，某些制度设计阻碍了大股东剥夺企业部分控制权的企图。所有权与控制权的分离现象具有双向性：例如，意大利一家造船企业的公众持股比例在相关法规未作修改的情况下下降了超过6个百分点；而在美国一家企业中，约71%的投票权实际上由代理人持有。总之，所有权并不等同于控制权。。
-
-## 4. From Colonial Order to Post-Colonial Crisis: Administrative Negligence, Living Wage Deficits, Public Health Risks, and Sustainable Revival in South Asia's Tea Industry
-- 来源：ssrn
-- 作者：Briste Roy
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-17
-- 引用数：0
-- 主题：Estate, Colonialism, Wage, Economics, Economy
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7837298) [链接](https://openalex.org/W7252692038)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】南亚的茶叶产业，尤其是孟加拉国西尔赫特地区，正面临严重的行政、经济、环境及人道主义危机。在英国殖民时期，茶叶种植园在严格的管理体系下运作，并保持着良好的基础设施；然而，独立后的行政疏忽和制度性寻租行为导致许多种植园被迫关闭。本文基于对卡马尔甘杰（Kamalganj）和马德哈布普尔（Madhabpur）茶叶产区的实地观察，以及与一位女性茶叶采摘工的访谈，探讨了每日180孟加拉塔卡（BDT）的工资如何在通货膨胀的农村经济中无法满足基本的营养需求——当地人均每月食品支出已超过7000孟加拉塔卡。因此，工人们只能依靠配给的小麦饼和茶叶糊作为午餐，这导致了严重的孕产妇贫血和婴儿早死问题。此外，研究还分析了将孕产妇死亡归因于超自然现象的社会迷信如何掩盖了种植园医院衰败后的医疗体系缺陷。除了福利缺失外，研究还关注了非法掺杂化学物质的当地酒类（“Chuwani”）在青年中的流行、代际教育不平等，以及非法砍伐遮荫树和干旱季节灌溉系统失修所造成的生态恶化。本文反驳了传统上关于种植园商业损失的观点，提出了多层次的政策建议：科学种植多样化（如在遮荫树下种植黑胡椒）、围绕马德哈布普尔湖开展社区生态旅游，以...。
-
-## 5. Tariff Propagation and Strategic Trade Policy in Multimarket Networks
+## 6. Optimal Dynamic Pricing under Price Bounds and Market Penetration Constraints: A Bass Diffusion Approach
 - 来源：arxiv
-- 作者：Alba Ochoa, Norma Olaizola
+- 作者：Achraf Bouhmady, Nadia Raissi, Mustapha Serhani
 - 期刊/来源：arXiv
-- 发表日期：2026-12-18
+- 发表日期：2026-12-21
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.31339v1)
+- 链接：[链接](http://arxiv.org/abs/2612.34464v1)
 
-**中文摘要（自动生成）**：【国际贸易】我们研究了当企业在多个目的地进行竞争且其生产成本取决于总产量时，关税如何在相互关联的市场中传播。市场参与被表示为企业与市场之间的二分网络；对某一企业-市场组合征收的关税通过两个渠道影响整个网络中的交易量：一是市场内部的竞争机制，二是市场之间的成本关联。在需求为线性、成本为二次函数的情况下，我们描述了市场均衡的响应特征，并引入了“传播中心性”这一指标，用于衡量边际关税变化所引发的总量调整程度。研究表明，网络结构决定了关税传播的分布模式，并将关税的效应分解为自身影响、竞争对手影响、市场分流效应以及间接效应。随着网络连通性的增强，总传播量会增加，但对总产量的净影响会减弱。传播中心性能够限制关税的间接福利效应，但无法决定其正负或具体大小；即使在参数相同的情况下，正关税也可能提升整体福利水平。当所有市场链接都保持活跃时，全球福利与国家福利都是关税的凹二次函数，这有助于我们确定能够实现福利最大化的关税水平以及相应的战略性关税设定策略。我们提出了一个纳什均衡的充分条件，该条件排除了所有单方面偏离行为（包括将外国企业驱逐出市场的禁止性关税）；同时发现，随着网络规模的扩大，均衡关税水平可能消失或趋...。研究方法：均衡模型。
+**中文摘要（自动生成）**：【金融经济学】我们研究了当垄断者需要将新耐用产品的价格控制在监管机构或市场惯例设定的价格区间 [P_min, P_max] 内，并且累计销售额必须达到最低市场渗透率 x(T) >= eta N 时，该垄断者应如何在整个产品生命周期内制定价格。需求遵循具有指数价格响应的 Bass 扩散模型。我们在价格恒定的情况下推导出了扩散路径的封闭形式，并明确了目标的实现可行性阈值；同时证明了最优价格路径的存在性，并通过 Pontryagin 最大值原理对其进行了描述。由于哈密顿量在极值路径上是常数，因此必要条件也是充分条件；最优价格呈现出一种反馈机制，即其仅通过 Bass 采用率来影响累计销售额。我们的主要研究发现如下：在累计销售额达到 Bass 曲线拐点之前，最优价格呈非递减趋势；达到拐点后则转为非递增趋势。因此，任何最优策略都包含“价格下限 → 价格上涨 → 价格上限 → 价格下降 → 再次价格下限”的子序列；而在拐点之前进行降价从来都不是最优选择。通过以季度 iPhone 销量数据为基准的数值模拟发现，如果始终维持价格上限，将无法实现 50% 的市场渗透率目标。最优策略应从价格下限开始，持续上调价格，...。研究方法：模型校准。
 
-## 6. Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences
-- 来源：arxiv
-- 作者：Philipp Bach, Victor Chernozhukov, Sven Klaassen, Jannis Kueck, Mara Mattes
-- 期刊/来源：arXiv
-- 发表日期：2026-12-18
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.31299v1)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】未观察到的混杂因素会威胁到观察性研究所得因果结论的可信度。敏感性分析能够在对混杂因素强度进行明确限制的情况下，量化可能存在的偏差。在本文中，我们探讨了现有方法在复杂因果关系背景下面临的两个挑战。首先，敏感性参数的定义和解释依赖于因果模型以及目标参数（如平均处理效应（ATE）、接受处理组的平均处理效应（ATT）或未接受处理组的平均处理效应（ATU））。因此，不同目标参数的敏感性结论难以进行比较。其次，常见的目标因果参数通常是聚合指标，即子群体或时间段效应的加权平均值。对于跨群体和跨时间段的聚合指标，目前尚缺乏对遗漏变量偏差的正式推导以及相应界限的推断方法。以交错采纳差异-差异（DiD）设计中的事件研究估计量为例，我们针对平行趋势假设的违反情况提供了敏感性界限。在已有研究（\citet{BiasBounds}）的基础上，我们引入了一种准高斯校准方法，该方法通过单一参数来概括不可观测因素对结果的影响，并为平均处理效应（ATE）、接受处理组的平均处理效应（ATT）和未接受处理组的平均处理效应（ATU）等不同类型的效应提供统一的解释。我们提出了一种堆叠构建方法，用于计算单个群体和时间段效应...。研究方法：双重差分、数值模拟、模型校准、机器学习。
-
-## 7. Isolated Counties, Government Supervision and Illegal Land Transfers
+## 7. Capital Market Reaction to the 2025 Replacement of the Minister of Finance: An Event Study of LQ45 Banking Stocks on the Indonesia Stock Exchange
 - 来源：semantic_scholar
-- 作者：Chen Feng, Ioannis Kyriakou, Cunyi Yang, Shihu Zhong, Xing-Shu Zhu
-- 期刊/来源：International Journal of Finance & Economics
+- 作者：Jelita Amelia, Cristine Prestarika Lukito
+- 期刊/来源：Economics & business journal :
+- 发表日期：2026-12-18
+- 引用数：0
+- 主题：Economics, Business
+- 链接：[DOI](https://doi.org/10.61536/escalate.v4i4.1046) [链接](https://api.semanticscholar.org/CorpusID:298228321)
+
+**中文摘要（自动生成）**：【银行与信贷】涉及战略性经济官员的政治事件可能会影响投资者的看法，并引发资本市场的反应。2025年9月印度尼西亚财政部长更迭，增加了人们对未来财政政策和银行业前景的不确定性。本研究聚焦于银行业，旨在通过分析LQ45指数中银行股票的异常收益和交易量活动（TVA），来探讨市场对这一部长更迭的反应。研究采用了定量分析方法和事件研究法，设置了为期11个交易日的事件窗口（t-5至t+5）。通过目的性抽样，从LQ45指数中的银行股票中选取了7家样本公司。数据来源包括每日股票收盘价、雅加达综合指数（JCI）、交易量和流通股数等二手资料。数据分析使用了Shapiro-Wilk正态性检验、单样本t检验、单样本Wilcoxon符号秩检验和配对样本t检验。结果显示，在t-3、t0、t+3和t+5这三个时间点均出现了显著的异常收益，其中在公告日（t=0）的负面反应最为强烈，收益率为-4.1%。事件发生前后的交易量也存在显著差异（p=0.046）。这些发现表明银行业对财政领导层变动非常敏感，说明部长更迭这一事件包含了能够影响投资者行为的信息；不过市场反应具有选择性，并且在事件窗口内的分布并不均匀。。研究方法：事件研究。
+
+## 8. When Cooperation Pays: Industry‐Finance Cooperation and the Cost of Debt
+- 来源：semantic_scholar
+- 作者：Hai-Tong Li, Xin-Yue Zhang, Bo Huang, Yi-Xuan Wang
+- 期刊/来源：Economics & Politics
 - 发表日期：2026-12-15
 - 引用数：0
-- 主题：Economics, Political Science
-- 链接：[DOI](https://doi.org/10.1002/ijfe.70349) [链接](https://api.semanticscholar.org/CorpusID:298031742)
+- 主题：Economics, Business
+- 链接：[DOI](https://doi.org/10.1111/ecpo.70084) [链接](https://api.semanticscholar.org/CorpusID:298088133)
 
-**中文摘要（自动生成）**：【金融经济学】中国的工业用地转让过程同时涉及价格决策和合规性决策：地方政府利用土地吸引投资，而中央政府则规定了最低转让价格和转让程序。我们研究了上级政府的监督力度是否对这些决策产生了影响。通过分析工业用地交易数据以及2007年发布的《工业用地最低转让价格国家标准》，我们发现距离地级市较远的县和区的转让价格较低，且更有可能以低于法定最低价格的方式转让土地。2007年标准实施后，这种与距离相关的价格差异有所缩小，但这种差异性反应随时间逐渐减弱。在控制其他变量后，等级较高的土地仍更有可能以低于法定最低价格的方式转让；同时，与县相比，区在转让价格方面表现更好，违规行为也更少。研究结果表明，垂直监督机制在土地转让过程中发挥了作用，同时也揭示了各方围绕法定最低价格标准所采取的战略性调整行为。。
+**中文摘要（自动生成）**：【金融经济学】我们研究了产业与金融合作如何影响企业的债务成本。以中国的产业金融合作试点项目为准自然实验对象，我们采用分阶段差异-in-differences（DID）模型进行分析，发现该政策确实降低了企业的债务成本。作用机制主要体现在信息透明度的提高、债权人保护力的增强以及企业投资纪律的改善等方面。对于那些拥有较好本地技术环境或信息与融资条件较弱的企业而言，债务成本的下降幅度更为显著。此外，该政策对企业价值和生产率的影响在债务成本较高的企业中更为积极。我们的研究结果表明，政府引导下的产业金融合作有助于改善企业的债务融资环境。。研究方法：自然实验、实验方法。
 
-## 8. Population Aging and the Reshaping of Grassroots Employability in China
-- 来源：semantic_scholar
-- 作者：Rong-Xuan He
-- 期刊/来源：Finance & Economics
-- 发表日期：2026-12-14
-- 引用数：0
-- 主题：Sociology, Economics
-- 链接：[DOI](https://doi.org/10.61173/fe11492) [链接](https://api.semanticscholar.org/CorpusID:298251459)
-
-**中文摘要（自动生成）**：📌 研究问题：人口老龄化如何重塑中国的基层就业能力，并带来哪些具体的社会挑战？
-
-🔬 研究方法：该研究以基层制造业和城乡服务业为案例对象，分析了人口老龄化带来的社会挑战。
-
-📊 核心发现：人口老龄化既提供了重新利用老年人力资源的机会，也带来了企业劳动力短缺、产能有限、基层治理资源超载及青年就业错配等挑战。
-
-💡 应用价值：研究结果有助于企业优化就业管理、公共服务部门向政府提供建议，以及教育机构协调培训与行业需求，为应对人口转型期间的就业风险提供了实用教训。
-
-## 9. Who Benefits from U.S. Permitting Reform?
+## 9. Decision Assistance and Steering in Health Insurance
 - 来源：nber
-- 作者：Kyle C. Meng, Ivan Rudik
+- 作者：Ian McCarthy, Evan Saltzman
 - 期刊/来源：NBER Working Papers
 - 发表日期：
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](https://www.nber.org/papers/w36147#fromrss)
+- 链接：[链接](https://www.nber.org/papers/w36149#fromrss)
 
-**中文摘要（自动生成）**：【金融经济学】2026年《两党美国可负担性和就业法案》（BAAJA）旨在通过全面改革联邦许可程序来加速美国能源基础设施的建设。这些改革的广度和复杂性使得其对能源和气候的净影响难以评估。本研究通过市场预期来分析该法案对整个能源供应链的影响。利用预测模型和股票市场价格，我们评估了美国上市公司中因该法案而受益和受损的企业。研究发现，BAAJA提升了公用事业公司、发电企业、电力设备制造商以及数据中心企业的价值；同时增加了可再生能源发电企业的价值，但降低了上游石油和煤炭生产商的价值。我们的研究结果表明，该法案促进了电网的扩张，并更有利于可再生能源的发展，而非石油和煤炭行业。。
+**中文摘要（自动生成）**：【保险与养老】在许多市场中，消费者依赖代理人或其他中介机构来辅助决策。这些代理人对消费者决策的影响，以及企业对其代理人行为的影响，对这些市场的效率具有重大意义。在本文中，我们利用2014年至2019年间加州平价医疗法案（ACA）保险交易所的参保数据，研究了决策辅助与企业引导对消费者福利的影响。研究发现，私人代理人有助于改善消费者的保险计划选择，并确保家庭持续参保；相比之下，基于佣金的引导行为所带来的福利成本相对较低。具体而言，使用决策辅助服务的参保者选择劣质保险计划的可能性降低了42%。我们还发现，企业通过支付代理人佣金能够显著影响消费者的决策——每月向代理人支付的佣金每增加1美元，就能使通过代理人辅助完成的参保人数增加相当于净月保费降低1.44美元的效果。将这些估计结果纳入保险公司的定价结构模型后，我们权衡了决策辅助带来的福利价值与佣金所造成的扭曲效应。我们的反事实分析表明：如果取消代理人服务且不提供其他决策辅助方式，未参保者的比例将上升6.5个百分点，整体福利水平也会下降；而用导航员替代代理人则基本不会改变保险覆盖范围，同时由于避免了佣金的转嫁，保费还会降低。。研究方法：结构模型。
 
-## 10. On the Sharing of New Knowledge through Academic Journals
+## 10. Differential Impacts of Medicare, Medicaid, and Private Health Insurance
 - 来源：nber
-- 作者：Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo
+- 作者：Marcus Dillender
 - 期刊/来源：NBER Working Papers
 - 发表日期：
 - 引用数：0
 - 主题：Economics, Finance
-- 链接：[链接](https://www.nber.org/papers/w36148#fromrss)
+- 链接：[链接](https://www.nber.org/papers/w36150#fromrss)
 
-**中文摘要（自动生成）**：【金融经济学】新思想源于对现有思想的整合，因此知识的传播与能否传递给能够利用这些知识的人密切相关。我们利用1970年至2022年间六个学科（经济学、物理学、数学、政治学、社会学和心理学）中两百万篇论文的引用网络，研究了学术期刊在知识传播中的作用。我们发现了关于综合性期刊与专业期刊在这些学科中作用的五个新规律：首先，综合性期刊具有更强的跨学科影响力——其论文被更多不同领域的学者引用；其次，在其中四个学科中，综合性期刊的文章被引用频率高于专业期刊中的同类文章；第三，在五个学科中，顶尖综合性期刊对其他学科的开放程度低于顶尖专业期刊，尤其是在那些对期刊权威性有共识的学科中这种差异更为明显；第四，综合性期刊在其他学科中的影响力大于专业期刊；最后，跨学科期刊在六个学科中的知识传播范围更广，但发表在顶级跨学科期刊上的论文并不在所有学科中都被视为高质量的代表。。
+**中文摘要（自动生成）**：【保险与养老】医疗保险既会影响患者获得的医疗服务类型，也会影响这些服务的费用。然而，比较不同医疗保险类型的因果关系的证据仍然较为有限。本文利用科罗拉多州的相关行政医疗数据，分析了在医疗紧急情况下，医疗保险（Medicare）相较于私人保险（private insurance）和医疗补助计划（Medicaid）的效应。研究结果表明，与私人保险相比，医疗保险使医疗服务的相对价值单位增加了9.5%；与医疗补助计划相比，则增加了12.3%。尽管如此，与私人保险相比，医疗保险降低了总体医疗费用的46%，这说明医疗保险较低的收费标准足以抵消额外医疗服务所带来的成本增加。而与医疗补助计划相比，医疗保险反而使总体医疗费用增加了27%。医疗保险降低了患者的自付费用和财务风险（相对于私人保险而言），但相对于医疗补助计划而言，这一效果并不明显。研究还表明，不同的医疗保险类型会导致医疗服务利用度和支出水平的显著差异；当不同保险公司的支付费率存在较大差异时，较高的医疗服务利用度并不一定会带来更高的支出。。
 
-## 11. Predictive Modeling of Dividend Behavior in High-Volatility Emerging Markets
+## 11. To AI or Not to AI: The Role of Artificial Intelligence in Graduate Medical Education
 - 来源：openalex
-- 作者：Adedayo Ojo, Espoir Adjei
-- 期刊/来源：Global Academic Journal of Economics and Business
-- 发表日期：2026-12-21
+- 作者：Christopher Burrows, Stephanie Bowen
+- 期刊/来源：Forum for United Leaders in Graduate Medical Education journal
+- 发表日期：2026-12-22
 - 引用数：0
-- 主题：Emerging markets, Dividend, Economics, Dividend policy, Market liquidity
-- 链接：[DOI](https://doi.org/10.36348/gajeb.2023.v05i06.006) [链接](https://openalex.org/W7136888856)
+- 主题：Accreditation, Graduate medical education, Medical education, Artificial intelligence, Work (physics)
+- 链接：[DOI](https://doi.org/10.70785/kmst5737) [链接](https://openalex.org/W7252669361)
 
-**中文摘要（自动生成）**：【风险管理与衍生品】新兴市场和前沿市场面临着宏观经济波动、货币汇率波动、流动性问题以及不统一的监管环境，这些因素都对企业的分红行为产生了影响。尽管分红对投资者的决策至关重要，但针对这些极端市场中的分红行为的实证研究模型却相对匮乏。本研究构建了一个预测框架，用于分析高波动性新兴经济体中的分红政策，将企业财务指标与市场不稳定指标相结合，以提高预测的准确性。在借鉴Zhu和Murapiro 2021年关于津巴布韦的研究基础上，该框架进一步扩展到了包含更多受到宏观经济冲击的新兴市场。通过分析非金融企业的多年数据，研究探讨了盈利能力、杠杆率、现金流、企业规模、流动性、通货膨胀率和汇率等因素对分红的影响。研究结果表明：盈利能力与现金流对分红的影响更为显著；而杠杆率和流动性限制则由于增加了企业风险和融资难度，对分红产生了负面影响。该模型有助于投资者、分析师和政策制定者在波动性环境中评估企业的稳定性和分红的可预测性。此外，这一框架具有普遍适用性，可应用于撒哈拉以南非洲、南亚和拉丁美洲等地区，填补了全球企业金融研究领域的空白。基于实证证据并在多个市场中得到验证，这项研究加深了人们对高风险经济体中分红动态的理解，为投资决...。
+**中文摘要（自动生成）**：【银行与信贷】研究生医学教育（Graduate Medical Education, GME）的管理工作受到复杂的认证标准、大量的文件处理以及高风险的沟通需求的制约。随着对协调员、项目负责人和教职员工的管理要求持续增加，人工智能（Artificial Intelligence, AI）为提升运营效率和生产力提供了强大的工具。在研究生医学教育领域，核心问题并非AI是否会取代医疗专业人员——这显然是不可能的。相反，关键在于如何以负责任和符合伦理的方式利用AI，作为辅助工具来支持GME领导者们已经在进行的重要工作。。
 
-## 12. Refactoring Tort Law: Replacing Negligence, Foreseeability, and Punitive Damages with Strict Causal Restitution and Actuarial Containment
-- 来源：ssrn
-- 作者：Ryan Jackson
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-15
-- 引用数：2
-- 主题：Punitive damages, Tort, Actuarial science, Law and economics, Damages
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7824758) [链接](https://openalex.org/W7252438964)
+## 12. AUTOMATED FRUIT FRESH AND DAMAGE RECOGNITION USING CNN ENSEMBLE TRANSFER LEARNING
+- 来源：openalex
+- 作者：Bharath Kumar T, Deepak Prashar
+- 期刊/来源：Fruit Growing Research
+- 发表日期：2026-12-22
+- 引用数：0
+- 主题：Bottleneck, Computer science, Food spoilage, Key (lock), Artificial intelligence
+- 链接：[DOI](https://doi.org/10.33045/fgr.v42.2026.18) [链接](https://openalex.org/W7252669422)
 
-**中文摘要（自动生成）**：【资产定价】现代侵权法体系带来了巨大的诉讼摩擦成本——仅在美国，每年此类成本就超过6550亿美元，其中近一半用于支付律师费和行政开支。这一体系的运作机制要求受害者必须证明加害方的主观过错、行为的可预见性以及是否违反了模糊的“合理注意”标准，同时依赖过高的惩罚性赔偿（D > 0）来威慑富有的或机会主义的行为者。本文提出了一种两阶段制度架构，将事后的因果责任认定（第一阶段）与事前的风险控制措施（第二阶段）分开：在第一阶段，任何未经同意的物理侵害、财产损失或账目篡改行为（ΔB_j > 0）都会直接导致加害方承担严格的赔偿责任，并返还不当得利（M = max(∑L_j, G_A) + C_enforce, D = 0），无需通过诉讼来判定过错；在第二阶段，竞争性的保险机构（U_k）会将基础性的意外风险（ΔP_hazard ≤ θ_threshold）纳入可承受的保险范围，而对于高风险的重复性事件，则通过未减轻的抵押措施（C_unmitigated）和可验证的技术风险控制条款（R_contain）来定价。该框架证明了其理论与最优预防激励机制的等价性，能够在不涉及主观过错判断的情况下解决双方之间的责任归...。
+**中文摘要（自动生成）**：【金融经济学】减少家庭水果浪费是可持续发展目标12.3的关键目标之一，该目标旨在到2030年将全球食物损失和浪费量减少一半。水果变质的一个主要原因是无法及时发现早期损伤的迹象。本文提出了一种基于卷积神经网络（CNN）的集成模型，用于水果新鲜度分类，以帮助家庭更科学地管理食物库存并制定减少浪费的策略。该模型以水果照片作为输入数据，将三个预训练网络（ResNet-50、VGG16和DenseNet）提取的特征进行融合处理，形成统一的特征序列，再输入到线性层中进行分类。数据集包含六类水果：新鲜苹果、新鲜橙子、新鲜香蕉、腐烂苹果、腐烂橙子和腐烂香蕉，共计8400张图片。该模型在Kaggle数据集上的测试准确率为99.39%，其性能已通过与其他现有系统进行对比验证。模型的准确率、精确度、召回率和F分数等指标均体现了其对新鲜水果和腐烂水果的有效分类能力。然而，处理大量样本时，普通的CPU硬件难以满足需求，此时可能需要使用高性能计算设备（如GPU）来提升处理效率。。
