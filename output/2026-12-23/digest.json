@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-23",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(9)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、收入分配与福利（3 篇）、银行与信贷（1 篇）。方法上以模型校准、随机实验为主。来源分布：OpenAlex（6 篇）、arXiv（2 篇）、Semantic Scholar（2 篇）。其中 1 篇命中顶级期刊白名单。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Financial Technology and Profitability of Commercial Banks in Nigeria",
+      "authors": [
+        "Biliqees Ayoola Abdulmumin"
+      ],
+      "venue": "Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.48734/akofena.n022.vol.1.19.2026",
+      "openalex_url": "https://openalex.org/W7235561453",
+      "cited_by_count": 0,
+      "abstract": "Abstract. Financial technology has fundamentally transformed Nigeria’s banking sector, yet considerable uncertainty remains regarding its actual impact on commercial bank profitability. This Study  analyze the impact of financial technology on the profitability of commercial banks in Nigeria from the p[eriod of 2012 to 2025.  Focusing on ATM, POS, internet banking (INB), and mobile banking transaction (MB) values individually effect on  EPS. The study employs Autoregressive Distributed Lag (ARDL) model. The finding reveal that ATM have a negative and statistically significant effect on EPS in both short and long run, MB, POS and bank size exert a positive and statistically significant effect on EPS in both short and long run however, INB exhibits a positive but statistically insignificant effect on EPS in a long run but statistical significance in short run The study concludes that fintech has a significant impact on the profitability of commercial banks in Nigeria. It was recommended that Commercial banks should strengthen the integration and coordination of their digital service channel in Nigeria.\n\nKeywords: Financial technology; bank profitability; commercial banks; digital banking channels; ARDL bounds testing; Nigeria",
+      "summary_zh": "【银行与信贷】。论文标题：Financial Technology and Profitability of Commercial Banks in Nigeria。摘要概述：该研究围绕「Profitability index、Business、Database transaction」相关议题展开，属于银行与信贷方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Profitability index",
+        "Business",
+        "Database transaction",
+        "Financial system",
+        "Mobile banking"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Oddalenie powództwa oczywiście bezzasadnego z tytułu nieuczciwej konkurencji a roszczenie z art. 22 u.z.n.k.",
+      "authors": [
+        "Jan Basta"
+      ],
+      "venue": "Kwartalnik Krajowej Szkoły Sądownictwa i Prokuratury",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.53024/4.1.58.2026",
+      "openalex_url": "https://openalex.org/W7250128653",
+      "cited_by_count": 0,
+      "abstract": "The article discusses the dismissal of obviously unfounded claims in unfair competition cases under Article 22 of the Act on Combating Unfair Competition and the 2019 amendment to the Civil Procedure Code. An obviously unfounded claim is one that lacks substantive grounds, which is apparent without a deeper legal analysis. After the amendment, the court may dismiss such claims in a closed session without the defendant’s participation, limiting the defendant’s ability to pursue claims under Article 22 of the Act. The article also explains the nature of the claims available to the defendant, as well as the procedure and consequences of dismissing obviously unfounded claims. Additionally, it addresses the enforcement of these claims following the procedural reforms.",
+      "summary_zh": "【金融经济学】本文探讨了在反不正当竞争法第22条以及2019年修订的民事诉讼法典框架下，如何驳回那些明显毫无根据的诉讼主张。所谓“明显毫无根据的诉讼主张”，是指那些在未经深入法律分析的情况下即可看出缺乏实质依据的诉求。修订后的法律规定，法院可以在不通知被告的情况下，在非公开庭审中直接驳回此类诉讼主张，从而限制了被告依据反不正当竞争法第22条提出维权请求的权利。文章还阐述了被告可提出的诉讼类型、驳回此类主张的具体程序及其法律后果，并进一步分析了这些诉讼主张在程序改革后的执行情况。。",
+      "topics": [
+        "Dismissal",
+        "Law and economics",
+        "Enforcement",
+        "Unfair dismissal",
+        "Damages"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "The Algorithmic Bureaucrat: Societal Structural Calculation and the Transition Design of Bureaucratic Automation",
+      "authors": [
+        "Hiroue Harada"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-16",
+      "doi_url": "https://doi.org/10.2139/ssrn.7807140",
+      "openalex_url": "https://openalex.org/W7252554704",
+      "cited_by_count": 0,
+      "abstract": "Debates on artificial intelligence (AI) in government ask how much bureaucratic work can be automated, why public organisations adopt slowly, and how the gains should be shared. They rarely ask in what order, and at what speed, automation can proceed without destabilising the livelihoods and legitimacy on which government itself rests. This article proposes societal structural calculation, a framework that transplants the checking logic of structural engineering—inter-story drift, stiffness ratio, eccentricity, and base isolation—into the design of automation transitions. Automation is modelled as a load applied to occupational layers, each with an absorptive capacity and a lag in normative adaptation. Three checks follow: an institutional drift ratio between automation progress and effective support, a layer stiffness ratio, and a benefit–burden eccentricity ratio. The framework yields three propositions. First, the safe speed of automation is capped by redistribution and adaptation, not by technological maturity. Second, automating the most automatable layer first is suboptimal when that layer is structurally soft—a \"pilotis\" layer—because failure concentrates there. Third, a basic-income floor functions as base isolation: installed in advance, it raises rather than lowers the permissible speed of automation. A five-phase, gate-controlled transition protocol and an automatic deceleration rule translate the propositions into practice. Japan, where a 2025 AI promotion act, a statutory AI strategy headquarters, and 686,636 fiscal-year-appointed local staff make the soft layer statistically visible, serves as a worked case. The article closes with testable implications and a calibration agenda for digital government research.",
+      "summary_zh": "【收入分配与福利】关于政府中人工智能（AI）应用的讨论主要探讨了哪些官僚工作可以自动化、为什么公共机构采用AI的速度较慢，以及如何分配由此带来的收益。然而，这些讨论很少涉及自动化进程的顺序和速度，也没有考虑这一进程可能对政府自身的生存基础（如民众生计和政府合法性）产生的影响。本文提出了一种“社会结构计算”框架，该框架借鉴了结构工程中的评估方法（如楼层间的相对位移、结构刚度比、偏心距以及基础隔震技术），将其应用于自动化转型的设计中。在这一框架中，自动化被视为一种作用于不同工作层面的“负荷”，每个层面都具有吸收这种负荷的能力，并且在规范适应方面存在一定的滞后性。文章提出了三项关键评估指标：自动化进展与实际支持之间的制度性失衡程度、各工作层面的结构刚度比，以及自动化带来的收益与负担之间的不平衡程度。基于这些指标，本文得出以下三个结论：首先，自动化的安全推进速度受到再分配和适应性调整的限制，而非技术成熟度的制约；其次，如果某个层面在结构上较为脆弱（即属于“薄弱环节”），那么优先对该层面进行自动化改造并非最佳选择，因为这可能导致问题集中爆发；第三，基本收入保障制度可以起到类似基础隔震的作用——通过预先设立这...。研究方法：模型校准。",
+      "topics": [
+        "Automation",
+        "Bureaucracy",
+        "Engineering",
+        "Ask price",
+        "Redistribution (election)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Kidney Exchange with Outside Options",
+      "authors": [
+        "Bertan Turhan"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-22",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.37700v1",
+      "cited_by_count": 0,
+      "abstract": "Can a kidney exchange program commit to a matching before learning who can receive a transplant outside the exchange? We compare joint allocation with a procedure that first selects a priority exchange and then assigns outside options to the remaining patients. With a fixed priority order, this procedure guarantees two-thirds of the maximum number of transplants. A uniformly random order raises the sharp guarantee to seven-ninths in expectation. When patients prefer exchange to an outside transplant, these guarantees are optimal among deterministic and randomized rules, respectively, that weakly benefit every patient when an outside option is added. Random priority also prevents profitable concealment of eligibility and is optimal among ex post efficient lotteries with this incentive property. We characterize when commitment preserves the recipient set or the transplant count. We also quantify the cost of coordination to patients who give up an exchange. When all outside options share an eligibility list, the minimum number of such patients equals both the number of new recipients and the largest gain at any priority cutoff.",
+      "summary_zh": "【金融经济学】肾脏移植配对计划能否在确定哪些患者可以接受非配对移植之前就完成配对工作？我们比较了两种分配方式：一种是先确定优先配对对象，再将剩余患者的移植机会分配给非配对选项；另一种则是先进行非配对移植的分配。在优先级固定的情况下，第一种方式能够保证完成最大移植数量的三分之二；而采用均匀随机排序的方式，则能将这一保证概率提升至九分之七。当患者更倾向于通过配对移植而非非配对移植时，这两种方式分别在确定性和随机性规则下都是最优选择（即在增加非配对移植选项的情况下，这两种方式仍能使每位患者获得一定程度的收益）。随机优先级机制还能有效防止患者出于利益考虑隐瞒自身是否符合移植条件，且在具有此类激励机制的事后高效抽签系统中也是最优选择。我们分析了在何种情况下这种配对机制能够确保受移植者的数量或移植手术的总次数不受影响。此外，我们还量化了那些放弃配对移植机会的患者的协调成本。当所有非配对移植选项共享相同的资格审核名单时，放弃配对移植的患者数量既等于新受移植者的数量，也等于在任何优先级截止点下能够获得的最大收益。。研究方法：随机实验。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Neural De-Americanisation for Implied Volatility",
+      "authors": [
+        "Ruben Wiedemann",
+        "Antoine Jacquier",
+        "Lukas Gonon"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-22",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.37692v1",
+      "cited_by_count": 0,
+      "abstract": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+      "summary_zh": "【风险管理与衍生品】本文提出了一种去美国化（de-Americanisation）方法，该方法通过估算美式期权早期行权时的溢价，从而获得伪欧式期权价格，进而用于构建隐含波动率曲线。传统方法为每份合约分别拟合一个恒定的波动率参数，并需要在携带成本（carry）估算过程中反复进行数值计算。理论上，使用共享的局部波动率函数可以解释早期行权时的隐含波动率“微笑效应”（smile effect）和期限结构，但其校准过程涉及一个计算复杂且条件不佳的逆问题。我们提出了一种基于神经网络的方法，该方法直接从美式期权链学习到伪欧式期权隐含波动率及在该局部波动率假设下的残余携带成本映射。我们通过结合历史市场数据训练得到的生成式波动率模型、利率与携带成本曲线采样器、离散股息数据以及买卖报价，为美式期权链构建了先验分布。随后利用该先验分布训练的Transformer模型来近似隐含波动率和携带成本的边际后验分位数。训练完成后，该模型仅需一次前向计算即可完成对实际期权链的去美国化处理。在涵盖19只美国股票的2025个样本外期权链数据中，超过99%的合约重新定价后的价格仍在报价区间内。对于到期时间超过三个月的平价看跌期权（Put ...。研究方法：模型校准、Transformer 模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Waqf and Sustainable Development in Islamic Social Finance: A Bibliometric and Conceptual Analysis",
+      "authors": [
+        "Habiba Pasoon",
+        "Abidullah Khan"
+      ],
+      "venue": "International Journal of Islamic Economics and Finance Studies",
+      "published_date": "2026-12-18",
+      "doi_url": "https://doi.org/10.54427/ijisef.1887984",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298243634",
+      "cited_by_count": 0,
+      "abstract": "This study provides a comprehensive bibliometric and conceptual mapping of waqf research on sustainable development, examining the evolution, structure, and thematic orientation of Islamic social finance scholarship from 2006 to 2025. Using 299 peer-reviewed documents indexed in Scopus and Web of Science, the study applies bibliometric techniques through Bibliometrix and Biblioshiny in RStudio. Performance analysis, co-citation networks, co-word analysis, and thematic evolution mapping were used to assess publication trends, intellectual structures, collaboration patterns, and thematic shifts. The results reveal exponential growth in waqf sustainability research: publications increased from 5 in 2016 to 62 in 2025, with an average of 13.14 citations per document. Analysis of 1,024 authors across 159 sources shows a mean co-authorship rate of 4.17, while international collaboration accounts for 23.41% of publications. Six core thematic clusters were identified, with waqf institutions and Islamic social finance forming their intellectual backbone. Emerging themes include green waqf, waqf forestry, digitalisation, and hybrid financing models. Malaysia, Indonesia, and Türkiye are key knowledge hubs. Unlike existing bibliometric studies in Islamic finance, this research explicitly focuses on the waqf–sustainability nexus and integrates thematic evolution within the SDG framework. This demonstrates the field’s transition from jurisprudential discourse to interdisciplinary sustainability-oriented scholarship and identifies key gaps in empirical impact assessment, governance comparison, and regional diversity.",
+      "summary_zh": "【金融经济学】本研究对关于可持续发展的瓦克夫（wakf）相关研究进行了全面的文献计量分析与概念框架构建，探讨了2006年至2025年间伊斯兰社会金融学术研究的演变过程、结构特征及主题方向。研究基于Scopus和Web of Science数据库中收录的299篇经过同行评审的文献，运用RStudio中的Bibliometrix和Biblioshiny工具进行了文献计量分析。通过绩效分析、共引网络分析、共词分析及主题演变可视化等方法，研究了学术发表趋势、知识体系、合作模式及研究主题的变化。结果显示，瓦克夫可持续发展相关研究的数量呈指数级增长：从2016年的5篇增加到2025年的62篇，平均每篇文献的引用次数为13.14次。对159个来源的1,024位作者进行分析后发现，平均每位作者参与了4.17篇论文的合著工作，其中国际合作占论文总数的23.41%。研究识别出六个核心主题领域，瓦克夫机构与伊斯兰社会金融构成了这些领域的知识基础。新兴研究主题包括绿色瓦克夫、瓦克夫在林业领域的应用、数字化发展以及混合融资模式。马来西亚、印度尼西亚和土耳其是该领域的重要知识中心。与以往关于伊斯兰金融的文献计量研究不同，...。",
+      "topics": [
+        "Economics",
+        "Environmental Science"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "The impact of the coupling coordination between digital finance and technological innovation on the low-carbon transition: Empirical evidence from China’s shipbuilding industry",
+      "authors": [
+        "Rui Liao",
+        "Xue-Yao Du",
+        "Yun-Lu Pan",
+        "Jun-Ying Liu",
+        "K. Pazouki"
+      ],
+      "venue": "Energy Sources Part B Economics Planning and Policy",
+      "published_date": "2026-12-17",
+      "doi_url": "https://doi.org/10.1080/15567249.2026.2770014",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298236968",
+      "cited_by_count": 0,
+      "abstract": "Drawing on panel data from 15 major shipbuilding provinces in China (2011–2021), this paper employs a super-efficiency slacks-based measure (SBM) model and the Malmquist-Luenberger (ML) index to assess carbon emission efficiency and its decomposition. Guided by the complementary-assets perspective, the study argues that technological innovation alone may be insufficient to translate technological advances into realized environmental performance without complementary financial conditions that facilitate their application, scaling, and diffusion. Accordingly, the coupling coordination degree is used to capture the resource-capability alignment between digital finance and technological innovation, while a two-way fixed-effects model examines its impact on the low-carbon transition. Results reveal that carbon emission efficiency in the shipbuilding sector exhibits significant temporal and spatial evolution. The coupling coordination degree increases steadily and is positively associated with the low-carbon transition, while environmental regulation exerts a negative moderating effect. Mechanism analysis further suggests that capital deepening constitutes an important channel through which digital finance-technological innovation coordination is associated with higher carbon emission efficiency. These findings highlight the importance of coordinated financial and technological development in supporting the low-carbon transition of heavy industries. Policy implications are discussed to promote balanced regional development and strengthen financial support for industrial decarbonization.",
+      "summary_zh": "【金融科技】本文利用来自中国15个主要造船省份（2011–2021年）的面板数据，采用超效率松弛度（SBM）模型和Malmquist-Luenberger（ML）指数来评估碳排放效率及其构成要素。基于互补资产视角，研究认为，仅靠技术创新可能不足以将技术进步转化为实际的环境绩效，除非有相应的金融条件来促进这些技术的应用、规模化和扩散。为此，本文运用“耦合协调度”指标来衡量数字金融与技术创新之间的资源-能力匹配程度，并通过双向固定效应模型分析其对低碳转型的影响。研究结果表明，造船行业的碳排放效率存在显著的时间和空间变化趋势：耦合协调度持续提升，并与低碳转型呈正相关；然而，环境监管对此过程具有负向调节作用。机制分析进一步表明，资本深化是数字金融与技术创新协同作用提升碳排放效率的重要途径。这些发现强调了金融与技术创新协同发展在支持重工业低碳转型中的关键作用。文章还探讨了相关政策建议，以促进区域发展的平衡性，并加强了对产业脱碳的金融支持。。研究方法：面板数据。",
+      "topics": [
+        "Environmental Science",
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "The Age of Unrealized Uncertainty",
+      "authors": [
+        "Francesco Bianchi",
+        "Sydney C. Ludvigson",
+        "Sai Ma",
+        "Zhi Quan (Bill) Shu"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36151#fromrss",
+      "cited_by_count": 0,
+      "abstract": "Statistical uncertainty measures, estimated from the volatility of realized forecast errors, are silent on how decision-makers perceive uncertainty. News-based measures, by contrast, are by construction measures of human perception. We document that, since the global financial crisis, news-based measures have increasingly diverged from statistical ones. Specifically, they have remained elevated when realized uncertainty is low, trended upward, and grown more right-skewed. We call this divergence “unrealized uncertainty.” To study this phenomenon, we specify and estimate a model of beliefs and find decision-makers have grown increasingly worried about adversity. We present evidence that unrealized uncertainty is priced in stock market fluctuations.",
+      "summary_zh": "【金融经济学】统计不确定性度量方法是通过预测误差的实际波动性来估算的，但这些方法无法反映决策者对不确定性的主观感知。相比之下，基于新闻的不确定性度量方法本质上反映了人类的感知方式。我们发现，自全球金融危机以来，基于新闻的不确定性度量方法与统计方法之间的差异日益明显：在实际不确定性较低的情况下，这些度量值仍然居高不下，且呈现出上升趋势，同时分布的右偏程度也有所增加。我们将这种差异称为“未实现不确定性”。为研究这一现象，我们构建并估算了一个关于决策者信念的模型，结果发现决策者对潜在负面事件的担忧程度正在不断加剧。我们还发现，未实现不确定性已经体现在股票市场的波动中。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "Financial Resilience in Geopolitical Shocks: A historical analysis with special reference to India, 1929-2026",
+      "authors": [
+        "Hetal S. Solanki",
+        "Komal D. Mistry"
+      ],
+      "venue": "International Journal of Research and Innovation in Social Science",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.47772/ijriss.2026.101100850",
+      "openalex_url": "https://openalex.org/W7252393556",
+      "cited_by_count": 0,
+      "abstract": "In the 21st century, international goods and services are accessible at the tip of the finger, which also creates new challenges. Financial constraints and geopolitical tensions also have a taper tantrum effect. Financial crises are rarely the result of a single geopolitical or macroeconomic event, but the effect of pre-existing vulnerabilities through which shocks transmit. Severities of these depend on the response of domestic and international institutions and economies. This article analyses the effect of geopolitical and financial crashes on four criteria – fragility, trigger, propagation and response. The study considers major crisis episodes from 1929 to 2026 for empirical analysis. The historical cases include the great depression of 1929, the oil shock 1973-74, Japan’s assets-price collapse, the Asian Financial crisis 1997, 2008 crisis, the COVID-19 and the Russia-Ukraine War. For Asia specific episodes the study examines India’s 2013 Taper Tantrum, China’s 2015-16 financial turbulence, COVID-19 Market Shock and 2026 west Asia geo-political crisis along with relevant situations from Asia. The study uses official secondary published evidence from the International Monetary Fund (IMF), Bank of International settlements (BIS), Asian Development Bank (ADB), World Bank and Reserve Bank of India (RBI). For the West Asia geo-political crisis India remained least affected due to strong macro-economic fundamentals, despite exchange-rate pressure, Foreign Institutional Investors (FII) withdrawing funds from the equity market and soaring oil prices. India reported Foreign Exchange reserves of US$672.59 billion as of 19th June, 2026 and external debt of 20.8% of GDP at March – 2026 end. For September, 2026 RBI reported Foreign Exchange reserves of US$747.56 billion as of 25th September, 2026 (RBI, 2026). These observations show resilience alongside continuous policy decisions for immunity from external shocks. The paper contributes to understanding usage of financial buffers, external financial structures, Energy dependence and policy responses shape crisis transmission with the Focal economy as India.",
+      "summary_zh": "【金融经济学】在21世纪，国际商品和服务几乎唾手可得，但这同时也带来了新的挑战。金融限制和地缘政治紧张局势会引发一系列连锁反应。金融危机很少是由单一的地缘政治或宏观经济事件直接导致的，而是通过预先存在的脆弱性因素来传导冲击的。这些危机的严重程度取决于国内和国际机构及经济体的应对措施。本文从四个方面分析了地缘政治和金融崩溃的影响：脆弱性、触发因素、传播过程以及应对机制。研究以1929年至2026年间发生的重大危机事件为实证对象，包括1929年的大萧条、1973-74年的石油危机、日本的资产价格暴跌、1997年的亚洲金融危机、2008年的全球金融危机、COVID-19疫情以及俄乌战争。针对亚洲地区，研究特别考察了2013年的印度“缩减恐慌”（Taper Tantrum）、2015-16年的中国金融动荡、COVID-19引发的市场冲击以及2026年的西亚地缘政治危机。研究数据来源于国际货币基金组织（IMF）、国际清算银行（BIS）、亚洲开发银行（ADB）、世界银行和印度储备银行（RBI）等机构发布的官方资料。\n\n在西亚地缘政治危机中，尽管面临汇率压力、外国机构投资者从股市撤资以及油价飙升等不利因素，...。",
+      "topics": [
+        "Geopolitics",
+        "Financial crisis",
+        "Foreign-exchange reserves",
+        "Financial system",
+        "External debt"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Le référé-liberté à l’épreuve du visa du chef de juridiction",
+      "authors": [
+        "Etienne KIAMBILI LESAMBO"
+      ],
+      "venue": "Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.48734/akofena.n022.vol.4.16.2026",
+      "openalex_url": "https://openalex.org/W7252455861",
+      "cited_by_count": 0,
+      "abstract": "Résumé : Cet article aborde la question du référé-liberté dans une approche pratique. En effet, le référé-liberté qui est censé être un mécanisme de protection des libertés fondamentales dans un contexte d’urgence se trouve dans la pratique être mis en mal par la pratique du visa de chef de juridiction. Situation qui conduit à une léthargie juridictionnelle véritablement préjudiciable aux administrés.\n\nMots-clés : Référé-liberté, visa, chef de juridiction",
+      "summary_zh": "【收入分配与福利】。论文标题：Le référé-liberté à l’épreuve du visa du chef de juridiction。摘要概述：该研究围绕「Political science、Humanities、Context (archaeology)」相关议题展开，属于收入分配与福利方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Political science",
+        "Humanities",
+        "Context (archaeology)",
+        "Business",
+        "Welfare economics"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "La territorialité fiscale en RDC face l’évolution du numérique",
+      "authors": [
+        "Maurice LIPEMBA MALILI"
+      ],
+      "venue": "Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.48734/akofena.n022.vol.4.24.2026",
+      "openalex_url": "https://openalex.org/W7252572171",
+      "cited_by_count": 0,
+      "abstract": "Résumé : Cet article analyse les limites du principe de territorialité fiscale en République démocratique du Congo face à l’évolution de l’économie numérique. Il examine les critères traditionnels de résidence fiscale et d’établissement stable au regard de la législation congolaise, notamment la Loi n° 23/053 du 30 novembre 2023 relative à l’impôt sur les sociétés et à l’impôt sur le revenu des personnes physiques. L’étude montre que la dématérialisation des activités économiques complique l’identification des revenus imposables et favorise l’évasion fiscale, notamment à travers le commerce électronique, la fragmentation des activités et la manipulation des prix de transfert. Elle relève ainsi l’insuffisance du cadre juridique actuel pour appréhender certaines opérations numériques. L’article préconise l’adaptation de la législation fiscale congolaise, notamment par l’intégration du critère de présence économique significative, l’adoption de règles anti-fragmentation et la mise en place d’un régime fiscal adapté au commerce électronique, afin de préserver les recettes publiques et de renforcer la souveraineté fiscale de l’État.\n\nMots-clés : Territorialité fiscale, économie numérique, résidence fiscale, établissement stable, prix de transfert, RDC",
+      "summary_zh": "【收入分配与福利】。论文标题：La territorialité fiscale en RDC face l’évolution du numérique。摘要概述：该研究围绕「Political science、Welfare economics、Economics」相关议题展开，属于收入分配与福利方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Political science",
+        "Welfare economics",
+        "Economics",
+        "Humanities",
+        "Tax evasion"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models",
+      "authors": [
+        "Abdullah Alsaleh",
+        "Faisal Mohammed Nafie"
+      ],
+      "venue": "Journal of Disability Research",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.57197/jdr-2026-1117",
+      "openalex_url": "https://openalex.org/W7252713859",
+      "cited_by_count": 0,
+      "abstract": "Sensor-based recognition of activities of daily living (ADLs) supports ambient assisted living for older adults and people with disabilities. However, cloud-based large language model (LLM) approaches may expose sensitive, activity-related information by transmitting data outside the home. This study investigates the feasibility of using locally hosted 7-8B-parameter LLMs for ADL recognition on edge hardware while preserving inference privacy and supporting disability-profile-based assistive automation. Three open-weight models, Qwen2.5-7B, Mistral-7B, and Llama3.1-8B, were evaluated on two public datasets, UCI ADL and MARBLE, using a local runtime on a single workstation. UCI ADL results show Qwen2.5-7B had weighted F1-scores of 0.902 for Home A and 0.733 for Home B within four points of the reported GPT-3.5-turbo baseline. No inference-related network egress was observed during the measured benchmark. On MARBLE, the best performance was achieved by the highest zero-shot weighted F1-score of 0.704, and few-shot prompting improvements ranged from +13.8 to −13.8 points across models. Energy consumption, network traffic concerning privacy, and rule-based assistive automation were also analyzed. With the same cadence of windowing, the figure of an estimated 27,000 application programming interface (API) calls per day was determined for the cloud counterfactual. Overall, the findings establish the computational feasibility of local LLM-based ADL recognition and characterize its performance, energy, and privacy trade-offs. Although these results form the technical basis for further research, testing with real-life users with disabilities is needed to determine practical effectiveness, usability, and safety.",
+      "summary_zh": "【金融经济学】基于传感器的日常生活活动（ADLs）识别技术为老年人和残疾人提供了环境辅助生活支持。然而，基于云的大型语言模型（LLM）方法在将数据传输到外部时可能会泄露与活动相关的敏感信息。本研究探讨了在边缘硬件上使用本地托管的7-80亿参数LLM进行ADL识别的可行性，同时保护推理隐私并支持基于残疾特征的辅助自动化。在两个公开数据集UCI ADL和MARBLE上，使用单个工作站上的本地运行环境对三种开源模型Qwen2.5-7B、Mistral-7B和Llama3.1-8B进行了评估。UCI ADL测试结果显示，Qwen2.5-7B在Home A数据集上的加权F1分数为0.902，在Home B数据集上的加权F1分数为0.733，与GPT-3.5-turbo基线的差距在4个百分点以内。在测量过程中未观察到任何与推理相关的网络数据泄露行为。在MARBLE数据集上，最佳性能表现为最高的零样本加权F1分数0.704，而少量样本提示对模型性能的提升范围在+13.8到-13.8个百分点之间。研究还分析了能耗、与隐私相关的网络流量以及基于规则的辅助自动化功能。在相同的采样频率下，估计每天会有约27,000...。研究方法：大语言模型。",
+      "topics": [
+        "Activities of daily living",
+        "Activity recognition",
+        "Computer science",
+        "Inference",
+        "Home automation"
+      ],
+      "source": "openalex"
+    }
+  ]
+}
