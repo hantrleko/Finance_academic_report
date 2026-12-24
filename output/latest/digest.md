@@ -1,141 +1,153 @@
-# 金融经济学每日文献速递（2026-12-23）
+# 金融经济学每日文献速递（2026-12-24）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、收入分配与福利（3 篇）、银行与信贷（1 篇）。方法上以模型校准、随机实验为主。来源分布：OpenAlex（6 篇）、arXiv（2 篇）、Semantic Scholar（2 篇）。其中 1 篇命中顶级期刊白名单。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、银行与信贷（2 篇）、国际贸易（1 篇）。方法上以固定效应、数值模拟为主。来源分布：OpenAlex（7 篇）、Semantic Scholar（4 篇）、SSRN（1 篇）。
 
-## 1. Financial Technology and Profitability of Commercial Banks in Nigeria
+## 1. Identity and disciplinary gaps in professional football: evidence from refereeing decisions
 - 来源：openalex
-- 作者：Biliqees Ayoola Abdulmumin
-- 期刊/来源：Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication
-- 发表日期：2026-12-23
+- 作者：Desirè De Luca, Donato Ferrari, Pasquale Giacobbe, Andrea Mosca
+- 期刊/来源：Journal of Economic Studies
+- 发表日期：2026-12-24
 - 引用数：0
-- 主题：Profitability index, Business, Database transaction, Financial system, Mobile banking
-- 链接：[DOI](https://doi.org/10.48734/akofena.n022.vol.1.19.2026) [链接](https://openalex.org/W7235561453)
+- 主题：League, Sanctions, Football, Identity (music), Race (biology)
+- 链接：[DOI](https://doi.org/10.1108/jes-05-2026-0488) [链接](https://openalex.org/W7155355174)
 
-**中文摘要（自动生成）**：【银行与信贷】。论文标题：Financial Technology and Profitability of Commercial Banks in Nigeria。摘要概述：该研究围绕「Profitability index、Business、Database transaction」相关议题展开，属于银行与信贷方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
+**中文摘要（自动生成）**：【金融经济学】**研究目的**  
+我们探讨在欧洲足球协会（UEFA）举办的比赛中，黑人与非黑人球员收到黄牌和红牌的概率是否存在差异，以及这种差异是否受到某些情境因素的影响。  
 
-## 2. Oddalenie powództwa oczywiście bezzasadnego z tytułu nieuczciwej konkurencji a roszczenie z art. 22 u.z.n.k.
+**研究设计/方法**  
+我们收集了来自UEFA比赛的92,022条球员比赛记录数据，构建了包含每场比赛固定效应的线性概率模型，以比较同一场比赛中黑人与非黑人队友的表现。  
+
+**研究结果**  
+在主要模型中，黑人与非黑人球员收到黄牌的概率差异为0.83个百分点，收到红牌的概率差异为0.18个百分点。黑人球员犯规次数更多，同时也被犯规的次数也更多，但净犯规次数（即自身犯规次数与对方犯规次数的差值）则无明显差异。在出生国在7至14岁期间发生过内战的球员中，他们收到黄牌的概率差异更为显著；而红牌方面的差异则不那么明显。此外，我们未发现比赛场地（主场或客场）对这一概率差异有显著影响。  
+
+**研究创新性与价值**  
+本研究揭示了不同群体在受到处罚方面的差异，并分析了这些差异的多样性（即不同群体之间处罚情况的异质性）。。研究方法：固定效应。
+
+## 2. LEGAL REGULATION OF WITHDRAWAL FROM A CONSENSUAL LOAN AGREEMENT
 - 来源：openalex
-- 作者：Jan Basta
-- 期刊/来源：Kwartalnik Krajowej Szkoły Sądownictwa i Prokuratury
-- 发表日期：2026-12-23
+- 作者：Aleksey D. Svetlichny
+- 期刊/来源：Justice of the peace
+- 发表日期：2026-12-24
 - 引用数：0
-- 主题：Dismissal, Law and economics, Enforcement, Unfair dismissal, Damages
-- 链接：[DOI](https://doi.org/10.53024/4.1.58.2026) [链接](https://openalex.org/W7250128653)
+- 主题：Loan, Legislator, Law, Law and economics, Business
+- 链接：[DOI](https://doi.org/10.18572/2072-4152-2026-12-34-37) [链接](https://openalex.org/W7225099739)
 
-**中文摘要（自动生成）**：【金融经济学】本文探讨了在反不正当竞争法第22条以及2019年修订的民事诉讼法典框架下，如何驳回那些明显毫无根据的诉讼主张。所谓“明显毫无根据的诉讼主张”，是指那些在未经深入法律分析的情况下即可看出缺乏实质依据的诉求。修订后的法律规定，法院可以在不通知被告的情况下，在非公开庭审中直接驳回此类诉讼主张，从而限制了被告依据反不正当竞争法第22条提出维权请求的权利。文章还阐述了被告可提出的诉讼类型、驳回此类主张的具体程序及其法律后果，并进一步分析了这些诉讼主张在程序改革后的执行情况。。
+**中文摘要（自动生成）**：【银行与信贷】本文分析了民法典中关于贷款协议的条款。作者重点探讨了当事人退出自愿达成的贷款协议时所产生的法律关系问题，并指出了立法者存在的某些不准确之处，这些不准确之处可能导致法院在解决此类纠纷时遇到困难。为了解决所提出的问题，作者研究了现行的民法典、相关学术文献以及司法实践。。
 
-## 3. The Algorithmic Bureaucrat: Societal Structural Calculation and the Transition Design of Bureaucratic Automation
+## 3. Signature-style
 - 来源：ssrn
-- 作者：Hiroue Harada
+- 作者：Danny Friedmann
 - 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-16
+- 发表日期：2026-12-21
 - 引用数：0
-- 主题：Automation, Bureaucracy, Engineering, Ask price, Redistribution (election)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7807140) [链接](https://openalex.org/W7252554704)
+- 主题：Copying, Value (mathematics), Generative grammar, Appropriation, Argument (complex analysis)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.6454198) [链接](https://openalex.org/W7153492770)
 
-**中文摘要（自动生成）**：【收入分配与福利】关于政府中人工智能（AI）应用的讨论主要探讨了哪些官僚工作可以自动化、为什么公共机构采用AI的速度较慢，以及如何分配由此带来的收益。然而，这些讨论很少涉及自动化进程的顺序和速度，也没有考虑这一进程可能对政府自身的生存基础（如民众生计和政府合法性）产生的影响。本文提出了一种“社会结构计算”框架，该框架借鉴了结构工程中的评估方法（如楼层间的相对位移、结构刚度比、偏心距以及基础隔震技术），将其应用于自动化转型的设计中。在这一框架中，自动化被视为一种作用于不同工作层面的“负荷”，每个层面都具有吸收这种负荷的能力，并且在规范适应方面存在一定的滞后性。文章提出了三项关键评估指标：自动化进展与实际支持之间的制度性失衡程度、各工作层面的结构刚度比，以及自动化带来的收益与负担之间的不平衡程度。基于这些指标，本文得出以下三个结论：首先，自动化的安全推进速度受到再分配和适应性调整的限制，而非技术成熟度的制约；其次，如果某个层面在结构上较为脆弱（即属于“薄弱环节”），那么优先对该层面进行自动化改造并非最佳选择，因为这可能导致问题集中爆发；第三，基本收入保障制度可以起到类似基础隔震的作用——通过预先设立这...。研究方法：模型校准。
+**中文摘要（自动生成）**：【金融经济学】当生成式人工智能系统允许用户输入知名艺术家的名字，并能立即生成具有该艺术家独特风格的图像时，这些输出作品可能在市场上替代人类的原创作品。其危害并不在于复制任何单一件作品，而在于系统性地复制了能够识别艺术家创作风格的关键元素。现有的版权法规难以应对这一现象，因为它们主要关注作品本身的相似性，而非导致这种大规模风格替代的源头行为。本文提出了“替代风格”（surrogate-style）这一概念来描述这一动态过程。
 
-## 4. Kidney Exchange with Outside Options
-- 来源：arxiv
-- 作者：Bertan Turhan
-- 期刊/来源：arXiv
-- 发表日期：2026-12-22
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.37700v1)
+艺术家的标志性风格是一种经过时间沉淀、个人创作与社会认可而形成的、具有持久性的表达特征。相比之下，生成式人工智能系统产生的则是“替代风格”：它们通过算法模拟出艺术家的表达特征，但并未经历与人类创作相关的个人发展或规范过程。因此，“替代风格”并非人类创作者之间的竞争性模仿行为，而是一种在规避人类创作条件的情况下，对他人创作成果的盗用行为。
 
-**中文摘要（自动生成）**：【金融经济学】肾脏移植配对计划能否在确定哪些患者可以接受非配对移植之前就完成配对工作？我们比较了两种分配方式：一种是先确定优先配对对象，再将剩余患者的移植机会分配给非配对选项；另一种则是先进行非配对移植的分配。在优先级固定的情况下，第一种方式能够保证完成最大移植数量的三分之二；而采用均匀随机排序的方式，则能将这一保证概率提升至九分之七。当患者更倾向于通过配对移植而非非配对移植时，这两种方式分别在确定性和随机性规则下都是最优选择（即在增加非配对移植选项的情况下，这两种方式仍能使每位患者获得一定程度的收益）。随机优先级机制还能有效防止患者出于利益考虑隐瞒自身是否符合移植条件，且在具有此类激励机制的事后高效抽签系统中也是最优选择。我们分析了在何种情况下这种配对机制能够确保受移植者的数量或移植手术的总次数不受影响。此外，我们还量化了那些放弃配对移植机会的患者的协调成本。当所有非配对移植选项共享相同的资格审核名单时，放弃配对移植的患者数量既等于新受移植者的数量，也等于在任何优先级截止点下能够获得的最大收益。。研究方法：随机实验。
+本文摒弃了将人工智能训练视为非消耗性或中立行为的观点，而是将基于受版权保护作品的训练视为一种具有法律意义的行为——尤其是当这种训练行为本质上属于对原创内容的提取而非分析时。文章评估了现有的版权法规框架（包括合并权、精神权利、“外观与感觉...。研究方法：数值模拟。
 
-## 5. Neural De-Americanisation for Implied Volatility
-- 来源：arxiv
-- 作者：Ruben Wiedemann, Antoine Jacquier, Lukas Gonon
-- 期刊/来源：arXiv
-- 发表日期：2026-12-22
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.37692v1)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】本文提出了一种去美国化（de-Americanisation）方法，该方法通过估算美式期权早期行权时的溢价，从而获得伪欧式期权价格，进而用于构建隐含波动率曲线。传统方法为每份合约分别拟合一个恒定的波动率参数，并需要在携带成本（carry）估算过程中反复进行数值计算。理论上，使用共享的局部波动率函数可以解释早期行权时的隐含波动率“微笑效应”（smile effect）和期限结构，但其校准过程涉及一个计算复杂且条件不佳的逆问题。我们提出了一种基于神经网络的方法，该方法直接从美式期权链学习到伪欧式期权隐含波动率及在该局部波动率假设下的残余携带成本映射。我们通过结合历史市场数据训练得到的生成式波动率模型、利率与携带成本曲线采样器、离散股息数据以及买卖报价，为美式期权链构建了先验分布。随后利用该先验分布训练的Transformer模型来近似隐含波动率和携带成本的边际后验分位数。训练完成后，该模型仅需一次前向计算即可完成对实际期权链的去美国化处理。在涵盖19只美国股票的2025个样本外期权链数据中，超过99%的合约重新定价后的价格仍在报价区间内。对于到期时间超过三个月的平价看跌期权（Put ...。研究方法：模型校准、Transformer 模型。
-
-## 6. Waqf and Sustainable Development in Islamic Social Finance: A Bibliometric and Conceptual Analysis
+## 4. Innovation, entrepreneurial finance, and business performance in Indonesian family-owned SMEs
 - 来源：semantic_scholar
-- 作者：Habiba Pasoon, Abidullah Khan
-- 期刊/来源：International Journal of Islamic Economics and Finance Studies
-- 发表日期：2026-12-18
+- 作者：Stanislaus Adnanto Mastan, Wirawan Endro Dwi Radianto
+- 期刊/来源：Journal of Innovation in Business and Economics
+- 发表日期：2026-12-19
+- 引用数：0
+- 主题：Business, Economics
+- 链接：[DOI](https://doi.org/10.22219/jibe.v10i02.42821) [链接](https://api.semanticscholar.org/CorpusID:298464674)
+
+**中文摘要（自动生成）**：【金融经济学】本研究探讨了创新、创业融资与印度尼西亚家族所有制中小企业（SMEs）经营绩效之间的关系，特别关注创业融资的中介作用。研究通过2023年采用目的性抽样方法收集的309家家族所有制中小企业的调查数据，构建并估计了一个偏最小二乘结构方程模型（PLS-SEM）。结构方程的估计结果表明：创新与经营绩效（β = 0.598）和创业融资（β = 0.522）均呈正相关；同时，创业融资也与经营绩效（β = 0.217）呈正相关。创新通过创业融资对经营绩效的间接影响为0.113，因此创新对经营绩效的总影响为0.711。研究结果表明，创业融资是创新影响经营绩效的一个关键渠道。该研究将基于资源的创新能力视角与将这些能力转化为企业实际绩效的融资渠道联系起来，从而丰富了相关理论。。研究方法：调查数据。
+
+## 5. The Role of Bank and Non-Bank Finance in Enhancing MSMEs' Export Contribution Towards Sustainable Economic Development
+- 来源：semantic_scholar
+- 作者：Md. Motahar Hossain, Khayrul Alam, Md. Monowar Uddin Talukdar, Sheikh Md Faysal, Md Tanvir Rahman Khan
+- 期刊/来源：Journal of global economics, management & business research
+- 发表日期：2026-12-19
+- 引用数：0
+- 主题：Economics, Business
+- 链接：[DOI](https://doi.org/10.56557/jgembr/2026/v18i311566) [链接](https://api.semanticscholar.org/CorpusID:298483902)
+
+**中文摘要（自动生成）**：【银行与信贷】获得机构融资是微型、小型和中型企业（MSMEs）发展及参与出口的重要因素。本研究在可持续经济发展的背景下，探讨了孟加拉国银行融资、非银行融资与MSME出口额之间的关系。研究采用了描述性及相关性研究方法，使用了2012–2021年十个财政年度的二手年度数据。通过皮尔逊相关系数分析和多元回归分析来考察机构融资与MSME出口额之间的关联。回归模型在统计上具有显著性（F = 26.048，p = 0.001），决定系数为0.882，调整后的决定系数为0.848。研究发现，出口额与非银行融资（r = 0.784）以及出口额与银行融资（r = 0.567）之间存在正相关关系。在多元回归模型中，非银行融资的系数为正（B = 7.649），而银行融资的系数为负（B = −1.738）。由于各融资变量之间的高度相关性（r = 0.943），在解读它们与出口的单独关联时需谨慎。研究结果表明，机构融资与孟加拉国MSME的出口表现存在关联。改善MSME获得合适且负担得起的金融服务的渠道可能有助于促进出口导向型企业的成长。然而，需要通过更广泛的数据集进行进一步研究，以明确不同融资机制的独立贡献。各预测变量...。研究方法：回归分析。
+
+## 6. Artificial intelligence in colorectal cancer screening: Enhancing diagnostic modalities and predicting patient adherence
+- 来源：openalex
+- 作者：Spyridon Lainas, Alexandros Leroutsos, Eirini Krikelli, Ardian-Andreas Spyrou, Γεώργιος Μεταξάς
+- 期刊/来源：World Journal of Clinical Oncology
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Medicine, Colorectal cancer, Modalities, Colonoscopy, Treatment modality
+- 链接：[DOI](https://doi.org/10.5306/wjco.127309) [链接](https://openalex.org/W7251852593)
+
+**中文摘要（自动生成）**：【金融经济学】结直肠癌（CRC）是全球第三大常见恶性肿瘤，同时也是第二大致命癌症。由于其发病率持续上升，且在出现症状的晚期阶段诊断时预后较差，因此仍是一个重大的全球健康挑战。筛查项目通过检测癌前息肉和早期肿瘤显著提高了患者的生存率。然而，全球范围内的公众参与度仍然不尽如人意。传统的侵入性筛查方法存在患者不适和系统容量限制等显著问题，而非侵入性方法则常常面临灵敏度不足或患者长期依从性差的问题。本文综述了人工智能（AI）在结直肠癌筛查全流程中的临床应用，重点关注诊断方法（结肠镜检查、粪便和血液检测、计算机断层扫描结肠成像、组织病理学检查）的优化、筛查对象的危险分层以及患者依从性的预测。我们对近期医学文献进行了全面分析，重点关注在临床筛查环境中评估的先进AI辅助技术，评估内容涵盖了随机对照试验和多中心前瞻性研究，这些研究涉及内镜检查、粪便/血液检测、放射学检查以及组织病理学筛查领域的深度学习架构和机器学习（ML）模型。AI应用已取得显著进展，在解决结直肠癌筛查的核心问题方面展现出巨大潜力：在内镜检查中，实时计算机辅助检测系统有效降低了操作者的依赖性，减少了腺瘤的漏诊率并提高了诊断效率；在非侵入性筛查...。研究方法：机器学习、深度学习、随机实验、优化方法。
+
+## 7. The Tourist Tax as an Instrument of Municipal Fiscal Policy: Constitutional-Legal Limits and the Practice of the City of St. Petersburg
+- 来源：openalex
+- 作者：Anastasia I. Obraztsova
+- 期刊/来源：Constitutional and municipal law
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Tourism, Discretion, Constitution, Economics, Independence (probability theory)
+- 链接：[DOI](https://doi.org/10.18572/1812-3767-2026-12-41-44) [链接](https://openalex.org/W7252387508)
+
+**中文摘要（自动生成）**：【金融经济学】本文探讨了2024年7月12日第176-FZ号联邦法律所规定的旅游税的宪法与法律性质，该税收被归类为地方税。文章分析了俄罗斯联邦宪法中关于地方自治独立性的原则（宪法第130条、第132条）与联邦政府对地方政府自主权限制之间的关系，并以圣彼得堡为例研究了税率差异化的实践及其中存在的宪法风险。同时，本文还对比分析了意大利、德国和荷兰的旅游税制度。作者认为，有必要确保税收资金得到合理使用，并明确地方政府自主权的边界。。
+
+## 8. The Value Sovereignty of the Individual in the Context of Algorithmic Governance: Toward a Formulation of the Problem
+- 来源：openalex
+- 作者：E. L. Sidorenko
+- 期刊/来源：Constitutional and municipal law
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Impossibility, Sovereignty, Transparency (behavior), Law and economics, Value (mathematics)
+- 链接：[DOI](https://doi.org/10.18572/1812-3767-2026-12-13-17) [链接](https://openalex.org/W7252478772)
+
+**中文摘要（自动生成）**：【金融经济学】本文探讨了在算法直接或间接影响个人信仰、选择和身份的背景下，如何从宪法角度理解数字人权的问题。其目的在于将个人价值主权确立为数字环境中宪法保护的实质性标准。通过比较分析和形式法律方法，本文研究了欧盟的风险评估机制、数字权利宪章、哈萨克斯坦和吉尔吉斯斯坦的数字法规，以及俄罗斯关于推荐系统的相关法规。研究结果表明，程序透明度和形式上的同意机制在防范算法操纵方面存在不足。文章将个人价值主权与传统的宪法主权概念区分开来，提出了衡量算法不当影响的三个关键指标（信息隐藏、漏洞利用、用户无法选择退出），并提出了适合纳入现有法律体系的核心法律保障措施。。
+
+## 9. Regime Shift as a Structural Deformation of the Mechanism of Restriction of Constitutional Rights
+- 来源：openalex
+- 作者：Константин Геннадьевич Балашов, Elena A. Larina, Ivan Yu. Bystrov
+- 期刊/来源：Constitutional and municipal law
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Legislation, Statutory law, Proportionality (law), Law and economics, Law
+- 链接：[DOI](https://doi.org/10.18572/1812-3767-2026-12-30-33) [链接](https://openalex.org/W7252484549)
+
+**中文摘要（自动生成）**：【金融经济学】本文基于对安全相关立法、特殊法律制度及执法搜查活动的分析，以及俄罗斯联邦宪法法院的司法判例，探讨了“制度漂移”现象。所谓“制度漂移”，是指在程序保障机制弱化的情况下，普通法律体系内被采取的强制措施强度反而增强的结构性变化。文章指出了这种变化的主要法律机制及其所带来的风险，并提出了一套应对措施，包括将比例原则纳入法律条文、对限制措施的强度进行分级管理、评估这些措施的累积影响、依据辅助性原则明确各机构的职权范围，以及加强相应的补偿机制。。
+
+## 10. A Retrospective Analysis of the Legal Regulation of the Protection of Regional Brands in Russia
+- 来源：openalex
+- 作者：Gennady G. Nebratenko, Болгов Николай Васильевич, Valeriy Aleksandrovich Zhabskiy
+- 期刊/来源：Public international and private international law
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Trademark, Periodization, Reputation, Complementarity (molecular biology), Product (mathematics)
+- 链接：[DOI](https://doi.org/10.18572/1812-3910-2026-4-14-17) [链接](https://openalex.org/W7252538388)
+
+**中文摘要（自动生成）**：【国际贸易】该学术论文探讨了俄罗斯地区品牌保护的历史及其与专有权领域国际标准之间的关系。作者运用形式法律学、历史法学、比较法学以及制度结构分析等方法，对品牌保护资格条件的变化、权利获取程序以及各国在保护品牌方面的实践进行了分期研究。他们论证了品牌地理标志与产品产地名称在法律规范上的互补性。研究结果明确了产品制造商的实际声誉、对其产品进行标识的法律制度，以及制造商所享有的专有权之间的区别。最后，论文提出了一种创新的方法，用于验证商标与产品生产地之间的声誉关联。。
+
+## 11. Sustainable economic growth in OECD economies: the significance role of policy uncertainties, green finance, green innovations and green policies
+- 来源：semantic_scholar
+- 作者：Seyed Alireza Athari
+- 期刊/来源：Economics and Business Letters
+- 发表日期：2026-12-20
 - 引用数：0
 - 主题：Economics, Environmental Science
-- 链接：[DOI](https://doi.org/10.54427/ijisef.1887984) [链接](https://api.semanticscholar.org/CorpusID:298243634)
+- 链接：[DOI](https://doi.org/10.17811/ebl.15.4.2026.331-343) [链接](https://api.semanticscholar.org/CorpusID:298462238)
 
-**中文摘要（自动生成）**：【金融经济学】本研究对关于可持续发展的瓦克夫（wakf）相关研究进行了全面的文献计量分析与概念框架构建，探讨了2006年至2025年间伊斯兰社会金融学术研究的演变过程、结构特征及主题方向。研究基于Scopus和Web of Science数据库中收录的299篇经过同行评审的文献，运用RStudio中的Bibliometrix和Biblioshiny工具进行了文献计量分析。通过绩效分析、共引网络分析、共词分析及主题演变可视化等方法，研究了学术发表趋势、知识体系、合作模式及研究主题的变化。结果显示，瓦克夫可持续发展相关研究的数量呈指数级增长：从2016年的5篇增加到2025年的62篇，平均每篇文献的引用次数为13.14次。对159个来源的1,024位作者进行分析后发现，平均每位作者参与了4.17篇论文的合著工作，其中国际合作占论文总数的23.41%。研究识别出六个核心主题领域，瓦克夫机构与伊斯兰社会金融构成了这些领域的知识基础。新兴研究主题包括绿色瓦克夫、瓦克夫在林业领域的应用、数字化发展以及混合融资模式。马来西亚、印度尼西亚和土耳其是该领域的重要知识中心。与以往关于伊斯兰金融的文献计量研究不同，...。
+**中文摘要（自动生成）**：【绿色金融与可持续发展】本研究考察了政策不确定性、绿色政策、绿色金融以及绿色创新对1996年至2023年间16个经济合作与发展组织（OECD）国家绿色经济增长（Green Economic Growth, GEG）的影响。通过采用基于矩量分位数分析（Moment-Based Quantile Regression, MMQR）的方法并加入固定效应，研究发现国内经济因素和全球政策不确定性会抑制绿色经济增长，而气候政策不确定性则有助于促进绿色经济增长。研究结果还表明，绿色战略（主要包括市场机制、非市场机制和技术支持）的严格程度提高会推动绿色经济增长；同时，绿色政策在政策不确定性与绿色经济增长之间的关系中起到了调节和催化作用。此外，研究进一步证实绿色金融和绿色创新是推动绿色经济增长的重要积极因素。。研究方法：固定效应。
 
-## 7. The impact of the coupling coordination between digital finance and technological innovation on the low-carbon transition: Empirical evidence from China’s shipbuilding industry
+## 12. Research on the Impact of Science and Technology Finance on Intelligent Manufacturing - Evidence from Innovation Score System
 - 来源：semantic_scholar
-- 作者：Rui Liao, Xue-Yao Du, Yun-Lu Pan, Jun-Ying Liu, K. Pazouki
-- 期刊/来源：Energy Sources Part B Economics Planning and Policy
-- 发表日期：2026-12-17
+- 作者：Ting-Ting Xiao
+- 期刊/来源：Journal of Economics and Public Finance
+- 发表日期：2026-12-21
 - 引用数：0
-- 主题：Environmental Science, Economics
-- 链接：[DOI](https://doi.org/10.1080/15567249.2026.2770014) [链接](https://api.semanticscholar.org/CorpusID:298236968)
+- 主题：Economics, Engineering, Business
+- 链接：[DOI](https://doi.org/10.22158/jepf.v12n4p63) [链接](https://api.semanticscholar.org/CorpusID:298459984)
 
-**中文摘要（自动生成）**：【金融科技】本文利用来自中国15个主要造船省份（2011–2021年）的面板数据，采用超效率松弛度（SBM）模型和Malmquist-Luenberger（ML）指数来评估碳排放效率及其构成要素。基于互补资产视角，研究认为，仅靠技术创新可能不足以将技术进步转化为实际的环境绩效，除非有相应的金融条件来促进这些技术的应用、规模化和扩散。为此，本文运用“耦合协调度”指标来衡量数字金融与技术创新之间的资源-能力匹配程度，并通过双向固定效应模型分析其对低碳转型的影响。研究结果表明，造船行业的碳排放效率存在显著的时间和空间变化趋势：耦合协调度持续提升，并与低碳转型呈正相关；然而，环境监管对此过程具有负向调节作用。机制分析进一步表明，资本深化是数字金融与技术创新协同作用提升碳排放效率的重要途径。这些发现强调了金融与技术创新协同发展在支持重工业低碳转型中的关键作用。文章还探讨了相关政策建议，以促进区域发展的平衡性，并加强了对产业脱碳的金融支持。。研究方法：面板数据。
-
-## 8. The Age of Unrealized Uncertainty
-- 来源：nber
-- 作者：Francesco Bianchi, Sydney C. Ludvigson, Sai Ma, Zhi Quan (Bill) Shu
-- 期刊/来源：NBER Working Papers
-- 发表日期：
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](https://www.nber.org/papers/w36151#fromrss)
-
-**中文摘要（自动生成）**：【金融经济学】统计不确定性度量方法是通过预测误差的实际波动性来估算的，但这些方法无法反映决策者对不确定性的主观感知。相比之下，基于新闻的不确定性度量方法本质上反映了人类的感知方式。我们发现，自全球金融危机以来，基于新闻的不确定性度量方法与统计方法之间的差异日益明显：在实际不确定性较低的情况下，这些度量值仍然居高不下，且呈现出上升趋势，同时分布的右偏程度也有所增加。我们将这种差异称为“未实现不确定性”。为研究这一现象，我们构建并估算了一个关于决策者信念的模型，结果发现决策者对潜在负面事件的担忧程度正在不断加剧。我们还发现，未实现不确定性已经体现在股票市场的波动中。。
-
-## 9. Financial Resilience in Geopolitical Shocks: A historical analysis with special reference to India, 1929-2026
-- 来源：openalex
-- 作者：Hetal S. Solanki, Komal D. Mistry
-- 期刊/来源：International Journal of Research and Innovation in Social Science
-- 发表日期：2026-12-23
-- 引用数：0
-- 主题：Geopolitics, Financial crisis, Foreign-exchange reserves, Financial system, External debt
-- 链接：[DOI](https://doi.org/10.47772/ijriss.2026.101100850) [链接](https://openalex.org/W7252393556)
-
-**中文摘要（自动生成）**：【金融经济学】在21世纪，国际商品和服务几乎唾手可得，但这同时也带来了新的挑战。金融限制和地缘政治紧张局势会引发一系列连锁反应。金融危机很少是由单一的地缘政治或宏观经济事件直接导致的，而是通过预先存在的脆弱性因素来传导冲击的。这些危机的严重程度取决于国内和国际机构及经济体的应对措施。本文从四个方面分析了地缘政治和金融崩溃的影响：脆弱性、触发因素、传播过程以及应对机制。研究以1929年至2026年间发生的重大危机事件为实证对象，包括1929年的大萧条、1973-74年的石油危机、日本的资产价格暴跌、1997年的亚洲金融危机、2008年的全球金融危机、COVID-19疫情以及俄乌战争。针对亚洲地区，研究特别考察了2013年的印度“缩减恐慌”（Taper Tantrum）、2015-16年的中国金融动荡、COVID-19引发的市场冲击以及2026年的西亚地缘政治危机。研究数据来源于国际货币基金组织（IMF）、国际清算银行（BIS）、亚洲开发银行（ADB）、世界银行和印度储备银行（RBI）等机构发布的官方资料。
-
-在西亚地缘政治危机中，尽管面临汇率压力、外国机构投资者从股市撤资以及油价飙升等不利因素，...。
-
-## 10. Le référé-liberté à l’épreuve du visa du chef de juridiction
-- 来源：openalex
-- 作者：Etienne KIAMBILI LESAMBO
-- 期刊/来源：Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication
-- 发表日期：2026-12-23
-- 引用数：0
-- 主题：Political science, Humanities, Context (archaeology), Business, Welfare economics
-- 链接：[DOI](https://doi.org/10.48734/akofena.n022.vol.4.16.2026) [链接](https://openalex.org/W7252455861)
-
-**中文摘要（自动生成）**：【收入分配与福利】。论文标题：Le référé-liberté à l’épreuve du visa du chef de juridiction。摘要概述：该研究围绕「Political science、Humanities、Context (archaeology)」相关议题展开，属于收入分配与福利方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
-
-## 11. La territorialité fiscale en RDC face l’évolution du numérique
-- 来源：openalex
-- 作者：Maurice LIPEMBA MALILI
-- 期刊/来源：Akofena revue scientifique des Sciences du Langage Lettres Langues & de la Communication
-- 发表日期：2026-12-23
-- 引用数：0
-- 主题：Political science, Welfare economics, Economics, Humanities, Tax evasion
-- 链接：[DOI](https://doi.org/10.48734/akofena.n022.vol.4.24.2026) [链接](https://openalex.org/W7252572171)
-
-**中文摘要（自动生成）**：【收入分配与福利】。论文标题：La territorialité fiscale en RDC face l’évolution du numérique。摘要概述：该研究围绕「Political science、Welfare economics、Economics」相关议题展开，属于收入分配与福利方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。
-
-## 12. Recognizing Daily Activities for People with Disabilities Using On-device Large Language Models
-- 来源：openalex
-- 作者：Abdullah Alsaleh, Faisal Mohammed Nafie
-- 期刊/来源：Journal of Disability Research
-- 发表日期：2026-12-23
-- 引用数：0
-- 主题：Activities of daily living, Activity recognition, Computer science, Inference, Home automation
-- 链接：[DOI](https://doi.org/10.57197/jdr-2026-1117) [链接](https://openalex.org/W7252713859)
-
-**中文摘要（自动生成）**：【金融经济学】基于传感器的日常生活活动（ADLs）识别技术为老年人和残疾人提供了环境辅助生活支持。然而，基于云的大型语言模型（LLM）方法在将数据传输到外部时可能会泄露与活动相关的敏感信息。本研究探讨了在边缘硬件上使用本地托管的7-80亿参数LLM进行ADL识别的可行性，同时保护推理隐私并支持基于残疾特征的辅助自动化。在两个公开数据集UCI ADL和MARBLE上，使用单个工作站上的本地运行环境对三种开源模型Qwen2.5-7B、Mistral-7B和Llama3.1-8B进行了评估。UCI ADL测试结果显示，Qwen2.5-7B在Home A数据集上的加权F1分数为0.902，在Home B数据集上的加权F1分数为0.733，与GPT-3.5-turbo基线的差距在4个百分点以内。在测量过程中未观察到任何与推理相关的网络数据泄露行为。在MARBLE数据集上，最佳性能表现为最高的零样本加权F1分数0.704，而少量样本提示对模型性能的提升范围在+13.8到-13.8个百分点之间。研究还分析了能耗、与隐私相关的网络流量以及基于规则的辅助自动化功能。在相同的采样频率下，估计每天会有约27,000...。研究方法：大语言模型。
+**中文摘要（自动生成）**：【金融经济学】将制造业升级为智能化是建设制造业强国必须跨越的门槛，同时也是该行业在全球价值链中向上攀升的关键。企业面临着双重压力：一方面，设备改造规模庞大且回报周期较长，传统信贷机制缺乏合适的抵押物，导致外部融资渠道十分有限；另一方面，能够吸收新技术并据此优化生产流程的工程师人才短缺。创新积分制度为缓解这些制约因素提供了一种新的制度安排。本文以2016至2024年间在上海和深圳证券交易所上市的A股制造业企业为样本，将这一制度的逐步推广视为一个准自然实验，并采用分阶段差异分析法（DID）来评估其对制造业智能化水平的影响及其作用机制。研究结果表明，政策实施后试点城市的制造业智能化水平显著提升，这一结果在平行趋势检验、安慰剂检验、异质性效应诊断以及一系列稳健性检验中均得到了验证。机制分析揭示了该制度的作用路径：首先，通过将原本难以观测的创新能力转化为可验证的信用信号，该制度缩小了银行与企业之间的信息差距，降低了设备改造的融资难度；其次，通过将积分与地方人才政策相结合，该制度将研发和工程技术人才吸引到智能化水平较高的企业，弥补了制约设备改造的人力资本缺口。这些发现为制定更加精准的制造业技术融资政策提供...。研究方法：双重差分、自然实验、实验方法。
