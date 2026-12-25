@@ -1,153 +1,160 @@
-# 金融经济学每日文献速递（2026-12-24）
+# 金融经济学每日文献速递（2026-12-25）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、银行与信贷（2 篇）、国际贸易（1 篇）。方法上以固定效应、数值模拟为主。来源分布：OpenAlex（7 篇）、Semantic Scholar（4 篇）、SSRN（1 篇）。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、绿色金融与可持续发展（3 篇）、国际贸易（2 篇）。方法上以固定效应、回归分析为主。来源分布：arXiv（6 篇）、OpenAlex（3 篇）、Semantic Scholar（2 篇）。
 
-## 1. Identity and disciplinary gaps in professional football: evidence from refereeing decisions
+## 1. Broken IPOs
 - 来源：openalex
-- 作者：Desirè De Luca, Donato Ferrari, Pasquale Giacobbe, Andrea Mosca
-- 期刊/来源：Journal of Economic Studies
-- 发表日期：2026-12-24
+- 作者：Thomas Jason Boulton
+- 期刊/来源：Review of Corporate Finance
+- 发表日期：2026-12-25
 - 引用数：0
-- 主题：League, Sanctions, Football, Identity (music), Race (biology)
-- 链接：[DOI](https://doi.org/10.1108/jes-05-2026-0488) [链接](https://openalex.org/W7155355174)
+- 主题：Initial public offering, Bankruptcy, Business, Monetary economics, Stock market
+- 链接：[DOI](https://doi.org/10.1108/rcf-09-2026-0117) [链接](https://openalex.org/W4416286158)
 
-**中文摘要（自动生成）**：【金融经济学】**研究目的**  
-我们探讨在欧洲足球协会（UEFA）举办的比赛中，黑人与非黑人球员收到黄牌和红牌的概率是否存在差异，以及这种差异是否受到某些情境因素的影响。  
+**中文摘要（自动生成）**：【公司金融】**研究目的**  
+本研究旨在探讨“失败”的首次公开募股（IPO）的普遍性、决定因素及其后续表现。所谓“失败”的IPO，是指在二级市场上交易价格低于发行价格的IPO。通过分析1990年至2022年间美国的IPO数据，本研究量化了IPO失败的发生频率，并研究了与公司特征、发行特征和市场环境相关的因素。此外，还评估了这些失败IPO对发行公司和投资者的长期影响。
 
 **研究设计/方法**  
-我们收集了来自UEFA比赛的92,022条球员比赛记录数据，构建了包含每场比赛固定效应的线性概率模型，以比较同一场比赛中黑人与非黑人队友的表现。  
+本研究分析了1990年至2022年间发行的6,202只美国IPO的完整样本。在首个交易日收盘时以及二级市场交易一个月后，分别从绝对价格（相对于发行价格）和相对价格（与整体市场相比）两个角度对IPO进行分类。多元分析方法用于探讨公司特征、发行特征和市场环境如何影响IPO失败的可能性。同时，研究还分析了失败IPO与长期结果（如投资者关注度、外部融资渠道、股票退市、股价表现、空头持仓以及IPO活动的时间变化）之间的关联。
 
 **研究结果**  
-在主要模型中，黑人与非黑人球员收到黄牌的概率差异为0.83个百分点，收到红牌的概率差异为0.18个百分点。黑人球员犯规次数更多，同时也被犯规的次数也更多，但净犯规次数（即自身犯规次数与对方犯规次数的差值）则无明显差异。在出生国在7至14岁期间发生过内战的球员中，他们收到黄牌的概率差异更为显著；而红牌方面的差异则不那么明显。此外，我们未发现比赛场地（主场或客场）对这一概率差异有显著影响。  
+近六分之一的IPO在首个交易日收盘时价格低于发行价格，近三分之一的IPO在交易一个月后价格仍低于发行价格，平均价格跌幅分别为8.7%和15.0%。IPO失败的...。
 
-**研究创新性与价值**  
-本研究揭示了不同群体在受到处罚方面的差异，并分析了这些差异的多样性（即不同群体之间处罚情况的异质性）。。研究方法：固定效应。
-
-## 2. LEGAL REGULATION OF WITHDRAWAL FROM A CONSENSUAL LOAN AGREEMENT
+## 2. LINKING SUSTAINABILITY PERFORMANCE TO STOCK RESILIENCE DURING AND AFTER COVID-19 CRISIS: EVIDENCE FROM SOUTHEAST ASIA
 - 来源：openalex
-- 作者：Aleksey D. Svetlichny
-- 期刊/来源：Justice of the peace
-- 发表日期：2026-12-24
+- 作者：Khalilul Rahman, Retnosari Retnosari, Sanda Patrisia Komalasari, Muhammad Wafiq
+- 期刊/来源：Jurnal Akuntansi dan Keuangan Indonesia
+- 发表日期：2026-12-25
 - 引用数：0
-- 主题：Loan, Legislator, Law, Law and economics, Business
-- 链接：[DOI](https://doi.org/10.18572/2072-4152-2026-12-34-37) [链接](https://openalex.org/W7225099739)
+- 主题：Sustainability, Stock (firearms), Emerging markets, Business, Profitability index
+- 链接：[DOI](https://doi.org/10.7454/jaki.v23i2.2176) [链接](https://openalex.org/W7214594083)
 
-**中文摘要（自动生成）**：【银行与信贷】本文分析了民法典中关于贷款协议的条款。作者重点探讨了当事人退出自愿达成的贷款协议时所产生的法律关系问题，并指出了立法者存在的某些不准确之处，这些不准确之处可能导致法院在解决此类纠纷时遇到困难。为了解决所提出的问题，作者研究了现行的民法典、相关学术文献以及司法实践。。
+**中文摘要（自动生成）**：【绿色金融与可持续发展】**背景**：COVID-19大流行严重扰乱了市场。虽然通过ESG（环境、社会和治理）评分衡量的可持续性表现理论上能够抵御市场冲击，但在可持续性框架尚不完善的新兴市场中，其实际效果仍缺乏深入研究。  
 
-## 3. Signature-style
+**方法**：我们分析了来自279家东南亚非金融企业的1,395个观测数据（2020–2024年），采用OLS（普通最小二乘法）、滞后效应模型和固定效应模型，比较了可持续性表现对股票韧性的影响，分别考察了2020–2022年疫情期间和疫情后的2023–2024年两个阶段。  
+
+**研究结果**：可持续性表现（ESG评分）在疫情期间显著提升了股票的韧性；然而，这种保护效应在疫情过后逐渐减弱。数据显示，危机过后整体股票韧性出现了统计学上的显著提升，因为投资者将关注点重新转向了盈利能力、杠杆率等传统财务基本面。  
+
+**结论**：可持续性表现具有“情境性危机保险”功能——在系统性不确定性较高的时期，其风险缓解作用尤为显著；但在市场稳定时，这种作用会减弱。  
+
+**本文的创新之处**：与以往针对发达经济体的单阶段研究不同，本研究提供了纵向证据，揭示了东南亚早期ESG发展阶段中可持续...。研究方法：固定效应。
+
+## 3. When Trade Replaces Foreign Policy: The EU Gas Ban and the Boundaries of EU External Action
 - 来源：ssrn
-- 作者：Danny Friedmann
+- 作者：Lukas A. Schaupp, Viktor Szép
 - 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-21
+- 发表日期：2026-12-23
 - 引用数：0
-- 主题：Copying, Value (mathematics), Generative grammar, Appropriation, Argument (complex analysis)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.6454198) [链接](https://openalex.org/W7153492770)
+- 主题：Action (physics), International trade, Diversification (marketing strategy), Economics, Law and economics
+- 链接：[DOI](https://doi.org/10.2139/ssrn.6457698) [链接](https://openalex.org/W7153313623)
 
-**中文摘要（自动生成）**：【金融经济学】当生成式人工智能系统允许用户输入知名艺术家的名字，并能立即生成具有该艺术家独特风格的图像时，这些输出作品可能在市场上替代人类的原创作品。其危害并不在于复制任何单一件作品，而在于系统性地复制了能够识别艺术家创作风格的关键元素。现有的版权法规难以应对这一现象，因为它们主要关注作品本身的相似性，而非导致这种大规模风格替代的源头行为。本文提出了“替代风格”（surrogate-style）这一概念来描述这一动态过程。
+**中文摘要（自动生成）**：【国际贸易】《里斯本条约》实施后，欧盟对外行动的发展加剧了那些追求共同目标的政策领域之间的重叠现象，而这些政策领域仍受各自不同的法律制度和程序的约束。本文通过《欧盟第2026/261号法规》（关于逐步停止从俄罗斯进口天然气的规定）来探讨这一发展趋势。与此前根据《共同安全政策》（CFSP）和《欧盟运行条约》（TFEU）第215条实施的针对俄罗斯的能源相关限制措施不同，此次天然气禁令的依据是《欧盟运行条约》的第207条和第194(2)条。文章指出，尽管该禁令包含了多元化供应安全和相关内容，但其核心仍是对特定国家的进口禁令，从功能上看，它更接近于一种限制性措施而非贸易工具。研究认为，这一天然气禁令是《共同安全政策》与非《共同安全政策》体系之间矛盾最为突出的例证，并进一步指出，它可能成为检验《里斯本条约》后欧盟对外行动架构是否能够维护《共同安全政策》与非《共同安全政策》体系之间宪法界限的关键因素。。
 
-艺术家的标志性风格是一种经过时间沉淀、个人创作与社会认可而形成的、具有持久性的表达特征。相比之下，生成式人工智能系统产生的则是“替代风格”：它们通过算法模拟出艺术家的表达特征，但并未经历与人类创作相关的个人发展或规范过程。因此，“替代风格”并非人类创作者之间的竞争性模仿行为，而是一种在规避人类创作条件的情况下，对他人创作成果的盗用行为。
+## 4. Collective Dynamics and Transitions of Market States in Eigen-Entropy Space
+- 来源：arxiv
+- 作者：Abbinav Sankar Kailasam, Priyanshu Raj, Khushboo Srivastava, Hirdesh K. Pharasi, Anirban Chakraborti
+- 期刊/来源：arXiv
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41379v1)
 
-本文摒弃了将人工智能训练视为非消耗性或中立行为的观点，而是将基于受版权保护作品的训练视为一种具有法律意义的行为——尤其是当这种训练行为本质上属于对原创内容的提取而非分析时。文章评估了现有的版权法规框架（包括合并权、精神权利、“外观与感觉...。研究方法：数值模拟。
+**中文摘要（自动生成）**：【金融经济学】股票指数的上涨可能会掩盖个股间运动相关性的变化。我们研究了在2001年至2026年11月期间，347只标准普尔500指数成分股在市场下跌前、下跌中及下跌后的同步性演变情况。对于每月和每季度的数据窗口，我们使用三态高斯混合模型来描述收益率及其相关性的十二个主要特征的主成分。这些状态分布在特征熵相空间的不同区域，主要按照平均相关性进行排序。大多数状态转换发生在相邻状态之间。在探索性比较中，仅基于平均相关性进行建模的模型能够再现极端状态之间直接转换的罕见性，并呈现出类似的月度持续性特征。在危机前的市场上涨阶段，最同步的状态较为少见。所有被事后识别的危机事件在月度尺度上都达到了这种最同步的状态，但这种状态仅出现在285个危机窗口中的102个里。在基于十二个特征的分类体系中，每次市场复苏最终都会结束在最不同步的状态。此外，与人工智能相关的股票组合在市场整体同步性较低时也表现出较强的同步性。这些现象为集体行为在市场不同条件下的演变提供了粗粒度的描述。。研究方法：主成分分析。
 
-## 4. Innovation, entrepreneurial finance, and business performance in Indonesian family-owned SMEs
+## 5. A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints
+- 来源：arxiv
+- 作者：Stanisław Kaźmierowski, Grzegorz Kwacz, Georgios Papasotiropoulos, Piotr Skowron
+- 期刊/来源：arXiv
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41297v1)
+
+**中文摘要（自动生成）**：【金融经济学】我们研究了选举中的比例性问题。在这种选举中，选民会对候选人进行排序（可能存在平局情况），而最终选出的候选人组合必须满足特定的可行性约束条件。这些约束规定了哪些候选人组合是有效的结果。它们可以对不同类别中被选中的候选人数量设定上下限，或者禁止或要求同时选择某些特定的候选人。该框架还适用于具有独立资金池的参与式预算编制以及其他许多集体决策问题。
+
+我们提出了一种名为“基于时间自适应贡献的采购规则”（PACT，Purchasing with Adaptive Contributions over Time）的新方法，这是首个在任意可行性约束条件下，仅通过多项式级别的算术运算以及一次对可扩展性进行验证的“查询操作”，就能满足“强联盟包容比例性”（Inclusion Proportionality for Solid Coalitions，IPSC）要求的规则。对于候选人排序信息较弱的委员会选举，PACT也是首个能够在多项式时间内同时满足IPSC和委员会单调性（committee monotonicity）要求的规则。在赞成票选举中，该规则与Phragmén提出的顺序决策规则相同，因此也成...。
+
+## 6. The Role of Human Development and Green Finance on Healthcare Coverage Amidst High Pollution in Sub Sahara Africa
 - 来源：semantic_scholar
-- 作者：Stanislaus Adnanto Mastan, Wirawan Endro Dwi Radianto
-- 期刊/来源：Journal of Innovation in Business and Economics
-- 发表日期：2026-12-19
+- 作者：A. Deka, Annette Siakamba, G. Manyeruke, H. Ozdeser
+- 期刊/来源：Ecological Economics and Management
+- 发表日期：2026-12-22
 - 引用数：0
-- 主题：Business, Economics
-- 链接：[DOI](https://doi.org/10.22219/jibe.v10i02.42821) [链接](https://api.semanticscholar.org/CorpusID:298464674)
+- 主题：Economics, Environmental Science, Medicine
+- 链接：[DOI](https://doi.org/10.53941/eem.2026.100020) [链接](https://api.semanticscholar.org/CorpusID:298567591)
 
-**中文摘要（自动生成）**：【金融经济学】本研究探讨了创新、创业融资与印度尼西亚家族所有制中小企业（SMEs）经营绩效之间的关系，特别关注创业融资的中介作用。研究通过2023年采用目的性抽样方法收集的309家家族所有制中小企业的调查数据，构建并估计了一个偏最小二乘结构方程模型（PLS-SEM）。结构方程的估计结果表明：创新与经营绩效（β = 0.598）和创业融资（β = 0.522）均呈正相关；同时，创业融资也与经营绩效（β = 0.217）呈正相关。创新通过创业融资对经营绩效的间接影响为0.113，因此创新对经营绩效的总影响为0.711。研究结果表明，创业融资是创新影响经营绩效的一个关键渠道。该研究将基于资源的创新能力视角与将这些能力转化为企业实际绩效的融资渠道联系起来，从而丰富了相关理论。。研究方法：调查数据。
+**中文摘要（自动生成）**：【绿色金融与可持续发展】联合国提出的“可持续发展目标3”致力于提升全球各经济体的健康水平与福祉。健康与福祉无疑是人类发展最重要的维度。本研究旨在利用2000年至2023年的年度数据，探讨撒哈拉以南非洲国家实现全民健康覆盖（Universal Health Coverage, UHC）的结构性决定因素。分析方法包括“矩分位数回归法”（Moment Quantile Regression）、“两阶段最小二乘法”（Two-Stage Least Squares）以及“面板相关标准误差估计法”（Panel Correlated Standard Errors），并在双向固定效应模型框架下进行数据分析。研究结果表明，人类发展水平和卫生支出对全民健康覆盖的各个层面都具有重要推动作用，尤其是在医疗卫生覆盖率较低的国家中影响尤为显著。然而，生态足迹、清洁燃料与技术的可获得性以及金融发展对医疗卫生覆盖率具有负面影响；相比之下，绿色金融的影响则较为中性。本研究的新颖之处在于它关注了全民健康覆盖各分位数的分布差异，并在控制了共同时期的冲击因素及未观察到的国家特征后，发现这些差异发生了变化，这一处理方式有效消除了潜在的横截面混...。研究方法：两阶段最小二乘、固定效应、横截面分析、回归分析。
 
-## 5. The Role of Bank and Non-Bank Finance in Enhancing MSMEs' Export Contribution Towards Sustainable Economic Development
+## 7. Green Climate Fund in Global Climate Finance
 - 来源：semantic_scholar
-- 作者：Md. Motahar Hossain, Khayrul Alam, Md. Monowar Uddin Talukdar, Sheikh Md Faysal, Md Tanvir Rahman Khan
-- 期刊/来源：Journal of global economics, management & business research
-- 发表日期：2026-12-19
+- 作者：Seetha Ram Vedantam, Gangadhara Rama Rao Sakha
+- 期刊/来源：Journal of Economics, Law and Society
+- 发表日期：2026-12-22
 - 引用数：0
-- 主题：Economics, Business
-- 链接：[DOI](https://doi.org/10.56557/jgembr/2026/v18i311566) [链接](https://api.semanticscholar.org/CorpusID:298483902)
+- 主题：Environmental Science, Economics
+- 链接：[DOI](https://doi.org/10.70009/jels.2026.3.2.7) [链接](https://api.semanticscholar.org/CorpusID:298552525)
 
-**中文摘要（自动生成）**：【银行与信贷】获得机构融资是微型、小型和中型企业（MSMEs）发展及参与出口的重要因素。本研究在可持续经济发展的背景下，探讨了孟加拉国银行融资、非银行融资与MSME出口额之间的关系。研究采用了描述性及相关性研究方法，使用了2012–2021年十个财政年度的二手年度数据。通过皮尔逊相关系数分析和多元回归分析来考察机构融资与MSME出口额之间的关联。回归模型在统计上具有显著性（F = 26.048，p = 0.001），决定系数为0.882，调整后的决定系数为0.848。研究发现，出口额与非银行融资（r = 0.784）以及出口额与银行融资（r = 0.567）之间存在正相关关系。在多元回归模型中，非银行融资的系数为正（B = 7.649），而银行融资的系数为负（B = −1.738）。由于各融资变量之间的高度相关性（r = 0.943），在解读它们与出口的单独关联时需谨慎。研究结果表明，机构融资与孟加拉国MSME的出口表现存在关联。改善MSME获得合适且负担得起的金融服务的渠道可能有助于促进出口导向型企业的成长。然而，需要通过更广泛的数据集进行进一步研究，以明确不同融资机制的独立贡献。各预测变量...。研究方法：回归分析。
+**中文摘要（自动生成）**：【绿色金融与可持续发展】绿色气候基金（GCF）是全球最大的专门用于支持发展中国家气候行动的多边融资机构，在后巴黎气候融资框架中发挥着核心作用。然而，目前尚缺乏一个统一的、透明的框架来系统梳理和整合相关研究成果。本研究旨在梳理GCF相关研究的知识体系，总结各研究的重点内容，分析其中的主题、主要贡献者、研究空白以及未来的研究方向。通过Scopus数据库（截至2026年12月1日）的检索，共找到308篇相关文献，其中100篇为期刊文章；经过PRISMA 2020相关性筛选后，最终保留了62篇研究文献，并对其中45篇进行了全文分析。研究结合了Biblioshiny/Bibliometrix R和VOSviewer工具进行文献分析，并通过编码方法对研究内容进行了主题归纳。共现关键词、文献间的关联关系及引用情况表明，关于GCF的气候融资机制与治理机制已形成了较为完整的知识体系。2011年至2026年间，相关研究发表在39种期刊上。这些研究主要围绕五个主题展开：公平性与受援国获取资金的能力（19篇）、资金动员机制（14篇）、治理结构（13篇）、转型变革与实际成效（8篇）以及多边合作框架（8篇）。不过，很少有研究对项目...。
 
-## 6. Artificial intelligence in colorectal cancer screening: Enhancing diagnostic modalities and predicting patient adherence
+## 8. Assessing the Compatibility of Indonesian Export Products with African Markets: an RCA, IDI, and TCI Approach
 - 来源：openalex
-- 作者：Spyridon Lainas, Alexandros Leroutsos, Eirini Krikelli, Ardian-Andreas Spyrou, Γεώργιος Μεταξάς
-- 期刊/来源：World Journal of Clinical Oncology
+- 作者：Meilina Sukmarini, Hesri Mintawati, Sitty Hikmawatty, M. Luthfi Abdul Ajiz
+- 期刊/来源：Vifada Management And Social Sciences
+- 发表日期：2026-12-25
+- 引用数：0
+- 主题：Revealed comparative advantage, Complementarity (molecular biology), Indonesian, International trade, Economics
+- 链接：[DOI](https://doi.org/10.70184/8q6eem70) [链接](https://openalex.org/W7225873211)
+
+**中文摘要（自动生成）**：【国际贸易】**目的**：本研究采用产品-市场适配性方法，分析印度尼西亚出口产品与非洲市场需求的匹配程度。通过考察比较优势、进口需求的相关性以及贸易互补性，识别潜在的出口机会。
+
+**研究方法**：本研究基于2024–2025年的国际贸易数据，采用描述性定量分析方法，数据涵盖六位数的协调制度（HS6）分类。研究对象包括北非、西非、中非、东非和南非五个地区的54个非洲国家。分析过程中运用了显性比较优势（RCA）、进口需求指数（IDI）和贸易互补性指数（TCI），并从多维度角度对这些指标进行解读。
+
+**结果与讨论**：棕榈油（HS151190）、未烘焙咖啡（HS090111）和铁镍（HS720260）的出口量分别增长了23.09%、54.02%和16.52%；铜矿（HS260300）、其他煤炭（HS270119）和乘用车轮胎（HS401110）的出口量则分别下降了38.61%、18.03%和8.11%。2024年南非洲的TCI值最高（24.80），2025年北非洲的TCI值最高（25.32）。在产品匹配度方面，乘用车轮胎（54.30）、咖啡（19.23）和棕榈油（17.65）的得分最高。这些结...。
+
+## 9. Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds
+- 来源：arxiv
+- 作者：Sonya Lakhani, Jared N. Lakhani
+- 期刊/来源：arXiv
 - 发表日期：2026-12-24
 - 引用数：0
-- 主题：Medicine, Colorectal cancer, Modalities, Colonoscopy, Treatment modality
-- 链接：[DOI](https://doi.org/10.5306/wjco.127309) [链接](https://openalex.org/W7251852593)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41277v1)
 
-**中文摘要（自动生成）**：【金融经济学】结直肠癌（CRC）是全球第三大常见恶性肿瘤，同时也是第二大致命癌症。由于其发病率持续上升，且在出现症状的晚期阶段诊断时预后较差，因此仍是一个重大的全球健康挑战。筛查项目通过检测癌前息肉和早期肿瘤显著提高了患者的生存率。然而，全球范围内的公众参与度仍然不尽如人意。传统的侵入性筛查方法存在患者不适和系统容量限制等显著问题，而非侵入性方法则常常面临灵敏度不足或患者长期依从性差的问题。本文综述了人工智能（AI）在结直肠癌筛查全流程中的临床应用，重点关注诊断方法（结肠镜检查、粪便和血液检测、计算机断层扫描结肠成像、组织病理学检查）的优化、筛查对象的危险分层以及患者依从性的预测。我们对近期医学文献进行了全面分析，重点关注在临床筛查环境中评估的先进AI辅助技术，评估内容涵盖了随机对照试验和多中心前瞻性研究，这些研究涉及内镜检查、粪便/血液检测、放射学检查以及组织病理学筛查领域的深度学习架构和机器学习（ML）模型。AI应用已取得显著进展，在解决结直肠癌筛查的核心问题方面展现出巨大潜力：在内镜检查中，实时计算机辅助检测系统有效降低了操作者的依赖性，减少了腺瘤的漏诊率并提高了诊断效率；在非侵入性筛查...。研究方法：机器学习、深度学习、随机实验、优化方法。
+**中文摘要（自动生成）**：【资产定价】基金的过往回报能否帮助识别出其他持有类似资产的基金？我们研究了来自34个基金家族的326个美国共同基金投资组合。我们采用了一种“部分成员关系（Partial Membership, PM）”模型，根据基金的月度回报数据来估计其潜在资产配置特征，并用每个基金在这些特征上的权重来表示其所属类别。我们通过比较各基金在权重上的重叠程度来对候选基金进行排序，并将排序结果与后续披露的资产配置情况进行验证。对于在构建模型时未被纳入分析的基金家族，该模型在规模和行业资产配置重叠度方面的排序准确率达到了68.4%至71.4%；而仅使用长期投资策略（Sharpe风格权重）进行排序时，这一准确率仅为63.7%至66.0%。在基于回报的评估指标中，该模型在个股层面也能提供最准确的排序结果；排名最不相似的基金在后续资产配置上的重叠度最低。将基于PM的相似性指标与其他五种传统的基于回报的评估指标结合进行线性回归分析后，所有三个未被纳入分析的季度中，两种重叠度指标的均方根误差均有所降低。研究结果表明，在基金的历史回报数据可用但资产配置信息无法直接比较的情况下，可以使用PM模型来对基金进行评估。。研究方法：回归分析。
 
-## 7. The Tourist Tax as an Instrument of Municipal Fiscal Policy: Constitutional-Legal Limits and the Practice of the City of St. Petersburg
-- 来源：openalex
-- 作者：Anastasia I. Obraztsova
-- 期刊/来源：Constitutional and municipal law
+## 10. Thermodynamics of Asset Allocation
+- 来源：arxiv
+- 作者：Revant Nayar, Ravindra Koneru
+- 期刊/来源：arXiv
 - 发表日期：2026-12-24
 - 引用数：0
-- 主题：Tourism, Discretion, Constitution, Economics, Independence (probability theory)
-- 链接：[DOI](https://doi.org/10.18572/1812-3767-2026-12-41-44) [链接](https://openalex.org/W7252387508)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41262v1)
 
-**中文摘要（自动生成）**：【金融经济学】本文探讨了2024年7月12日第176-FZ号联邦法律所规定的旅游税的宪法与法律性质，该税收被归类为地方税。文章分析了俄罗斯联邦宪法中关于地方自治独立性的原则（宪法第130条、第132条）与联邦政府对地方政府自主权限制之间的关系，并以圣彼得堡为例研究了税率差异化的实践及其中存在的宪法风险。同时，本文还对比分析了意大利、德国和荷兰的旅游税制度。作者认为，有必要确保税收资金得到合理使用，并明确地方政府自主权的边界。。
+**中文摘要（自动生成）**：【金融经济学】我们超越了传统的均值-方差优化方法，构建了一个基于热力学原理的投资组合配置框架。该框架引入了两个不同的“温度”概念：一个是与经济政策不确定性相关的配置温度，用于控制投资组合的多样化程度；另一个是与金融压力相关的回报温度，用于衡量投资回报的高阶矩（如方差、偏度等）所带来的风险。这两个“温度”使得投资组合配置能够分别应对预测不确定性以及回报分布的厚尾特性。这一框架已应用于财富配置等领域。。研究方法：优化方法。
 
-## 8. The Value Sovereignty of the Individual in the Context of Algorithmic Governance: Toward a Formulation of the Problem
-- 来源：openalex
-- 作者：E. L. Sidorenko
-- 期刊/来源：Constitutional and municipal law
+## 11. Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch
+- 来源：arxiv
+- 作者：Serik Iskakov
+- 期刊/来源：arXiv
 - 发表日期：2026-12-24
 - 引用数：0
-- 主题：Impossibility, Sovereignty, Transparency (behavior), Law and economics, Value (mathematics)
-- 链接：[DOI](https://doi.org/10.18572/1812-3767-2026-12-13-17) [链接](https://openalex.org/W7252478772)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41248v1)
 
-**中文摘要（自动生成）**：【金融经济学】本文探讨了在算法直接或间接影响个人信仰、选择和身份的背景下，如何从宪法角度理解数字人权的问题。其目的在于将个人价值主权确立为数字环境中宪法保护的实质性标准。通过比较分析和形式法律方法，本文研究了欧盟的风险评估机制、数字权利宪章、哈萨克斯坦和吉尔吉斯斯坦的数字法规，以及俄罗斯关于推荐系统的相关法规。研究结果表明，程序透明度和形式上的同意机制在防范算法操纵方面存在不足。文章将个人价值主权与传统的宪法主权概念区分开来，提出了衡量算法不当影响的三个关键指标（信息隐藏、漏洞利用、用户无法选择退出），并提出了适合纳入现有法律体系的核心法律保障措施。。
+**中文摘要（自动生成）**：【金融经济学】夜间灯光的卫星图像被广泛用于衡量区域经济活动。自2012年以来，NASA的Black Marble产品一直是经过校准的夜间灯光数据的主要来源，这些数据最初来自Suomi NPP卫星上的VIIRS仪器，而该仪器的数据传输已于2026年11月结束；目前该数据系列由NOAA-20卫星继续提供。本文比较了2018至2025年间这两颗卫星在六个国家（哈萨克斯坦、乌兹别克斯坦、意大利、埃及、越南和肯尼亚）的185个一级区域内的年度夜间灯光图像。这些地区在纬度、气候、天然气燃烧情况以及照明水平等方面存在差异。研究发现，在所有这些区域中，两颗卫星的数据都存在差异：除天然气燃烧现象外，2018至2020年与2023至2025年间，NOAA-20卫星记录的夜间灯光强度相对于Suomi NPP卫星的数据下降了7%至17%；在同一区域内，每年灯光强度的差异范围为1.6%至5.1%；并且在185个区域中有183个区域的NOAA-20数据读数低于Suomi NPP的数据。这种差异现象从赤道一直延伸到北纬55度，无论是否存在积雪情况。2018年被照亮的像素在后续年份中亮度变化范围为6%至10%，尤其是在灯光较...。研究方法：模型校准。
 
-## 9. Regime Shift as a Structural Deformation of the Mechanism of Restriction of Constitutional Rights
-- 来源：openalex
-- 作者：Константин Геннадьевич Балашов, Elena A. Larina, Ivan Yu. Bystrov
-- 期刊/来源：Constitutional and municipal law
+## 12. Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts
+- 来源：arxiv
+- 作者：Raymond Duch, Laurenz Guenther, Raymond Low
+- 期刊/来源：arXiv
 - 发表日期：2026-12-24
 - 引用数：0
-- 主题：Legislation, Statutory law, Proportionality (law), Law and economics, Law
-- 链接：[DOI](https://doi.org/10.18572/1812-3767-2026-12-30-33) [链接](https://openalex.org/W7252484549)
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41197v1)
 
-**中文摘要（自动生成）**：【金融经济学】本文基于对安全相关立法、特殊法律制度及执法搜查活动的分析，以及俄罗斯联邦宪法法院的司法判例，探讨了“制度漂移”现象。所谓“制度漂移”，是指在程序保障机制弱化的情况下，普通法律体系内被采取的强制措施强度反而增强的结构性变化。文章指出了这种变化的主要法律机制及其所带来的风险，并提出了一套应对措施，包括将比例原则纳入法律条文、对限制措施的强度进行分级管理、评估这些措施的累积影响、依据辅助性原则明确各机构的职权范围，以及加强相应的补偿机制。。
-
-## 10. A Retrospective Analysis of the Legal Regulation of the Protection of Regional Brands in Russia
-- 来源：openalex
-- 作者：Gennady G. Nebratenko, Болгов Николай Васильевич, Valeriy Aleksandrovich Zhabskiy
-- 期刊/来源：Public international and private international law
-- 发表日期：2026-12-24
-- 引用数：0
-- 主题：Trademark, Periodization, Reputation, Complementarity (molecular biology), Product (mathematics)
-- 链接：[DOI](https://doi.org/10.18572/1812-3910-2026-4-14-17) [链接](https://openalex.org/W7252538388)
-
-**中文摘要（自动生成）**：【国际贸易】该学术论文探讨了俄罗斯地区品牌保护的历史及其与专有权领域国际标准之间的关系。作者运用形式法律学、历史法学、比较法学以及制度结构分析等方法，对品牌保护资格条件的变化、权利获取程序以及各国在保护品牌方面的实践进行了分期研究。他们论证了品牌地理标志与产品产地名称在法律规范上的互补性。研究结果明确了产品制造商的实际声誉、对其产品进行标识的法律制度，以及制造商所享有的专有权之间的区别。最后，论文提出了一种创新的方法，用于验证商标与产品生产地之间的声誉关联。。
-
-## 11. Sustainable economic growth in OECD economies: the significance role of policy uncertainties, green finance, green innovations and green policies
-- 来源：semantic_scholar
-- 作者：Seyed Alireza Athari
-- 期刊/来源：Economics and Business Letters
-- 发表日期：2026-12-20
-- 引用数：0
-- 主题：Economics, Environmental Science
-- 链接：[DOI](https://doi.org/10.17811/ebl.15.4.2026.331-343) [链接](https://api.semanticscholar.org/CorpusID:298462238)
-
-**中文摘要（自动生成）**：【绿色金融与可持续发展】本研究考察了政策不确定性、绿色政策、绿色金融以及绿色创新对1996年至2023年间16个经济合作与发展组织（OECD）国家绿色经济增长（Green Economic Growth, GEG）的影响。通过采用基于矩量分位数分析（Moment-Based Quantile Regression, MMQR）的方法并加入固定效应，研究发现国内经济因素和全球政策不确定性会抑制绿色经济增长，而气候政策不确定性则有助于促进绿色经济增长。研究结果还表明，绿色战略（主要包括市场机制、非市场机制和技术支持）的严格程度提高会推动绿色经济增长；同时，绿色政策在政策不确定性与绿色经济增长之间的关系中起到了调节和催化作用。此外，研究进一步证实绿色金融和绿色创新是推动绿色经济增长的重要积极因素。。研究方法：固定效应。
-
-## 12. Research on the Impact of Science and Technology Finance on Intelligent Manufacturing - Evidence from Innovation Score System
-- 来源：semantic_scholar
-- 作者：Ting-Ting Xiao
-- 期刊/来源：Journal of Economics and Public Finance
-- 发表日期：2026-12-21
-- 引用数：0
-- 主题：Economics, Engineering, Business
-- 链接：[DOI](https://doi.org/10.22158/jepf.v12n4p63) [链接](https://api.semanticscholar.org/CorpusID:298459984)
-
-**中文摘要（自动生成）**：【金融经济学】将制造业升级为智能化是建设制造业强国必须跨越的门槛，同时也是该行业在全球价值链中向上攀升的关键。企业面临着双重压力：一方面，设备改造规模庞大且回报周期较长，传统信贷机制缺乏合适的抵押物，导致外部融资渠道十分有限；另一方面，能够吸收新技术并据此优化生产流程的工程师人才短缺。创新积分制度为缓解这些制约因素提供了一种新的制度安排。本文以2016至2024年间在上海和深圳证券交易所上市的A股制造业企业为样本，将这一制度的逐步推广视为一个准自然实验，并采用分阶段差异分析法（DID）来评估其对制造业智能化水平的影响及其作用机制。研究结果表明，政策实施后试点城市的制造业智能化水平显著提升，这一结果在平行趋势检验、安慰剂检验、异质性效应诊断以及一系列稳健性检验中均得到了验证。机制分析揭示了该制度的作用路径：首先，通过将原本难以观测的创新能力转化为可验证的信用信号，该制度缩小了银行与企业之间的信息差距，降低了设备改造的融资难度；其次，通过将积分与地方人才政策相结合，该制度将研发和工程技术人才吸引到智能化水平较高的企业，弥补了制约设备改造的人力资本缺口。这些发现为制定更加精准的制造业技术融资政策提供...。研究方法：双重差分、自然实验、实验方法。
+**中文摘要（自动生成）**：【金融经济学】政客是否与其所代表的民众持有相同的观点，是研究“代表性”这一政治现象的核心问题。然而，目前很少有研究能够同时从政客和选民的角度来衡量这一观点。我们为每位政客和选民构建了一个“数字孪生体”（即基于他们公开言论训练而成的语言模型），并使用同一套评估工具来衡量他们的政策立场，同时将这些评估结果与他们在实际投票中的行为进行对比。瑞士的公民投票制度为此提供了便利：议员们会在选民正式投票前数月就各项提案进行预先记录的投票。对于瑞士国民议会的146名议员（他们的投票记录被单独保存），这些模型正确预测了他们在1371项提案中的83%和86%的投票结果，准确率比预先设定的基准高出12%至15个百分点。而对于654名普通选民（他们的选票是保密的），模型预测的结果会根据选民的实际投票情况进行调整，并在三次全国性投票前一天作为预测结果公布。然而，这两个模型在所有问题上的预测都与最终官方结果存在5%至8%的偏差，而已发布的民意调查的预测偏差仅为2%至4%。在投票之前，这些模型预测的结果显示，那些在议会与选民意见之间存在最大分歧的提案最有可能获得通过。。
