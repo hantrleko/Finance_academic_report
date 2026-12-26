@@ -1,160 +1,158 @@
-# 金融经济学每日文献速递（2026-12-25）
+# 金融经济学每日文献速递（2026-12-26）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、绿色金融与可持续发展（3 篇）、国际贸易（2 篇）。方法上以固定效应、回归分析为主。来源分布：arXiv（6 篇）、OpenAlex（3 篇）、Semantic Scholar（2 篇）。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、公司金融（1 篇）、金融科技（1 篇）。方法上以回归分析、调查数据为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 1 篇命中顶级期刊白名单。
 
-## 1. Broken IPOs
+## 1. Regulatory Asymmetry in AI Governance: Exploratory Evidence from Indonesian Higher Education
 - 来源：openalex
-- 作者：Thomas Jason Boulton
-- 期刊/来源：Review of Corporate Finance
-- 发表日期：2026-12-25
+- 作者：Novi Winarti, Uly Sophia, Ardi Putra, Afrizal, Nikodemus Niko
+- 期刊/来源：Jurnal Tapis: Jurnal Teropong Aspirasi Politik Islam
+- 发表日期：2026-12-26
 - 引用数：0
-- 主题：Initial public offering, Bankruptcy, Business, Monetary economics, Stock market
-- 链接：[DOI](https://doi.org/10.1108/rcf-09-2026-0117) [链接](https://openalex.org/W4416286158)
+- 主题：Corporate governance, Higher education, Indonesian, Visibility, Exploratory research
+- 链接：[DOI](https://doi.org/10.24042/tps.v22i2.32957) [链接](https://openalex.org/W7234445648)
 
-**中文摘要（自动生成）**：【公司金融】**研究目的**  
-本研究旨在探讨“失败”的首次公开募股（IPO）的普遍性、决定因素及其后续表现。所谓“失败”的IPO，是指在二级市场上交易价格低于发行价格的IPO。通过分析1990年至2022年间美国的IPO数据，本研究量化了IPO失败的发生频率，并研究了与公司特征、发行特征和市场环境相关的因素。此外，还评估了这些失败IPO对发行公司和投资者的长期影响。
+**中文摘要（自动生成）**：【金融经济学】人工智能（AI）在印度尼西亚高等教育的应用速度超过了相关治理规则的制定速度，但这种不平衡很少被视作政治治理方面的问题。本研究评估了AI治理机制对学生和教师的可见性、正式法规所涵盖的功能，以及这些差距对伊斯兰治理伦理的影响。研究通过2024年5月至7月期间对来自59所机构的99名学生和教师的在线调查，结合了对当时生效的法规以及2024年8月至2026年9月期间发布的法规的文献分析来进行。尽管89.9%的受访者表示使用了AI技术，但他们平均只能识别出20项治理机制中的32.7%；41.3%的受访者表示“不知道”。私立机构的受访者对治理机制的认知程度相对较高（尽管差异不具有统计学意义），而教师的认知程度较低。2024年中期，针对大学的具体AI相关要求较为有限。后续出台的法规虽然扩大了治理范围的覆盖面，但仍主要关注学术诚信和用户行为，对公平获取、透明度和政策评估的关注度较低。研究结果表明，问题在于治理范围、可见性和分配方面的不对称性，而不仅仅是监管时机的问题；不过，2024年之后的情况并未得到进一步测量。从伊斯兰伦理中的“信任（amānah）”、“公正（ʿadl）”和“效益（maṣlaḥ...。研究方法：调查数据。
 
-**研究设计/方法**  
-本研究分析了1990年至2022年间发行的6,202只美国IPO的完整样本。在首个交易日收盘时以及二级市场交易一个月后，分别从绝对价格（相对于发行价格）和相对价格（与整体市场相比）两个角度对IPO进行分类。多元分析方法用于探讨公司特征、发行特征和市场环境如何影响IPO失败的可能性。同时，研究还分析了失败IPO与长期结果（如投资者关注度、外部融资渠道、股票退市、股价表现、空头持仓以及IPO活动的时间变化）之间的关联。
-
-**研究结果**  
-近六分之一的IPO在首个交易日收盘时价格低于发行价格，近三分之一的IPO在交易一个月后价格仍低于发行价格，平均价格跌幅分别为8.7%和15.0%。IPO失败的...。
-
-## 2. LINKING SUSTAINABILITY PERFORMANCE TO STOCK RESILIENCE DURING AND AFTER COVID-19 CRISIS: EVIDENCE FROM SOUTHEAST ASIA
+## 2. Machine learning for angiographically defined coronary stenosis using routine clinical data: A multicenter retrospective diagnostic prediction model study
 - 来源：openalex
-- 作者：Khalilul Rahman, Retnosari Retnosari, Sanda Patrisia Komalasari, Muhammad Wafiq
-- 期刊/来源：Jurnal Akuntansi dan Keuangan Indonesia
-- 发表日期：2026-12-25
+- 作者：Bao-Ping Jia, Juan-Juan Zhao, Su-Rong Chu, Bing Yang, Hao-Han Ou
+- 期刊/来源：World Journal of Cardiology
+- 发表日期：2026-12-26
 - 引用数：0
-- 主题：Sustainability, Stock (firearms), Emerging markets, Business, Profitability index
-- 链接：[DOI](https://doi.org/10.7454/jaki.v23i2.2176) [链接](https://openalex.org/W7214594083)
+- 主题：Medicine, Retrospective cohort study, Artificial intelligence, Radiology, Machine learning
+- 链接：[DOI](https://doi.org/10.4330/wjc.127484) [链接](https://openalex.org/W7235921630)
 
-**中文摘要（自动生成）**：【绿色金融与可持续发展】**背景**：COVID-19大流行严重扰乱了市场。虽然通过ESG（环境、社会和治理）评分衡量的可持续性表现理论上能够抵御市场冲击，但在可持续性框架尚不完善的新兴市场中，其实际效果仍缺乏深入研究。  
+**中文摘要（自动生成）**：【金融经济学】**背景**  
+常规临床数据有助于识别需要接受血管造影检查的患者的冠状动脉狭窄情况。诊断模型的性能需在该临床环境中进行评估。  
 
-**方法**：我们分析了来自279家东南亚非金融企业的1,395个观测数据（2020–2024年），采用OLS（普通最小二乘法）、滞后效应模型和固定效应模型，比较了可持续性表现对股票韧性的影响，分别考察了2020–2022年疫情期间和疫情后的2023–2024年两个阶段。  
+**目的**  
+利用常规临床数据，开发并评估用于识别冠状动脉狭窄程度≥50%的机器学习模型。  
 
-**研究结果**：可持续性表现（ESG评分）在疫情期间显著提升了股票的韧性；然而，这种保护效应在疫情过后逐渐减弱。数据显示，危机过后整体股票韧性出现了统计学上的显著提升，因为投资者将关注点重新转向了盈利能力、杠杆率等传统财务基本面。  
+**方法**  
+这项多中心回顾性诊断预测模型研究评估了患者在接受血管造影检查时的冠状动脉狭窄情况。研究纳入了2021年1月19日至2025年9月30日期间接受冠状动脉造影检查且具有完整临床记录的2346名住院患者。其中，2026名患者来自山西省心血管医院（作为衍生队列），320名患者来自山西省人民医院（作为外部验证队列）。研究结果以任何主要冠状动脉的血管造影定义的狭窄程度≥50%作为评估指标。通过最小绝对收缩量选择算法（LASSO）回归，从常规可获取的人口统计学特征、生命体征、实验室参数和合并症信息中筛选出8个关键变量。基于这8个变量，构建了6种机器学习模型，包括逻辑回归、支持向量机、k近邻算法、多层感知器、随机森林（RF）和XGBoost。模型性能从四个维度进行评估：区分能力、校准效果、临床实用性和模型可解释性。  
 
-**结论**：可持续性表现具有“情境性危机保险”功能——在系统性不确定性较高的时期，其风险缓解作用尤为显著；但在市场稳定时，这种作用会减弱。  
+**结果**  
+在6种...。研究方法：回归分析、模型校准、机器学习、随机森林、XGBoost、LASSO 正则化。
 
-**本文的创新之处**：与以往针对发达经济体的单阶段研究不同，本研究提供了纵向证据，揭示了东南亚早期ESG发展阶段中可持续...。研究方法：固定效应。
-
-## 3. When Trade Replaces Foreign Policy: The EU Gas Ban and the Boundaries of EU External Action
+## 3. QAEL-Net: Quality-Adaptive Enhancement Learning for Robust Diabetic Retinopathy Detection and Cross-Dataset Generalization
 - 来源：ssrn
-- 作者：Lukas A. Schaupp, Viktor Szép
+- 作者：K. Kishore Kumar, Padmaja Kadiri
 - 期刊/来源：SSRN Electronic Journal
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Robustness (evolution), Artificial intelligence, Computer science, Generalization, Diabetic retinopathy
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7602312) [链接](https://openalex.org/W7222138035)
+
+**中文摘要（自动生成）**：【金融经济学】糖尿病视网膜病变（Diabetic Retinopathy, DR）是导致视力障碍的主要原因之一。当视网膜眼底图像的质量存在差异或来自不同的数据集时，自动化检测系统的性能可能会下降。本研究提出了QAEL-Net（Quality-Adaptive Enhancement Learning Network，质量自适应增强学习网络）这一框架，旨在提升在异构成像条件下对糖尿病视网膜病变的检测能力。QAEL-Net将图像增强、特征学习与领域泛化整合到一个统一的学习体系中：该方法能够评估图像质量并据此调整增强效果；同时，基于混合卷积神经网络（CNN）和Transformer的学习机制能够捕捉到视网膜的局部特征以及全局上下文信息。此外，反馈机制还能根据分类结果的置信度进一步优化增强效果。在APTOS 2019、EyePACS和Messidor数据集上的测试表明，该模型具有更强的鲁棒性和跨数据集泛化能力，准确率达到90.1%，AUC值为0.972。质量自适应学习机制有效提升了系统对视网膜图像质量变化的适应能力；混合特征学习与领域泛化机制则确保了模型在跨数据集任务中的稳定表现；闭环反馈机制则将图像...。研究方法：Transformer 模型。
+
+## 4. What Do Visual Detection Records Determine? Sharp Ambiguity, Task-Family Sufficiency and Certified Recovery
+- 来源：ssrn
+- 作者：Baoqing Wang
+- 期刊/来源：SSRN Electronic Journal
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Computer science, Task (project management), Intersection (aeronautics), False alarm, Data mining
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7811200) [链接](https://openalex.org/W7253996180)
+
+**中文摘要（自动生成）**：【金融经济学】图像级警报并不能确保所有需要检测的缺陷区域都已被发现。此外，注释的变更可能会改变评估结果，但预测结果本身不会随之改变。我们研究了在警报约束条件下的全区域检测完整性（ARCA）以及确定这一指标所需的信息。对于某一类特定的空间评估记录，我们推导出了一个可实现的精确模糊度界限。我们描述了针对固定区域子集任务所需的最低限度信息，并根据整数重叠容量得出了修订后注释的完整检测界限。在216张存档的模型类别面板中，平均警报率和完整检测率分别为79.55%和57.70%；而在包含复合缺陷的子集上，这一差距达到了40.00个百分点。在另一项条件性裁剪审计中，190个标注区域中有28个在任何一种评估流程的保存结果中都没有直接的RGB数据支持。在311张重新标注的图像中，旧层记录影响了6,568个文件-任务决策中的4,441个；尽管各个区域的检测结果是可行的，但有一条交叉记录表明这些决策在整体上是不可行的。此外，在39,392次回顾性任务评估中，有一个案例中比例估计器改变了观察到的模型顺序，而一个精确的区间判断则使得模型顺序无法确定。简单且适应任务需求的替代方法往往能选择相同的最佳模型；而更强大的无损...。
+
+## 5. Firm Entry, Timing, and Market Choice in Cournot and Stackelberg Duopoly
+- 来源：arxiv
+- 作者：Agim Kukeli, Benjamin Widner, Xiaoran Fan, John Pike
+- 期刊/来源：arXiv
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41189v1)
+
+**中文摘要（自动生成）**：📌 研究问题：本文研究在需求冲击和战略互动下，企业如何决定进入时机（早期或延迟）以及市场选择（国内或国外）。
+🔬 研究方法：构建包含进入时机和市场选择的动态模型，推导古诺均衡和斯塔克尔伯格层级下的产量博弈。
+📊 核心发现：确定了决定进入时机和位置的成本-需求冲击阈值，并展示了当战略激励与需求冲击相互作用时，企业如何在时机和位置上进行随机化。
+💡 应用价值：为理解企业行为提供了一个框架，因为进入时机、市场选择和混合策略选择决定了市场结构和企业的竞争地位。
+
+## 6. Comparing effects in additive models with applications to electricity prices
+- 来源：arxiv
+- 作者：Lujia Bai, Monika Zimmermann, Antonia Arsova, Holger Dette, Florian Ziel
+- 期刊/来源：arXiv
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.41048v1)
+
+**中文摘要（自动生成）**：【金融经济学】风能和太阳能发电通过“优先发电机制”（merit-order effect）有助于降低电价。我们研究了在调整了风能和太阳能发电预测的趋势和季节性因素后，这两种发电方式在德国日前市场（day-ahead market）中的价格影响是否一致。这一问题促使我们采用同时推断的方法，来研究加性回归模型中两个中心化平滑分量之间的差异 $d = f_1 - f_2$。与传统的两样本曲线比较方法不同，这里的两个函数 $f_1$ 和 $f_2$ 是基于相同的观测数据共同估计的，并且协变量可能同时存在序列相关性。我们提出了一种基于“野生块乘数自助法”（wild block multiplier bootstrap）的统计方法，用于估计估计值 $\hat{d} = \hat{f_1} - \hat{f_2}$ 与真实值 $d$ 之间的最大绝对偏差分布。在满足适当规则性条件的情况下（允许存在弱序列相关性），我们证明了该自助法的有效性。对于假设 $H_0: d \equiv 0$ 的全局检验，在水平 $\alpha$ 下是渐近精确的，并且对固定替代假设具有一致性；相应的 $d$ 的同时置信带具有渐近覆盖度...。研究方法：回归分析、数值模拟。
+
+## 7. Open Finance In Fintech Payment Ecosystems: A Systematic Review Of Data Sharing, Consumer Consent, Interoperability, And Digital Payment Innovation
+- 来源：semantic_scholar
+- 作者：Faras Muhammad
+- 期刊/来源：The American Journal of Management and Economics Innovations
 - 发表日期：2026-12-23
 - 引用数：0
-- 主题：Action (physics), International trade, Diversification (marketing strategy), Economics, Law and economics
-- 链接：[DOI](https://doi.org/10.2139/ssrn.6457698) [链接](https://openalex.org/W7153313623)
+- 主题：Computer Science, Business, Economics
+- 链接：[DOI](https://doi.org/10.37547/tajmei/volume08issue12-05) [链接](https://api.semanticscholar.org/CorpusID:298626856)
 
-**中文摘要（自动生成）**：【国际贸易】《里斯本条约》实施后，欧盟对外行动的发展加剧了那些追求共同目标的政策领域之间的重叠现象，而这些政策领域仍受各自不同的法律制度和程序的约束。本文通过《欧盟第2026/261号法规》（关于逐步停止从俄罗斯进口天然气的规定）来探讨这一发展趋势。与此前根据《共同安全政策》（CFSP）和《欧盟运行条约》（TFEU）第215条实施的针对俄罗斯的能源相关限制措施不同，此次天然气禁令的依据是《欧盟运行条约》的第207条和第194(2)条。文章指出，尽管该禁令包含了多元化供应安全和相关内容，但其核心仍是对特定国家的进口禁令，从功能上看，它更接近于一种限制性措施而非贸易工具。研究认为，这一天然气禁令是《共同安全政策》与非《共同安全政策》体系之间矛盾最为突出的例证，并进一步指出，它可能成为检验《里斯本条约》后欧盟对外行动架构是否能够维护《共同安全政策》与非《共同安全政策》体系之间宪法界限的关键因素。。
+**中文摘要（自动生成）**：【金融科技】开放金融允许金融机构、第三方以及支付服务之间在授权范围内共享财务数据。与开放银行服务相辅相成，开放金融进一步拓展了金融领域的互联互通，促进了数字支付环境中的创新。本研究通过系统性文献回顾，探讨了开放金融对数字支付环境的影响，分析了财务数据共享、消费者对数据共享的授权机制以及财务数据治理等方面的问题。回顾中重点关注了应用程序编程接口（APIs）、账户信息服务（AIS）、支付发起服务（PIS）等技术在推动金融服务集成中的作用，以及支付聚合和嵌入式金融技术在支持账户间支付、数字钱包及支付聚合等功能方面的贡献。同时，研究还分析了消费者授权、数据隐私及组织责任在构建安全数据共享环境中的作用。研究强调建立金融服务间互操作性的通用方法以及采用适当的治理机制对于实现金融服务有效整合的重要性。开放金融面临的挑战包括监管差异、数据隐私与标准化问题，以及消费者认知不足等问题，这些挑战亟需解决以确保开放金融的顺利实施。此外，研究还指出了消费者数据授权、数据隐私及智能支付解决方案等领域的进一步研究方向。未来的研究可能侧重于人工智能（AI）和联邦学习技术的应用，以及数据安全和国际金融一体化方面的探讨。总体而...。
 
-## 4. Collective Dynamics and Transitions of Market States in Eigen-Entropy Space
-- 来源：arxiv
-- 作者：Abbinav Sankar Kailasam, Priyanshu Raj, Khushboo Srivastava, Hirdesh K. Pharasi, Anirban Chakraborti
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.41379v1)
-
-**中文摘要（自动生成）**：【金融经济学】股票指数的上涨可能会掩盖个股间运动相关性的变化。我们研究了在2001年至2026年11月期间，347只标准普尔500指数成分股在市场下跌前、下跌中及下跌后的同步性演变情况。对于每月和每季度的数据窗口，我们使用三态高斯混合模型来描述收益率及其相关性的十二个主要特征的主成分。这些状态分布在特征熵相空间的不同区域，主要按照平均相关性进行排序。大多数状态转换发生在相邻状态之间。在探索性比较中，仅基于平均相关性进行建模的模型能够再现极端状态之间直接转换的罕见性，并呈现出类似的月度持续性特征。在危机前的市场上涨阶段，最同步的状态较为少见。所有被事后识别的危机事件在月度尺度上都达到了这种最同步的状态，但这种状态仅出现在285个危机窗口中的102个里。在基于十二个特征的分类体系中，每次市场复苏最终都会结束在最不同步的状态。此外，与人工智能相关的股票组合在市场整体同步性较低时也表现出较强的同步性。这些现象为集体行为在市场不同条件下的演变提供了粗粒度的描述。。研究方法：主成分分析。
-
-## 5. A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints
-- 来源：arxiv
-- 作者：Stanisław Kaźmierowski, Grzegorz Kwacz, Georgios Papasotiropoulos, Piotr Skowron
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.41297v1)
-
-**中文摘要（自动生成）**：【金融经济学】我们研究了选举中的比例性问题。在这种选举中，选民会对候选人进行排序（可能存在平局情况），而最终选出的候选人组合必须满足特定的可行性约束条件。这些约束规定了哪些候选人组合是有效的结果。它们可以对不同类别中被选中的候选人数量设定上下限，或者禁止或要求同时选择某些特定的候选人。该框架还适用于具有独立资金池的参与式预算编制以及其他许多集体决策问题。
-
-我们提出了一种名为“基于时间自适应贡献的采购规则”（PACT，Purchasing with Adaptive Contributions over Time）的新方法，这是首个在任意可行性约束条件下，仅通过多项式级别的算术运算以及一次对可扩展性进行验证的“查询操作”，就能满足“强联盟包容比例性”（Inclusion Proportionality for Solid Coalitions，IPSC）要求的规则。对于候选人排序信息较弱的委员会选举，PACT也是首个能够在多项式时间内同时满足IPSC和委员会单调性（committee monotonicity）要求的规则。在赞成票选举中，该规则与Phragmén提出的顺序决策规则相同，因此也成...。
-
-## 6. The Role of Human Development and Green Finance on Healthcare Coverage Amidst High Pollution in Sub Sahara Africa
+## 8. E-governance and ecological footprint nexus using green finance as a mediator: panel evidence from South Asian nations
 - 来源：semantic_scholar
-- 作者：A. Deka, Annette Siakamba, G. Manyeruke, H. Ozdeser
-- 期刊/来源：Ecological Economics and Management
+- 作者：Abdulaziz Mohammed S. Basahel, Muhammad Arif, Umer Javeid, M. Majeed
+- 期刊/来源：Economics and Environment
 - 发表日期：2026-12-22
 - 引用数：0
-- 主题：Economics, Environmental Science, Medicine
-- 链接：[DOI](https://doi.org/10.53941/eem.2026.100020) [链接](https://api.semanticscholar.org/CorpusID:298567591)
+- 主题：Environmental Science, Economics, Political Science
+- 链接：[DOI](https://doi.org/10.34659/eis.2026.99.4.1514) [链接](https://api.semanticscholar.org/CorpusID:298627635)
 
-**中文摘要（自动生成）**：【绿色金融与可持续发展】联合国提出的“可持续发展目标3”致力于提升全球各经济体的健康水平与福祉。健康与福祉无疑是人类发展最重要的维度。本研究旨在利用2000年至2023年的年度数据，探讨撒哈拉以南非洲国家实现全民健康覆盖（Universal Health Coverage, UHC）的结构性决定因素。分析方法包括“矩分位数回归法”（Moment Quantile Regression）、“两阶段最小二乘法”（Two-Stage Least Squares）以及“面板相关标准误差估计法”（Panel Correlated Standard Errors），并在双向固定效应模型框架下进行数据分析。研究结果表明，人类发展水平和卫生支出对全民健康覆盖的各个层面都具有重要推动作用，尤其是在医疗卫生覆盖率较低的国家中影响尤为显著。然而，生态足迹、清洁燃料与技术的可获得性以及金融发展对医疗卫生覆盖率具有负面影响；相比之下，绿色金融的影响则较为中性。本研究的新颖之处在于它关注了全民健康覆盖各分位数的分布差异，并在控制了共同时期的冲击因素及未观察到的国家特征后，发现这些差异发生了变化，这一处理方式有效消除了潜在的横截面混...。研究方法：两阶段最小二乘、固定效应、横截面分析、回归分析。
+**中文摘要（自动生成）**：【绿色金融与可持续发展】本研究探讨了绿色金融在解读2000–2025年间六个南亚经济体（孟加拉国、不丹、印度、尼泊尔、巴基斯坦和斯里兰卡）的电子政务与生态足迹之间的关系中所起的中介作用。通过CIPS和CADF检验发现，相关变量在水平面上及一阶差分后均具有稳定性；Westerlund检验进一步表明这些变量存在长期面板协整关系。敏感性分析结果显示，若替换62.15%的观测数据，研究结论将不再成立。长期估计结果表明：在数字基础设施初期扩张阶段，由于资源使用增加，生态足迹可能会短期内恶化；但随着基础设施的进一步发展，电子政务将率先发挥制度协同作用，促使资本流向生态效率更高的治理体系。为推动绿色金融机制在低碳和可持续基础设施建设中的应用，地区政策制定者需将电子政务平台纳入相关政策体系。。研究方法：协整分析。
 
-## 7. Green Climate Fund in Global Climate Finance
-- 来源：semantic_scholar
-- 作者：Seetha Ram Vedantam, Gangadhara Rama Rao Sakha
-- 期刊/来源：Journal of Economics, Law and Society
-- 发表日期：2026-12-22
-- 引用数：0
-- 主题：Environmental Science, Economics
-- 链接：[DOI](https://doi.org/10.70009/jels.2026.3.2.7) [链接](https://api.semanticscholar.org/CorpusID:298552525)
-
-**中文摘要（自动生成）**：【绿色金融与可持续发展】绿色气候基金（GCF）是全球最大的专门用于支持发展中国家气候行动的多边融资机构，在后巴黎气候融资框架中发挥着核心作用。然而，目前尚缺乏一个统一的、透明的框架来系统梳理和整合相关研究成果。本研究旨在梳理GCF相关研究的知识体系，总结各研究的重点内容，分析其中的主题、主要贡献者、研究空白以及未来的研究方向。通过Scopus数据库（截至2026年12月1日）的检索，共找到308篇相关文献，其中100篇为期刊文章；经过PRISMA 2020相关性筛选后，最终保留了62篇研究文献，并对其中45篇进行了全文分析。研究结合了Biblioshiny/Bibliometrix R和VOSviewer工具进行文献分析，并通过编码方法对研究内容进行了主题归纳。共现关键词、文献间的关联关系及引用情况表明，关于GCF的气候融资机制与治理机制已形成了较为完整的知识体系。2011年至2026年间，相关研究发表在39种期刊上。这些研究主要围绕五个主题展开：公平性与受援国获取资金的能力（19篇）、资金动员机制（14篇）、治理结构（13篇）、转型变革与实际成效（8篇）以及多边合作框架（8篇）。不过，很少有研究对项目...。
-
-## 8. Assessing the Compatibility of Indonesian Export Products with African Markets: an RCA, IDI, and TCI Approach
+## 9. Artificial intelligence for cardiovascular risk prediction in metabolic dysfunction-associated steatotic liver disease: The road to precision cardiovascular medicine
 - 来源：openalex
-- 作者：Meilina Sukmarini, Hesri Mintawati, Sitty Hikmawatty, M. Luthfi Abdul Ajiz
-- 期刊/来源：Vifada Management And Social Sciences
-- 发表日期：2026-12-25
+- 作者：Mithil Gowda Suresh, Safia Mohamed, Bhavin R Dave, Manjeet Kumar Goyal, Akshyaya Kumar Pradhan
+- 期刊/来源：World Journal of Cardiology
+- 发表日期：2026-12-26
 - 引用数：0
-- 主题：Revealed comparative advantage, Complementarity (molecular biology), Indonesian, International trade, Economics
-- 链接：[DOI](https://doi.org/10.70184/8q6eem70) [链接](https://openalex.org/W7225873211)
+- 主题：Medicine, Precision medicine, Intensive care medicine, Metabolic syndrome, Risk assessment
+- 链接：[DOI](https://doi.org/10.4330/wjc.127605) [链接](https://openalex.org/W7249976421)
 
-**中文摘要（自动生成）**：【国际贸易】**目的**：本研究采用产品-市场适配性方法，分析印度尼西亚出口产品与非洲市场需求的匹配程度。通过考察比较优势、进口需求的相关性以及贸易互补性，识别潜在的出口机会。
+**中文摘要（自动生成）**：【风险管理与衍生品】代谢功能障碍相关性脂肪性肝病（MASLD）是一种常见的系统性心血管代谢紊乱疾病，其中心血管疾病是导致患者发病率和死亡率的主要原因。传统的心血管风险预测模型并未纳入肝脏特异性指标，如纤维化程度、肝脏硬度或肝脏脂肪负荷，这可能限制了个体化风险评估的准确性。本文通过综述探讨了人工智能（AI）在整合电子健康记录、影像学检查、临床生物标志物、分子生物学数据以及纵向研究结果的基础上，提升MASLD患者心血管风险预测能力的潜力。尽管基于AI的方法在某些心血管疾病患者群体中展现了良好的预测性能，但针对MASLD的专门研究证据仍然有限，尤其是在预测新发心血管事件方面。现有的研究多为回顾性研究，或仅进行内部验证，或主要关注常见的心血管疾病类型，缺乏对模型校准能力、外部有效性及临床应用价值的充分评估。AI可以通过整合肝脏特异性信息和多模态数据来补充现有的心血管风险预测模型；然而，其在提升预测准确性及辅助预防决策方面的实际作用仍需进一步验证。未来的研究应优先考虑前瞻性多中心验证、标准化的心血管疾病结局评估、模型的可解释性、公平性以及临床疗效的改善，才能实现AI技术的广泛应用。。研究方法：模型校准。
 
-**研究方法**：本研究基于2024–2025年的国际贸易数据，采用描述性定量分析方法，数据涵盖六位数的协调制度（HS6）分类。研究对象包括北非、西非、中非、东非和南非五个地区的54个非洲国家。分析过程中运用了显性比较优势（RCA）、进口需求指数（IDI）和贸易互补性指数（TCI），并从多维度角度对这些指标进行解读。
-
-**结果与讨论**：棕榈油（HS151190）、未烘焙咖啡（HS090111）和铁镍（HS720260）的出口量分别增长了23.09%、54.02%和16.52%；铜矿（HS260300）、其他煤炭（HS270119）和乘用车轮胎（HS401110）的出口量则分别下降了38.61%、18.03%和8.11%。2024年南非洲的TCI值最高（24.80），2025年北非洲的TCI值最高（25.32）。在产品匹配度方面，乘用车轮胎（54.30）、咖啡（19.23）和棕榈油（17.65）的得分最高。这些结...。
-
-## 9. Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds
-- 来源：arxiv
-- 作者：Sonya Lakhani, Jared N. Lakhani
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
+## 10. Conditionality without compliance? EU leverage and the implementation of the Kosovo– Serbia dialogue
+- 来源：openalex
+- 作者：Leonora Bajrami
+- 期刊/来源：Balkan Research Journal
+- 发表日期：2026-12-26
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.41277v1)
+- 主题：Conditionality, Negotiation, CLARITY, European union, Incentive
+- 链接：[DOI](https://doi.org/10.69648/dzvm9629) [链接](https://openalex.org/W7252934203)
 
-**中文摘要（自动生成）**：【资产定价】基金的过往回报能否帮助识别出其他持有类似资产的基金？我们研究了来自34个基金家族的326个美国共同基金投资组合。我们采用了一种“部分成员关系（Partial Membership, PM）”模型，根据基金的月度回报数据来估计其潜在资产配置特征，并用每个基金在这些特征上的权重来表示其所属类别。我们通过比较各基金在权重上的重叠程度来对候选基金进行排序，并将排序结果与后续披露的资产配置情况进行验证。对于在构建模型时未被纳入分析的基金家族，该模型在规模和行业资产配置重叠度方面的排序准确率达到了68.4%至71.4%；而仅使用长期投资策略（Sharpe风格权重）进行排序时，这一准确率仅为63.7%至66.0%。在基于回报的评估指标中，该模型在个股层面也能提供最准确的排序结果；排名最不相似的基金在后续资产配置上的重叠度最低。将基于PM的相似性指标与其他五种传统的基于回报的评估指标结合进行线性回归分析后，所有三个未被纳入分析的季度中，两种重叠度指标的均方根误差均有所降低。研究结果表明，在基金的历史回报数据可用但资产配置信息无法直接比较的情况下，可以使用PM模型来对基金进行评估。。研究方法：回归分析。
+**中文摘要（自动生成）**：【金融经济学】科索沃与塞尔维亚之间的对话进程受到欧盟所设定条件的制约，这些条件旨在激励双方积极参与对话。尽管谈判仍在持续，但实际进展却陷入了停滞。本文的核心问题是：欧盟所设定的条件究竟起到了怎样的作用，以及它们是否能够帮助双方实现和解。文章详细探讨了欧盟所采取的激励措施，同时分析了两国内部的政治阻力。分析涵盖了五个关键方面：双方义务的明确性、监督机制、奖励措施、违规后果，以及各国国内政策可能带来的成本。研究的典型案例是2023年《走向正常化进程协议》及其实施补充文件。与以往的经验相比，即便欧盟对谈判双方实施了资金制裁，也未能有效推动协议的落实。文章指出，欧盟的影响力不应仅通过其自身的资源来衡量，而应结合两国在协议执行过程中所获得的利益或遭受的损失来进行评估。此外，文章还分析了互惠原则的作用——即一方的决策往往受到另一方的影响和制约。最后，文章认为在关注欧盟提出的正式要求的同时，更应重视两国在政治层面可能承担的成本。。
 
-## 10. Thermodynamics of Asset Allocation
-- 来源：arxiv
-- 作者：Revant Nayar, Ravindra Koneru
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
+## 11. Crisis management and ethical responsibility: A case study on Balenciaga’s image restoration and the North Macedonian context
+- 来源：openalex
+- 作者：Sanja Adzaip Velichkovski, Sead Dzigal
+- 期刊/来源：Balkan Research Journal
+- 发表日期：2026-12-26
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.41262v1)
+- 主题：Crisis communication, Crisis management, Context (archaeology), Situational ethics, Public relations
+- 链接：[DOI](https://doi.org/10.69648/pscr3233) [链接](https://openalex.org/W7252951809)
 
-**中文摘要（自动生成）**：【金融经济学】我们超越了传统的均值-方差优化方法，构建了一个基于热力学原理的投资组合配置框架。该框架引入了两个不同的“温度”概念：一个是与经济政策不确定性相关的配置温度，用于控制投资组合的多样化程度；另一个是与金融压力相关的回报温度，用于衡量投资回报的高阶矩（如方差、偏度等）所带来的风险。这两个“温度”使得投资组合配置能够分别应对预测不确定性以及回报分布的厚尾特性。这一框架已应用于财富配置等领域。。研究方法：优化方法。
+**中文摘要（自动生成）**：【金融经济学】2022年11月，全球最知名的奢侈时尚品牌之一巴黎世家（Balenciaga）因发布了一则具有争议性的圣诞广告而遭遇了严重的公关危机。该广告中出现了与BDSM美学相关的儿童元素，引发了消费者的强烈不满和社会媒体的广泛谴责，全球范围内都出现了抵制该品牌的呼声。这一事件充分体现了当今社会在信息传播方面的高度互联性。本文运用两种著名的危机沟通管理理论——Benoit（1997）的“形象修复理论”（Image Restoration Theory）和Coombs（2007）的“情境危机沟通理论”（Situational Crisis Communication Theory, SCCT）来分析这一公关危机。通过定性研究方法，本文描述了事件的发展过程，评估了该品牌的危机管理措施及其有效性。在数字时代奢侈品营销的背景下，TikTok和Instagram在“取消文化”（cancel culture）的传播以及视觉批评中的作用及其潜在的伦理影响尤为值得关注。研究发现，该公司在危机期间的初期应对策略堪称管理不善的典型范例，具体表现为反应迟缓、试图推卸责任以及缺乏透明度。文章最后为奢侈品品牌在伦理实...。
 
-## 11. Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch
-- 来源：arxiv
-- 作者：Serik Iskakov
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
+## 12. RECOGNISING BUT NOT INTEGRATING: ARTIFICIAL INTELLIGENCE IMPLEMENTATION GAPS AMONG DIGITAL MARKETING PROFESSIONALS
+- 来源：openalex
+- 作者：Ninikala K, Shiji P, Choondal Alfred Deepthi
+- 期刊/来源：EPH - International Journal of Business & Management Science
+- 发表日期：2026-12-26
 - 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.41248v1)
+- 主题：Marketing, Marketing and artificial intelligence, Exploratory factor analysis, Reliability (semiconductor), Knowledge management
+- 链接：[DOI](https://doi.org/10.69023/749vhc41) [链接](https://openalex.org/W7253974085)
 
-**中文摘要（自动生成）**：【金融经济学】夜间灯光的卫星图像被广泛用于衡量区域经济活动。自2012年以来，NASA的Black Marble产品一直是经过校准的夜间灯光数据的主要来源，这些数据最初来自Suomi NPP卫星上的VIIRS仪器，而该仪器的数据传输已于2026年11月结束；目前该数据系列由NOAA-20卫星继续提供。本文比较了2018至2025年间这两颗卫星在六个国家（哈萨克斯坦、乌兹别克斯坦、意大利、埃及、越南和肯尼亚）的185个一级区域内的年度夜间灯光图像。这些地区在纬度、气候、天然气燃烧情况以及照明水平等方面存在差异。研究发现，在所有这些区域中，两颗卫星的数据都存在差异：除天然气燃烧现象外，2018至2020年与2023至2025年间，NOAA-20卫星记录的夜间灯光强度相对于Suomi NPP卫星的数据下降了7%至17%；在同一区域内，每年灯光强度的差异范围为1.6%至5.1%；并且在185个区域中有183个区域的NOAA-20数据读数低于Suomi NPP的数据。这种差异现象从赤道一直延伸到北纬55度，无论是否存在积雪情况。2018年被照亮的像素在后续年份中亮度变化范围为6%至10%，尤其是在灯光较...。研究方法：模型校准。
+**中文摘要（自动生成）**：【资产定价】**目的**：本研究探讨了专业人士对数字营销中人工智能的认知与其所报告的战略整合程度、市场影响感知、实施要求以及未来使用意向之间的关系。
 
-## 12. Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts
-- 来源：arxiv
-- 作者：Raymond Duch, Laurenz Guenther, Raymond Low
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.41197v1)
+**设计/方法/途径**：采用目的性抽样方法，在印度喀拉拉邦的200名市场营销和数字业务专业人士中开展了横断面调查。最终分析样本包含179名人工智能使用者。研究者运用了可靠性分析、探索性因子分析、Friedman和Wilcoxon符号秩检验（含Holm校正）、等级相关性分析、逻辑回归以及非参数组间比较等方法。
 
-**中文摘要（自动生成）**：【金融经济学】政客是否与其所代表的民众持有相同的观点，是研究“代表性”这一政治现象的核心问题。然而，目前很少有研究能够同时从政客和选民的角度来衡量这一观点。我们为每位政客和选民构建了一个“数字孪生体”（即基于他们公开言论训练而成的语言模型），并使用同一套评估工具来衡量他们的政策立场，同时将这些评估结果与他们在实际投票中的行为进行对比。瑞士的公民投票制度为此提供了便利：议员们会在选民正式投票前数月就各项提案进行预先记录的投票。对于瑞士国民议会的146名议员（他们的投票记录被单独保存），这些模型正确预测了他们在1371项提案中的83%和86%的投票结果，准确率比预先设定的基准高出12%至15个百分点。而对于654名普通选民（他们的选票是保密的），模型预测的结果会根据选民的实际投票情况进行调整，并在三次全国性投票前一天作为预测结果公布。然而，这两个模型在所有问题上的预测都与最终官方结果存在5%至8%的偏差，而已发布的民意调查的预测偏差仅为2%至4%。在投票之前，这些模型预测的结果显示，那些在议会与选民意见之间存在最大分歧的提案最有可能获得通过。。
+**研究结果**：内容生成和社交媒体监控是最常见的AI应用场景，而缺乏相关专业知识则是受访者最常提到的挑战。与认为人工智能已完全融入其营销策略相比，受访者更倾向于认同人工智能对营销成功至关重要（这一认知差异在六个对比指标中最为显著）。受访者更强调人工智能在减轻工作负担方面的作用，而非其在预测性决策支持方面的作用；他们更重视提升自身能力而非基础设施投资；同时，他们对创新的期望高于实际计划的投资和扩展规模。人工智能的采纳程度、市场影响感知、面临的挑战以及未来的使用意向之间几乎不存在相关性，且在经过校正后不同职业领域之间的差异也消失了。
+
+...。研究方法：横截面分析、回归分析、调查数据。
