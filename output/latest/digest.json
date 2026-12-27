@@ -1,119 +1,114 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "count": 12,
-  "source_used": "openalex(15)+ssrn(9)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "source_used": "openalex(15)+ssrn(10)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、公司金融（1 篇）、金融科技（1 篇）。方法上以回归分析、调查数据为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 1 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、金融科技（3 篇）、绿色金融与可持续发展（1 篇）。方法上以均衡模型、回归分析为主。来源分布：OpenAlex（5 篇）、SSRN（3 篇）、arXiv（2 篇）。",
   "insights": {},
   "papers": [
     {
-      "title": "Regulatory Asymmetry in AI Governance: Exploratory Evidence from Indonesian Higher Education",
+      "title": "BEYOND DETECTION: A HUMAN-CENTERED APPROACH TO INTEGRITY IN THE AGE OF GENAI",
       "authors": [
-        "Novi Winarti",
-        "Uly Sophia",
-        "Ardi Putra",
-        "Afrizal",
-        "Nikodemus Niko"
+        "Dellannia Segreti",
+        "Athena Tassis",
+        "Eunice Eunhee Jang"
       ],
-      "venue": "Jurnal Tapis: Jurnal Teropong Aspirasi Politik Islam",
-      "published_date": "2026-12-26",
-      "doi_url": "https://doi.org/10.24042/tps.v22i2.32957",
-      "openalex_url": "https://openalex.org/W7234445648",
+      "venue": "International Multidisciplinary Research Journal",
+      "published_date": "2026-12-27",
+      "doi_url": "https://doi.org/10.47722/imrj.2001.67",
+      "openalex_url": "https://openalex.org/W7134249695",
       "cited_by_count": 0,
-      "abstract": "The uptake of artificial intelligence (AI) in Indonesian higher education has outpaced the development of governance rules, yet this imbalance has rarely been examined as a problem of political governance. This study assesses the visibility of AI governance mechanisms to students and lecturers, the functions addressed by formal instruments, and the implications of the gaps for Islamic governance ethics. An exploratory online survey of 99 students and lecturers from 59 institutions (May-July 2024) was combined with a documentary analysis of instruments in force at the time and those issued between August 2024 and September 2026. Although 89.9% of respondents reported using AI, they could identify, on average, only 32.7% of 20 governance mechanisms; 41.3% of item responses were \"don't know\". Visibility was descriptively higher among respondents at private institutions, although the difference was not statistically significant, and lower among lecturers. In mid-2024, AI-specific requirements for universities were limited. Subsequent instruments broadened formal coverage but continued to focus primarily on academic integrity and user conduct, with less attention to equitable access, transparency, and policy evaluation. The findings suggest regulatory asymmetry across coverage, visibility, and distribution, rather than a problem of regulatory timing alone; however, visibility after 2024 was not measured. Viewed through amānah, ʿadl, and maṣlaḥah, addressing this asymmetry entails shared responsibilities for the state and universities.",
-      "summary_zh": "【金融经济学】人工智能（AI）在印度尼西亚高等教育的应用速度超过了相关治理规则的制定速度，但这种不平衡很少被视作政治治理方面的问题。本研究评估了AI治理机制对学生和教师的可见性、正式法规所涵盖的功能，以及这些差距对伊斯兰治理伦理的影响。研究通过2024年5月至7月期间对来自59所机构的99名学生和教师的在线调查，结合了对当时生效的法规以及2024年8月至2026年9月期间发布的法规的文献分析来进行。尽管89.9%的受访者表示使用了AI技术，但他们平均只能识别出20项治理机制中的32.7%；41.3%的受访者表示“不知道”。私立机构的受访者对治理机制的认知程度相对较高（尽管差异不具有统计学意义），而教师的认知程度较低。2024年中期，针对大学的具体AI相关要求较为有限。后续出台的法规虽然扩大了治理范围的覆盖面，但仍主要关注学术诚信和用户行为，对公平获取、透明度和政策评估的关注度较低。研究结果表明，问题在于治理范围、可见性和分配方面的不对称性，而不仅仅是监管时机的问题；不过，2024年之后的情况并未得到进一步测量。从伊斯兰伦理中的“信任（amānah）”、“公正（ʿadl）”和“效益（maṣlaḥ...。研究方法：调查数据。",
+      "abstract": "Tensions surrounding academic integrity have intensified as generative artificial intelligence (GenAI) tools become increasingly sophisticated and widely available. Traditional language assessment practices were not designed for contexts in which students can easily generate highly polished written work using AI, yet existing GenAI detection tools have been shown to be unreliable, often biased toward particular writing styles, and vulnerable to false accusations. As a result, educators are left in an ambiguous space, where they must make high-stakes judgments about the authenticity of student writing without accurate detection tools, and in the absence of clear institutional policies, inconsistent responses can inadvertently create opportunities for misuse. Research underscores the importance of explicit, transparent guidelines that specify acceptable uses of GenAI. This preliminary study explores a human-centred approach to assessing suspected GenAI-assisted writing. Using a dataset of post-secondary students’ essays collected through a digital language assessment platform and AI-generated essays produced by ChatGPT 4.0 and 5.0, the study examines how human-led evaluation practices offer a more context-sensitive alternative to automated detection tools. The analysis also considers how clearly defined policies could support the prevention of student misuse and ensure more consistent, equitable decision-making.",
+      "summary_zh": "【金融经济学】随着生成式人工智能（GenAI）工具的日益成熟和普及，围绕学术诚信的争议也愈发激烈。传统的语言评估方法并未针对学生能够利用AI轻松生成高质量书面作品的情境进行设计；而现有的GenAI检测工具存在可靠性问题，往往对某些写作风格存在偏见，并且容易产生误判。因此，教育工作者处于一个两难境地：他们必须在缺乏准确检测工具的情况下对学生的写作真实性做出关键判断，而在缺乏明确制度规定的情况下，不一致的应对措施可能会无意中为滥用行为提供机会。研究强调了制定明确、透明的准则以规范GenAI使用的重要性。这项初步研究采用以人为中心的方法来评估疑似由GenAI辅助完成的写作作品。通过分析通过数字语言评估平台收集的高等教育学生论文数据，以及由ChatGPT 4.0和5.0生成的AI作品，研究发现，以人为主导的评估方式相较于自动化检测工具更具情境敏感性。研究还探讨了如何通过明确的政策来防止学生滥用GenAI，并确保决策过程更加一致和公平。。",
       "topics": [
-        "Corporate governance",
-        "Higher education",
-        "Indonesian",
-        "Visibility",
-        "Exploratory research"
+        "Generative grammar",
+        "Computer science",
+        "Work (physics)",
+        "Engineering ethics",
+        "Data science"
       ],
       "source": "openalex"
     },
     {
-      "title": "Machine learning for angiographically defined coronary stenosis using routine clinical data: A multicenter retrospective diagnostic prediction model study",
+      "title": "Five Forces Strategic Analysis of MSME Competitiveness in Parepare City amid E-Commerce Development in the Digital Era: An Islamic Economics Perspective",
       "authors": [
-        "Bao-Ping Jia",
-        "Juan-Juan Zhao",
-        "Su-Rong Chu",
-        "Bing Yang",
-        "Hao-Han Ou"
+        "Rizka Aulya",
+        "Husnul Fahkriyah",
+        "Salsabila Ade Mulyani Putri",
+        "Nur Azizah",
+        "Muh Arif Jayadi"
       ],
-      "venue": "World Journal of Cardiology",
-      "published_date": "2026-12-26",
-      "doi_url": "https://doi.org/10.4330/wjc.127484",
-      "openalex_url": "https://openalex.org/W7235921630",
+      "venue": "Laa Maghrib Journal of Development in Islamic Economics and Business",
+      "published_date": "2026-12-27",
+      "doi_url": "https://doi.org/10.69032/laa-maghrib.v2i2.93",
+      "openalex_url": "https://openalex.org/W7253276906",
       "cited_by_count": 0,
-      "abstract": "BACKGROUND\n                  Routine clinical data may support identification of coronary stenosis in patients referred for angiography. Diagnostic model performance requires evaluation in this clinical setting.\n                  AIM\n                  To develop and evaluate machine learning models for identifying angiographically defined coronary stenosis ≥ 50% in inpatients using routine clinical data.\n                  METHODS\n                  This multicenter retrospective diagnostic prediction model study evaluated coronary stenosis at the time of angiographic assessment. A total of 2346 inpatients who underwent coronary angiography with available clinical records between January 19, 2021 and September 30, 2025 were enrolled. 2026 patients from Shanxi Provincial Cardiovascular Hospital constituted the derivation cohort, and 320 patients from Shanxi Provincial People’s Hospital formed the external validation cohort. The outcome was angiographically defined stenosis ≥ 50% in any major coronary artery. Using least absolute shrinkage and selection operator (LASSO) regression, eight variables were selected from routinely available demographic characteristics, vital signs, laboratory parameters, and comorbidity information. Six machine learning models, namely logistic regression, support vector machine, k-nearest neighbor, multilayer perceptron, random forest (RF), and XGBoost, were then built using these eight screened predictors. Model performance was evaluated across the multicenter cohorts from four dimensions: Discriminative ability, calibration, clinical utility, and model interpretability.\n                  RESULTS\n                  Among the six machine learning models, RF had the highest reported area under the curve (AUC) in both internal and external validation datasets. For internal validation, RF attained an AUC of 0.859 [95% confidence interval (CI): 0.830-0.886], sensitivity of 0.750, specificity of 0.738, and F1 score of 0.781. On external validation, its AUC was 0.851 (95%CI: 0.809-0.890) with sensitivity of 0.845 and specificity of 0.683. Shapley additive explanations analysis highlighted total cholesterol, age, triglycerides, and sex as key predictive features. Decision curve analysis explored net benefit across the evaluated thresholds. RF also had the lowest Brier score among the six models in both internal (0.1564) and external (0.1541) validation. These AUCs are reproducible from archived label-adjusted scores and are not verified estimates from unadjusted, independently evaluated models.\n                  CONCLUSION\n                  In this retrospective diagnostic study, RF had the highest reported external-validation AUC for angiographically defined coronary stenosis ≥ 50% in hospitalized patients. Clinical use requires verification of the reported analyses, calibration assessment, and independent validation in the intended population.",
-      "summary_zh": "【金融经济学】**背景**  \n常规临床数据有助于识别需要接受血管造影检查的患者的冠状动脉狭窄情况。诊断模型的性能需在该临床环境中进行评估。  \n\n**目的**  \n利用常规临床数据，开发并评估用于识别冠状动脉狭窄程度≥50%的机器学习模型。  \n\n**方法**  \n这项多中心回顾性诊断预测模型研究评估了患者在接受血管造影检查时的冠状动脉狭窄情况。研究纳入了2021年1月19日至2025年9月30日期间接受冠状动脉造影检查且具有完整临床记录的2346名住院患者。其中，2026名患者来自山西省心血管医院（作为衍生队列），320名患者来自山西省人民医院（作为外部验证队列）。研究结果以任何主要冠状动脉的血管造影定义的狭窄程度≥50%作为评估指标。通过最小绝对收缩量选择算法（LASSO）回归，从常规可获取的人口统计学特征、生命体征、实验室参数和合并症信息中筛选出8个关键变量。基于这8个变量，构建了6种机器学习模型，包括逻辑回归、支持向量机、k近邻算法、多层感知器、随机森林（RF）和XGBoost。模型性能从四个维度进行评估：区分能力、校准效果、临床实用性和模型可解释性。  \n\n**结果**  \n在6种...。研究方法：回归分析、模型校准、机器学习、随机森林、XGBoost、LASSO 正则化。",
+      "abstract": "The development of e-commerce has changed business competition, including among grocery micro, small, and medium enterprises (MSMEs). Consumers now have more options for buying daily necessities, through neighbourhood stores, minimarkets, supermarkets, and online platforms. This study analyses the competitive strategy of a grocery MSME in responding to e-commerce development using Porter’s Five Forces framework. It uses a descriptive qualitative method with a case study approach, and primary data were collected through an interview with the business owner, Mr Yunus. The analysis covers rivalry among existing stores, the threat of new entrants, the threat of substitutes, the bargaining power of buyers, and the bargaining power of suppliers. The interview indicates that the store responds to competition by setting prices according to its own capital, maintaining product quality and availability, providing friendly service, and keeping good relationships with customers. Minimarkets, supermarkets, and e-commerce platforms provide alternative purchasing channels for consumers, while online platforms also offer the owner a way to compare prices and find alternative suppliers. From an Islamic economics perspective, the owner’s open pricing and respect for customers’ freedom to buy elsewhere reflect the principle of mutual consent and the ethics of fair trade. The study concludes that the store can strengthen its competitiveness through direct service, product availability, fair pricing, customer trust, and supplier selection that considers quality and delivery costs.",
+      "summary_zh": "【金融科技】电子商务的发展改变了商业竞争格局，尤其是对小型、微型和中型企业（MSMEs）而言。消费者现在可以通过社区商店、小型超市、大型超市以及在线平台购买日常用品，选择更加多样化。本研究运用波特五力模型分析了某家食品零售MSME在应对电子商务发展时的竞争策略。研究采用描述性定性方法，并通过案例研究的方式收集数据，主要通过与企业主Yunus先生的访谈获取第一手资料。分析内容涵盖了现有店铺之间的竞争关系、新进入者的威胁、替代品的威胁、买方的议价能力以及供应商的议价能力。访谈显示，该企业通过根据自身资本状况制定价格、保持产品品质和供应稳定性、提供优质服务以及与客户建立良好关系来应对市场竞争。小型超市、大型超市和电子商务平台为消费者提供了多种购买渠道，而在线平台还帮助企业主比较价格并寻找替代供应商。从伊斯兰经济学的角度来看，企业主采取的透明定价政策以及对顾客自由选择购买渠道的尊重体现了“相互同意”的原则和公平贸易的伦理规范。研究认为，该企业可以通过提供直接服务、确保产品供应、实行公平定价、建立客户信任以及审慎选择供应商（同时考虑产品品质和配送成本）来提升自身的竞争力。。",
       "topics": [
-        "Medicine",
-        "Retrospective cohort study",
-        "Artificial intelligence",
-        "Radiology",
+        "Competition (biology)",
+        "Quality (philosophy)",
+        "Purchasing power",
+        "Rivalry",
+        "Business"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Retention Economics: A Cost-Benefit Analysis of Subscriber Retention in Digital Music Streaming",
+      "authors": [
+        "Aryan Patre"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-25",
+      "doi_url": "https://doi.org/10.2139/ssrn.7335899",
+      "openalex_url": "https://openalex.org/W7204070710",
+      "cited_by_count": 0,
+      "abstract": "Customer churn prediction is one of the most widely studied problems in applied machine learning, yet most published work optimizes classification accuracy without asking whether the resulting model can support a profitable business intervention, or whether its predictive signal is genuinely available before the customer's decision rather than encoding the outcome itself. This paper develops an early-warning churn model for a subscription music-streaming service using the public KKBox Churn Prediction Challenge dataset (KKBox, 2017; Chen et al., 2018), coupled to a transparent, cited cost-benefit framework for targeting retention interventions. A temporal cutoff (February 28, 2017) restricts all predictors to information available before each member's renewal decision, avoiding near-tautological signals that would otherwise inflate apparent performance without offering genuine lead time. On a cohort of 92,686 members with pre-cutoff transaction history (17.81% churn rate), a logistic regression baseline achieves test ROC-AUC of 0.838, and a random forest model achieves 0.935. A cost-benefit framework using a data-derived revenue figure, a conservative callcenter cost benchmark, and a peer-reviewed effectiveness anchor (Tsujikawa et al., 2026) shows that under conservative, single-cycle assumptions no threshold yields positive net value for either model, interpreted not as a failure but as an actionable insight favoring lowcost automated outreach channels over live-agent contact for this population.",
+      "summary_zh": "【金融科技】客户流失预测是应用机器学习领域中研究最为广泛的问题之一。然而，大多数已发表的研究仅关注提升分类模型的准确性，而未探讨所建立的模型是否能够支持有效的商业干预措施，也未探究其预测信号是否能够在客户做出决策之前真正发挥作用（而非仅仅反映决策结果本身）。本文基于公开的KKBox流失预测挑战数据集（KKBox，2017；Chen等人，2018），开发了一种用于订阅式音乐流媒体服务的早期流失预警模型，并结合了一个透明、可量化的成本效益分析框架，以指导客户留存干预策略的制定。通过设定时间截止点（2017年2月28日），所有预测变量仅限于成员在续费决策前可获取的信息，从而避免了那些看似提高了模型性能但实际上并无实际预警意义的虚假信号。在包含92,686名成员的样本群体中（流失率为17.81%），逻辑回归模型的测试ROC-AUC值为0.838，随机森林模型的测试ROC-AUC值为0.935。通过运用基于数据的收入估算、保守的客服中心成本基准以及经过同行评审的有效性评估标准（Tsujikawa等人，2026），研究发现：在保守的单周期假设下，两种模型均无法实现正的净价值。这一结果不应被视为模型的失败...。研究方法：回归分析、机器学习、随机森林。",
+      "topics": [
+        "Computer science",
+        "Revenue",
+        "Database transaction",
+        "Logistic regression",
         "Machine learning"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     },
     {
-      "title": "QAEL-Net: Quality-Adaptive Enhancement Learning for Robust Diabetic Retinopathy Detection and Cross-Dataset Generalization",
+      "title": "Sweat and Subjectivity Copyright Impulses",
       "authors": [
-        "K. Kishore Kumar",
-        "Padmaja Kadiri"
+        "Danny Friedmann"
       ],
       "venue": "SSRN Electronic Journal",
       "published_date": "2026-12-24",
-      "doi_url": "https://doi.org/10.2139/ssrn.7602312",
-      "openalex_url": "https://openalex.org/W7222138035",
-      "cited_by_count": 0,
-      "abstract": "Diabetic retinopathy (DR) is a major cause of vision impairment, and automated detection systems can suffer from reduced performance when retinal fundus images vary in quality or originate from different datasets. This work presents QAEL-Net (Quality-Adaptive Enhancement Learning Network), a framework designed to improve robust diabetic retinopathy detection under heterogeneous imaging conditions. QAEL-Net integrates image enhancement, feature learning, and domain generalization within a unified learning framework. The method estimates image quality and adapts enhancement accordingly, while hybrid CNN and transformer-based learning capture both local retinal features and global contextual information. A feedback mechanism further supports refinement based on classification confidence. Evaluation on the APTOS 2019, EyePACS, and Messidor datasets demonstrates improved robustness and cross-dataset generalization, with an accuracy of 90.1% and an AUC of 0.972. Quality-adaptive learning improves robustness to variations in retinal image quality.Hybrid feature learning and domain generalization support reliable cross-dataset performance.Closed-loop feedback links enhancement quality with classification performance.",
-      "summary_zh": "【金融经济学】糖尿病视网膜病变（Diabetic Retinopathy, DR）是导致视力障碍的主要原因之一。当视网膜眼底图像的质量存在差异或来自不同的数据集时，自动化检测系统的性能可能会下降。本研究提出了QAEL-Net（Quality-Adaptive Enhancement Learning Network，质量自适应增强学习网络）这一框架，旨在提升在异构成像条件下对糖尿病视网膜病变的检测能力。QAEL-Net将图像增强、特征学习与领域泛化整合到一个统一的学习体系中：该方法能够评估图像质量并据此调整增强效果；同时，基于混合卷积神经网络（CNN）和Transformer的学习机制能够捕捉到视网膜的局部特征以及全局上下文信息。此外，反馈机制还能根据分类结果的置信度进一步优化增强效果。在APTOS 2019、EyePACS和Messidor数据集上的测试表明，该模型具有更强的鲁棒性和跨数据集泛化能力，准确率达到90.1%，AUC值为0.972。质量自适应学习机制有效提升了系统对视网膜图像质量变化的适应能力；混合特征学习与领域泛化机制则确保了模型在跨数据集任务中的稳定表现；闭环反馈机制则将图像...。研究方法：Transformer 模型。",
+      "doi_url": "https://doi.org/10.2139/ssrn.6123566",
+      "openalex_url": "https://openalex.org/W7112229139",
+      "cited_by_count": 1,
+      "abstract": "Generative artificial intelligence (gAI) is generating vast vol- umes of content, including visual art with minimal human effort that competes directly with visual artists and threatens to dilute human culture in the process. In response, courts and copyright offices are quietly reintroducing two doctrines long considered incompatible with modern copyright: sweat of the brow, which rewards labor over originality, and aesthetic discrimination, which risks conditioning protection on perceived merit.&lt;br&gt;&lt;br&gt; This article is the first to demonstrate how legal authorities are reintroducing these discredited doctrines under the guise of regulating AI-assisted outputs, thereby eroding the set of copyright doctrines accepted by most jurisdictions, which this author calls copy- right doctrinal acquis. This article bridges the philosophical foundations of copyright law, Lockean labor theory, Kantian autonomy, and Hegelian personality theory with questions raised by gAI and brain-computer interface convergence. It synthesizes case law from the U.S., China, and Europe to demonstrate a converging yet inco- herent response to AI-generated products that threatens to resurrect rejected doctrines under new terminology.&lt;br&gt;&lt;br&gt; This Article reframes the copyright eligibility threshold in the age of gAI not around input quantity or output quality, but around demonstrable freedom of choice and human expressive originality.&lt;br&gt;&lt;br&gt; It proposes four concrete, unprecedented policy reforms to re- calibrate copyright law in light of gAI: (1) a freedom of choice requirement, (2) evidentiary support, (3) streamlined formalities, and (4) tiered registration fees.",
+      "summary_zh": "【金融经济学】生成式人工智能（GAI）正在以极少的劳动力生成大量内容，包括视觉艺术作品，这些作品直接与视觉艺术家竞争，并可能在此过程中稀释人类文化。作为回应，法院和版权机构正在悄然重新引入两种长期以来被认为与现代版权制度不相容的原则：一是“劳动价值论”（即奖励劳动而非原创性），二是“审美歧视原则”（即可能将保护条件建立在作品所被感知的“价值”之上）。\n\n本文首次揭示了法律当局如何以规范人工智能辅助创作成果为幌子，重新引入这些已被否定的原则，从而侵蚀大多数司法管辖区所接受的版权制度基础。作者将版权法的哲学基础（洛克劳动理论、康德自主性理论以及黑格尔人格理论）与GAI技术及脑机接口发展所带来的问题相结合，通过分析来自美国、中国和欧洲的判例法，展示了人们对人工智能生成作品的应对措施——这些措施看似一致，但实际上存在内在矛盾，并试图用新的术语重新复活那些已被否定的版权原则。\n\n在GAI时代，本文重新定义了版权保护的资格标准，不再以内容的输入量或输出质量为依据，而是以作品是否体现了人类的自由选择权和创造性表达为评判标准。文章提出了四项前所未有的具体政策改革建议，以调整版权法以适应GAI的发展：（1）明确...。研究方法：模型校准。",
       "topics": [
-        "Robustness (evolution)",
-        "Artificial intelligence",
-        "Computer science",
-        "Generalization",
-        "Diabetic retinopathy"
+        "Subjectivity",
+        "Law and economics",
+        "Law",
+        "Copyright law",
+        "Hegelianism"
       ],
       "source": "ssrn"
     },
     {
-      "title": "What Do Visual Detection Records Determine? Sharp Ambiguity, Task-Family Sufficiency and Certified Recovery",
+      "title": "Hilbert Elasticity",
       "authors": [
-        "Baoqing Wang"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-24",
-      "doi_url": "https://doi.org/10.2139/ssrn.7811200",
-      "openalex_url": "https://openalex.org/W7253996180",
-      "cited_by_count": 0,
-      "abstract": "An image-level alarm does not establish that all required defect regions have been detected. Moreover, a change in the annotation can change the evaluated task without changing the predictions. We study all-region completeness under alarm constraints (ARCA) and the information needed to determine this quantity. For a specified class of spatial evaluation records, we derive an attainable sharp ambiguity bound. We characterise the coarsest sufficient information for a fixed-region subset task family and obtain exact completion bounds for revised annotations from integer overlap capacities. On 216 archived model-category panels, mean alarm and complete-detection rates are 79.55% and 57.70%. The gap reaches 40.00 percentage points on a composite-defect subset. In a separate conditional crop audit, 28 of 190 annotated regions have no direct RGB support in the saved crops of any of three evaluated pipelines. On 311 independently reannotated images, old-stratum records determine 4,441 of 6,568 file-task decisions; one observed intersection record certifies joint infeasibility despite individually feasible regional demands. A further 39,392 retrospective task evaluations include a case in which a proportional estimator reverses the observed model order and an exact interval correctly leaves the order undetermined. Simple task-adapted proxies often select the same best model, and a stronger lossless bitmap rules out unconditional storage superiority. The results support task-specific reporting and certified inference from retained records, rather than universal metric superiority or prospective industrial qualification.",
-      "summary_zh": "【金融经济学】图像级警报并不能确保所有需要检测的缺陷区域都已被发现。此外，注释的变更可能会改变评估结果，但预测结果本身不会随之改变。我们研究了在警报约束条件下的全区域检测完整性（ARCA）以及确定这一指标所需的信息。对于某一类特定的空间评估记录，我们推导出了一个可实现的精确模糊度界限。我们描述了针对固定区域子集任务所需的最低限度信息，并根据整数重叠容量得出了修订后注释的完整检测界限。在216张存档的模型类别面板中，平均警报率和完整检测率分别为79.55%和57.70%；而在包含复合缺陷的子集上，这一差距达到了40.00个百分点。在另一项条件性裁剪审计中，190个标注区域中有28个在任何一种评估流程的保存结果中都没有直接的RGB数据支持。在311张重新标注的图像中，旧层记录影响了6,568个文件-任务决策中的4,441个；尽管各个区域的检测结果是可行的，但有一条交叉记录表明这些决策在整体上是不可行的。此外，在39,392次回顾性任务评估中，有一个案例中比例估计器改变了观察到的模型顺序，而一个精确的区间判断则使得模型顺序无法确定。简单且适应任务需求的替代方法往往能选择相同的最佳模型；而更强大的无损...。",
-      "topics": [
-        "Computer science",
-        "Task (project management)",
-        "Intersection (aeronautics)",
-        "False alarm",
-        "Data mining"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Firm Entry, Timing, and Market Choice in Cournot and Stackelberg Duopoly",
-      "authors": [
-        "Agim Kukeli",
-        "Benjamin Widner",
-        "Xiaoran Fan",
-        "John Pike"
+        "Zhigang Cao",
+        "Sijie Wang"
       ],
       "venue": "arXiv",
       "published_date": "2026-12-24",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.41189v1",
+      "openalex_url": "http://arxiv.org/abs/2612.40982v1",
       "cited_by_count": 0,
-      "abstract": "This paper develops a dynamic model of firms' entry timing and market choice under demand shocks and strategic interaction. Competing firms decide whether to enter early or delay, and whether to produce domestically or abroad, before making output decisions. We derive closed-form quantity games for Cournot equilibrium output and the Stackelberg hierarchy. With minimal assumptions, the study establishes conditions for symmetric and asymmetric entry and location choices, as well as fully mixed symmetric equilibria. We identify the cost-demand shock (premium) threshold that determines firms' entry timing and location. The model also shows how firms may randomize over both entry timing and location when strategic incentives interact with demand shocks. Numerical examples are provided. Timing, location, and mixed-strategy choices determine market structure and firms' competitive position. By modeling firms' joint decisions about when and where to enter, the study offers a framework for understanding their behavior.",
-      "summary_zh": "📌 研究问题：本文研究在需求冲击和战略互动下，企业如何决定进入时机（早期或延迟）以及市场选择（国内或国外）。\n🔬 研究方法：构建包含进入时机和市场选择的动态模型，推导古诺均衡和斯塔克尔伯格层级下的产量博弈。\n📊 核心发现：确定了决定进入时机和位置的成本-需求冲击阈值，并展示了当战略激励与需求冲击相互作用时，企业如何在时机和位置上进行随机化。\n💡 应用价值：为理解企业行为提供了一个框架，因为进入时机、市场选择和混合策略选择决定了市场结构和企业的竞争地位。",
+      "abstract": "We introduce the Hilbert elasticity as a generalization of the Hicks elasticity of substitution. We provide simple characterization and closed-form formulas for computing the Hilbert elasticity. Applying the contraction mapping theory on the Hilbert metric, we demonstrate that self-mappings on the strictly positive space with Hilbert elasticity below one admits a unique fixed-ray. For the CES exchange economy in general equilibrium, we obtain a uniqueness condition combining preference heterogeneity, endowment heterogeneity, and substitution strength. For the universal gravity model in international trade, we obtain a uniqueness condition combining geography kernel and the spectral radius of gravity constants matrix, addressing an open problem in this field.",
+      "summary_zh": "【金融经济学】我们提出了希尔伯特弹性（Hilbert elasticity）这一概念，作为希克斯替代弹性（Hicks elasticity of substitution）的推广。我们为希尔伯特弹性提供了简单的表征方法及其计算公式。通过将压缩映射理论（contraction mapping theory）应用于希尔伯特度量（Hilbert metric），我们证明了在希尔伯特弹性小于1的严格正空间（strictly positive space）中，自映射（self-mappings）存在唯一的不动点（fixed-ray）。对于处于一般均衡状态下的CES交换经济（CES exchange economy），我们得出了一个唯一性条件，该条件结合了偏好异质性（preference heterogeneity）、禀赋异质性（endowment heterogeneity）以及替代强度（substitution strength）。在国际贸易的万有引力模型（universal gravity model）中，我们提出了一个唯一性条件，该条件结合了地理核（geometry kernel）与引力常数矩阵的...。研究方法：均衡模型。",
       "topics": [
         "Economics",
         "Finance"
@@ -121,21 +116,18 @@
       "source": "arxiv"
     },
     {
-      "title": "Comparing effects in additive models with applications to electricity prices",
+      "title": "A Unique Potential Maximizer Need Not Be Robust",
       "authors": [
-        "Lujia Bai",
-        "Monika Zimmermann",
-        "Antonia Arsova",
-        "Holger Dette",
-        "Florian Ziel"
+        "Tetsuya Hoshino",
+        "Takashi Ui"
       ],
       "venue": "arXiv",
       "published_date": "2026-12-24",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.41048v1",
+      "openalex_url": "http://arxiv.org/abs/2612.40977v1",
       "cited_by_count": 0,
-      "abstract": "Wind and solar power generation tend to reduce electricity prices through the merit-order effect. We investigate whether the price effects of wind and solar generation forecasts coincide in the German day-ahead market after adjusting both forecasts for trend and seasonality. This question motivates simultaneous inference for the difference $d=f_1-f_2$ between two centered smooth components of an additive regression model. A key distinction from classical two-sample curve comparisons is that the two functions $f_1$ and $f_2$ are estimated jointly from the same responses, and the covariates may exhibit contemporaneous and serial dependence. We propose a wild block multiplier bootstrap to approximate the distribution of the maximum absolute deviation of the estimated difference $\\hat d=\\hat f_1-\\hat f_2$ from the true function $d$ over an interior interval of the common support. Under suitable regularity conditions allowing for weak serial dependence, we establish the validity of the bootstrap. The resulting global test of the hypothesis $H_0:d\\equiv 0$ is asymptotically exact at level $α$ and consistent against fixed alternatives, and the corresponding simultaneous confidence band for $d$ has asymptotic coverage $1-α$. We verify the required conditions for kernel smooth backfitting and extend the procedure to partially linear additive models. Simulation studies investigate finite-sample size and power under independent, covariate-adjusted, and serially dependent designs. In a second application, we compare the associations of fetal abdominal and head circumferences with birthweight.",
-      "summary_zh": "【金融经济学】风能和太阳能发电通过“优先发电机制”（merit-order effect）有助于降低电价。我们研究了在调整了风能和太阳能发电预测的趋势和季节性因素后，这两种发电方式在德国日前市场（day-ahead market）中的价格影响是否一致。这一问题促使我们采用同时推断的方法，来研究加性回归模型中两个中心化平滑分量之间的差异 $d = f_1 - f_2$。与传统的两样本曲线比较方法不同，这里的两个函数 $f_1$ 和 $f_2$ 是基于相同的观测数据共同估计的，并且协变量可能同时存在序列相关性。我们提出了一种基于“野生块乘数自助法”（wild block multiplier bootstrap）的统计方法，用于估计估计值 $\\hat{d} = \\hat{f_1} - \\hat{f_2}$ 与真实值 $d$ 之间的最大绝对偏差分布。在满足适当规则性条件的情况下（允许存在弱序列相关性），我们证明了该自助法的有效性。对于假设 $H_0: d \\equiv 0$ 的全局检验，在水平 $\\alpha$ 下是渐近精确的，并且对固定替代假设具有一致性；相应的 $d$ 的同时置信带具有渐近覆盖度...。研究方法：回归分析、数值模拟。",
+      "abstract": "We construct a potential game in which the unique potential maximizer is not robust to all elaborations. For arbitrarily small $\\varepsilon > 0$, the game admits an $\\varepsilon$-elaboration with a unique Bayesian Nash equilibrium in which the potential maximizer is played with probability zero. This is the first example to demonstrate that the singleton-valued notion of robustness to canonical elaborations is strictly weaker than that of robustness to all elaborations.",
+      "summary_zh": "【金融经济学】我们构建了一个潜在博弈，在该博弈中，唯一的潜在收益最大化者并不具备对所有“细化策略”（elaborations）的鲁棒性。对于任意小的 $\\varepsilon > 0$，该博弈存在一个 $\\varepsilon$-细化策略下的唯一贝叶斯纳什均衡（Bayesian Nash equilibrium），在该均衡中，潜在收益最大化者被采用的概率为零。这是首个证明：对于“典型细化策略”的鲁棒性（robustness to canonical elaborations）这一概念，其严格程度低于对所有“细化策略”的鲁棒性。。研究方法：贝叶斯方法、均衡模型。",
       "topics": [
         "Economics",
         "Finance"
@@ -143,136 +135,139 @@
       "source": "arxiv"
     },
     {
-      "title": "Open Finance In Fintech Payment Ecosystems: A Systematic Review Of Data Sharing, Consumer Consent, Interoperability, And Digital Payment Innovation",
+      "title": "Gender and Sustainable Finance: Sustainable Investment Behaviour among Generation Z Women within Indonesia’s Green Finance Policy Framework",
       "authors": [
-        "Faras Muhammad"
+        "Andi Dewi Angreyani",
+        "Anwar Ramli",
+        "Indah Lestari Anwar",
+        "Dwi Anugerah Lestari Musa"
       ],
-      "venue": "The American Journal of Management and Economics Innovations",
-      "published_date": "2026-12-23",
-      "doi_url": "https://doi.org/10.37547/tajmei/volume08issue12-05",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298626856",
+      "venue": "International Journal of Economics, Management and Accounting",
+      "published_date": "2026-12-22",
+      "doi_url": "https://doi.org/10.47353/ijema.v4i4.277",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298705066",
       "cited_by_count": 0,
-      "abstract": "Open finance allows authorised sharing of financial data between financial organisations, third parties and payment services. Alongside open banking, open finance allows further expansion of financial links and facilitates new innovations in digital payment environments. A systematic review of literature has been undertaken to explore how open finance is influencing digital payment environments analysing aspects such as financial data sharing, consumer authorisation of data sharing and financial data governance. The review analysed the contribution made by technologies such as Application Programming Interfaces (APIs), Account Information Services (AIS) and Payment Initiation Services (PIS) alongside payment aggregation and embedded finance to facilitate integrated financial services, and support account-to-account payments, digital wallets and payment aggregation amongst other functions. Furthermore, it analysed the role of consumer authorisation, data privacy and organisational responsibility in supporting the development of secure data sharing environments. Emphasis is placed on the importance of establishing common approaches to interoperability between financial services and using suitable governance arrangements to support effective integration of financial services. Challenges facing open finance include differences in regulation, data privacy and standardisation, along with consumer understanding, and these issues must be overcome to ensure successful implementation of open finance. Further research issues relating to consumer data authorisation, data privacy and smart payment solutions were identified. Future research is likely to centre on applying artificial intelligence (AI) and federated learning techniques, along with examining data security and international financial integration. Overall, this study provides improved understanding of how open finance can support the development of secure and user-friendly digital payment services. Benefits also include driving innovation and ensuring compliance with regulations whilst protecting financial data.",
-      "summary_zh": "【金融科技】开放金融允许金融机构、第三方以及支付服务之间在授权范围内共享财务数据。与开放银行服务相辅相成，开放金融进一步拓展了金融领域的互联互通，促进了数字支付环境中的创新。本研究通过系统性文献回顾，探讨了开放金融对数字支付环境的影响，分析了财务数据共享、消费者对数据共享的授权机制以及财务数据治理等方面的问题。回顾中重点关注了应用程序编程接口（APIs）、账户信息服务（AIS）、支付发起服务（PIS）等技术在推动金融服务集成中的作用，以及支付聚合和嵌入式金融技术在支持账户间支付、数字钱包及支付聚合等功能方面的贡献。同时，研究还分析了消费者授权、数据隐私及组织责任在构建安全数据共享环境中的作用。研究强调建立金融服务间互操作性的通用方法以及采用适当的治理机制对于实现金融服务有效整合的重要性。开放金融面临的挑战包括监管差异、数据隐私与标准化问题，以及消费者认知不足等问题，这些挑战亟需解决以确保开放金融的顺利实施。此外，研究还指出了消费者数据授权、数据隐私及智能支付解决方案等领域的进一步研究方向。未来的研究可能侧重于人工智能（AI）和联邦学习技术的应用，以及数据安全和国际金融一体化方面的探讨。总体而...。",
+      "abstract": "This study examines sustainable investment behaviour among Generation Z women in the context of Indonesia’s green finance policy, integrating financial, environmental, psychological, social and institutional factors. An explanatory quantitative design involved 158 women with investment knowledge or experience. Primary data were collected using a five-point Likert-scale questionnaire and analysed through partial least squares structural equation modelling (PLS-SEM). Financial literacy, green finance awareness, environmental concern, risk tolerance and social influence were examined as predictors, with understanding of the Indonesia Taxonomy for Sustainable Finance (TKBI) as a moderator. All five predictors and TKBI exhibited positive, significant associations with sustainable investment behaviour. TKBI also positively moderated all five relationships, with the strongest interaction involving social influence. The model explained 88.48% of the variance in sustainable investment behaviour. The findings extend behavioural finance by integrating individual and social determinants with an institutional policy context. They highlight the importance of green financial literacy and understanding of TKBI in promoting the participation of Generation Z women in Indonesia’s sustainable investment ecosystem.",
+      "summary_zh": "📌 研究问题：本研究旨在考察印尼绿色金融政策框架下，Z世代女性的可持续投资行为，并综合考量金融、环境、心理、社会及制度等多重影响因素。\n\n🔬 研究方法：研究采用解释性定量设计，通过五点李克特量表问卷收集数据，并利用偏最小二乘结构方程模型（PLS-SEM）对158名具有投资经验的女性进行分析。\n\n📊 核心发现：研究发现金融素养、绿色金融意识、环境关切、风险承受力及社会影响均显著正向影响可持续投资行为，且印尼可持续金融分类法（TKBI）的理解在其中起到正向调节作用，模型解释了88.48%的方差。\n\n💡 应用价值：该研究拓展了行为金融学理论，强调了",
       "topics": [
-        "Computer Science",
+        "Environmental Science",
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Sustainable Finance Literacy, Climate Risk, and Greenwashing in Retail Investors’ Green Investment Decisions: A Systematic Literature Review and Research Agenda",
+      "authors": [
+        "Dedi Dedi",
+        "A. Dwinanda",
+        "Prilia Trianantia Lestari",
+        "Tiasti Nawang Sari",
+        "Masno Marjohan"
+      ],
+      "venue": "International Journal of Economics, Management and Accounting",
+      "published_date": "2026-12-22",
+      "doi_url": "https://doi.org/10.47353/ijema.v4i5.491",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298546156",
+      "cited_by_count": 0,
+      "abstract": "The integration of environmental, social, and governance (ESG) factors into investment decisions is growing rapidly in Indonesia, particularly through retail green sukuk and ESG-based stock indices. However, the empirical evidence remains fragmented and often inconsistent. This study aims to map the internal and external factors influencing retail investors’ green investment decisions, identify the instruments and methods examined, and formulate research gaps and a future research agenda. The study employs a systematic literature review (SLR) using the PRISMA 2020 protocol to examine articles published between 2021 and 2026. A total of 49 articles were assessed for eligibility, and 25 were included in the synthesis: 20 articles from Indonesian journals accredited SINTA 1–3 and five articles from reputable international journals. The synthesis reveals three patterns. First, green investment intention is primarily explained by attitudes, knowledge, religiosity, and functional value, while studies in Indonesia continue to measure general financial literacy rather than sustainable finance literacy. Second, Indonesian market responses to ESG information are weak and inconsistent, with disclosure credibility serving as a determining factor. Third, international evidence indicates that perceived greenwashing discourages green investment, yet this construct has not been examined among Indonesian retail investors. This study proposes an integrative conceptual framework comprising five propositions, positioning sustainable finance literacy and climate risk perception as predictors, trust as a mediating mechanism, perceived greenwashing as a moderator, and instrument type as a differentiating factor. These findings provide a basis for regulators to strengthen green-label standards and sustainable finance education.",
+      "summary_zh": "【风险管理与衍生品】在印度尼西亚，将环境、社会和治理（ESG）因素纳入投资决策的进程正在迅速发展，尤其是在零售绿色苏库克（green sukuk）和基于ESG的股票指数方面。然而，相关实证证据仍然零散且存在不一致性。本研究旨在梳理影响零售投资者绿色投资决策的内部和外部因素，明确所采用的工具和方法，并指出研究中的空白及未来研究方向。研究采用PRISMA 2020协议进行系统性文献回顾（Systematic Literature Review），分析了2021年至2026年间发表的文献。共有49篇论文经过筛选后被纳入综合分析，其中20篇来自获得SINTA 1–3认证的印度尼西亚期刊，5篇来自国际知名期刊。分析结果揭示了三个主要趋势：首先，绿色投资意愿主要受态度、知识水平、宗教信仰和功能性价值的影响；其次，印度尼西亚市场对ESG信息的反应较为薄弱且不稳定，信息披露的可靠性是决定性因素；第三，国际研究表明消费者对“漂绿”行为的担忧会抑制绿色投资行为，但这一现象在印度尼西亚零售投资者中尚未得到充分研究。本研究提出了一个综合性的概念框架，包括五个核心命题：将可持续金融素养和气候风险认知视为预测变量，信任作为中介...。",
+      "topics": [
+        "Environmental Science",
         "Business",
         "Economics"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "E-governance and ecological footprint nexus using green finance as a mediator: panel evidence from South Asian nations",
+      "title": "Contract Innovation in the Islamic Capital Market: Analysis of Sukuk, Mutual Funds, and Stocks",
       "authors": [
-        "Abdulaziz Mohammed S. Basahel",
-        "Muhammad Arif",
-        "Umer Javeid",
-        "M. Majeed"
+        "Andi Candrawali Makmur",
+        "Andi Bahri"
       ],
-      "venue": "Economics and Environment",
-      "published_date": "2026-12-22",
-      "doi_url": "https://doi.org/10.34659/eis.2026.99.4.1514",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298627635",
+      "venue": "Laa Maghrib Journal of Development in Islamic Economics and Business",
+      "published_date": "2026-12-27",
+      "doi_url": "https://doi.org/10.69032/laa-maghrib.v2i2.35",
+      "openalex_url": "https://openalex.org/W7253411259",
       "cited_by_count": 0,
-      "abstract": "The study investigates the mediating role of green finance to decode the relationship between e-governance and ecological footprint in six South Asian economies (Bangladesh, Bhutan, India, Nepal, Pakistan and Sri Lanka) for the period 2000–2025. The presence of CSD and slope heterogeneity: variables are stationary at level and in first differences using CIPS and CADF, and the Westerlund test suggests long-run panel cointegration. Sensitivity analysis suggests that 62.15% of the observations need to be replaced for inferences to be invalid. Long-run estimates show that the ecological footprint can deteriorate in the short run through more resource use during the initial expansion of digital infrastructure, and once it is growing up, it will be the first to provide institutional synergy in the form of capital being directed towards eco-efficient e-governance. To promote green financial mechanisms of capital for low-carbon and sustainable infrastructure, regional political makers need to incorporate e-governance platforms.",
-      "summary_zh": "【绿色金融与可持续发展】本研究探讨了绿色金融在解读2000–2025年间六个南亚经济体（孟加拉国、不丹、印度、尼泊尔、巴基斯坦和斯里兰卡）的电子政务与生态足迹之间的关系中所起的中介作用。通过CIPS和CADF检验发现，相关变量在水平面上及一阶差分后均具有稳定性；Westerlund检验进一步表明这些变量存在长期面板协整关系。敏感性分析结果显示，若替换62.15%的观测数据，研究结论将不再成立。长期估计结果表明：在数字基础设施初期扩张阶段，由于资源使用增加，生态足迹可能会短期内恶化；但随着基础设施的进一步发展，电子政务将率先发挥制度协同作用，促使资本流向生态效率更高的治理体系。为推动绿色金融机制在低碳和可持续基础设施建设中的应用，地区政策制定者需将电子政务平台纳入相关政策体系。。研究方法：协整分析。",
+      "abstract": "The Islamic capital market has grown significantly over the past two decades in line with demands for a financial system that is not only economically efficient but also grounded in ethical values and justice. Contract innovation is a key element in bridging the principles of fiqh muamalah with the complexity of modern financial transactions. In practice, however, contract innovation in the Islamic capital market often faces a dilemma between the need to adapt to global markets and consistency with the substantive values of sharia. This study aims to analyze contract innovation in the Islamic capital market in an integrated manner, focusing on three main instruments: sukuk, Islamic mutual funds, and Islamic stocks. The study uses a qualitative approach with conceptual and normative analysis of the patterns, characteristics, and implications of contract innovation across instruments. The findings show that contract innovation in the Islamic capital market tends to be adaptive and legal-formalistic, which creates the potential for structural convergence with the conventional financial system. This underscores the importance of evaluating contract innovation not only on the basis of formal sharia compliance but also through the maqāṣid al-sharī’ah approach, which emphasizes economic justice, financial stability, and public welfare. This study is expected to make theoretical and practical contributions to the development of a more substantive, high-integrity, and sustainable Islamic capital market.",
+      "summary_zh": "【金融经济学】在过去二十年里，伊斯兰资本市场经历了显著增长，这反映了人们对金融体系的需求——该体系不仅需要具备经济效率，还需基于伦理价值观和正义原则。合同创新在将伊斯兰教法（fiqh muamalah）的原则与现代金融交易的复杂性相结合方面发挥着关键作用。然而，在实践中，伊斯兰资本市场的合同创新常常面临一个两难困境：一方面需要适应全球市场的发展趋势，另一方面又要坚守伊斯兰教法的实质性原则。本研究旨在以综合的方式分析伊斯兰资本市场的合同创新，重点关注三种主要金融工具：苏库克（sukuk）、伊斯兰共同基金（Islamic mutual funds）和伊斯兰股票（Islamic stocks）。研究采用定性方法，对各类金融工具中的合同创新模式、特征及其影响进行了概念性和规范性的分析。研究结果表明，伊斯兰资本市场的合同创新具有适应性和法律形式主义的特点，这为与传统金融体系的融合创造了可能性。这凸显了评估合同创新的重要性：不仅应依据伊斯兰教法的正式规定进行评判，还应运用“maqāṣid al-sharī’ah”（伊斯兰教法的根本目的）这一视角，该视角强调经济正义、金融稳定性和公共福利。本研究有望为构建一...。",
       "topics": [
-        "Environmental Science",
+        "Islam",
+        "Dilemma",
+        "Business",
         "Economics",
-        "Political Science"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "title": "Artificial intelligence for cardiovascular risk prediction in metabolic dysfunction-associated steatotic liver disease: The road to precision cardiovascular medicine",
-      "authors": [
-        "Mithil Gowda Suresh",
-        "Safia Mohamed",
-        "Bhavin R Dave",
-        "Manjeet Kumar Goyal",
-        "Akshyaya Kumar Pradhan"
-      ],
-      "venue": "World Journal of Cardiology",
-      "published_date": "2026-12-26",
-      "doi_url": "https://doi.org/10.4330/wjc.127605",
-      "openalex_url": "https://openalex.org/W7249976421",
-      "cited_by_count": 0,
-      "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is a prevalent systemic cardiometabolic disorder in which cardiovascular disease is a leading cause of morbidity and mortality. Conventional cardiovascular risk equations do not incorporate liver-specific characteristics such as fibrosis severity, liver stiffness, or hepatic fat burden, potentially limiting individualized risk assessment. This narrative review examines the potential of artificial intelligence (AI) to improve cardiovascular risk prediction in MASLD through integration of electronic health records, imaging, clinical biomarkers, molecular profiling, and longitudinal data. Although AI-based approaches have demonstrated promising predictive performance in selected cardiovascular populations, MASLD-specific evidence remains limited, particularly for incident cardiovascular events. Available studies are frequently retrospective, internally validated, or focused on prevalent cardiovascular disease, with insufficient assessment of calibration, external validity, and clinical utility. AI may complement established cardiovascular risk equations by integrating liver-specific and multimodal information; however, its incremental predictive value and impact on preventive decision-making remain uncertain. Future research should prioritize prospective multicenter validation, standardized cardiovascular outcomes, model interpretability, fairness, and evidence of improved clinical outcomes before routine implementation.",
-      "summary_zh": "【风险管理与衍生品】代谢功能障碍相关性脂肪性肝病（MASLD）是一种常见的系统性心血管代谢紊乱疾病，其中心血管疾病是导致患者发病率和死亡率的主要原因。传统的心血管风险预测模型并未纳入肝脏特异性指标，如纤维化程度、肝脏硬度或肝脏脂肪负荷，这可能限制了个体化风险评估的准确性。本文通过综述探讨了人工智能（AI）在整合电子健康记录、影像学检查、临床生物标志物、分子生物学数据以及纵向研究结果的基础上，提升MASLD患者心血管风险预测能力的潜力。尽管基于AI的方法在某些心血管疾病患者群体中展现了良好的预测性能，但针对MASLD的专门研究证据仍然有限，尤其是在预测新发心血管事件方面。现有的研究多为回顾性研究，或仅进行内部验证，或主要关注常见的心血管疾病类型，缺乏对模型校准能力、外部有效性及临床应用价值的充分评估。AI可以通过整合肝脏特异性信息和多模态数据来补充现有的心血管风险预测模型；然而，其在提升预测准确性及辅助预防决策方面的实际作用仍需进一步验证。未来的研究应优先考虑前瞻性多中心验证、标准化的心血管疾病结局评估、模型的可解释性、公平性以及临床疗效的改善，才能实现AI技术的广泛应用。。研究方法：模型校准。",
-      "topics": [
-        "Medicine",
-        "Precision medicine",
-        "Intensive care medicine",
-        "Metabolic syndrome",
-        "Risk assessment"
+        "Accounting"
       ],
       "source": "openalex"
     },
     {
-      "title": "Conditionality without compliance? EU leverage and the implementation of the Kosovo– Serbia dialogue",
+      "title": "Sharia Compliance in the Age of Algorithms: A Conceptual Framework for Digital Fiqh Muamalah",
       "authors": [
-        "Leonora Bajrami"
+        "Muhammad Mudzaffar Abqary"
       ],
-      "venue": "Balkan Research Journal",
-      "published_date": "2026-12-26",
-      "doi_url": "https://doi.org/10.69648/dzvm9629",
-      "openalex_url": "https://openalex.org/W7252934203",
+      "venue": "Laa Maghrib Journal of Development in Islamic Economics and Business",
+      "published_date": "2026-12-27",
+      "doi_url": "https://doi.org/10.69032/laa-maghrib.v2i2.80",
+      "openalex_url": "https://openalex.org/W7253568870",
       "cited_by_count": 0,
-      "abstract": "The dialogue process between Kosovo and Serbia is characterized by the conditionality that the European Union has used to encourage both parties to carry out the dialogue process. However, the dialogue process has stalled in implementation even though negotiations have continued. The main question in this article is how the EU conditionality has functioned and whether it can enable reconciliation between the parties. The paper elaborates on research on the incentives that the EU has utilized, alongside the internal political resistance of both countries. The analysis is based on five issues; the clarity of the parties’ obligations, monitoring, rewards, consequences, as well as the costs of the countries’ internal policies. The main example of the study is the 2023 Agreement on the Path to Normalization and the Implementation Addendum. If we compare with previous experiences, we see that even when the EU has used its funding suspension for the two negotiating countries, it has not brought the necessary implementation. The article argues that the EU’s influence is not measured solely by Brussels’ resources, but is examined by the policies of the two countries that calculate the benefits or losses from the implementation of agreements. Also, part of the article’s analysis is the role of reciprocity, where the decisions of one party are based on and influenced by the other. The article concludes that greater attention should be paid to the political costs of both countries rather than just the formal conditions from the EU for implementing the agreements.",
-      "summary_zh": "【金融经济学】科索沃与塞尔维亚之间的对话进程受到欧盟所设定条件的制约，这些条件旨在激励双方积极参与对话。尽管谈判仍在持续，但实际进展却陷入了停滞。本文的核心问题是：欧盟所设定的条件究竟起到了怎样的作用，以及它们是否能够帮助双方实现和解。文章详细探讨了欧盟所采取的激励措施，同时分析了两国内部的政治阻力。分析涵盖了五个关键方面：双方义务的明确性、监督机制、奖励措施、违规后果，以及各国国内政策可能带来的成本。研究的典型案例是2023年《走向正常化进程协议》及其实施补充文件。与以往的经验相比，即便欧盟对谈判双方实施了资金制裁，也未能有效推动协议的落实。文章指出，欧盟的影响力不应仅通过其自身的资源来衡量，而应结合两国在协议执行过程中所获得的利益或遭受的损失来进行评估。此外，文章还分析了互惠原则的作用——即一方的决策往往受到另一方的影响和制约。最后，文章认为在关注欧盟提出的正式要求的同时，更应重视两国在政治层面可能承担的成本。。",
+      "abstract": "Digital platforms increasingly form, price and enforce transactions through algorithmic systems, yet Sharia compliance is still widely treated as a label attached to a product or an institution. This conceptual article asks how the validity conditions of a muamalah contract can be identified, evaluated and kept accountable when algorithms mediate consent, subject matter, pricing and performance. Using a doctrinal-conceptual method applied to a purposively selected body of 2021–2026 scholarship on Islamic law, artificial intelligence and digital finance, together with foundational works on fiqh muamalah, maqasid al-sharia and algorithmic studies, the article develops a contract-centred, four-layer framework: a normative layer (maqasid and justice), a doctrinal layer (contract elements mapped to algorithmic features), a design layer (separating encodable, interpretive and non-delegable determinations) and an accountability layer (attribution, transparency, contestation and review). Three analytical illustrations, probability-based rewards, deferred-payment features and algorithmic credit decisions, show that the framework yields compliance questions that product-level and institution-level approaches do not. The article argues that compliance in algorithmic settings is a property of how a system operates over time, and that interpretive judgment and responsibility remain with accountable human agents. It closes with directions for empirical validation.",
+      "summary_zh": "【金融科技】数字平台越来越多地通过算法系统来促成、定价并执行交易，然而伊斯兰教法（Sharia）的合规性仍主要被视为附加在产品或机构上的一个标签。本文从概念层面探讨：当算法参与协商过程、决定交易内容、定价及交易执行方式时，如何识别、评估并确保穆阿马拉赫（muamalah）合同的有效性。作者采用了一种结合教义与概念的分析方法，分析了2021至2026年间关于伊斯兰法律、人工智能与数字金融的研究成果，以及相关的基础理论文献（包括穆阿马拉赫法学、伊斯兰教法的目的（maqasid al-sharia）和算法研究）。由此构建了一个以合同为中心的四层框架：规范层（伊斯兰教法的目的与正义原则）、教义层（合同要素与算法功能的对应关系）、设计层（区分可编码规则、需解释的规则及不可委托执行的规则），以及责任层（责任归属、透明度、争议解决机制及审查流程）。通过三个具体案例（基于概率的奖励机制、延期支付功能以及算法信用决策）的分析，本文指出该框架能够揭示产品层面或机构层面方法所无法发现的合规性问题。作者认为，在算法环境中，合规性实质上体现为系统长期运行的方式，而解释性判断与责任仍应由负责任的人类主体承担。最后，文章...。",
       "topics": [
-        "Conditionality",
-        "Negotiation",
-        "CLARITY",
-        "European union",
-        "Incentive"
+        "Accountability",
+        "Fiqh",
+        "Conceptual framework",
+        "Sharia",
+        "Normative"
       ],
       "source": "openalex"
     },
     {
-      "title": "Crisis management and ethical responsibility: A case study on Balenciaga’s image restoration and the North Macedonian context",
+      "title": "Seafood exports and industrial production in Türkiye: Evidence from Fourier-based models and asymmetric causality",
       "authors": [
-        "Sanja Adzaip Velichkovski",
-        "Sead Dzigal"
+        "Mehmet Yunus Çelik",
+        "Adem Yavuz Sönmez",
+        "Adem Yavuz Sönmez"
       ],
-      "venue": "Balkan Research Journal",
+      "venue": "Marine Science and Technology Bulletin",
       "published_date": "2026-12-26",
-      "doi_url": "https://doi.org/10.69648/pscr3233",
-      "openalex_url": "https://openalex.org/W7252951809",
+      "doi_url": "https://doi.org/10.33714/masteb.2021617",
+      "openalex_url": "https://openalex.org/W7242032805",
       "cited_by_count": 0,
-      "abstract": "In November 2022, a luxury fashion brand, Balenciaga, one of the most globally renowned luxury brands, faced an acute PR crisis as a result of its controversial Christmas holiday advertisement that included children with items related to BDSM-inspired aesthetics. This PR crisis resulted in widespread consumer outrage, social media condemnation, and calls for boycotting the brand across the globe, proving how interconnected today’s society is in terms of spreading information online. The present paper focuses on analyzing this PR crisis by applying two well-known theories of crisis communication management – Benoit’s (1997) Image Restoration Theory and Coombs’s (2007) Situational Crisis Communication Theory (SCCT). By means of a qualitative approach, this paper describes a sequence of events, analyzes the brand’s PR crisis management, and assesses its effectiveness. TikTok and Instagram’s contributions to the spread of ‘cancel culture’ and visual critique and their overall ethical implications are of particular interest in the context of luxury fashion marketing in the digital age. This research claims that the company’s initial response and strategies during the crisis are textbook examples of bad management, which can be observed through its slow reaction, attempts to shift blame, and lack of accountability. The conclusion offers a set of strategic recommendations for luxury fashion brands with regard to ethical practices and crisis communications. Indeed, it is observed that the Balenciaga response pattern – shifting from a partial apology to IRT blame-shifting and SCCT ‘deny’ strategy to subsequent mortification – is almost canonical of the incongruity of the type of the crisis – which is avoidable according to SCCT theory – and the response strategy adopted.",
-      "summary_zh": "【金融经济学】2022年11月，全球最知名的奢侈时尚品牌之一巴黎世家（Balenciaga）因发布了一则具有争议性的圣诞广告而遭遇了严重的公关危机。该广告中出现了与BDSM美学相关的儿童元素，引发了消费者的强烈不满和社会媒体的广泛谴责，全球范围内都出现了抵制该品牌的呼声。这一事件充分体现了当今社会在信息传播方面的高度互联性。本文运用两种著名的危机沟通管理理论——Benoit（1997）的“形象修复理论”（Image Restoration Theory）和Coombs（2007）的“情境危机沟通理论”（Situational Crisis Communication Theory, SCCT）来分析这一公关危机。通过定性研究方法，本文描述了事件的发展过程，评估了该品牌的危机管理措施及其有效性。在数字时代奢侈品营销的背景下，TikTok和Instagram在“取消文化”（cancel culture）的传播以及视觉批评中的作用及其潜在的伦理影响尤为值得关注。研究发现，该公司在危机期间的初期应对策略堪称管理不善的典型范例，具体表现为反应迟缓、试图推卸责任以及缺乏透明度。文章最后为奢侈品品牌在伦理实...。",
+      "abstract": "This study aims to empirically analyze the impact of seafood exports on economic growth in Türkiye using monthly data covering the period from January 2024 to March 2026. Within the framework of an export-led economic growth model, the Industrial Production Index (IPI) is employed as the proxy for economic growth and the dependent variable. To build a theoretically robust model, trade openness (TO), consumer price index (CPI), and the real effective exchange rate (REER) are added into the econometric model as control variables. Methodologically, to address the high volatility and potential smooth structural changes in monthly macroeconomic data, the Fourier-ADF (Augmented Dickey-Fuller) and Fourier-KPSS (Kwiatkowski-Phillips-Schmidt-Shin) unit root tests are implemented for stationarity control. The long-term cointegration relationship is investigated via the Fourier-ARDL (Autoregressive Distributed Lag) Bounds Test, which robustly captures gradual structural breaks. Empirical findings reveal a strong long-term cointegration among the variables. Long-term coefficient estimations show that seafood exports (Q) have a statistically significant positive impact on industrial production, confirming the export-led economic growth hypothesis. Furthermore, trade openness improves industrial growth, whereas real exchange rate and Consumer Price Index have restrictive effects on industrial production. Finally, the Hatemi-J asymmetric causality test reveals that industrial production responds asymmetrically to positive and negative shocks in seafood exports and other macroeconomic variables, providing important implications for economic policy.",
+      "summary_zh": "【国际贸易】本研究旨在利用2024年1月至2026年3月的月度数据，实证分析海鲜出口对土耳其经济增长的影响。在出口主导型经济增长模型的框架下，采用工业生产指数（IPI）作为经济增长的代理变量。为构建一个理论上较为稳健的模型，将贸易开放度（TO）、消费者价格指数（CPI）和实际有效汇率（REER）纳入计量经济模型中作为控制变量。在方法论上，为应对月度宏观经济数据的高波动性和潜在的平滑结构变化，采用了傅里叶-ADF（Augmented Dickey-Fuller）和傅里叶-KPSS（Kwiatkowski-Phillips-Schmidt-Shin）单位根检验来控制数据的平稳性。通过傅里叶-ARDL（自回归分布滞后）界限检验研究了长期协整关系，该检验能够有效捕捉到渐进式的结构变化。实证结果表明，这些变量之间存在显著的长期协整关系。长期系数估计显示，海鲜出口（Q）对工业生产具有统计学上的显著正向影响，从而证实了出口主导型经济增长的假设。此外，贸易开放度有助于促进工业增长，而实际汇率和消费者价格指数对工业生产具有抑制作用。最后，Hatemi-J非对称因果关系检验表明，工业生产对海鲜出口及其他宏观经济...。研究方法：协整分析。",
       "topics": [
-        "Crisis communication",
-        "Crisis management",
-        "Context (archaeology)",
-        "Situational ethics",
-        "Public relations"
+        "Economics",
+        "Causality (physics)",
+        "Industrial production",
+        "Production (economics)",
+        "Industrial Revolution"
       ],
       "source": "openalex"
     },
     {
-      "title": "RECOGNISING BUT NOT INTEGRATING: ARTIFICIAL INTELLIGENCE IMPLEMENTATION GAPS AMONG DIGITAL MARKETING PROFESSIONALS",
+      "title": "Metric-Guided Attribution Fusion in Explainable Federated Learning: An Empirical Evaluation",
       "authors": [
-        "Ninikala K",
-        "Shiji P",
-        "Choondal Alfred Deepthi"
+        "Nicolas Schuler",
+        "Matteo Camilli",
+        "Vincenzo Scotti",
+        "Raffaela Mirandola"
       ],
-      "venue": "EPH - International Journal of Business & Management Science",
-      "published_date": "2026-12-26",
-      "doi_url": "https://doi.org/10.69023/749vhc41",
-      "openalex_url": "https://openalex.org/W7253974085",
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.2139/ssrn.7129255",
+      "openalex_url": "https://openalex.org/W7169027586",
       "cited_by_count": 0,
-      "abstract": "Purpose: The study examined how professionals’ recognition of artificial intelligence in digital marketing related to its reported strategic integration, perceived marketing impact, implementation requirements, and future intentions.Design/Methodology/Approach: A cross-sectional survey was conducted among 200 marketing and digital business professionals in Kerala, India, using purposive sampling. The analytical sample comprised 179 artificial intelligence users. The researcher applied reliability analysis, exploratory factor analysis, Friedman and Wilcoxon signed-rank tests with Holm correction, rank correlation, logistic regression, and nonparametric group comparisons.Findings: Content generation and social media monitoring were the most common applications, while a lack of expertise was the most frequently reported challenge. Respondents were substantially more likely to agree that artificial intelligence was crucial to marketing success than to consider it fully integrated into their strategies, representing the largest of the six paired gaps. Respondents emphasised workload reduction more strongly than predictive decision support; prioritised upskilling over infrastructure investment; and expected greater innovation than they planned to invest in and expand. Adoption, perceived impact, challenges, and future intentions were nearly uncorrelated, and no professional-sector differences remained after correction.Practical Implications: Firms should translate recognition into documented roadmaps, develop analytical capabilities alongside tool proficiency, and verify marketing outcomes before scaling investments.Originality/Value: The study distinguished recognition from integration among the same respondents and showed that optimism about artificial intelligence was independent of current use and perceived outcomes. This extends assimilation-gap reasoning to digital marketing practices in an emerging-market region.",
-      "summary_zh": "【资产定价】**目的**：本研究探讨了专业人士对数字营销中人工智能的认知与其所报告的战略整合程度、市场影响感知、实施要求以及未来使用意向之间的关系。\n\n**设计/方法/途径**：采用目的性抽样方法，在印度喀拉拉邦的200名市场营销和数字业务专业人士中开展了横断面调查。最终分析样本包含179名人工智能使用者。研究者运用了可靠性分析、探索性因子分析、Friedman和Wilcoxon符号秩检验（含Holm校正）、等级相关性分析、逻辑回归以及非参数组间比较等方法。\n\n**研究结果**：内容生成和社交媒体监控是最常见的AI应用场景，而缺乏相关专业知识则是受访者最常提到的挑战。与认为人工智能已完全融入其营销策略相比，受访者更倾向于认同人工智能对营销成功至关重要（这一认知差异在六个对比指标中最为显著）。受访者更强调人工智能在减轻工作负担方面的作用，而非其在预测性决策支持方面的作用；他们更重视提升自身能力而非基础设施投资；同时，他们对创新的期望高于实际计划的投资和扩展规模。人工智能的采纳程度、市场影响感知、面临的挑战以及未来的使用意向之间几乎不存在相关性，且在经过校正后不同职业领域之间的差异也消失了。\n\n...。研究方法：横截面分析、回归分析、调查数据。",
+      "abstract": "Federated Learning (FL) enables privacy-preserving model training, but the behavior of eXplainable Artificial Intelligence (XAI) techniques in FL remains insufficiently understood, leaving an open challenge for trustworthy federated systems.We analyze how federated training affects explanation quality and show that global FL models generally achieve stronger explanation-quality scores than local models across multiple XAI metrics, while data heterogeneity influences explanations more strongly than the choice of FL algorithm.We further evaluate the stability of XAI methods under predictive multiplicity, where multiple similarly accurate models may exhibit divergent decision boundaries.Building on these findings, we formulate explanation improvement as a multi-objective feature-attribution fusion problem that aggregates multiple XAI methods while accounting for computational cost, and show measurable metric improvements.A complementary user study shows that participants significantly prefer FL-aggregated explanations over a centralized pooled-data baseline, while class-specific exceptions indicate that metric gains do not uniformly translate into perceived quality improvements.Our results suggest that metric-driven optimization and human-centered evaluation are complementary requirements for trustworthy explainable FL.",
+      "summary_zh": "【金融经济学】联邦学习（Federated Learning, FL）能够实现保护隐私的模型训练，但可解释人工智能（Explainable Artificial Intelligence, XAI）技术在联邦学习中的表现仍不够明确，这为构建可信的联邦系统带来了挑战。我们分析了联邦训练对解释质量的影响，发现全局联邦学习模型在多个XAI指标上的解释质量得分通常优于局部模型；同时，数据异质性对解释质量的影响比联邦学习算法的选择更为显著。进一步研究还探讨了在存在多个预测结果相似的模型时，XAI方法的稳定性问题（这些模型可能具有不同的决策边界）。基于这些发现，我们将解释质量的提升问题构建为一个多目标特征归因融合问题，该问题在整合多种XAI方法的同时考虑了计算成本，并实现了可量化的指标改进。补充的用户研究表明，参与者明显更倾向于使用联邦学习整合后的解释结果，而非集中式汇总数据的解释结果；不过，特定类别的数据表明，指标上的提升并不总能转化为用户感知到的解释质量提升。我们的研究结果表明，基于指标的优化与以用户为中心的评估是构建可信、可解释的联邦学习系统所必需的互补手段。。研究方法：优化方法。",
       "topics": [
-        "Marketing",
-        "Marketing and artificial intelligence",
-        "Exploratory factor analysis",
-        "Reliability (semiconductor)",
-        "Knowledge management"
+        "Trustworthiness",
+        "Computer science",
+        "Metric (unit)",
+        "Quality (philosophy)",
+        "Stability (learning theory)"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     }
   ]
 }
