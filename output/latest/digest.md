@@ -1,149 +1,158 @@
-# 金融经济学每日文献速递（2026-12-27）
+# 金融经济学每日文献速递（2026-12-28）
 
 共筛选到 **12** 篇文献。
 
 > 📢 **今日综述**
 >
-> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（6 篇）、金融科技（3 篇）、绿色金融与可持续发展（1 篇）。方法上以均衡模型、回归分析为主。来源分布：OpenAlex（5 篇）、SSRN（3 篇）、arXiv（2 篇）。
+> 本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、银行与信贷（2 篇）、行为金融（1 篇）。方法上以情绪分析、大语言模型为主。来源分布：OpenAlex（4 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。
 
-## 1. BEYOND DETECTION: A HUMAN-CENTERED APPROACH TO INTEGRITY IN THE AGE OF GENAI
+## 1. The Role of X (Twitter) Sentiment in the Analysis of Housing Prices in Turkey
 - 来源：openalex
-- 作者：Dellannia Segreti, Athena Tassis, Eunice Eunhee Jang
-- 期刊/来源：International Multidisciplinary Research Journal
-- 发表日期：2026-12-27
+- 作者：Hidayet Duzcu, Rüstem YANAR
+- 期刊/来源：Uluslararası Ticaret ve Ekonomi Araştırmaları Dergisi
+- 发表日期：2026-12-28
 - 引用数：0
-- 主题：Generative grammar, Computer science, Work (physics), Engineering ethics, Data science
-- 链接：[DOI](https://doi.org/10.47722/imrj.2001.67) [链接](https://openalex.org/W7134249695)
+- 主题：Sentiment analysis, Advertising, Business, Political science, Computer science
+- 链接：[DOI](https://doi.org/10.30711/utead.1914874) [链接](https://openalex.org/W4405549822)
 
-**中文摘要（自动生成）**：【金融经济学】随着生成式人工智能（GenAI）工具的日益成熟和普及，围绕学术诚信的争议也愈发激烈。传统的语言评估方法并未针对学生能够利用AI轻松生成高质量书面作品的情境进行设计；而现有的GenAI检测工具存在可靠性问题，往往对某些写作风格存在偏见，并且容易产生误判。因此，教育工作者处于一个两难境地：他们必须在缺乏准确检测工具的情况下对学生的写作真实性做出关键判断，而在缺乏明确制度规定的情况下，不一致的应对措施可能会无意中为滥用行为提供机会。研究强调了制定明确、透明的准则以规范GenAI使用的重要性。这项初步研究采用以人为中心的方法来评估疑似由GenAI辅助完成的写作作品。通过分析通过数字语言评估平台收集的高等教育学生论文数据，以及由ChatGPT 4.0和5.0生成的AI作品，研究发现，以人为主导的评估方式相较于自动化检测工具更具情境敏感性。研究还探讨了如何通过明确的政策来防止学生滥用GenAI，并确保决策过程更加一致和公平。。
+**中文摘要（自动生成）**：【行为金融】房地产市场是经济稳定性和个人财务状况的关键指标。了解房价走势对个人和政策制定者都至关重要。虽然传统经济指标被广泛使用，但社交媒体平台也提供了新的数据来源。本研究探讨了X平台（Twitter）上的社交媒体情绪与房价之间的关系。通过对57,646条土耳其语推文进行情感分析，发现其中65.21%的情绪是中立的，27.07%是负面的，7.72%是积极的。与许多忽视中性情绪的研究不同，本研究全面考虑了这些中性情绪，提供了新的视角。研究结果表明，基于社交媒体的情感分析有助于理解房地产市场动态，并可作为传统经济分析的补充工具。然而，中性情绪占主导地位的现象表明，尽管房价在上涨，人们的情绪反应较为有限。这暗示了房价指数与用户在X平台上的讨论之间缺乏显著关联，即社交媒体情绪并不能强烈反映房地产市场的变化。通过将社交媒体数据与传统经济方法相结合，本研究为评估市场趋势提供了一种新的方法。。研究方法：情绪分析。
 
-## 2. Five Forces Strategic Analysis of MSME Competitiveness in Parepare City amid E-Commerce Development in the Digital Era: An Islamic Economics Perspective
+## 2. The differential effects of pay dispersion in highly competitive reward environments
 - 来源：openalex
-- 作者：Rizka Aulya, Husnul Fahkriyah, Salsabila Ade Mulyani Putri, Nur Azizah, Muh Arif Jayadi
-- 期刊/来源：Laa Maghrib Journal of Development in Islamic Economics and Business
-- 发表日期：2026-12-27
+- 作者：Christopher B. Neck, Christopher P. Neck, Jeffery D. Houghton, Thomas J. Aicher
+- 期刊/来源：Sport, Business and Management: An International Journal
+- 发表日期：2026-12-28
 - 引用数：0
-- 主题：Competition (biology), Quality (philosophy), Purchasing power, Rivalry, Business
-- 链接：[DOI](https://doi.org/10.69032/laa-maghrib.v2i2.93) [链接](https://openalex.org/W7253276906)
+- 主题：Salient, Context (archaeology), Perception, Dispersion (optics), Economics
+- 链接：[DOI](https://doi.org/10.1108/sbm-05-2026-0157) [链接](https://openalex.org/W7116831806)
 
-**中文摘要（自动生成）**：【金融科技】电子商务的发展改变了商业竞争格局，尤其是对小型、微型和中型企业（MSMEs）而言。消费者现在可以通过社区商店、小型超市、大型超市以及在线平台购买日常用品，选择更加多样化。本研究运用波特五力模型分析了某家食品零售MSME在应对电子商务发展时的竞争策略。研究采用描述性定性方法，并通过案例研究的方式收集数据，主要通过与企业主Yunus先生的访谈获取第一手资料。分析内容涵盖了现有店铺之间的竞争关系、新进入者的威胁、替代品的威胁、买方的议价能力以及供应商的议价能力。访谈显示，该企业通过根据自身资本状况制定价格、保持产品品质和供应稳定性、提供优质服务以及与客户建立良好关系来应对市场竞争。小型超市、大型超市和电子商务平台为消费者提供了多种购买渠道，而在线平台还帮助企业主比较价格并寻找替代供应商。从伊斯兰经济学的角度来看，企业主采取的透明定价政策以及对顾客自由选择购买渠道的尊重体现了“相互同意”的原则和公平贸易的伦理规范。研究认为，该企业可以通过提供直接服务、确保产品供应、实行公平定价、建立客户信任以及审慎选择供应商（同时考虑产品品质和配送成本）来提升自身的竞争力。。
+**中文摘要（自动生成）**：【金融经济学】**目的**  
+薪酬差异（即从事相似工作的人员之间的薪酬水平差距）长期以来一直被认为可能带来负面后果。然而，传统的薪酬差异理论并未充分解释员工在竞争激烈、绩效至关重要的奖励环境中面对这种薪酬差异时的动机、态度和行为反应。此外，现有理论也未完全探讨个体为何会对薪酬差异产生不同的反应。本文通过大学体育领域以及与“姓名、形象与知名度”（Name, Image, and Likeness, NIL）相关的最新发展来探讨这一问题。  
 
-## 3. Retention Economics: A Cost-Benefit Analysis of Subscriber Retention in Digital Music Streaming
+**设计/方法/途径**  
+本文以NIL为例，将其视为大学体育领域中竞争激烈、绩效至关重要的奖励环境的典型代表，并构建了一个理论框架。该框架基于这样一个观点：个体对薪酬差异的感知（是视为具有激励作用的还是具有挫败感的）受到其“能动控制感”（即认为自己对工作结果有控制力的程度）的影响。同时，个体的差异因素（如控制点、竞争倾向和零和思维模式）也会影响他们对薪酬差异的控制感及其反应方式。  
+
+**研究结果**  
+本文提出的理论框架为个体差异、能动控制感、基于锦标赛的视角与基于公平的视角之间的关系，以及这些因素与工作努力程度和离职意向之间的关系提供了具体的...。
+
+## 3. Macro Waves and the Structure of Markets: A Pre-Registered Test of Structural Change After Wave Ends
 - 来源：ssrn
-- 作者：Aryan Patre
+- 作者：Andreas Henneberg, Avaneendra Trivedi, Захаров Александр
 - 期刊/来源：SSRN Electronic Journal
 - 发表日期：2026-12-25
 - 引用数：0
-- 主题：Computer science, Revenue, Database transaction, Logistic regression, Machine learning
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7335899) [链接](https://openalex.org/W7204070710)
+- 主题：Macro, Mathematics, Structural break, Measure (data warehouse), Sample (material)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7821779) [链接](https://openalex.org/W7254721116)
 
-**中文摘要（自动生成）**：【金融科技】客户流失预测是应用机器学习领域中研究最为广泛的问题之一。然而，大多数已发表的研究仅关注提升分类模型的准确性，而未探讨所建立的模型是否能够支持有效的商业干预措施，也未探究其预测信号是否能够在客户做出决策之前真正发挥作用（而非仅仅反映决策结果本身）。本文基于公开的KKBox流失预测挑战数据集（KKBox，2017；Chen等人，2018），开发了一种用于订阅式音乐流媒体服务的早期流失预警模型，并结合了一个透明、可量化的成本效益分析框架，以指导客户留存干预策略的制定。通过设定时间截止点（2017年2月28日），所有预测变量仅限于成员在续费决策前可获取的信息，从而避免了那些看似提高了模型性能但实际上并无实际预警意义的虚假信号。在包含92,686名成员的样本群体中（流失率为17.81%），逻辑回归模型的测试ROC-AUC值为0.838，随机森林模型的测试ROC-AUC值为0.935。通过运用基于数据的收入估算、保守的客服中心成本基准以及经过同行评审的有效性评估标准（Tsujikawa等人，2026），研究发现：在保守的单周期假设下，两种模型均无法实现正的净价值。这一结果不应被视为模型的失败...。研究方法：回归分析、机器学习、随机森林。
+**中文摘要（自动生成）**：【金融经济学】宏观波动通常持续数月，其开始和结束时间会通过公共渠道提前公布。通过对2017年至2026年间发生的16次宏观波动的探索性分析发现，在每次波动结束后的10个交易日内，28个市场的结构变化速度比平时快了16%（p = 0.02）。这一发现是基于2026年11月25日制定的分析计划得出的，该计划根据公开声明来确定每次波动的结束时间，并在两个独立的分析流程中对密封后的价格数据进行了验证。在16次波动结束后，市场结构的平均变化幅度是基准值的1.0376倍，对应的循环位移p值为0.2481；该分析计划要求的两种验证方法得出了一致的结果。这一探索性结论在仅使用原始数据的情况下也能得到验证；通过逐步调整分析参数，可以发现这种变化与波动结束前的某些特定时期以及市场假期有关。在波动结束前的14个交易日内，市场结构的变化幅度与结束后的14个交易日内相当；在原始样本之外的3次波动中，有2次的变动幅度超过了基准值，而这种概率仅为约50%。在另一项使用五种市场指标的独立分析中，首次提前公布的波动（即第17次波动）在所有测试中均符合预期结果（p = 0.0262），其结束前的10个交易日内也是如此。如果仅使用...。
 
-## 4. Sweat and Subjectivity Copyright Impulses
+## 4. Matching with Attributes
 - 来源：ssrn
-- 作者：Danny Friedmann
-- 期刊/来源：SSRN Electronic Journal
-- 发表日期：2026-12-24
-- 引用数：1
-- 主题：Subjectivity, Law and economics, Law, Copyright law, Hegelianism
-- 链接：[DOI](https://doi.org/10.2139/ssrn.6123566) [链接](https://openalex.org/W7112229139)
-
-**中文摘要（自动生成）**：【金融经济学】生成式人工智能（GAI）正在以极少的劳动力生成大量内容，包括视觉艺术作品，这些作品直接与视觉艺术家竞争，并可能在此过程中稀释人类文化。作为回应，法院和版权机构正在悄然重新引入两种长期以来被认为与现代版权制度不相容的原则：一是“劳动价值论”（即奖励劳动而非原创性），二是“审美歧视原则”（即可能将保护条件建立在作品所被感知的“价值”之上）。
-
-本文首次揭示了法律当局如何以规范人工智能辅助创作成果为幌子，重新引入这些已被否定的原则，从而侵蚀大多数司法管辖区所接受的版权制度基础。作者将版权法的哲学基础（洛克劳动理论、康德自主性理论以及黑格尔人格理论）与GAI技术及脑机接口发展所带来的问题相结合，通过分析来自美国、中国和欧洲的判例法，展示了人们对人工智能生成作品的应对措施——这些措施看似一致，但实际上存在内在矛盾，并试图用新的术语重新复活那些已被否定的版权原则。
-
-在GAI时代，本文重新定义了版权保护的资格标准，不再以内容的输入量或输出质量为依据，而是以作品是否体现了人类的自由选择权和创造性表达为评判标准。文章提出了四项前所未有的具体政策改革建议，以调整版权法以适应GAI的发展：（1）明确...。研究方法：模型校准。
-
-## 5. Hilbert Elasticity
-- 来源：arxiv
-- 作者：Zhigang Cao, Sijie Wang
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.40982v1)
-
-**中文摘要（自动生成）**：【金融经济学】我们提出了希尔伯特弹性（Hilbert elasticity）这一概念，作为希克斯替代弹性（Hicks elasticity of substitution）的推广。我们为希尔伯特弹性提供了简单的表征方法及其计算公式。通过将压缩映射理论（contraction mapping theory）应用于希尔伯特度量（Hilbert metric），我们证明了在希尔伯特弹性小于1的严格正空间（strictly positive space）中，自映射（self-mappings）存在唯一的不动点（fixed-ray）。对于处于一般均衡状态下的CES交换经济（CES exchange economy），我们得出了一个唯一性条件，该条件结合了偏好异质性（preference heterogeneity）、禀赋异质性（endowment heterogeneity）以及替代强度（substitution strength）。在国际贸易的万有引力模型（universal gravity model）中，我们提出了一个唯一性条件，该条件结合了地理核（geometry kernel）与引力常数矩阵的...。研究方法：均衡模型。
-
-## 6. A Unique Potential Maximizer Need Not Be Robust
-- 来源：arxiv
-- 作者：Tetsuya Hoshino, Takashi Ui
-- 期刊/来源：arXiv
-- 发表日期：2026-12-24
-- 引用数：0
-- 主题：Economics, Finance
-- 链接：[链接](http://arxiv.org/abs/2612.40977v1)
-
-**中文摘要（自动生成）**：【金融经济学】我们构建了一个潜在博弈，在该博弈中，唯一的潜在收益最大化者并不具备对所有“细化策略”（elaborations）的鲁棒性。对于任意小的 $\varepsilon > 0$，该博弈存在一个 $\varepsilon$-细化策略下的唯一贝叶斯纳什均衡（Bayesian Nash equilibrium），在该均衡中，潜在收益最大化者被采用的概率为零。这是首个证明：对于“典型细化策略”的鲁棒性（robustness to canonical elaborations）这一概念，其严格程度低于对所有“细化策略”的鲁棒性。。研究方法：贝叶斯方法、均衡模型。
-
-## 7. Gender and Sustainable Finance: Sustainable Investment Behaviour among Generation Z Women within Indonesia’s Green Finance Policy Framework
-- 来源：semantic_scholar
-- 作者：Andi Dewi Angreyani, Anwar Ramli, Indah Lestari Anwar, Dwi Anugerah Lestari Musa
-- 期刊/来源：International Journal of Economics, Management and Accounting
-- 发表日期：2026-12-22
-- 引用数：0
-- 主题：Environmental Science, Economics, Business
-- 链接：[DOI](https://doi.org/10.47353/ijema.v4i4.277) [链接](https://api.semanticscholar.org/CorpusID:298705066)
-
-**中文摘要（自动生成）**：📌 研究问题：本研究旨在考察印尼绿色金融政策框架下，Z世代女性的可持续投资行为，并综合考量金融、环境、心理、社会及制度等多重影响因素。
-
-🔬 研究方法：研究采用解释性定量设计，通过五点李克特量表问卷收集数据，并利用偏最小二乘结构方程模型（PLS-SEM）对158名具有投资经验的女性进行分析。
-
-📊 核心发现：研究发现金融素养、绿色金融意识、环境关切、风险承受力及社会影响均显著正向影响可持续投资行为，且印尼可持续金融分类法（TKBI）的理解在其中起到正向调节作用，模型解释了88.48%的方差。
-
-💡 应用价值：该研究拓展了行为金融学理论，强调了
-
-## 8. Sustainable Finance Literacy, Climate Risk, and Greenwashing in Retail Investors’ Green Investment Decisions: A Systematic Literature Review and Research Agenda
-- 来源：semantic_scholar
-- 作者：Dedi Dedi, A. Dwinanda, Prilia Trianantia Lestari, Tiasti Nawang Sari, Masno Marjohan
-- 期刊/来源：International Journal of Economics, Management and Accounting
-- 发表日期：2026-12-22
-- 引用数：0
-- 主题：Environmental Science, Business, Economics
-- 链接：[DOI](https://doi.org/10.47353/ijema.v4i5.491) [链接](https://api.semanticscholar.org/CorpusID:298546156)
-
-**中文摘要（自动生成）**：【风险管理与衍生品】在印度尼西亚，将环境、社会和治理（ESG）因素纳入投资决策的进程正在迅速发展，尤其是在零售绿色苏库克（green sukuk）和基于ESG的股票指数方面。然而，相关实证证据仍然零散且存在不一致性。本研究旨在梳理影响零售投资者绿色投资决策的内部和外部因素，明确所采用的工具和方法，并指出研究中的空白及未来研究方向。研究采用PRISMA 2020协议进行系统性文献回顾（Systematic Literature Review），分析了2021年至2026年间发表的文献。共有49篇论文经过筛选后被纳入综合分析，其中20篇来自获得SINTA 1–3认证的印度尼西亚期刊，5篇来自国际知名期刊。分析结果揭示了三个主要趋势：首先，绿色投资意愿主要受态度、知识水平、宗教信仰和功能性价值的影响；其次，印度尼西亚市场对ESG信息的反应较为薄弱且不稳定，信息披露的可靠性是决定性因素；第三，国际研究表明消费者对“漂绿”行为的担忧会抑制绿色投资行为，但这一现象在印度尼西亚零售投资者中尚未得到充分研究。本研究提出了一个综合性的概念框架，包括五个核心命题：将可持续金融素养和气候风险认知视为预测变量，信任作为中介...。
-
-## 9. Contract Innovation in the Islamic Capital Market: Analysis of Sukuk, Mutual Funds, and Stocks
-- 来源：openalex
-- 作者：Andi Candrawali Makmur, Andi Bahri
-- 期刊/来源：Laa Maghrib Journal of Development in Islamic Economics and Business
-- 发表日期：2026-12-27
-- 引用数：0
-- 主题：Islam, Dilemma, Business, Economics, Accounting
-- 链接：[DOI](https://doi.org/10.69032/laa-maghrib.v2i2.35) [链接](https://openalex.org/W7253411259)
-
-**中文摘要（自动生成）**：【金融经济学】在过去二十年里，伊斯兰资本市场经历了显著增长，这反映了人们对金融体系的需求——该体系不仅需要具备经济效率，还需基于伦理价值观和正义原则。合同创新在将伊斯兰教法（fiqh muamalah）的原则与现代金融交易的复杂性相结合方面发挥着关键作用。然而，在实践中，伊斯兰资本市场的合同创新常常面临一个两难困境：一方面需要适应全球市场的发展趋势，另一方面又要坚守伊斯兰教法的实质性原则。本研究旨在以综合的方式分析伊斯兰资本市场的合同创新，重点关注三种主要金融工具：苏库克（sukuk）、伊斯兰共同基金（Islamic mutual funds）和伊斯兰股票（Islamic stocks）。研究采用定性方法，对各类金融工具中的合同创新模式、特征及其影响进行了概念性和规范性的分析。研究结果表明，伊斯兰资本市场的合同创新具有适应性和法律形式主义的特点，这为与传统金融体系的融合创造了可能性。这凸显了评估合同创新的重要性：不仅应依据伊斯兰教法的正式规定进行评判，还应运用“maqāṣid al-sharī’ah”（伊斯兰教法的根本目的）这一视角，该视角强调经济正义、金融稳定性和公共福利。本研究有望为构建一...。
-
-## 10. Sharia Compliance in the Age of Algorithms: A Conceptual Framework for Digital Fiqh Muamalah
-- 来源：openalex
-- 作者：Muhammad Mudzaffar Abqary
-- 期刊/来源：Laa Maghrib Journal of Development in Islamic Economics and Business
-- 发表日期：2026-12-27
-- 引用数：0
-- 主题：Accountability, Fiqh, Conceptual framework, Sharia, Normative
-- 链接：[DOI](https://doi.org/10.69032/laa-maghrib.v2i2.80) [链接](https://openalex.org/W7253568870)
-
-**中文摘要（自动生成）**：【金融科技】数字平台越来越多地通过算法系统来促成、定价并执行交易，然而伊斯兰教法（Sharia）的合规性仍主要被视为附加在产品或机构上的一个标签。本文从概念层面探讨：当算法参与协商过程、决定交易内容、定价及交易执行方式时，如何识别、评估并确保穆阿马拉赫（muamalah）合同的有效性。作者采用了一种结合教义与概念的分析方法，分析了2021至2026年间关于伊斯兰法律、人工智能与数字金融的研究成果，以及相关的基础理论文献（包括穆阿马拉赫法学、伊斯兰教法的目的（maqasid al-sharia）和算法研究）。由此构建了一个以合同为中心的四层框架：规范层（伊斯兰教法的目的与正义原则）、教义层（合同要素与算法功能的对应关系）、设计层（区分可编码规则、需解释的规则及不可委托执行的规则），以及责任层（责任归属、透明度、争议解决机制及审查流程）。通过三个具体案例（基于概率的奖励机制、延期支付功能以及算法信用决策）的分析，本文指出该框架能够揭示产品层面或机构层面方法所无法发现的合规性问题。作者认为，在算法环境中，合规性实质上体现为系统长期运行的方式，而解释性判断与责任仍应由负责任的人类主体承担。最后，文章...。
-
-## 11. Seafood exports and industrial production in Türkiye: Evidence from Fourier-based models and asymmetric causality
-- 来源：openalex
-- 作者：Mehmet Yunus Çelik, Adem Yavuz Sönmez, Adem Yavuz Sönmez
-- 期刊/来源：Marine Science and Technology Bulletin
-- 发表日期：2026-12-26
-- 引用数：0
-- 主题：Economics, Causality (physics), Industrial production, Production (economics), Industrial Revolution
-- 链接：[DOI](https://doi.org/10.33714/masteb.2021617) [链接](https://openalex.org/W7242032805)
-
-**中文摘要（自动生成）**：【国际贸易】本研究旨在利用2024年1月至2026年3月的月度数据，实证分析海鲜出口对土耳其经济增长的影响。在出口主导型经济增长模型的框架下，采用工业生产指数（IPI）作为经济增长的代理变量。为构建一个理论上较为稳健的模型，将贸易开放度（TO）、消费者价格指数（CPI）和实际有效汇率（REER）纳入计量经济模型中作为控制变量。在方法论上，为应对月度宏观经济数据的高波动性和潜在的平滑结构变化，采用了傅里叶-ADF（Augmented Dickey-Fuller）和傅里叶-KPSS（Kwiatkowski-Phillips-Schmidt-Shin）单位根检验来控制数据的平稳性。通过傅里叶-ARDL（自回归分布滞后）界限检验研究了长期协整关系，该检验能够有效捕捉到渐进式的结构变化。实证结果表明，这些变量之间存在显著的长期协整关系。长期系数估计显示，海鲜出口（Q）对工业生产具有统计学上的显著正向影响，从而证实了出口主导型经济增长的假设。此外，贸易开放度有助于促进工业增长，而实际汇率和消费者价格指数对工业生产具有抑制作用。最后，Hatemi-J非对称因果关系检验表明，工业生产对海鲜出口及其他宏观经济...。研究方法：协整分析。
-
-## 12. Metric-Guided Attribution Fusion in Explainable Federated Learning: An Empirical Evaluation
-- 来源：ssrn
-- 作者：Nicolas Schuler, Matteo Camilli, Vincenzo Scotti, Raffaela Mirandola
+- 作者：Battal Doğan, Aytek Erdil
 - 期刊/来源：SSRN Electronic Journal
 - 发表日期：2026-12-23
 - 引用数：0
-- 主题：Trustworthiness, Computer science, Metric (unit), Quality (philosophy), Stability (learning theory)
-- 链接：[DOI](https://doi.org/10.2139/ssrn.7129255) [链接](https://openalex.org/W7169027586)
+- 主题：Property (philosophy), Matching (statistics), Preference, Set (abstract data type), Simple (philosophy)
+- 链接：[DOI](https://doi.org/10.2139/ssrn.7077278) [链接](https://openalex.org/W7171097434)
 
-**中文摘要（自动生成）**：【金融经济学】联邦学习（Federated Learning, FL）能够实现保护隐私的模型训练，但可解释人工智能（Explainable Artificial Intelligence, XAI）技术在联邦学习中的表现仍不够明确，这为构建可信的联邦系统带来了挑战。我们分析了联邦训练对解释质量的影响，发现全局联邦学习模型在多个XAI指标上的解释质量得分通常优于局部模型；同时，数据异质性对解释质量的影响比联邦学习算法的选择更为显著。进一步研究还探讨了在存在多个预测结果相似的模型时，XAI方法的稳定性问题（这些模型可能具有不同的决策边界）。基于这些发现，我们将解释质量的提升问题构建为一个多目标特征归因融合问题，该问题在整合多种XAI方法的同时考虑了计算成本，并实现了可量化的指标改进。补充的用户研究表明，参与者明显更倾向于使用联邦学习整合后的解释结果，而非集中式汇总数据的解释结果；不过，特定类别的数据表明，指标上的提升并不总能转化为用户感知到的解释质量提升。我们的研究结果表明，基于指标的优化与以用户为中心的评估是构建可信、可解释的联邦学习系统所必需的互补手段。。研究方法：优化方法。
+**中文摘要（自动生成）**：【房地产金融】企业通常根据员工的属性而非姓名来评估他们，并对具有相似属性的员工采取相同的待遇。我们通过一个新概念——“密度”——来形式化这些自然特征，并对传统的基于合同的匹配模型进行了重新构建，使得在任何情况下，员工群体都可以从丰富的属性空间中以有限的方式被选取出来。在实际情况中，这种密集的偏好结构非常普遍且易于验证。在这种环境下，一些先前被认为必要但不足以保证稳定分配和策略防御性机制存在的偏好条件，现在变得足够充分了。因此，基于属性的建模方法明确了哪些偏好限制能够支持稳定且具有策略防御性的设计，并为重新审视现有的基于合同的匹配研究成果提供了新的视角。。
+
+## 5. Financing Social Value: Private, Philanthropic, and State Capital
+- 来源：arxiv
+- 作者：Christian Jaag
+- 期刊/来源：arXiv
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.40729v1)
+
+**中文摘要（自动生成）**：【金融经济学】哪种资本提供者应该为具有社会价值的项目提供资金：私人投资者、捐赠基金会还是政府？我们比较了在不同情况下这些提供者的融资能力，特别是在项目实施组织先行投资、后续资金可能无法重新分配的情况下。私人部门和公共部门都倾向于选择成本较高的保护措施；而捐赠基金会的现有宗旨限制了其可选择的融资方式。主要研究结果将私人合同条款的调整与社会更青睐的融资提供者联系起来。在明确的二元收益框架下，当保护措施固定不变时，私人部门与社会对项目价值的认同度越高，福利水平提升幅度越小，同时私人部门的额外收益分配也会发生变化。我们推导出一个非空参数区间，在该区间内，投资者会减少保护措施，从而降低投资规模和社会福利，但同时增加自身的财务收益。在这种情况下，更受青睐的融资提供者可能会转向慈善机构或政府（假设它们的特征保持不变且严格遵循非国家干预原则）。这些结论主要适用于在逐步取消全部保护措施的过程中进行的局部比较。慈善机构的成本涵盖了所有被替代的捐赠用途，包括用于项目后续运营的资金。该研究结果也适用于一类具有连续性特征的承诺成本情况。通过公共部门的相关实验和基于条件合同的基准测试，我们进一步明确了这种比较在制度层面和...。
+
+## 6. Grant or Loan? Allocating Impact Capital under Scarcity
+- 来源：arxiv
+- 作者：Christian Jaag
+- 期刊/来源：arXiv
+- 发表日期：2026-12-24
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](http://arxiv.org/abs/2612.40709v1)
+
+**中文摘要（自动生成）**：【银行与信贷】仅用于特定目的的基金会可以通过提供资助、发放次级贷款或两者结合的方式为受助者提供资金，同时也会向受助者提供等额的现金支持。本文探讨了在高级贷款机构将次级债务计入具有约束力的总债务契约时的决策机制。这种做法导致的商业借款减少与未来慈善贷款回收所带来的社会价值之间存在冲突。明确的资助条款是区分具有约束力的债务契约与未使用的借款空间的关键因素：在没有边际成本或其他扭曲因素的情况下，小额的可偿还部分会主导纯粹的资助形式。更严格的债务计算方式会在任何固定的贷款金额下降低基金会的当前运营规模，但可能会提高或降低最优贷款本金，部分原因是它改变了可用于偿还基金会的资金数额。在内部最优情况下，即使贷款本金增加，更严格的债务计算方式也无法提升基金会的社会价值最大化；这一结论在合同边界条件下可能并不成立。实际执行的社会融资协议虽然体现了这种契约上的区别，但并未明确说明次级债务对银行贷款行为的因果关系。所有结论均基于贷款机构的承销规则，而这些规则是预先设定的，而非通过内生方式推导出来的。。
+
+## 7. The Economics of Cultural Valuation: Institutions, Intermediaries and Price Formation in the Contemporary Art Market
+- 来源：semantic_scholar
+- 作者：Désirée Arrizabalaga
+- 期刊/来源：Frontiers of Finance
+- 发表日期：2026-12-25
+- 引用数：0
+- 主题：Economics, Art, Sociology
+- 链接：[DOI](https://doi.org/10.59429/ff.v4i1.15598) [链接](https://api.semanticscholar.org/CorpusID:298764788)
+
+**中文摘要（自动生成）**：【金融经济学】本文分析了当代艺术市场中价值形成的机制，探讨了机构、中介和“把关人”（gatekeepers）如何决定艺术品的价值。在文化经济学与艺术社会学的交叉领域，研究探讨了文化价值如何获得经济表现的形式，以及数字变革如何影响艺术品的流通和关注度的分配。随着供应量的增加和分销渠道的扩展，人们需要重新评估稀缺性的概念以及价格形成过程中涉及的各种因素。基于对学术文献、机构报告和二手数据的概念性分析与实证研究，本文还分析了耐心资本（patient capital）与市场运作之间的关系，以及文化价值与市场估值之间的差距。最后，本文将这些变革与艺术市场内部经济权力的分配状况联系起来进行了思考。。
+
+## 8. Sensing markets: AI and central banking between field configuration and the taming of performativity
+- 来源：semantic_scholar
+- 作者：L. Rella
+- 期刊/来源：Finance and Society
+- 发表日期：2026-12-21
+- 引用数：1
+- 主题：Economics, Computer Science, Business, Political Science
+- 链接：[DOI](https://doi.org/10.1017/fas.2026.10065) [链接](https://api.semanticscholar.org/CorpusID:298432422)
+
+**中文摘要（自动生成）**：【银行与信贷】围绕人工智能（AI）的狂热浪潮也波及到了中央银行。从利用大型语言模型（LLM）分析市场情绪和预测通货膨胀，到生成和优化中央银行的沟通内容，各国央行正在以多种方式探索AI算法的应用，这些应用有望重塑它们的机构角色以及其在预测和决策中的认知策略。本文基于实地调研和对会议论文的文本分析，将AI的采用视为中央银行发展历程中三个相互关联趋势的最新体现。首先，AI的应用推动了中央银行的“科学化”进程——即采用科学方法、话语体系及实践作为政策制定的工具，并提升其内部和外部合法性。其次，AI的应用彻底改变了经济学的研究方向，使其逐渐演变为一种“赛博格科学”：经济分析的重点从资源分配转向信息处理，解释方式也从理论驱动转变为通过模式识别来感知现实。大型语言模型体现了后控制论和联觉（“多模态”）的感知与模式识别方法；这种方法借鉴了哈耶克的思想，重新定义了经济数据与非经济数据之间的界限，并将语言视为一种反映市场情绪和预期的信息流。最后，AI生成的语言被用于优化中央银行自身的沟通表达，从而“驯服”了语言在政策传播中的能动作用。。研究方法：大语言模型、实验方法。
+
+## 9. The Macroeconomic Effects of a Crypto Winter
+- 来源：nber
+- 作者：Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport
+- 期刊/来源：NBER Working Papers
+- 发表日期：
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](https://www.nber.org/papers/w36167#fromrss)
+
+**中文摘要（自动生成）**：📌 研究问题：本文旨在量化比特币价格下跌70%及其引发的“加密寒冬”对宏观经济的具体影响。
+
+🔬 研究方法：研究通过直接财富效应、金融溢出效应和宏观经济乘数三个渠道进行分析，并进行了反向压力测试。
+
+📊 核心发现：基准估计显示GDP每年下降760亿美元（0.25%）；反向压力测试表明，加密生态系统规模需分别达到约17万亿美元和33万亿美元，70%的价格下跌成本才会达到GDP的1%和2%。
+
+💡 应用价值：研究揭示了资产所有权扩散和央行流动性支持如何调节宏观经济影响，为监管机构和央行制定相关政策提供了重要依据。
+
+## 10. In Search of Geoeconomic Payoffs
+- 来源：nber
+- 作者：Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young
+- 期刊/来源：NBER Working Papers
+- 发表日期：
+- 引用数：0
+- 主题：Economics, Finance
+- 链接：[链接](https://www.nber.org/papers/w36168#fromrss)
+
+**中文摘要（自动生成）**：【金融经济学】我们估算并量化了冷战时期（1962-1989年）外援的地缘经济收益。通过分析来自26个捐助国的援助数据（包括新数字化的苏联和中国的数据），我们发现：较高的双边援助水平能够显著增加捐助国对受援国的出口额——每投入1美元援助，受援国的出口额会增加0.46美元；五年后这一效应进一步提升至1.37美元。此外，援助还能减少受援国从敌对冷战阵营国家的进口，并使其在联合国的投票立场更倾向于捐助国。在一个根据冷战时期特点调整的定量贸易模型中，我们发现捐助国因市场准入改善而获得的福利收益相当于援助直接成本的30%。在这一时期，全球范围内仅有不到1%的援助通过改善捐助国的市场准入实现了自我回收。从联合国投票立场来看，冷战时期的援助规模也从未改变过受援国的地缘政治阵营。因此，虽然我们能够量化出这些地缘经济收益，但它们仍不足以完全抵消冷战期间援助所付出的全部成本。。研究方法：模型校准。
+
+## 11. Application of spatial omics, multi-omics, and artificial intelligence in inflammatory bowel disease: Current applications and emerging opportunities
+- 来源：openalex
+- 作者：Charles Adolfu Shirima, Gibson Sabuholo, Lucia Bubulac, Priya Patel, Grațiela Grădișteanu Pîrcălăbioru
+- 期刊/来源：World Journal of Gastroenterology
+- 发表日期：2026-12-28
+- 引用数：0
+- 主题：Current (fluid), Computer science, Medicine, Inflammatory Bowel Diseases, Inflammatory bowel disease
+- 链接：[DOI](https://doi.org/10.3748/wjg.119352) [链接](https://openalex.org/W7163211932)
+
+**中文摘要（自动生成）**：【金融经济学】炎症性肠病（IBD），包括克罗恩病和溃疡性结肠炎，是一种复杂且异质性强的疾病，其发病机制涉及遗传易感性、免疫失调、上皮屏障功能障碍以及肠道微生物群之间的动态相互作用。尽管在治疗方面取得了显著进展，但许多患者仍难以实现长期缓解，这反映出我们对空间组织化的肠道黏膜内疾病机制的理解还不够深入。多组学和空间组学技术的最新发展为IBD研究带来了革命性变革，它们能够在保持组织结构完整性的同时实现高分辨率的分子分析，揭示了决定疾病发展的细胞微环境以及宿主与微生物群之间的相互作用。与此同时，人工智能（AI）已成为整合高维组学数据集、发现非线性关系并将分子层面的复杂性转化为临床应用的重要工具。本文综述了多组学、空间组学及AI驱动的分析方法在疾病管理中的最新应用，并探讨了组学与AI交叉领域所面临的挑战与新兴机遇，例如下一代非动物疾病模型的开发以及用于疾病进展和癌症风险预测的空间生物标志物的发现。综上所述，多组学、空间组学与AI的结合为IBD的研究提供了全新的视角，有助于提升我们对这种疾病的认识并推动精准医疗的发展。。
+
+## 12. a Model For Enhancing Economic Inclusion Through Community-Based Entrepreneurship Programs: a Study of Fatayat NU in South Sulawesi
+- 来源：openalex
+- 作者：Adrianah Adrianah, Yusra Nginang, Nur Apriyani
+- 期刊/来源：Vifada Management And Social Sciences
+- 发表日期：2026-12-28
+- 引用数：0
+- 主题：Entrepreneurship, Empowerment, Inclusion (mineral), Exploratory research, Focus group
+- 链接：[DOI](https://doi.org/10.70184/w01x6284) [链接](https://openalex.org/W7213436861)
+
+**中文摘要（自动生成）**：【金融经济学】**目的**：本研究旨在分析基于社区的创业模式，并初步设计一种分层式的“枢纽-辐射”经济包容模型。该模型结合了供应链协调、遵循逊尼派教义的社会宗教资本（Ahlussunnah wal Jama’ah），以及当地传统智慧（Siri’ na Pacce），以支持南苏拉威西省Fatayat NU成员的经济赋权。
+
+**研究方法**：采用探索性顺序混合方法设计。定性研究阶段通过焦点小组讨论（FGDs）来识别初始条件、商业需求和模型组成部分，随后对马卡萨市和戈瓦县30位拥有或经营企业的女性进行了调查。所使用的八项调查工具具有有效性和可靠性（Cronbach’s Alpha = 0.835）。定量分析采用简单线性回归方法。
+
+**结果与讨论**：基于社区的创业模式对经济包容性具有积极且显著的影响（β = 0.672；t = 5.950；p < 0.001），解释变异量为0.558。这些发现为进一步完善所提出的模型提供了初步的实证支持，但尚不足以证明其实施效果。
+
+**启示**：研究结果支持加强社区能力建设、推动企业正规化、改善融资渠道、促进数字化发展以及协调供应链建设。未来的研究应使用更大样...。研究方法：回归分析、调查数据。
