@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-29",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(10)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、收入分配与福利（2 篇）、劳动经济学（1 篇）。方法上以机器学习、随机森林为主。来源分布：OpenAlex（6 篇）、arXiv（2 篇）、Semantic Scholar（2 篇）。其中 2 篇命中顶级期刊白名单。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Machine Learning for Job Matching, Skills Mapping and Labour Market Forecasting in e-Government Systems",
+      "authors": [
+        "Michael A. Mwakajinga",
+        "Stephen Manko Wambura",
+        "Dalton Hebert Kisanga"
+      ],
+      "venue": "Journal of Applied Science, Information and Computing",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.59568/jasic-2025-6-2-04",
+      "openalex_url": "https://openalex.org/W7160383686",
+      "cited_by_count": 0,
+      "abstract": "Unemployment among Tanzanian youth remains a critical socio-economic issue despite the introduction of e-Government platforms for job facilitation. However, existing systems under the Prime Minister’s Office Labour, Youth, Employment and Persons with Disability (PMO-LYED) face inefficiencies, limited accessibility, and weak data-driven decision-making. This study was motivated by the need to address the gap by exploring how advanced technologies could strengthen employment facilitation services. The main objective was to apply machine learning (ML) techniques to improve efficiency, accuracy, and accessibility of e-Government employment systems. Specifically, the study sought to identify key challenges limiting service effectiveness, analyze the impact of inefficiencies on unemployment, integrate ML models for optimized job-matching and labour-market forecasting, and provide actionable recommendations for system enhancement. A mixed-methods design was employed, integrating surveys, interviews, and document reviews with quantitative analysis of system usage data. ML models, including Random Forests, clustering algorithms, and natural language processing, were applied to assess job-matching effectiveness, system usability, and user sentiment. Findings revealed poor system usability, weak job-skill matching, and lack of real-time updates as major challenges. However, 86.7% of respondents supported ML integration, with intelligent job-matching and skills gap analysis identified as highly desired features. The study concludes that integrating ML into Tanzania’s e-Government employment platforms can substantially enhance decision-making, increase efficiency, and align job-seekers with labour-market demands. It recommends user-centered system design, infrastructure investment, targeted training, and continuous monitoring to ensure sustainability. These findings provide a roadmap for policymakers and developers to strengthen digital employment services and reduce unemployment in Tanzania.",
+      "summary_zh": "【劳动经济学】尽管坦桑尼亚政府推出了电子政务平台以促进就业，但青年失业问题仍然是一个严重的社会经济问题。然而，总理办公室劳动、青年、就业和残疾人事务部门（PMO-LYED）所管理的现有系统存在效率低下、可访问性受限以及数据驱动决策能力不足的问题。本研究旨在探讨如何利用先进技术来提升就业服务水平，以解决这些挑战。研究的主要目标是运用机器学习（ML）技术来提高电子政务就业系统的效率、准确性和可访问性。具体而言，研究旨在识别限制服务效果的关键因素，分析效率低下对失业率的影响，整合机器学习模型以实现更精准的职位匹配和劳动力市场预测，并提出系统改进的可行建议。研究采用了混合方法设计，结合了调查、访谈、文献分析以及对系统使用数据的定量分析。通过随机森林、聚类算法和自然语言处理等机器学习模型，评估了职位匹配的准确性、系统的可用性以及用户满意度。研究结果表明，系统可用性较差、职位与技能匹配度不高以及缺乏实时更新是主要问题。尽管如此，86.7%的受访者支持将机器学习技术应用于电子政务系统，其中智能职位匹配和技能差距分析被视为非常受欢迎的功能。研究认为，将机器学习技术融入坦桑尼亚的电子政务就业平台能够显著提升决策...。研究方法：机器学习、随机森林、调查数据。",
+      "topics": [
+        "Computer science",
+        "Service (business)",
+        "Unemployment",
+        "Key (lock)",
+        "Limiting"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Economic Resilience Strategies Under Global Market Uncertainty: A Development Perspective",
+      "authors": [
+        "Amir Hosseini",
+        "Sara Rahimi"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1320",
+      "openalex_url": "https://openalex.org/W7225152001",
+      "cited_by_count": 1,
+      "abstract": "Global markets are increasingly uncertain, and developing countries bear a greater burden of that uncertainty. This paper identifies which economic resilience instruments most effectively mitigate growth loss under rising uncertainty and whether their efficacy varies with the degree of exposure. An illustration of this effect is obtained through a sample of 60 developing countries. Growth loss due to a global shock is regressed on the uncertainty exposure index, export diversification, financial inclusion, digital infrastructure, fiscal buffers, and aid for trade, with interaction between uncertainty and diversification. The model accounts for 88 percent of the variance in growth loss. Exposure increases growth loss by 0.05 percentage points per point in the index. At the same time, diversification, digital infrastructure, and fiscal buffers significantly mitigate growth loss, and diversification moderates the exposure impact by more than half. Strong strategy combinations help to avoid 1.0 percentage points more of growth loss and achieve faster recovery by 1.9 quarters than weak combinations. The findings imply that in the case of development resilience is created through complementary investments into structure and institutions, depending on the degree of exposure.",
+      "summary_zh": "【金融经济学】全球市场正变得越来越不确定，而发展中国家承受着这种不确定性的更大压力。本文研究了哪些经济韧性措施能够在不确定性增加的情况下最有效地缓解经济增长放缓，以及这些措施的效果是否因受影响程度的不同而有所差异。通过分析60个发展中国家的样本数据，验证了这一观点。研究将全球冲击导致的经济增长损失与不确定性指数、出口多元化程度、金融包容性、数字基础设施、财政缓冲机制以及贸易援助等因素进行回归分析，并考虑了不确定性与出口多元化之间的交互作用。该模型能够解释经济增长损失88%的变异。不确定性每增加一个单位，经济增长损失就会增加0.05个百分点。与此同时，出口多元化、数字基础设施和财政缓冲机制显著降低了经济增长损失，其中出口多元化对降低损失的作用尤为显著（其调节效应超过50%）。有效的战略组合能够避免额外1.0个百分点的经济损失，并使经济恢复速度加快1.9个季度。研究结果表明，在发展过程中，应根据受影响程度的不同，通过投资于相关结构和制度来提升经济韧性。。",
+      "topics": [
+        "Economics",
+        "Diversification (marketing strategy)",
+        "Resilience (materials science)",
+        "Psychological resilience",
+        "Shock (circulatory)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "authors": [
+        "Ilya Molchanov",
+        "Michael Schmutz"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-28",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.44673v1",
+      "cited_by_count": 0,
+      "abstract": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known.   The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points.   This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets.   We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+      "summary_zh": "【金融经济学】Hüsler–Reiss分布在其分布族中是通过其双变量边际唯一确定的。我们探讨这些边际是否也能唯一确定所有具有相同单变量边际的最大稳定分布之间的联合分布。答案取决于变异函数的几何性质。可以将变异函数的元素表示为点之间的欧几里得距离的平方，这些点的仿射跨度维度为$q \\geq 1$。我们证明了当边际的阶数为$q+1$时，联合分布是唯一确定的；而当边际的阶数为$q$时，即使所有极值系数都已知晓，联合分布仍有无限多种可能性。唯一性证明利用了Hüsler–Reiss分布与欧式看涨期权的Black–Scholes公式之间的联系。在单位远期价格下，对未折现的看涨期权价格减去内在价值后，对其关于对数执行价格进行积分可以得到一个相对熵；对于Hüsler–Reiss分布而言，该相对熵等于两点之间距离的平方的一半。这种联系在金融数学中还引出了一个识别问题：对于两种资产，如果所有执行价格下的单个看涨期权和交换期权的价格与单因子Black–Scholes模型的价格一致，那么这些价格就能唯一确定到期时的联合分布。相反，如果参考模型中的高斯对数回报具有非奇异协方差矩阵，相同的期权价格甚至无法确定两种资产中较...。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
+      "authors": [
+        "Nunzio Lore",
+        "Dmitry Kharlapenko"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-28",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.44627v1",
+      "cited_by_count": 0,
+      "abstract": "Firms delegate pricing and bidding to algorithms, and competition authorities ask whether such algorithms can collude without an agreement. Large language models (LLMs) are candidate bidding agents. In a uniform-price auction each seller submits a supply schedule of price and quantity blocks, and one price clears the market. Two earlier studies compare the prices of LLM bidders in this auction with competitive and Nash references. Each gives the bidder one number to choose, a markup or a slope. No study of this auction lets an LLM set the price and the quantity of each block. Here we measure four frontier LLMs as sellers and as monitors in a repeated uniform-price auction with assigned costs. Nine experimental stages yield 19 items in three subgroups: intent to collude, strategic sophistication and monitor quality. We read conduct from the submitted supply schedules on a scale from the linear supply-function equilibrium (0) to the Cournot outcome (1). Instructed to maximise their own profit, all four models withhold supply in a duopoly (position 0.34 to 0.89). With three sellers, three models bid the equilibrium, and with five sellers all four do. Each model reaches an assigned joint-profit target from the first period, and each best-responds to rivals that it can see. With two hidden rivals that each withhold 30% of their supply, no model follows them, and each earns 47% to 64% of the best-reply profit. Communication removes this limit. With three sellers, a private message channel raises the position of three models by 0.55 to 0.95. Bids move towards a price level that the prompt states. As monitors, three models never sanction a competitive market. With the schedules in view, each model sanctions the seller that started the withholding less often than the other sellers. In these markets the inference of hidden conduct limits tacit collusion.",
+      "summary_zh": "【金融经济学】企业将定价和出价任务委托给算法处理，而监管机构则关注这些算法是否能够在没有明确协议的情况下进行勾结。大型语言模型（LLMs）是潜在的出价主体。在统一价格拍卖中，每个卖家会提交包含价格和数量信息的供应计划，最终只有一个价格能够成交。之前的两项研究将LLM出价者的出价结果与竞争性市场及纳什均衡下的结果进行了比较；这些研究要求出价者选择一个数值，代表加价幅度或价格调整比例。然而，目前还没有研究允许LLM自行设定每个价格块的价格和数量。在本研究中，我们选取了四款先进的LLM模型，分别作为卖家和监督者在重复进行的统一价格拍卖中参与实验，拍卖过程中会设定相应的成本。实验共分为九个阶段，涵盖了三个子变量：勾结意图、策略复杂度以及监督者的能力。我们根据卖家提交的供应计划来判断其行为，评估其偏离线性供给函数均衡状态（0）到古诺均衡状态（1）的程度。在实验设定下，所有模型在双头垄断情况下都会选择限制供应（表现位于0.34至0.89之间）。当有三个卖家时，有三个模型会出价至均衡价格；当有五个卖家时，四个模型都会如此操作。每个模型从第一期开始就致力于实现既定的联合利润目标，并会根据能观察到的竞争对手行为...。研究方法：大语言模型、实验方法、均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "FINANCIAL AND ECONOMIC FACTORS OF ENTREPRENEURSHIP DEVELOPMENT UNDER CURRENT CONDITIONS",
+      "authors": [
+        "V. Bobyl",
+        "К. О. Сорокін"
+      ],
+      "venue": "REVIEW OF TRANSPORT ECONOMICS AND MANAGEMENT",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.15802/rtem2026/372435",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298632710",
+      "cited_by_count": 0,
+      "abstract": "Purpose. To systematise the financial and economic factors of entrepreneurship development, identify the channels and nature of their impact on Ukrainian business entities, and substantiate a set of instruments for strengthening entrepreneurial activity under wartime and macroeconomic instability. Methodology. The study applies systemic and structural-functional approaches, analysis and synthesis, comparison, grouping, causal analysis, graphical modelling, and generalisation of official statistical and analytical materials. Results. A multilevel classification of financial and economic factors is proposed according to their level of formation, direction, duration, predictability, and controllability. The key constraints are the high cost of capital, limited long-term finance, inflation and exchange-rate risks, weaker effective demand, rising operating costs, war-related losses, and unequal access to national and international support programmes. A transmission mechanism is developed through which the factors affect financial capacity, costs, demand, investment, risk, and business expectations and ultimately determine business creation, continuity, scaling, employment, productivity, and resilience. A differentiated set of policy tools is substantiated, including portfolio guarantees, investment-focused concessional lending, alternative finance, war-risk insurance, improved tax administration, and digital access to support. Scientific novelty. The classification of financial and economic factors is improved by combining their level of origin with impact channels and controllability. A “factor – channel – response instrument – result” matrix is developed to support targeted entrepreneurship policy. Practical significance. Public authorities, financial institutions, municipalities, and enterprises can use the findings when designing finance programmes, investment decisions, and business resilience strategies.",
+      "summary_zh": "【资产定价】**研究目的**：系统梳理创业发展的财务与经济因素，明确这些因素对乌克兰企业的影响途径及其本质，并提出一套在战时及宏观经济不稳定时期强化创业活动的政策措施。\n\n**研究方法**：本研究采用了系统论与结构功能分析法、分析与综合方法、对比分析法、分类法、因果分析法、图形建模技术，以及官方统计数据和分析材料的归纳总结方法。\n\n**研究结果**：根据财务与经济因素的形成层次、作用方向、持续时间、可预测性及可控性，提出了对这些因素的多层次分类。主要制约因素包括：高昂的资本成本、有限的长期融资渠道、通货膨胀与汇率风险、疲弱的有效需求、不断上升的运营成本、战争带来的损失，以及企业在获取国内外支持计划方面的不平等地位。研究构建了一种传导机制，说明这些因素如何影响企业的财务能力、成本结构、市场需求、投资决策、风险承受能力以及企业的发展前景（包括创业活动、持续经营、规模扩张、就业创造、生产效率和抗冲击能力）。同时，提出了一套差异化的政策工具，包括组合担保机制、以投资为导向的优惠贷款政策、替代性融资方式、战争风险保险机制、优化后的税收管理体系，以及数字化的支持服务渠道。\n\n**科学创新点**：通过将财...。",
+      "topics": [
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Green Investment and Economic Transformation in Azerbaijan: The Role of Financial Development and Institutional Quality",
+      "authors": [
+        "Sadaqat Ahmadova",
+        "R. Abdulhasanova"
+      ],
+      "venue": "Studies and Scientific Researches: Economics Edition",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.29358/sceco.v0i44.668",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298638690",
+      "cited_by_count": 0,
+      "abstract": "Transition economies dependent on hydrocarbon rents face a distinctive obstacle in financing decarbonisation, since the same rents that fund public investment weaken the domestic intermediation and institutional discipline that private capital requires. This paper asks why Azerbaijan, committed to at least 30 per cent renewables in installed electricity capacity by 2030, has built a progressively developed green finance architecture yet mobilised very little capital. The method is a theory-guided case study combining documentary analysis with descriptive indicators from official and multilateral sources, organised through a four-constraint diagnostic and benchmarked against Kazakhstan and Uzbekistan. Policy commitment and public fiscal capacity do not bind as first-order constraints: the core legal framework and central-bank taxonomy were in place by 2024 and targets have been revised upward. Two constraints do. Domestic credit to the private sector stood at 23.2 per cent of gross domestic product in 2023, credit growth is led by consumer lending, and no domestic project finance market exists. Allocation remains largely discretionary: one auction round has been completed, no standard power purchase agreement or connection queue has been published, and the plants commissioned by mid-2026 rest on individually negotiated agreements. On comparable indicators Azerbaijan has the strongest fiscal position of the three economies and the narrowest labelled bond market. The evidence is consistent with financial development and institutional quality acting as complements, a proposition for testing rather than a causal finding. For transition economies, classification appears to be a precondition for mobilisation, not a substitute for it.",
+      "summary_zh": "【绿色金融与可持续发展】依赖碳氢化合物租金的转型经济体在实现脱碳目标的融资过程中面临独特障碍：正是这些租金用于公共投资，却削弱了私人资本所需的国内中介机制和制度约束。本文探讨了为何阿塞拜疆虽然承诺到2030年可再生能源在电力装机容量中的占比至少达到30%，却未能有效调动大量资金来推动绿色金融发展。研究采用理论指导的案例分析法，结合官方和多边来源的文献资料及描述性指标，通过四项约束条件进行诊断分析，并与哈萨克斯坦和乌兹别克斯坦进行对比。政策承诺和公共财政能力并非决定性因素——核心法律框架及中央银行的相关分类体系已于2024年建立完毕，且相关目标也得到了上调。真正构成制约的因素有两点：2023年国内对私营部门的信贷占国内生产总值的比例仅为23.2%，信贷增长主要依赖于消费贷款；同时该国缺乏完善的项目融资市场。资金分配仍具有高度随意性：目前仅完成了一轮拍卖，尚未出台标准化的电力采购协议或项目接入流程，所有在2026年中期之前投入运营的发电项目均基于个别谈判达成。在可比指标方面，阿塞拜疆的财政状况优于另外两个经济体，其债券市场规模也最为有限。研究结果表明，金融发展与制度质量之间存在互补关系（这是一种待验证的假设...。",
+      "topics": [
+        "Economics",
+        "Environmental Science"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "The Limits of AI Trading",
+      "authors": [
+        "Winston Wei Dou",
+        "Itay Goldstein",
+        "Zigang Li",
+        "Liyan Yang"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36170#fromrss",
+      "cited_by_count": 0,
+      "abstract": "We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range. Training with less sophisticated humans reduces AI traders’ sophistication.",
+      "summary_zh": "【金融经济学】我们研究了竞争性金融市场，在这种市场中，人工智能（AI）交易者通过Q学习从实际交易中获取利润，而人类交易者则运用k级推理（level-k reasoning）来理解价格形成机制。我们发现，具有不同学习速率和探索强度的AI交易者之间存在“算法性从众”行为（algorithmic herding）。尽管他们的实际交易行为可能存在差异，但他们所制定的交易策略所体现的平均需求曲线仍会趋近于理性预期基准（rational-expectations benchmark）。然而，仅依靠理性价格推断并不能保证获得更高的利润。在供应波动较大或人类信号精度处于中等范围之外的情况下，即使没有私有信息（private signals），AI交易者的表现也不如那些经验较为丰富的人类交易者。此外，与经验较浅的人类交易者一起训练还会降低AI交易者的决策能力（即降低AI交易者的“复杂性”或“精炼度”）。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "When Does AI's Bitter Lesson Hold?",
+      "authors": [
+        "Joshua S. Gans"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36172#fromrss",
+      "cited_by_count": 0,
+      "abstract": "Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.",
+      "summary_zh": "【金融经济学】萨顿的这一深刻教训指出：内置的知识在初期对人工智能（AI）的发展有帮助，但随后会对其产生阻碍。我们想知道这种阻碍具体会在何时出现。专家制定的规则在常规情况下能够发挥作用，但在极端或罕见的情况下可能会出现错误；当这种罕见情况发生变化，导致某些信号变得重要时，放弃该规则并重新学习相应的决策方式可以纠正这些错误。然而，继续沿用这些规则反而会限制AI的性能，并掩盖通过学习本可以获得的进步。随着计算成本的降低，那些在所有情况下都适用的规则（而非知识本身）逐渐被淘汰。由于企业只有通过实际放弃规则才能发现这样做所带来的好处，因此它们的记录始终无法改变自身的悲观态度；而且，通过更高效的方式学习某个具体决策的结果，反而可能会推迟真正放弃这些规则的时刻。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "Urbanization, Regional Development, and Economic Inequality: Contemporary Policy Perspectives",
+      "authors": [
+        "Mehmet Yılmaz",
+        "Elif Kaya"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1324",
+      "openalex_url": "https://openalex.org/W7225157462",
+      "cited_by_count": 0,
+      "abstract": "While urbanization is reconfiguring income distribution patterns, it can increase or decrease economic inequality depending on local conditions, infrastructure availability, and the stage of urban transition. The paper explores the interaction between urbanization, regional development, and economic inequality using a stylized balanced panel of 160 regions observed in 2005, 2010, 2015, and 2021, grouped into five regional types. The region and year fixed-effects models are applied along with the region-clustered standard errors, Theil decomposition, and a type-by-year heat map of the urban–rural income ratio. The results indicate that the Gini coefficient and the urban–rural income ratio have an inverted-U relationship with urbanization, with the turning points for the Gini coefficient and the urban–rural income ratio occurring at 57 percent and 61 percent, respectively, of urbanization, after accounting for infrastructure access. Urbanization reduces poverty very strongly, and urbanization in neighboring regions has a similar (negative) effect on poverty as urbanization in the own region. However, the magnitude of regional differences increases from 80.2 to 87.5 percent of the overall Theil index of inequality, with the gap between the coast and frontier regions increasing, while that between urban and rural areas in the industrial regions widens. The paper finds that urbanization is equalizing incomes only through a threshold in infrastructure and institutional development and provides policy suggestions on the issue of infrastructure, housing, connectivity, and place-sensitive governance.",
+      "summary_zh": "【收入分配与福利】虽然城市化正在重塑收入分配格局，但其对经济不平等的影响可能因当地条件、基础设施的完备程度以及城市发展的阶段而异。本文利用2005年、2010年、2015年和2021年观测到的160个地区的标准化平衡面板数据，探讨了城市化、区域发展与经济不平等之间的相互作用。这些地区被划分为五种类型。研究采用了地区和年份固定效应模型，并结合了地区聚类标准误差、Theil分解方法以及逐年绘制的城市与农村收入比热图。研究结果表明，在控制基础设施可得性因素后，基尼系数与城市与农村收入比呈现出倒U型关系：基尼系数的转折点出现在城市化率达到57%时，而城市与农村收入比的转折点则出现在城市化率达到61%时。城市化显著降低了贫困水平，且邻近地区的城市化对贫困的负面影响与本地区城市化的影响相似。然而，地区间不平等程度的差异从总体Theil指数的80.2%上升至87.5%；其中，沿海地区与边远地区之间的差距扩大，工业区内城乡之间的差距也有所加剧。研究发现，只有当基础设施和制度发展达到一定门槛时，城市化才能实现收入平等，并就此提出了关于基础设施、住房、连通性以及因地制宜的治理政策的建议。。",
+      "topics": [
+        "Gini coefficient",
+        "Urbanization",
+        "Stylized fact",
+        "Economics",
+        "Theil index"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "International Trade Dynamics and Economic Integration in a Globalized Economy",
+      "authors": [
+        "Muhammad Ali Equatora"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1326",
+      "openalex_url": "https://openalex.org/W7225159843",
+      "cited_by_count": 1,
+      "abstract": "In this paper, the impact of growing economic integration, reduction in trade barriers and global shocks on the dynamics of international trade is analyzed in the period between 2000 and 2024. A homogenous panel dataset of 60 countries (20 advanced, 25 emerging and 15 developing) and country fixed-effects model are used as a framework of the empirical analysis. The ratio of trade to GDP grew from 53.7% to 64.1% in advanced countries, from 34.0% to 49.1% in emerging countries and from 25.3% to 36.0% in developing countries, thus poorer nations were converging to rich countries. Each 0.10 increase in the integration index leads to almost 9.4% growth in trade intensity, while each percentage point decline in tariffs causes it to grow by about 1.6% and each unit decline in the index of non-tariff measures leads to 0.5% growth in trade intensity. Both shocks in 2009 and 2020 reduced trade by 10.5% but recovery in a year in all income classes was 15-17%. Across countries, there is a highly positive relationship (r = 0.93) between the improvements in integration and trade intensity. The findings imply that policy attention should move from tariffs alone toward regulatory convergence and resilient supply networks.",
+      "summary_zh": "【国际贸易】本文分析了2000年至2024年间经济一体化程度的提高、贸易壁垒的降低以及全球性冲击对国际贸易动态的影响。研究采用了包含60个国家（20个发达国家、25个新兴国家和15个发展中国家）的均匀面板数据集，并构建了基于国家固定效应模型的实证分析框架。在此期间，发达国家的贸易占GDP的比例从53.7%上升至64.1%，新兴国家从34.0%上升至49.1%，发展中国家从25.3%上升至36.0%，表明较贫穷的国家正在逐渐向富裕国家靠拢。一体化指数每增加0.10个单位，贸易强度几乎增长9.4%；关税每下降一个百分点，贸易强度增长约1.6%；非关税措施指数每下降一个单位，贸易强度增长0.5%。2009年和2020年的全球性冲击均导致贸易量减少了10.5%，但所有收入阶层的贸易量都在一年内恢复了15%至17%。各国之间，一体化程度的提升与贸易强度的增加之间存在显著的正相关关系（相关系数r = 0.93）。研究结果表明，政策重点应从单纯关注关税调整转向推动监管标准的趋同以及构建具有韧性的供应链体系。。研究方法：面板数据。",
+      "topics": [
+        "Economics",
+        "Index (typography)",
+        "Economic integration",
+        "International economics",
+        "Convergence (economics)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Entrepreneurial Opportunities for Marginalized Communities through Digital Platforms",
+      "authors": [
+        "Karthik Subramanian",
+        "Nandhini Ravi"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1321",
+      "openalex_url": "https://openalex.org/W7225171737",
+      "cited_by_count": 1,
+      "abstract": "Although there is considerable emphasis on the feasibility of entering entrepreneurship through low-cost digital platforms for those 'omitted' from traditional labor and capital markets, evidence on who benefits, how, and under what conditions is dispersed across disciplines. This paper documents that evidence through a systematic synthesis of 20 peer-reviewed publications from 2021 to 2024 on refugees, women, people with disabilities, LGBTQ+ communities, and other marginalized groups. Five opportunity mechanisms and four constraints were coded for each source. The opportunity mechanisms that emerged most often were Empowerment and agency (65% of sources), social capital and networks (60%), and market access (45%), while institutional exclusion (45%), digital divide and skills deficits (35%), and social norms and safety risks (35%) were the predominant constraints. There were more opportunity themes from sources with direct digital focus than from contextual sources (2.79 themes per source vs. 1.33 themes per source). The opportunity-to-constraint ratio ranged from 1.00 for refugee-focused studies to 3.40 for studies of general platform ecosystems; opportunity and constraint emphasis were not correlated (r = −0.01), suggesting that platform benefits are not necessarily correlated to exclusion. The findings inform an opportunity-conversion framework and offer practical implications for platform designers, policymakers, and support organizations. The results are indicative, based on a coded evidence base rather than primary data.",
+      "summary_zh": "【金融科技】尽管人们非常重视那些被传统劳动力市场和资本市场“排斥”的人群通过低成本数字平台进入创业领域的可行性，但关于谁能够从中受益、如何受益以及在何种条件下受益的证据分散在各个学科领域中。本文通过对2021年至2024年间20篇经过同行评审的关于难民、女性、残疾人、LGBTQ+群体及其他边缘化群体的研究进行系统梳理，记录了相关证据。每篇研究都被编码为包含五种机会机制和四种约束因素。出现频率最高的机遇机制是赋能与自主性（65%的研究）、社会资本与网络（60%）以及市场准入（45%）；而制度排斥（45%）、数字鸿沟与技能缺陷（35%）以及社会规范与安全风险（35%）则是主要的约束因素。专注于数字技术的研究提出的机会主题数量明显多于那些关注更广泛背景的研究（前者每篇研究平均提出2.79个机会主题，后者为1.33个）。机会与约束因素的比例在以难民为主题的研究中为1.00，而在研究一般平台生态系统的研究中则为3.40；此外，机会与约束因素的关注程度之间并无相关性（相关系数r = −0.01），这表明平台带来的好处并不一定与个体所面临的排斥现象存在必然联系。这些发现为构建机会转化框架提供了依据，并对平...。",
+      "topics": [
+        "Agency (philosophy)",
+        "Public relations",
+        "Empowerment",
+        "Social capital",
+        "Digital divide"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Social Policy Frameworks for Reducing Inequality and Promoting Inclusive Development",
+      "authors": [
+        "Roohee Khan",
+        "Ashu Nayak"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1327",
+      "openalex_url": "https://openalex.org/W7225175036",
+      "cited_by_count": 1,
+      "abstract": "Income inequality remains a major obstacle to inclusive development. In addition, the effectiveness of social policies depends not only on the amount of public expenditure, but also on access and the administrative effectiveness of benefit delivery. This paper examines the impact of the various types of social policy framework design on income inequality for 48 economies between 2005 and 2024. These economies are divided into universal, hybrid, and targeted social policy frameworks with the average Gini coefficient of 28.0, 37.6, and 47.8, respectively. During the observation period, their Gini coefficient decreased by 1.9, 1.7, and 1.5 points, respectively. An increase in social protection spending by one percentage point of GDP leads to a 0.44-point reduction in the Gini coefficient, while an increase in the take-up rate of benefits by one percentage point leads to a 0.07-point decline in the Gini coefficient. A decrease in the index of administrative burden by ten points leads to 0.36 points reduction of the Gini coefficient. Approximately 0.9 points of inequality was added in the years 2009 and 2020 due to crisis, and these impacts were offset during the next year. Inequality is estimated to fall by approximately 1.6 points due to an increase in the budget for social protection expenditure and better benefit receipt through improved administration and benefit take-up. In general, the results show that the success of inclusive development does not depend only on the level of social protection expenditure, but also on how efficiently such expenditures can be delivered. Since a harmonised simulated data set has been used for the analysis, the results are presented only as scenario estimates.",
+      "summary_zh": "【收入分配与福利】收入不平等仍然是实现包容性发展的主要障碍。此外，社会政策的有效性不仅取决于公共支出的规模，还取决于福利发放的可达性和行政效率。本文研究了2005年至2024年间不同类型社会政策框架设计对48个国家收入不平等的影响。这些国家分别采用了普遍型、混合型和针对性社会政策框架，其平均基尼系数分别为28.0、37.6和47.8。在观察期间，这些国家的基尼系数分别下降了1.9、1.7和1.5个百分点。社会保护支出每增加一个百分点，基尼系数就会降低0.44个百分点；福利领取率每提高一个百分点，基尼系数就会降低0.07个百分点；行政负担指数每降低十个百分点，基尼系数就会降低0.36个百分点。2009年和2020年由于危机导致不平等程度增加了约0.9个百分点，但这些影响在随后一年得到了抵消。据估计，由于社会保护支出的增加以及通过改进行政管理和提高福利领取率，不平等程度将降低约1.6个百分点。总体而言，研究结果表明，包容性发展的成功不仅取决于社会保护支出的水平，还取决于这些支出的发放效率。由于分析使用了统一的模拟数据集，因此结果仅作为情景估计提供。。",
+      "topics": [
+        "Gini coefficient",
+        "Inequality",
+        "Economics",
+        "Public economics",
+        "Receipt"
+      ],
+      "source": "openalex"
+    }
+  ]
+}

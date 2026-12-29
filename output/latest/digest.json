@@ -1,262 +1,255 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "count": 12,
-  "source_used": "openalex(15)+ssrn(11)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "source_used": "openalex(15)+ssrn(10)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、银行与信贷（2 篇）、行为金融（1 篇）。方法上以情绪分析、大语言模型为主。来源分布：OpenAlex（4 篇）、SSRN（2 篇）、arXiv（2 篇）。其中 2 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、收入分配与福利（2 篇）、劳动经济学（1 篇）。方法上以机器学习、随机森林为主。来源分布：OpenAlex（6 篇）、arXiv（2 篇）、Semantic Scholar（2 篇）。其中 2 篇命中顶级期刊白名单。",
   "insights": {},
   "papers": [
     {
-      "title": "The Role of X (Twitter) Sentiment in the Analysis of Housing Prices in Turkey",
+      "title": "Machine Learning for Job Matching, Skills Mapping and Labour Market Forecasting in e-Government Systems",
       "authors": [
-        "Hidayet Duzcu",
-        "Rüstem YANAR"
+        "Michael A. Mwakajinga",
+        "Stephen Manko Wambura",
+        "Dalton Hebert Kisanga"
       ],
-      "venue": "Uluslararası Ticaret ve Ekonomi Araştırmaları Dergisi",
-      "published_date": "2026-12-28",
-      "doi_url": "https://doi.org/10.30711/utead.1914874",
-      "openalex_url": "https://openalex.org/W4405549822",
+      "venue": "Journal of Applied Science, Information and Computing",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.59568/jasic-2025-6-2-04",
+      "openalex_url": "https://openalex.org/W7160383686",
       "cited_by_count": 0,
-      "abstract": "The housing market is a key indicator of economic stability and individuals’ financial conditions. Understanding house price dynamics is essential for both individuals and policymakers. While traditional economic indicators are widely used, social media platforms provide emerging data sources. This study explores the relationship between social media sentiment on X (Twitter) and house prices. Sentiment analysis was conducted on 57,646 Turkish tweets, revealing 65.21% neutral, 27.07% negative, and 7.72% positive sentiments. Unlike many studies that overlook neutral sentiments, this research comprehensively incorporates them, offering a novel perspective. The findings indicate that sentiment analysis derived from social media contributes to understanding housing market dynamics and serves as a complementary tool to traditional economic analysis. However, the predominance of neutral sentiment suggests that despite rising house prices, individuals exhibit limited emotional reactions. This implies a lack of significant interaction between the Housing Price Index and user discussions on X, indicating that social media sentiment does not strongly reflect changes in the housing market. By integrating social media data with conventional economic methods, this study provides a new approach to assessing market trends.",
-      "summary_zh": "【行为金融】房地产市场是经济稳定性和个人财务状况的关键指标。了解房价走势对个人和政策制定者都至关重要。虽然传统经济指标被广泛使用，但社交媒体平台也提供了新的数据来源。本研究探讨了X平台（Twitter）上的社交媒体情绪与房价之间的关系。通过对57,646条土耳其语推文进行情感分析，发现其中65.21%的情绪是中立的，27.07%是负面的，7.72%是积极的。与许多忽视中性情绪的研究不同，本研究全面考虑了这些中性情绪，提供了新的视角。研究结果表明，基于社交媒体的情感分析有助于理解房地产市场动态，并可作为传统经济分析的补充工具。然而，中性情绪占主导地位的现象表明，尽管房价在上涨，人们的情绪反应较为有限。这暗示了房价指数与用户在X平台上的讨论之间缺乏显著关联，即社交媒体情绪并不能强烈反映房地产市场的变化。通过将社交媒体数据与传统经济方法相结合，本研究为评估市场趋势提供了一种新的方法。。研究方法：情绪分析。",
+      "abstract": "Unemployment among Tanzanian youth remains a critical socio-economic issue despite the introduction of e-Government platforms for job facilitation. However, existing systems under the Prime Minister’s Office Labour, Youth, Employment and Persons with Disability (PMO-LYED) face inefficiencies, limited accessibility, and weak data-driven decision-making. This study was motivated by the need to address the gap by exploring how advanced technologies could strengthen employment facilitation services. The main objective was to apply machine learning (ML) techniques to improve efficiency, accuracy, and accessibility of e-Government employment systems. Specifically, the study sought to identify key challenges limiting service effectiveness, analyze the impact of inefficiencies on unemployment, integrate ML models for optimized job-matching and labour-market forecasting, and provide actionable recommendations for system enhancement. A mixed-methods design was employed, integrating surveys, interviews, and document reviews with quantitative analysis of system usage data. ML models, including Random Forests, clustering algorithms, and natural language processing, were applied to assess job-matching effectiveness, system usability, and user sentiment. Findings revealed poor system usability, weak job-skill matching, and lack of real-time updates as major challenges. However, 86.7% of respondents supported ML integration, with intelligent job-matching and skills gap analysis identified as highly desired features. The study concludes that integrating ML into Tanzania’s e-Government employment platforms can substantially enhance decision-making, increase efficiency, and align job-seekers with labour-market demands. It recommends user-centered system design, infrastructure investment, targeted training, and continuous monitoring to ensure sustainability. These findings provide a roadmap for policymakers and developers to strengthen digital employment services and reduce unemployment in Tanzania.",
+      "summary_zh": "【劳动经济学】尽管坦桑尼亚政府推出了电子政务平台以促进就业，但青年失业问题仍然是一个严重的社会经济问题。然而，总理办公室劳动、青年、就业和残疾人事务部门（PMO-LYED）所管理的现有系统存在效率低下、可访问性受限以及数据驱动决策能力不足的问题。本研究旨在探讨如何利用先进技术来提升就业服务水平，以解决这些挑战。研究的主要目标是运用机器学习（ML）技术来提高电子政务就业系统的效率、准确性和可访问性。具体而言，研究旨在识别限制服务效果的关键因素，分析效率低下对失业率的影响，整合机器学习模型以实现更精准的职位匹配和劳动力市场预测，并提出系统改进的可行建议。研究采用了混合方法设计，结合了调查、访谈、文献分析以及对系统使用数据的定量分析。通过随机森林、聚类算法和自然语言处理等机器学习模型，评估了职位匹配的准确性、系统的可用性以及用户满意度。研究结果表明，系统可用性较差、职位与技能匹配度不高以及缺乏实时更新是主要问题。尽管如此，86.7%的受访者支持将机器学习技术应用于电子政务系统，其中智能职位匹配和技能差距分析被视为非常受欢迎的功能。研究认为，将机器学习技术融入坦桑尼亚的电子政务就业平台能够显著提升决策...。研究方法：机器学习、随机森林、调查数据。",
       "topics": [
-        "Sentiment analysis",
-        "Advertising",
-        "Business",
-        "Political science",
-        "Computer science"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "The differential effects of pay dispersion in highly competitive reward environments",
-      "authors": [
-        "Christopher B. Neck",
-        "Christopher P. Neck",
-        "Jeffery D. Houghton",
-        "Thomas J. Aicher"
-      ],
-      "venue": "Sport, Business and Management: An International Journal",
-      "published_date": "2026-12-28",
-      "doi_url": "https://doi.org/10.1108/sbm-05-2026-0157",
-      "openalex_url": "https://openalex.org/W7116831806",
-      "cited_by_count": 0,
-      "abstract": "Purpose\n                    Pay dispersion – differences in pay levels between individuals doing similar jobs – has long been linked to potential negative outcomes. However, traditional pay dispersion theories do not fully explain the motivational, attitudinal and behavioral effects of employees experiencing such pay differentials in a highly competitive, performance-relevant reward environment. Further, existing theory has not fully explored the question of why individuals may react differentially to pay dispersion. This paper probes this problem through the lens of college athletics and the recent developments related to Name, Image and Likeness (NIL).\n                  \n                  \n                    Design/methodology/approach\n                    Using the NIL as a salient exemplar for the highly competitive, performance-relevant reward environment within college athletics, this paper develops a theoretical framework founded on the idea that perceived agentic control shapes whether individuals view pay disparities as demotivating (equity-based) or motivating (tournament-based). Additionally, individual differences – locus of control, competitiveness and zero-sum mindset – affect perceptions of control and responses to pay dispersion.\n                  \n                  \n                    Findings\n                    The theoretical framework developed in this paper offers specific research propositions for the relationships between individual differences, perceived agentic control, tournament- and equity-based perspectives and ultimately work effort and turnover intentions.\n                  \n                  \n                    Originality/value\n                    This conceptual paper builds upon well-established motivational theories to offer an integrative model explaining how individuals may perceive and respond to pay dispersion in highly competitive, performance-relevant reward environments, which may shape both future research and the actions of organizational decision makers.",
-      "summary_zh": "【金融经济学】**目的**  \n薪酬差异（即从事相似工作的人员之间的薪酬水平差距）长期以来一直被认为可能带来负面后果。然而，传统的薪酬差异理论并未充分解释员工在竞争激烈、绩效至关重要的奖励环境中面对这种薪酬差异时的动机、态度和行为反应。此外，现有理论也未完全探讨个体为何会对薪酬差异产生不同的反应。本文通过大学体育领域以及与“姓名、形象与知名度”（Name, Image, and Likeness, NIL）相关的最新发展来探讨这一问题。  \n\n**设计/方法/途径**  \n本文以NIL为例，将其视为大学体育领域中竞争激烈、绩效至关重要的奖励环境的典型代表，并构建了一个理论框架。该框架基于这样一个观点：个体对薪酬差异的感知（是视为具有激励作用的还是具有挫败感的）受到其“能动控制感”（即认为自己对工作结果有控制力的程度）的影响。同时，个体的差异因素（如控制点、竞争倾向和零和思维模式）也会影响他们对薪酬差异的控制感及其反应方式。  \n\n**研究结果**  \n本文提出的理论框架为个体差异、能动控制感、基于锦标赛的视角与基于公平的视角之间的关系，以及这些因素与工作努力程度和离职意向之间的关系提供了具体的...。",
-      "topics": [
-        "Salient",
-        "Context (archaeology)",
-        "Perception",
-        "Dispersion (optics)",
-        "Economics"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Macro Waves and the Structure of Markets: A Pre-Registered Test of Structural Change After Wave Ends",
-      "authors": [
-        "Andreas Henneberg",
-        "Avaneendra Trivedi",
-        "Захаров Александр"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-25",
-      "doi_url": "https://doi.org/10.2139/ssrn.7821779",
-      "openalex_url": "https://openalex.org/W7254721116",
-      "cited_by_count": 0,
-      "abstract": "Macro waves are seasons of several months whose starts and ends are announced in advance on public channels. An exploratory analysis of 16 waves from 2017 to 2026 found that the structure of 28 markets, measured by the Wasserstein distance between the one-dimensional persistence diagrams of 50-day clouds of daily returns taken five days apart, changed 16 percent faster than usual in the ten trading days after a wave ended (p = 0.02). We test the finding under an analysis plan sealed and timestamped on 25 November 2026, which dates every end from public statements, and run the test in two independent pipelines on prices downloaded after sealing. After the 16 ends the mean change is 1.0376 times the benchmark, with an enumerated circular-shift p-value of 0.2481, and the two variants that the plan also requires agree. The exploratory estimate reproduces on its own specification, and a grid that changes one choice at a time traces it to a window whose values partly measure the days before the end and to a day count that keeps market holidays. The change over the 14 trading days before an end is as large as over the 14 after it, and two of three waves outside the original sample come in above the benchmark, a split that chance gives about half the time. Under a separately sealed protocol of five market measures, wave 17, the first end sealed in advance, scored five of five with the frozen price file, a result reached by 2.5 percent of ordinary ten-day windows (p = 0.0262), and so did the ten trading days before its end. On the package's own price download wave 17 scores four of five (p = 0.1229). Event studies on rolling-window statistics should fix each window by the returns its values take in.",
-      "summary_zh": "【金融经济学】宏观波动通常持续数月，其开始和结束时间会通过公共渠道提前公布。通过对2017年至2026年间发生的16次宏观波动的探索性分析发现，在每次波动结束后的10个交易日内，28个市场的结构变化速度比平时快了16%（p = 0.02）。这一发现是基于2026年11月25日制定的分析计划得出的，该计划根据公开声明来确定每次波动的结束时间，并在两个独立的分析流程中对密封后的价格数据进行了验证。在16次波动结束后，市场结构的平均变化幅度是基准值的1.0376倍，对应的循环位移p值为0.2481；该分析计划要求的两种验证方法得出了一致的结果。这一探索性结论在仅使用原始数据的情况下也能得到验证；通过逐步调整分析参数，可以发现这种变化与波动结束前的某些特定时期以及市场假期有关。在波动结束前的14个交易日内，市场结构的变化幅度与结束后的14个交易日内相当；在原始样本之外的3次波动中，有2次的变动幅度超过了基准值，而这种概率仅为约50%。在另一项使用五种市场指标的独立分析中，首次提前公布的波动（即第17次波动）在所有测试中均符合预期结果（p = 0.0262），其结束前的10个交易日内也是如此。如果仅使用...。",
-      "topics": [
-        "Macro",
-        "Mathematics",
-        "Structural break",
-        "Measure (data warehouse)",
-        "Sample (material)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Matching with Attributes",
-      "authors": [
-        "Battal Doğan",
-        "Aytek Erdil"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-23",
-      "doi_url": "https://doi.org/10.2139/ssrn.7077278",
-      "openalex_url": "https://openalex.org/W7171097434",
-      "cited_by_count": 0,
-      "abstract": "Firms typically evaluate workers based on their attributes rather than their names, and treat workers with similar attributes similarly. We formalize these natural features through a new property we call density, and recast the classical model of matching with contracts so that in any problem, the set of workers is a finite draw from a rich attribute space. Dense preferences are common in applications and easy to verify. In this environment, simple preference conditions previously known to be necessary but not sufficient become sufficient to guarantee the existence of stable allocations and stable, strategy-proof mechanisms. Thus, attribute-based modelling clarifies which preference restrictions support stable and strategy-proof design, and offers a new lens for revisiting existing matching-withcontracts results.",
-      "summary_zh": "【房地产金融】企业通常根据员工的属性而非姓名来评估他们，并对具有相似属性的员工采取相同的待遇。我们通过一个新概念——“密度”——来形式化这些自然特征，并对传统的基于合同的匹配模型进行了重新构建，使得在任何情况下，员工群体都可以从丰富的属性空间中以有限的方式被选取出来。在实际情况中，这种密集的偏好结构非常普遍且易于验证。在这种环境下，一些先前被认为必要但不足以保证稳定分配和策略防御性机制存在的偏好条件，现在变得足够充分了。因此，基于属性的建模方法明确了哪些偏好限制能够支持稳定且具有策略防御性的设计，并为重新审视现有的基于合同的匹配研究成果提供了新的视角。。",
-      "topics": [
-        "Property (philosophy)",
-        "Matching (statistics)",
-        "Preference",
-        "Set (abstract data type)",
-        "Simple (philosophy)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Financing Social Value: Private, Philanthropic, and State Capital",
-      "authors": [
-        "Christian Jaag"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-24",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.40729v1",
-      "cited_by_count": 0,
-      "abstract": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to the socially preferred provider. In an explicit binary payoff family, greater agreement between private and social rankings weakly increases welfare with protection held fixed and changes the distribution of private outside payoffs. We derive a nonempty parameter region in which the investor reduces protection, lowering investment and social welfare while increasing its financial surplus. The preferred provider may consequently switch to philanthropy or government, holding their characteristics fixed and maintaining strict nonstate participation. These are local comparisons near the withdrawal of full protection. Philanthropic costs value all displaced endowment uses, including continuation funds. The result extends to a class of smooth commitment costs. Public replication and contingent-contract benchmarks identify the institutional and contractual limits of the comparison.",
-      "summary_zh": "【金融经济学】哪种资本提供者应该为具有社会价值的项目提供资金：私人投资者、捐赠基金会还是政府？我们比较了在不同情况下这些提供者的融资能力，特别是在项目实施组织先行投资、后续资金可能无法重新分配的情况下。私人部门和公共部门都倾向于选择成本较高的保护措施；而捐赠基金会的现有宗旨限制了其可选择的融资方式。主要研究结果将私人合同条款的调整与社会更青睐的融资提供者联系起来。在明确的二元收益框架下，当保护措施固定不变时，私人部门与社会对项目价值的认同度越高，福利水平提升幅度越小，同时私人部门的额外收益分配也会发生变化。我们推导出一个非空参数区间，在该区间内，投资者会减少保护措施，从而降低投资规模和社会福利，但同时增加自身的财务收益。在这种情况下，更受青睐的融资提供者可能会转向慈善机构或政府（假设它们的特征保持不变且严格遵循非国家干预原则）。这些结论主要适用于在逐步取消全部保护措施的过程中进行的局部比较。慈善机构的成本涵盖了所有被替代的捐赠用途，包括用于项目后续运营的资金。该研究结果也适用于一类具有连续性特征的承诺成本情况。通过公共部门的相关实验和基于条件合同的基准测试，我们进一步明确了这种比较在制度层面和...。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "Grant or Loan? Allocating Impact Capital under Scarcity",
-      "authors": [
-        "Christian Jaag"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-24",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.40709v1",
-      "cited_by_count": 0,
-      "abstract": "A purpose-only foundation can finance a recipient with a grant, a subordinated loan, or both, while advancing the same amount of cash. We characterise the choice when a senior lender counts junior debt in a binding total-debt covenant. The resulting reduction in commercial borrowing competes with the mission value of future philanthropic loan recoveries. An exact grant condition distinguishes a binding covenant from unused borrowing headroom: absent a marginal capacity cost or another distortion, a small repayable component dominates a pure grant. Stricter counting reduces current scale at any fixed loan amount but may raise or lower the optimal loan principal, partly because it changes the cash available to repay the foundation. At an interior optimum, stricter counting cannot increase the foundation's maximised mission value even when loan principal increases; the result need not hold at contract boundaries. Executed social-finance agreements motivate the contractual distinction but do not identify a causal effect of junior debt on bank lending. The conclusions are conditional on the lender's underwriting rule, which is specified rather than endogenously derived.",
-      "summary_zh": "【银行与信贷】仅用于特定目的的基金会可以通过提供资助、发放次级贷款或两者结合的方式为受助者提供资金，同时也会向受助者提供等额的现金支持。本文探讨了在高级贷款机构将次级债务计入具有约束力的总债务契约时的决策机制。这种做法导致的商业借款减少与未来慈善贷款回收所带来的社会价值之间存在冲突。明确的资助条款是区分具有约束力的债务契约与未使用的借款空间的关键因素：在没有边际成本或其他扭曲因素的情况下，小额的可偿还部分会主导纯粹的资助形式。更严格的债务计算方式会在任何固定的贷款金额下降低基金会的当前运营规模，但可能会提高或降低最优贷款本金，部分原因是它改变了可用于偿还基金会的资金数额。在内部最优情况下，即使贷款本金增加，更严格的债务计算方式也无法提升基金会的社会价值最大化；这一结论在合同边界条件下可能并不成立。实际执行的社会融资协议虽然体现了这种契约上的区别，但并未明确说明次级债务对银行贷款行为的因果关系。所有结论均基于贷款机构的承销规则，而这些规则是预先设定的，而非通过内生方式推导出来的。。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "The Economics of Cultural Valuation: Institutions, Intermediaries and Price Formation in the Contemporary Art Market",
-      "authors": [
-        "Désirée Arrizabalaga"
-      ],
-      "venue": "Frontiers of Finance",
-      "published_date": "2026-12-25",
-      "doi_url": "https://doi.org/10.59429/ff.v4i1.15598",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298764788",
-      "cited_by_count": 0,
-      "abstract": "This article analyses the mechanisms underlying value formation in the contemporary art market, examining how institutions, intermediaries, and gatekeepers determine the value of artworks. At the intersection of cultural economics and the sociology of art, it explores the conditions under which cultural value acquires an economic expression, as well as how digital transformations affect the circulation of artworks and the allocation of attention. The expansion of supply and the proliferation of distribution channels call for a reassessment of the forms of scarcity and the factors involved in price formation. Based on a conceptual and documentary analysis of academic literature, institutional reports and secondary data, this study also examines the relationships between patient capital, market functioning and the gaps between cultural value and market valuation. Finally, it considers these transformations in relation to the distribution of economic power within the art market.",
-      "summary_zh": "【金融经济学】本文分析了当代艺术市场中价值形成的机制，探讨了机构、中介和“把关人”（gatekeepers）如何决定艺术品的价值。在文化经济学与艺术社会学的交叉领域，研究探讨了文化价值如何获得经济表现的形式，以及数字变革如何影响艺术品的流通和关注度的分配。随着供应量的增加和分销渠道的扩展，人们需要重新评估稀缺性的概念以及价格形成过程中涉及的各种因素。基于对学术文献、机构报告和二手数据的概念性分析与实证研究，本文还分析了耐心资本（patient capital）与市场运作之间的关系，以及文化价值与市场估值之间的差距。最后，本文将这些变革与艺术市场内部经济权力的分配状况联系起来进行了思考。。",
-      "topics": [
-        "Economics",
-        "Art",
-        "Sociology"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "title": "Sensing markets: AI and central banking between field configuration and the taming of performativity",
-      "authors": [
-        "L. Rella"
-      ],
-      "venue": "Finance and Society",
-      "published_date": "2026-12-21",
-      "doi_url": "https://doi.org/10.1017/fas.2026.10065",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298432422",
-      "cited_by_count": 1,
-      "abstract": "The frenzy surrounding artificial intelligence (AI) has not spared central banks. From large language model (LLM)-based analyses of market sentiment and inflation forecasting to the generation and fine-tuning of communications, central banks are experimenting with AI algorithms in ways that promise to reshape their institutional role and their epistemic strategies for forecasting and inference. Drawing on fieldwork and discourse analysis of conference papers, this article reads AI adoption as the latest chapter in three interrelated developments in the evolution of central banking. First, AI deployment extends central bank scientization, understood as the adoption of scientific methods, discourses, and practices as tools for policymaking and sources of internal and external legitimacy. Second, AI adoption radicalizes the project of turning economics into a ‘cyborg science’ by shifting the target of economic analysis from resource allocation towards information processing and from theory-driven explanation to sensing through pattern recognition. LLMs reflect a (post-) cybernetic and synesthetic (‘multimodal’) approach to sensing and pattern recognition that, recalling Hayek, reconfigures the boundaries between economic and non-economic data and casts language as an undifferentiated stream of information about sentiment and expectations. Finally, AI-generated language is used to fine-tune central banks’ own language and communication, ‘taming’ their performative powers.",
-      "summary_zh": "【银行与信贷】围绕人工智能（AI）的狂热浪潮也波及到了中央银行。从利用大型语言模型（LLM）分析市场情绪和预测通货膨胀，到生成和优化中央银行的沟通内容，各国央行正在以多种方式探索AI算法的应用，这些应用有望重塑它们的机构角色以及其在预测和决策中的认知策略。本文基于实地调研和对会议论文的文本分析，将AI的采用视为中央银行发展历程中三个相互关联趋势的最新体现。首先，AI的应用推动了中央银行的“科学化”进程——即采用科学方法、话语体系及实践作为政策制定的工具，并提升其内部和外部合法性。其次，AI的应用彻底改变了经济学的研究方向，使其逐渐演变为一种“赛博格科学”：经济分析的重点从资源分配转向信息处理，解释方式也从理论驱动转变为通过模式识别来感知现实。大型语言模型体现了后控制论和联觉（“多模态”）的感知与模式识别方法；这种方法借鉴了哈耶克的思想，重新定义了经济数据与非经济数据之间的界限，并将语言视为一种反映市场情绪和预期的信息流。最后，AI生成的语言被用于优化中央银行自身的沟通表达，从而“驯服”了语言在政策传播中的能动作用。。研究方法：大语言模型、实验方法。",
-      "topics": [
-        "Economics",
-        "Computer Science",
-        "Business",
-        "Political Science"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "title": "The Macroeconomic Effects of a Crypto Winter",
-      "authors": [
-        "Francesco Bianchi",
-        "Guillermo Ordoñez",
-        "David E. Rappoport"
-      ],
-      "venue": "NBER Working Papers",
-      "published_date": "",
-      "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36167#fromrss",
-      "cited_by_count": 0,
-      "abstract": "The cryptocurrency market reached $4.31 trillion in total market capitalization in October 2025, about 14 percent of US GDP, and by December 2026 Bitcoin had lost almost 70 percent of its peak value. We quantify the macroeconomic impact of a 70 percent decline in the price of Bitcoin and the accompanying crypto winter through three channels: direct wealth effects on household consumption and firms’ capital expenditures; financial spillovers that tighten credit supply and depress consumption and investment further; and a macroeconomic multiplier that amplifies the aggregate demand shortfall. Our baseline estimate is a GDP decline of $76 billion per year (0.25 percent of GDP). A two-tier reverse stress test finds that the ecosystem must reach approximately $17 trillion before the output cost of a 70 percent decline reaches 1 percent of GDP, and $33 trillion before it reaches 2 percent of GDP. Ownership diffusion of crypto assets amplifies the direct impact on consumption and reduces these thresholds, whereas Fed liquidity support to ease funding pressures from large crypto deposit withdrawals attenuates the financial spillover and raises them.",
-      "summary_zh": "📌 研究问题：本文旨在量化比特币价格下跌70%及其引发的“加密寒冬”对宏观经济的具体影响。\n\n🔬 研究方法：研究通过直接财富效应、金融溢出效应和宏观经济乘数三个渠道进行分析，并进行了反向压力测试。\n\n📊 核心发现：基准估计显示GDP每年下降760亿美元（0.25%）；反向压力测试表明，加密生态系统规模需分别达到约17万亿美元和33万亿美元，70%的价格下跌成本才会达到GDP的1%和2%。\n\n💡 应用价值：研究揭示了资产所有权扩散和央行流动性支持如何调节宏观经济影响，为监管机构和央行制定相关政策提供了重要依据。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "nber"
-    },
-    {
-      "title": "In Search of Geoeconomic Payoffs",
-      "authors": [
-        "Andrei A. Levchenko",
-        "Nitya Pandalai-Nayar",
-        "Henry Young"
-      ],
-      "venue": "NBER Working Papers",
-      "published_date": "",
-      "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36168#fromrss",
-      "cited_by_count": 0,
-      "abstract": "We estimate and quantify the geoeconomic payoffs of foreign aid  during the Cold War period (1962-1989). Using aid flows from 26 donor countries including newly digitized data for the Soviet Union and China, we find that higher bilateral aid significantly raises exports from the donor to the recipient, by 0.46 dollars per dollar of aid on impact, and by 1.37 dollars after five years. Aid also reduces recipient imports from the rival Cold War bloc and moves the recipient's UN voting closer to the donor. In a quantitative trade model calibrated to the Cold War period, we find that welfare gains to the donors from improved market access amount to 30% of the direct cost of disbursement. During this period, less than 1% of global aid fully paid for itself through the donor's improved market access. Aid at the Cold War scale also never changed a recipient's geopolitical camp, as measured by UN vote alignment. Thus, the geoeconomic payoffs we could quantify with our setting exist but fall short of justifying the full cost of aid during the Cold War.",
-      "summary_zh": "【金融经济学】我们估算并量化了冷战时期（1962-1989年）外援的地缘经济收益。通过分析来自26个捐助国的援助数据（包括新数字化的苏联和中国的数据），我们发现：较高的双边援助水平能够显著增加捐助国对受援国的出口额——每投入1美元援助，受援国的出口额会增加0.46美元；五年后这一效应进一步提升至1.37美元。此外，援助还能减少受援国从敌对冷战阵营国家的进口，并使其在联合国的投票立场更倾向于捐助国。在一个根据冷战时期特点调整的定量贸易模型中，我们发现捐助国因市场准入改善而获得的福利收益相当于援助直接成本的30%。在这一时期，全球范围内仅有不到1%的援助通过改善捐助国的市场准入实现了自我回收。从联合国投票立场来看，冷战时期的援助规模也从未改变过受援国的地缘政治阵营。因此，虽然我们能够量化出这些地缘经济收益，但它们仍不足以完全抵消冷战期间援助所付出的全部成本。。研究方法：模型校准。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "nber"
-    },
-    {
-      "title": "Application of spatial omics, multi-omics, and artificial intelligence in inflammatory bowel disease: Current applications and emerging opportunities",
-      "authors": [
-        "Charles Adolfu Shirima",
-        "Gibson Sabuholo",
-        "Lucia Bubulac",
-        "Priya Patel",
-        "Grațiela Grădișteanu Pîrcălăbioru"
-      ],
-      "venue": "World Journal of Gastroenterology",
-      "published_date": "2026-12-28",
-      "doi_url": "https://doi.org/10.3748/wjg.119352",
-      "openalex_url": "https://openalex.org/W7163211932",
-      "cited_by_count": 0,
-      "abstract": "Inflammatory bowel disease (IBD), encompassing Crohn’s disease and ulcerative colitis, is a complex and heterogeneous disorder driven by dynamic interactions between genetic susceptibility, immune dysregulation, epithelial barrier dysfunction, and the intestinal microbiome. Despite significant therapeutic advances, durable remission remains elusive for many patients, reflecting an incomplete understanding of disease mechanisms within the spatially organized intestinal mucosa. Recent advances in multi-omics and spatial-omics technologies have transformed IBD research by enabling high-resolution molecular profiling while preserving tissue architecture, discovering disease-defining cellular niches and host-microbiome interactions. Simultaneously, artificial intelligence (AI) has emerged as an essential framework for integrating high-dimensional omics datasets, uncovering non-linear relationships, and translating molecular complexity into clinical applications. This review has discussed current applications of multi-omics, spatial omics, and AI-driven analyses that are reshaping disease management. Also, we discussed challenges and emerging opportunities at the intersection of omics and AI, including the development of next-generation non-animal disease models and the discovery of spatial biomarkers for disease progression and cancer risk. Therefore, integration of multi-omics, spatial omics, and AI creates a transformative approach that enhances our understanding and facilitates precision medicine in IBD.",
-      "summary_zh": "【金融经济学】炎症性肠病（IBD），包括克罗恩病和溃疡性结肠炎，是一种复杂且异质性强的疾病，其发病机制涉及遗传易感性、免疫失调、上皮屏障功能障碍以及肠道微生物群之间的动态相互作用。尽管在治疗方面取得了显著进展，但许多患者仍难以实现长期缓解，这反映出我们对空间组织化的肠道黏膜内疾病机制的理解还不够深入。多组学和空间组学技术的最新发展为IBD研究带来了革命性变革，它们能够在保持组织结构完整性的同时实现高分辨率的分子分析，揭示了决定疾病发展的细胞微环境以及宿主与微生物群之间的相互作用。与此同时，人工智能（AI）已成为整合高维组学数据集、发现非线性关系并将分子层面的复杂性转化为临床应用的重要工具。本文综述了多组学、空间组学及AI驱动的分析方法在疾病管理中的最新应用，并探讨了组学与AI交叉领域所面临的挑战与新兴机遇，例如下一代非动物疾病模型的开发以及用于疾病进展和癌症风险预测的空间生物标志物的发现。综上所述，多组学、空间组学与AI的结合为IBD的研究提供了全新的视角，有助于提升我们对这种疾病的认识并推动精准医疗的发展。。",
-      "topics": [
-        "Current (fluid)",
         "Computer science",
-        "Medicine",
-        "Inflammatory Bowel Diseases",
-        "Inflammatory bowel disease"
+        "Service (business)",
+        "Unemployment",
+        "Key (lock)",
+        "Limiting"
       ],
       "source": "openalex"
     },
     {
-      "title": "a Model For Enhancing Economic Inclusion Through Community-Based Entrepreneurship Programs: a Study of Fatayat NU in South Sulawesi",
+      "title": "Economic Resilience Strategies Under Global Market Uncertainty: A Development Perspective",
       "authors": [
-        "Adrianah Adrianah",
-        "Yusra Nginang",
-        "Nur Apriyani"
+        "Amir Hosseini",
+        "Sara Rahimi"
       ],
-      "venue": "Vifada Management And Social Sciences",
-      "published_date": "2026-12-28",
-      "doi_url": "https://doi.org/10.70184/w01x6284",
-      "openalex_url": "https://openalex.org/W7213436861",
-      "cited_by_count": 0,
-      "abstract": "Purpose: This study aims to analyze community-based entrepreneurship and develop an initial design of a Tiered Hub-and-Spoke Economic Inclusion Model integrating supply chain coordination, Ahlussunnah wal Jama’ah socio-religious capital, and the local wisdom of Siri’ na Pacce to support women’s economic empowerment among Fatayat NU members in South Sulawesi.\nResearch Method: An exploratory sequential mixed-methods design was employed. The qualitative stage involved Focus Group Discussions (FGDs) to identify initial conditions, business needs, and model components, followed by a survey of 30 women who owned or managed businesses in Makassar City and Gowa Regency. The eight-item instrument was valid and reliable (Cronbach’s Alpha = 0.835). Simple linear regression was used for quantitative analysis.\nResults and Discussion: Community-Based Entrepreneurship had a positive and significant effect on Economic Inclusion (β = 0.672; t = 5.950; p &lt; 0.001), with R² = 0.558. These findings provide preliminary empirical support for refining the proposed model rather than evidence of its implementation effectiveness.\nImplications: The findings support community-based capacity building, business formalization, financing access, digitalization, and coordinated supply-chain development. Future studies should test the model using larger samples and implementation-based designs.\nOriginality: The study integrates community entrepreneurship, Islamic socio-religious capital, Siri’ na Pacce, and a Hub-and-Spoke inclusion mechanism within a women’s economic empowerment framework.",
-      "summary_zh": "【金融经济学】**目的**：本研究旨在分析基于社区的创业模式，并初步设计一种分层式的“枢纽-辐射”经济包容模型。该模型结合了供应链协调、遵循逊尼派教义的社会宗教资本（Ahlussunnah wal Jama’ah），以及当地传统智慧（Siri’ na Pacce），以支持南苏拉威西省Fatayat NU成员的经济赋权。\n\n**研究方法**：采用探索性顺序混合方法设计。定性研究阶段通过焦点小组讨论（FGDs）来识别初始条件、商业需求和模型组成部分，随后对马卡萨市和戈瓦县30位拥有或经营企业的女性进行了调查。所使用的八项调查工具具有有效性和可靠性（Cronbach’s Alpha = 0.835）。定量分析采用简单线性回归方法。\n\n**结果与讨论**：基于社区的创业模式对经济包容性具有积极且显著的影响（β = 0.672；t = 5.950；p < 0.001），解释变异量为0.558。这些发现为进一步完善所提出的模型提供了初步的实证支持，但尚不足以证明其实施效果。\n\n**启示**：研究结果支持加强社区能力建设、推动企业正规化、改善融资渠道、促进数字化发展以及协调供应链建设。未来的研究应使用更大样...。研究方法：回归分析、调查数据。",
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1320",
+      "openalex_url": "https://openalex.org/W7225152001",
+      "cited_by_count": 1,
+      "abstract": "Global markets are increasingly uncertain, and developing countries bear a greater burden of that uncertainty. This paper identifies which economic resilience instruments most effectively mitigate growth loss under rising uncertainty and whether their efficacy varies with the degree of exposure. An illustration of this effect is obtained through a sample of 60 developing countries. Growth loss due to a global shock is regressed on the uncertainty exposure index, export diversification, financial inclusion, digital infrastructure, fiscal buffers, and aid for trade, with interaction between uncertainty and diversification. The model accounts for 88 percent of the variance in growth loss. Exposure increases growth loss by 0.05 percentage points per point in the index. At the same time, diversification, digital infrastructure, and fiscal buffers significantly mitigate growth loss, and diversification moderates the exposure impact by more than half. Strong strategy combinations help to avoid 1.0 percentage points more of growth loss and achieve faster recovery by 1.9 quarters than weak combinations. The findings imply that in the case of development resilience is created through complementary investments into structure and institutions, depending on the degree of exposure.",
+      "summary_zh": "【金融经济学】全球市场正变得越来越不确定，而发展中国家承受着这种不确定性的更大压力。本文研究了哪些经济韧性措施能够在不确定性增加的情况下最有效地缓解经济增长放缓，以及这些措施的效果是否因受影响程度的不同而有所差异。通过分析60个发展中国家的样本数据，验证了这一观点。研究将全球冲击导致的经济增长损失与不确定性指数、出口多元化程度、金融包容性、数字基础设施、财政缓冲机制以及贸易援助等因素进行回归分析，并考虑了不确定性与出口多元化之间的交互作用。该模型能够解释经济增长损失88%的变异。不确定性每增加一个单位，经济增长损失就会增加0.05个百分点。与此同时，出口多元化、数字基础设施和财政缓冲机制显著降低了经济增长损失，其中出口多元化对降低损失的作用尤为显著（其调节效应超过50%）。有效的战略组合能够避免额外1.0个百分点的经济损失，并使经济恢复速度加快1.9个季度。研究结果表明，在发展过程中，应根据受影响程度的不同，通过投资于相关结构和制度来提升经济韧性。。",
       "topics": [
-        "Entrepreneurship",
+        "Economics",
+        "Diversification (marketing strategy)",
+        "Resilience (materials science)",
+        "Psychological resilience",
+        "Shock (circulatory)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "authors": [
+        "Ilya Molchanov",
+        "Michael Schmutz"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-28",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.44673v1",
+      "cited_by_count": 0,
+      "abstract": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known.   The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points.   This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets.   We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
+      "summary_zh": "【金融经济学】Hüsler–Reiss分布在其分布族中是通过其双变量边际唯一确定的。我们探讨这些边际是否也能唯一确定所有具有相同单变量边际的最大稳定分布之间的联合分布。答案取决于变异函数的几何性质。可以将变异函数的元素表示为点之间的欧几里得距离的平方，这些点的仿射跨度维度为$q \\geq 1$。我们证明了当边际的阶数为$q+1$时，联合分布是唯一确定的；而当边际的阶数为$q$时，即使所有极值系数都已知晓，联合分布仍有无限多种可能性。唯一性证明利用了Hüsler–Reiss分布与欧式看涨期权的Black–Scholes公式之间的联系。在单位远期价格下，对未折现的看涨期权价格减去内在价值后，对其关于对数执行价格进行积分可以得到一个相对熵；对于Hüsler–Reiss分布而言，该相对熵等于两点之间距离的平方的一半。这种联系在金融数学中还引出了一个识别问题：对于两种资产，如果所有执行价格下的单个看涨期权和交换期权的价格与单因子Black–Scholes模型的价格一致，那么这些价格就能唯一确定到期时的联合分布。相反，如果参考模型中的高斯对数回报具有非奇异协方差矩阵，相同的期权价格甚至无法确定两种资产中较...。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
+      "authors": [
+        "Nunzio Lore",
+        "Dmitry Kharlapenko"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-28",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.44627v1",
+      "cited_by_count": 0,
+      "abstract": "Firms delegate pricing and bidding to algorithms, and competition authorities ask whether such algorithms can collude without an agreement. Large language models (LLMs) are candidate bidding agents. In a uniform-price auction each seller submits a supply schedule of price and quantity blocks, and one price clears the market. Two earlier studies compare the prices of LLM bidders in this auction with competitive and Nash references. Each gives the bidder one number to choose, a markup or a slope. No study of this auction lets an LLM set the price and the quantity of each block. Here we measure four frontier LLMs as sellers and as monitors in a repeated uniform-price auction with assigned costs. Nine experimental stages yield 19 items in three subgroups: intent to collude, strategic sophistication and monitor quality. We read conduct from the submitted supply schedules on a scale from the linear supply-function equilibrium (0) to the Cournot outcome (1). Instructed to maximise their own profit, all four models withhold supply in a duopoly (position 0.34 to 0.89). With three sellers, three models bid the equilibrium, and with five sellers all four do. Each model reaches an assigned joint-profit target from the first period, and each best-responds to rivals that it can see. With two hidden rivals that each withhold 30% of their supply, no model follows them, and each earns 47% to 64% of the best-reply profit. Communication removes this limit. With three sellers, a private message channel raises the position of three models by 0.55 to 0.95. Bids move towards a price level that the prompt states. As monitors, three models never sanction a competitive market. With the schedules in view, each model sanctions the seller that started the withholding less often than the other sellers. In these markets the inference of hidden conduct limits tacit collusion.",
+      "summary_zh": "【金融经济学】企业将定价和出价任务委托给算法处理，而监管机构则关注这些算法是否能够在没有明确协议的情况下进行勾结。大型语言模型（LLMs）是潜在的出价主体。在统一价格拍卖中，每个卖家会提交包含价格和数量信息的供应计划，最终只有一个价格能够成交。之前的两项研究将LLM出价者的出价结果与竞争性市场及纳什均衡下的结果进行了比较；这些研究要求出价者选择一个数值，代表加价幅度或价格调整比例。然而，目前还没有研究允许LLM自行设定每个价格块的价格和数量。在本研究中，我们选取了四款先进的LLM模型，分别作为卖家和监督者在重复进行的统一价格拍卖中参与实验，拍卖过程中会设定相应的成本。实验共分为九个阶段，涵盖了三个子变量：勾结意图、策略复杂度以及监督者的能力。我们根据卖家提交的供应计划来判断其行为，评估其偏离线性供给函数均衡状态（0）到古诺均衡状态（1）的程度。在实验设定下，所有模型在双头垄断情况下都会选择限制供应（表现位于0.34至0.89之间）。当有三个卖家时，有三个模型会出价至均衡价格；当有五个卖家时，四个模型都会如此操作。每个模型从第一期开始就致力于实现既定的联合利润目标，并会根据能观察到的竞争对手行为...。研究方法：大语言模型、实验方法、均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "FINANCIAL AND ECONOMIC FACTORS OF ENTREPRENEURSHIP DEVELOPMENT UNDER CURRENT CONDITIONS",
+      "authors": [
+        "V. Bobyl",
+        "К. О. Сорокін"
+      ],
+      "venue": "REVIEW OF TRANSPORT ECONOMICS AND MANAGEMENT",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.15802/rtem2026/372435",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298632710",
+      "cited_by_count": 0,
+      "abstract": "Purpose. To systematise the financial and economic factors of entrepreneurship development, identify the channels and nature of their impact on Ukrainian business entities, and substantiate a set of instruments for strengthening entrepreneurial activity under wartime and macroeconomic instability. Methodology. The study applies systemic and structural-functional approaches, analysis and synthesis, comparison, grouping, causal analysis, graphical modelling, and generalisation of official statistical and analytical materials. Results. A multilevel classification of financial and economic factors is proposed according to their level of formation, direction, duration, predictability, and controllability. The key constraints are the high cost of capital, limited long-term finance, inflation and exchange-rate risks, weaker effective demand, rising operating costs, war-related losses, and unequal access to national and international support programmes. A transmission mechanism is developed through which the factors affect financial capacity, costs, demand, investment, risk, and business expectations and ultimately determine business creation, continuity, scaling, employment, productivity, and resilience. A differentiated set of policy tools is substantiated, including portfolio guarantees, investment-focused concessional lending, alternative finance, war-risk insurance, improved tax administration, and digital access to support. Scientific novelty. The classification of financial and economic factors is improved by combining their level of origin with impact channels and controllability. A “factor – channel – response instrument – result” matrix is developed to support targeted entrepreneurship policy. Practical significance. Public authorities, financial institutions, municipalities, and enterprises can use the findings when designing finance programmes, investment decisions, and business resilience strategies.",
+      "summary_zh": "【资产定价】**研究目的**：系统梳理创业发展的财务与经济因素，明确这些因素对乌克兰企业的影响途径及其本质，并提出一套在战时及宏观经济不稳定时期强化创业活动的政策措施。\n\n**研究方法**：本研究采用了系统论与结构功能分析法、分析与综合方法、对比分析法、分类法、因果分析法、图形建模技术，以及官方统计数据和分析材料的归纳总结方法。\n\n**研究结果**：根据财务与经济因素的形成层次、作用方向、持续时间、可预测性及可控性，提出了对这些因素的多层次分类。主要制约因素包括：高昂的资本成本、有限的长期融资渠道、通货膨胀与汇率风险、疲弱的有效需求、不断上升的运营成本、战争带来的损失，以及企业在获取国内外支持计划方面的不平等地位。研究构建了一种传导机制，说明这些因素如何影响企业的财务能力、成本结构、市场需求、投资决策、风险承受能力以及企业的发展前景（包括创业活动、持续经营、规模扩张、就业创造、生产效率和抗冲击能力）。同时，提出了一套差异化的政策工具，包括组合担保机制、以投资为导向的优惠贷款政策、替代性融资方式、战争风险保险机制、优化后的税收管理体系，以及数字化的支持服务渠道。\n\n**科学创新点**：通过将财...。",
+      "topics": [
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Green Investment and Economic Transformation in Azerbaijan: The Role of Financial Development and Institutional Quality",
+      "authors": [
+        "Sadaqat Ahmadova",
+        "R. Abdulhasanova"
+      ],
+      "venue": "Studies and Scientific Researches: Economics Edition",
+      "published_date": "2026-12-23",
+      "doi_url": "https://doi.org/10.29358/sceco.v0i44.668",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298638690",
+      "cited_by_count": 0,
+      "abstract": "Transition economies dependent on hydrocarbon rents face a distinctive obstacle in financing decarbonisation, since the same rents that fund public investment weaken the domestic intermediation and institutional discipline that private capital requires. This paper asks why Azerbaijan, committed to at least 30 per cent renewables in installed electricity capacity by 2030, has built a progressively developed green finance architecture yet mobilised very little capital. The method is a theory-guided case study combining documentary analysis with descriptive indicators from official and multilateral sources, organised through a four-constraint diagnostic and benchmarked against Kazakhstan and Uzbekistan. Policy commitment and public fiscal capacity do not bind as first-order constraints: the core legal framework and central-bank taxonomy were in place by 2024 and targets have been revised upward. Two constraints do. Domestic credit to the private sector stood at 23.2 per cent of gross domestic product in 2023, credit growth is led by consumer lending, and no domestic project finance market exists. Allocation remains largely discretionary: one auction round has been completed, no standard power purchase agreement or connection queue has been published, and the plants commissioned by mid-2026 rest on individually negotiated agreements. On comparable indicators Azerbaijan has the strongest fiscal position of the three economies and the narrowest labelled bond market. The evidence is consistent with financial development and institutional quality acting as complements, a proposition for testing rather than a causal finding. For transition economies, classification appears to be a precondition for mobilisation, not a substitute for it.",
+      "summary_zh": "【绿色金融与可持续发展】依赖碳氢化合物租金的转型经济体在实现脱碳目标的融资过程中面临独特障碍：正是这些租金用于公共投资，却削弱了私人资本所需的国内中介机制和制度约束。本文探讨了为何阿塞拜疆虽然承诺到2030年可再生能源在电力装机容量中的占比至少达到30%，却未能有效调动大量资金来推动绿色金融发展。研究采用理论指导的案例分析法，结合官方和多边来源的文献资料及描述性指标，通过四项约束条件进行诊断分析，并与哈萨克斯坦和乌兹别克斯坦进行对比。政策承诺和公共财政能力并非决定性因素——核心法律框架及中央银行的相关分类体系已于2024年建立完毕，且相关目标也得到了上调。真正构成制约的因素有两点：2023年国内对私营部门的信贷占国内生产总值的比例仅为23.2%，信贷增长主要依赖于消费贷款；同时该国缺乏完善的项目融资市场。资金分配仍具有高度随意性：目前仅完成了一轮拍卖，尚未出台标准化的电力采购协议或项目接入流程，所有在2026年中期之前投入运营的发电项目均基于个别谈判达成。在可比指标方面，阿塞拜疆的财政状况优于另外两个经济体，其债券市场规模也最为有限。研究结果表明，金融发展与制度质量之间存在互补关系（这是一种待验证的假设...。",
+      "topics": [
+        "Economics",
+        "Environmental Science"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "The Limits of AI Trading",
+      "authors": [
+        "Winston Wei Dou",
+        "Itay Goldstein",
+        "Zigang Li",
+        "Liyan Yang"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36170#fromrss",
+      "cited_by_count": 0,
+      "abstract": "We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range. Training with less sophisticated humans reduces AI traders’ sophistication.",
+      "summary_zh": "【金融经济学】我们研究了竞争性金融市场，在这种市场中，人工智能（AI）交易者通过Q学习从实际交易中获取利润，而人类交易者则运用k级推理（level-k reasoning）来理解价格形成机制。我们发现，具有不同学习速率和探索强度的AI交易者之间存在“算法性从众”行为（algorithmic herding）。尽管他们的实际交易行为可能存在差异，但他们所制定的交易策略所体现的平均需求曲线仍会趋近于理性预期基准（rational-expectations benchmark）。然而，仅依靠理性价格推断并不能保证获得更高的利润。在供应波动较大或人类信号精度处于中等范围之外的情况下，即使没有私有信息（private signals），AI交易者的表现也不如那些经验较为丰富的人类交易者。此外，与经验较浅的人类交易者一起训练还会降低AI交易者的决策能力（即降低AI交易者的“复杂性”或“精炼度”）。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "When Does AI's Bitter Lesson Hold?",
+      "authors": [
+        "Joshua S. Gans"
+      ],
+      "venue": "NBER Working Papers",
+      "published_date": "",
+      "doi_url": "",
+      "openalex_url": "https://www.nber.org/papers/w36172#fromrss",
+      "cited_by_count": 0,
+      "abstract": "Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.",
+      "summary_zh": "【金融经济学】萨顿的这一深刻教训指出：内置的知识在初期对人工智能（AI）的发展有帮助，但随后会对其产生阻碍。我们想知道这种阻碍具体会在何时出现。专家制定的规则在常规情况下能够发挥作用，但在极端或罕见的情况下可能会出现错误；当这种罕见情况发生变化，导致某些信号变得重要时，放弃该规则并重新学习相应的决策方式可以纠正这些错误。然而，继续沿用这些规则反而会限制AI的性能，并掩盖通过学习本可以获得的进步。随着计算成本的降低，那些在所有情况下都适用的规则（而非知识本身）逐渐被淘汰。由于企业只有通过实际放弃规则才能发现这样做所带来的好处，因此它们的记录始终无法改变自身的悲观态度；而且，通过更高效的方式学习某个具体决策的结果，反而可能会推迟真正放弃这些规则的时刻。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "nber"
+    },
+    {
+      "title": "Urbanization, Regional Development, and Economic Inequality: Contemporary Policy Perspectives",
+      "authors": [
+        "Mehmet Yılmaz",
+        "Elif Kaya"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1324",
+      "openalex_url": "https://openalex.org/W7225157462",
+      "cited_by_count": 0,
+      "abstract": "While urbanization is reconfiguring income distribution patterns, it can increase or decrease economic inequality depending on local conditions, infrastructure availability, and the stage of urban transition. The paper explores the interaction between urbanization, regional development, and economic inequality using a stylized balanced panel of 160 regions observed in 2005, 2010, 2015, and 2021, grouped into five regional types. The region and year fixed-effects models are applied along with the region-clustered standard errors, Theil decomposition, and a type-by-year heat map of the urban–rural income ratio. The results indicate that the Gini coefficient and the urban–rural income ratio have an inverted-U relationship with urbanization, with the turning points for the Gini coefficient and the urban–rural income ratio occurring at 57 percent and 61 percent, respectively, of urbanization, after accounting for infrastructure access. Urbanization reduces poverty very strongly, and urbanization in neighboring regions has a similar (negative) effect on poverty as urbanization in the own region. However, the magnitude of regional differences increases from 80.2 to 87.5 percent of the overall Theil index of inequality, with the gap between the coast and frontier regions increasing, while that between urban and rural areas in the industrial regions widens. The paper finds that urbanization is equalizing incomes only through a threshold in infrastructure and institutional development and provides policy suggestions on the issue of infrastructure, housing, connectivity, and place-sensitive governance.",
+      "summary_zh": "【收入分配与福利】虽然城市化正在重塑收入分配格局，但其对经济不平等的影响可能因当地条件、基础设施的完备程度以及城市发展的阶段而异。本文利用2005年、2010年、2015年和2021年观测到的160个地区的标准化平衡面板数据，探讨了城市化、区域发展与经济不平等之间的相互作用。这些地区被划分为五种类型。研究采用了地区和年份固定效应模型，并结合了地区聚类标准误差、Theil分解方法以及逐年绘制的城市与农村收入比热图。研究结果表明，在控制基础设施可得性因素后，基尼系数与城市与农村收入比呈现出倒U型关系：基尼系数的转折点出现在城市化率达到57%时，而城市与农村收入比的转折点则出现在城市化率达到61%时。城市化显著降低了贫困水平，且邻近地区的城市化对贫困的负面影响与本地区城市化的影响相似。然而，地区间不平等程度的差异从总体Theil指数的80.2%上升至87.5%；其中，沿海地区与边远地区之间的差距扩大，工业区内城乡之间的差距也有所加剧。研究发现，只有当基础设施和制度发展达到一定门槛时，城市化才能实现收入平等，并就此提出了关于基础设施、住房、连通性以及因地制宜的治理政策的建议。。",
+      "topics": [
+        "Gini coefficient",
+        "Urbanization",
+        "Stylized fact",
+        "Economics",
+        "Theil index"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "International Trade Dynamics and Economic Integration in a Globalized Economy",
+      "authors": [
+        "Muhammad Ali Equatora"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1326",
+      "openalex_url": "https://openalex.org/W7225159843",
+      "cited_by_count": 1,
+      "abstract": "In this paper, the impact of growing economic integration, reduction in trade barriers and global shocks on the dynamics of international trade is analyzed in the period between 2000 and 2024. A homogenous panel dataset of 60 countries (20 advanced, 25 emerging and 15 developing) and country fixed-effects model are used as a framework of the empirical analysis. The ratio of trade to GDP grew from 53.7% to 64.1% in advanced countries, from 34.0% to 49.1% in emerging countries and from 25.3% to 36.0% in developing countries, thus poorer nations were converging to rich countries. Each 0.10 increase in the integration index leads to almost 9.4% growth in trade intensity, while each percentage point decline in tariffs causes it to grow by about 1.6% and each unit decline in the index of non-tariff measures leads to 0.5% growth in trade intensity. Both shocks in 2009 and 2020 reduced trade by 10.5% but recovery in a year in all income classes was 15-17%. Across countries, there is a highly positive relationship (r = 0.93) between the improvements in integration and trade intensity. The findings imply that policy attention should move from tariffs alone toward regulatory convergence and resilient supply networks.",
+      "summary_zh": "【国际贸易】本文分析了2000年至2024年间经济一体化程度的提高、贸易壁垒的降低以及全球性冲击对国际贸易动态的影响。研究采用了包含60个国家（20个发达国家、25个新兴国家和15个发展中国家）的均匀面板数据集，并构建了基于国家固定效应模型的实证分析框架。在此期间，发达国家的贸易占GDP的比例从53.7%上升至64.1%，新兴国家从34.0%上升至49.1%，发展中国家从25.3%上升至36.0%，表明较贫穷的国家正在逐渐向富裕国家靠拢。一体化指数每增加0.10个单位，贸易强度几乎增长9.4%；关税每下降一个百分点，贸易强度增长约1.6%；非关税措施指数每下降一个单位，贸易强度增长0.5%。2009年和2020年的全球性冲击均导致贸易量减少了10.5%，但所有收入阶层的贸易量都在一年内恢复了15%至17%。各国之间，一体化程度的提升与贸易强度的增加之间存在显著的正相关关系（相关系数r = 0.93）。研究结果表明，政策重点应从单纯关注关税调整转向推动监管标准的趋同以及构建具有韧性的供应链体系。。研究方法：面板数据。",
+      "topics": [
+        "Economics",
+        "Index (typography)",
+        "Economic integration",
+        "International economics",
+        "Convergence (economics)"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Entrepreneurial Opportunities for Marginalized Communities through Digital Platforms",
+      "authors": [
+        "Karthik Subramanian",
+        "Nandhini Ravi"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1321",
+      "openalex_url": "https://openalex.org/W7225171737",
+      "cited_by_count": 1,
+      "abstract": "Although there is considerable emphasis on the feasibility of entering entrepreneurship through low-cost digital platforms for those 'omitted' from traditional labor and capital markets, evidence on who benefits, how, and under what conditions is dispersed across disciplines. This paper documents that evidence through a systematic synthesis of 20 peer-reviewed publications from 2021 to 2024 on refugees, women, people with disabilities, LGBTQ+ communities, and other marginalized groups. Five opportunity mechanisms and four constraints were coded for each source. The opportunity mechanisms that emerged most often were Empowerment and agency (65% of sources), social capital and networks (60%), and market access (45%), while institutional exclusion (45%), digital divide and skills deficits (35%), and social norms and safety risks (35%) were the predominant constraints. There were more opportunity themes from sources with direct digital focus than from contextual sources (2.79 themes per source vs. 1.33 themes per source). The opportunity-to-constraint ratio ranged from 1.00 for refugee-focused studies to 3.40 for studies of general platform ecosystems; opportunity and constraint emphasis were not correlated (r = −0.01), suggesting that platform benefits are not necessarily correlated to exclusion. The findings inform an opportunity-conversion framework and offer practical implications for platform designers, policymakers, and support organizations. The results are indicative, based on a coded evidence base rather than primary data.",
+      "summary_zh": "【金融科技】尽管人们非常重视那些被传统劳动力市场和资本市场“排斥”的人群通过低成本数字平台进入创业领域的可行性，但关于谁能够从中受益、如何受益以及在何种条件下受益的证据分散在各个学科领域中。本文通过对2021年至2024年间20篇经过同行评审的关于难民、女性、残疾人、LGBTQ+群体及其他边缘化群体的研究进行系统梳理，记录了相关证据。每篇研究都被编码为包含五种机会机制和四种约束因素。出现频率最高的机遇机制是赋能与自主性（65%的研究）、社会资本与网络（60%）以及市场准入（45%）；而制度排斥（45%）、数字鸿沟与技能缺陷（35%）以及社会规范与安全风险（35%）则是主要的约束因素。专注于数字技术的研究提出的机会主题数量明显多于那些关注更广泛背景的研究（前者每篇研究平均提出2.79个机会主题，后者为1.33个）。机会与约束因素的比例在以难民为主题的研究中为1.00，而在研究一般平台生态系统的研究中则为3.40；此外，机会与约束因素的关注程度之间并无相关性（相关系数r = −0.01），这表明平台带来的好处并不一定与个体所面临的排斥现象存在必然联系。这些发现为构建机会转化框架提供了依据，并对平...。",
+      "topics": [
+        "Agency (philosophy)",
+        "Public relations",
         "Empowerment",
-        "Inclusion (mineral)",
-        "Exploratory research",
-        "Focus group"
+        "Social capital",
+        "Digital divide"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Social Policy Frameworks for Reducing Inequality and Promoting Inclusive Development",
+      "authors": [
+        "Roohee Khan",
+        "Ashu Nayak"
+      ],
+      "venue": "International Academic Journal of Humanities",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1327",
+      "openalex_url": "https://openalex.org/W7225175036",
+      "cited_by_count": 1,
+      "abstract": "Income inequality remains a major obstacle to inclusive development. In addition, the effectiveness of social policies depends not only on the amount of public expenditure, but also on access and the administrative effectiveness of benefit delivery. This paper examines the impact of the various types of social policy framework design on income inequality for 48 economies between 2005 and 2024. These economies are divided into universal, hybrid, and targeted social policy frameworks with the average Gini coefficient of 28.0, 37.6, and 47.8, respectively. During the observation period, their Gini coefficient decreased by 1.9, 1.7, and 1.5 points, respectively. An increase in social protection spending by one percentage point of GDP leads to a 0.44-point reduction in the Gini coefficient, while an increase in the take-up rate of benefits by one percentage point leads to a 0.07-point decline in the Gini coefficient. A decrease in the index of administrative burden by ten points leads to 0.36 points reduction of the Gini coefficient. Approximately 0.9 points of inequality was added in the years 2009 and 2020 due to crisis, and these impacts were offset during the next year. Inequality is estimated to fall by approximately 1.6 points due to an increase in the budget for social protection expenditure and better benefit receipt through improved administration and benefit take-up. In general, the results show that the success of inclusive development does not depend only on the level of social protection expenditure, but also on how efficiently such expenditures can be delivered. Since a harmonised simulated data set has been used for the analysis, the results are presented only as scenario estimates.",
+      "summary_zh": "【收入分配与福利】收入不平等仍然是实现包容性发展的主要障碍。此外，社会政策的有效性不仅取决于公共支出的规模，还取决于福利发放的可达性和行政效率。本文研究了2005年至2024年间不同类型社会政策框架设计对48个国家收入不平等的影响。这些国家分别采用了普遍型、混合型和针对性社会政策框架，其平均基尼系数分别为28.0、37.6和47.8。在观察期间，这些国家的基尼系数分别下降了1.9、1.7和1.5个百分点。社会保护支出每增加一个百分点，基尼系数就会降低0.44个百分点；福利领取率每提高一个百分点，基尼系数就会降低0.07个百分点；行政负担指数每降低十个百分点，基尼系数就会降低0.36个百分点。2009年和2020年由于危机导致不平等程度增加了约0.9个百分点，但这些影响在随后一年得到了抵消。据估计，由于社会保护支出的增加以及通过改进行政管理和提高福利领取率，不平等程度将降低约1.6个百分点。总体而言，研究结果表明，包容性发展的成功不仅取决于社会保护支出的水平，还取决于这些支出的发放效率。由于分析使用了统一的模拟数据集，因此结果仅作为情景估计提供。。",
+      "topics": [
+        "Gini coefficient",
+        "Inequality",
+        "Economics",
+        "Public economics",
+        "Receipt"
       ],
       "source": "openalex"
     }
