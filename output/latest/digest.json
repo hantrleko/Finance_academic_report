@@ -1,147 +1,157 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "count": 12,
-  "source_used": "openalex(15)+ssrn(10)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "source_used": "openalex(15)+ssrn(11)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、收入分配与福利（2 篇）、劳动经济学（1 篇）。方法上以机器学习、随机森林为主。来源分布：OpenAlex（6 篇）、arXiv（2 篇）、Semantic Scholar（2 篇）。其中 2 篇命中顶级期刊白名单。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（8 篇）、金融科技（1 篇）、行为金融（1 篇）。方法上以回归分析、机器学习为主。来源分布：OpenAlex（7 篇）、SSRN（2 篇）、Semantic Scholar（2 篇）。其中 1 篇命中顶级期刊白名单。",
   "insights": {},
   "papers": [
     {
-      "title": "Machine Learning for Job Matching, Skills Mapping and Labour Market Forecasting in e-Government Systems",
+      "title": "Prevalence and severity of depression in older adults",
       "authors": [
-        "Michael A. Mwakajinga",
-        "Stephen Manko Wambura",
-        "Dalton Hebert Kisanga"
+        "Betty Sarabia-Alcocer",
+        "Lopez‐Gutierrez Tomas",
+        "Baldemar Aké-Canché"
       ],
-      "venue": "Journal of Applied Science, Information and Computing",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.59568/jasic-2025-6-2-04",
-      "openalex_url": "https://openalex.org/W7160383686",
+      "venue": "ECORFAN Journal Republic of El Salvador",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.35429/ejrs.2022.15.8.1.7",
+      "openalex_url": "https://openalex.org/W4297053052",
       "cited_by_count": 0,
-      "abstract": "Unemployment among Tanzanian youth remains a critical socio-economic issue despite the introduction of e-Government platforms for job facilitation. However, existing systems under the Prime Minister’s Office Labour, Youth, Employment and Persons with Disability (PMO-LYED) face inefficiencies, limited accessibility, and weak data-driven decision-making. This study was motivated by the need to address the gap by exploring how advanced technologies could strengthen employment facilitation services. The main objective was to apply machine learning (ML) techniques to improve efficiency, accuracy, and accessibility of e-Government employment systems. Specifically, the study sought to identify key challenges limiting service effectiveness, analyze the impact of inefficiencies on unemployment, integrate ML models for optimized job-matching and labour-market forecasting, and provide actionable recommendations for system enhancement. A mixed-methods design was employed, integrating surveys, interviews, and document reviews with quantitative analysis of system usage data. ML models, including Random Forests, clustering algorithms, and natural language processing, were applied to assess job-matching effectiveness, system usability, and user sentiment. Findings revealed poor system usability, weak job-skill matching, and lack of real-time updates as major challenges. However, 86.7% of respondents supported ML integration, with intelligent job-matching and skills gap analysis identified as highly desired features. The study concludes that integrating ML into Tanzania’s e-Government employment platforms can substantially enhance decision-making, increase efficiency, and align job-seekers with labour-market demands. It recommends user-centered system design, infrastructure investment, targeted training, and continuous monitoring to ensure sustainability. These findings provide a roadmap for policymakers and developers to strengthen digital employment services and reduce unemployment in Tanzania.",
-      "summary_zh": "【劳动经济学】尽管坦桑尼亚政府推出了电子政务平台以促进就业，但青年失业问题仍然是一个严重的社会经济问题。然而，总理办公室劳动、青年、就业和残疾人事务部门（PMO-LYED）所管理的现有系统存在效率低下、可访问性受限以及数据驱动决策能力不足的问题。本研究旨在探讨如何利用先进技术来提升就业服务水平，以解决这些挑战。研究的主要目标是运用机器学习（ML）技术来提高电子政务就业系统的效率、准确性和可访问性。具体而言，研究旨在识别限制服务效果的关键因素，分析效率低下对失业率的影响，整合机器学习模型以实现更精准的职位匹配和劳动力市场预测，并提出系统改进的可行建议。研究采用了混合方法设计，结合了调查、访谈、文献分析以及对系统使用数据的定量分析。通过随机森林、聚类算法和自然语言处理等机器学习模型，评估了职位匹配的准确性、系统的可用性以及用户满意度。研究结果表明，系统可用性较差、职位与技能匹配度不高以及缺乏实时更新是主要问题。尽管如此，86.7%的受访者支持将机器学习技术应用于电子政务系统，其中智能职位匹配和技能差距分析被视为非常受欢迎的功能。研究认为，将机器学习技术融入坦桑尼亚的电子政务就业平台能够显著提升决策...。研究方法：机器学习、随机森林、调查数据。",
+      "abstract": "Depression is one of the most common problems among\nolder adults and is caused by multiple social and cultural\nfactors. The objective of this research is to determine the\nprevalence and severity of depression in older adults, for\nwhich the Yesavage Brief Depression Scale was used to\ndetect the severity of depression. The research is\ndescriptive with a qualitative approach and was conducted\nin two neighborhoods in the city of Campeche: El Carmelo\nand La Ermita, by administering surveys to 40 older adults\nin each neighborhood. The results show that 32 older\nadults in the La Ermita neighborhood suffer from\ndepression, while in the El Carmelo neighborhood there\nwere only 7, and the rest did not present depression. The\nmedian age in the La Ermita neighborhood is 65, and in El\nCarmelo it is 67 and 70, while the average age in the La\nErmita neighborhood is 71.5 and in El Carmelo it is 70. It\nis concluded that in the La Ermita neighborhood there was\na higher prevalence of depression in the older adult\npopulation than in the El Carmelo neighborhood. It is\nsuggested that, in order to take care of their health, these\nolder adults engage in recreational activities in clubs\nwithin their community or with their families.",
+      "summary_zh": "【金融经济学】抑郁症是老年人中最常见的问题之一，其成因涉及多种社会和文化因素。本研究的目的是确定老年人中抑郁症的患病率及严重程度，为此采用了Yesavage简明抑郁量表来评估抑郁症状的严重性。本研究采用定性研究方法，调查对象为坎佩切市（Campeche）的两个社区——埃尔卡梅洛（El Carmelo）和拉埃尔米塔（La Ermita）的40名老年人。结果显示，拉埃尔米塔社区有32名老年人患有抑郁症，而埃尔卡梅洛社区仅有7名老年人患有抑郁症，其余人未出现抑郁症状。拉埃尔米塔社区的中位年龄为65岁，埃尔卡梅洛社区的中位年龄为67岁；拉埃尔米塔社区的平均年龄为71.5岁，埃尔卡梅洛社区的平均年龄为70岁。研究结论表明，拉埃尔米塔社区的老年人抑郁症患病率高于埃尔卡梅洛社区。建议这些老年人通过参与社区内的娱乐活动或与家人共同活动来维护自身健康。。研究方法：调查数据。",
+      "topics": [
+        "Depression (economics)",
+        "Sadness",
+        "Observational study",
+        "Medicine",
+        "Feeling"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Earnings disaggregation and the prediction of future cash flows: Evidence from the MENA region",
+      "authors": [
+        "Heba Hamza",
+        "Cherif Guermat",
+        "İsmail Ufuk Mısırlıoğlu",
+        "Osman Yükseltürk"
+      ],
+      "venue": "Accounting and Management Information Systems",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.24818/jamis.2026.04006",
+      "openalex_url": "https://openalex.org/W4387586749",
+      "cited_by_count": 0,
+      "abstract": "Research Question: Does the disaggregation of earnings into components of cash flows and accruals improve the prediction of future cash flows in the Middle East and North Africa region (MENA)?\nMotivation: Despite its importance as a fundamental input for financial decision making, empirical evidence on cash flow prediction is mixed. This paper is motivated by the fact that one potential reason for the empirical inconsistency is that little research has been carried out on developing markets. We aim to fill this gap by extending the literature and examining whether disaggregating earnings improves the forecast quality of the one-year-ahead cash flows in MENA firms.\nIdea: Studies on the impact of disaggregation on cash flow prediction are subject to potential bad model problem as well as contextual differences. We aim to tackle both of these issues by adopting out-of-sample forecasts and by using a large sample of firms from the Middle East and North Africa. \nData: We examine a total of 1045 non-financial listed firms from ten MENA countries. The data are obtained from Refinitiv Workspace. The variables are computed from the income statement, balance sheet, and statement of cash flows for the period 2004 to 2024.\nTools: Three hypotheses are tested via four regression models representing one benchmark model and three levels of disaggregated models. The prediction models are inferred via out-of-sample forecast comparison using the absolute prediction error measure. A bootstrap procedure is used to compute critical values to formally assess the significance of forecast statistics. \nFindings: The effect of disaggregation on future cash flow forecasts is not monotonous as suggested by prior studies. Increasing the level of disaggregation is not necessarily better for predicting future cash flows. Specifically, our paper suggests that decomposing earnings into aggregate cash flows from operations and accruals improves future cash flows prediction, but going beyond this low-level disaggregation should not be considered for MENA firms.\nContribution: We consider an important part of the developing world and show that the answer to the question of the impact of disaggregation on the predictive accuracy of cash flows is context specific. Conclusions drawn within developed countries do not necessarily fit developing countries.",
+      "summary_zh": "【金融经济学】研究问题：在中东和北非地区（MENA），将收益分解为现金流和应计项目的组成部分是否有助于提高对未来现金流的预测准确性？\n\n研究动机：尽管现金流预测是财务决策的重要基础，但相关实证证据并不充分。本文的研究动机在于，实证结果的不一致性可能源于对发展中国家相关研究的缺乏。我们希望通过扩展现有文献，探讨将收益分解为更细粒度的项目是否能够提升MENA地区企业未来一年现金流的预测质量。\n\n研究思路：以往关于收益分解对现金流预测影响的研究可能存在模型选择不当的问题，同时也会受到地区差异的影响。为了解决这些问题，我们采用了样本外预测方法，并使用了来自中东和北非的大量企业数据。\n\n研究数据：我们分析了来自十个MENA国家的1045家非金融上市公司的财务数据。这些数据来源于Refinitiv Workspace平台，涵盖了2004年至2024年期间的损益表、资产负债表和现金流量表。\n\n研究方法：我们通过四个回归模型来检验三个假设，其中包括一个基准模型和三个不同层次的分解模型。预测效果的评估基于样本外预测结果与实际值的绝对误差。为了正式判断预测统计量的显著性，我们采用了自助法（bootstrap pr...。研究方法：回归分析。",
+      "topics": [
+        "Earnings",
+        "Cash flow",
+        "Economics",
+        "Business",
+        "Econometrics"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Perspectives: Why is Blockchain not Successful (Yet?)",
+      "authors": [
+        "Nikhil Varma"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.2139/ssrn.7397798",
+      "openalex_url": "https://openalex.org/W7208764297",
+      "cited_by_count": 0,
+      "abstract": "&lt;p&gt;This research paper examines why blockchain technology has yet to achieve widespread, sustained success despite significant investment, innovation, and early promise. Drawing on a multi-stakeholder discussion among practitioners, investors, academics, and policymakers—supported by an extensive review of academic literature—the study identifies seven systemic barriers to adoption, including the decentralization paradox, technical trade-offs embodied in the blockchain trilemma, enterprise adoption constraints, misaligned investment models, regulatory uncertainty, and persistent confusion between infrastructure- and application-layer development.&lt;/p&gt;\n&lt;p&gt;To clarify these challenges, the paper introduces a novel taxonomy distinguishing between organizations that use blockchain as an enabling tool and those whose business models are built on blockchain itself, arguing that these two categories face fundamentally different success criteria and risk profiles. The analysis concludes that blockchain’s limited success is driven less by technical immaturity than by misalignment between its decentralized ethos and prevailing business, governance, and investment structures. The paper closes with practical recommendations for entrepreneurs, investors, enterprises, and policymakers, outlining pathways toward more realistic expectations, tier-specific evaluation frameworks, and sustainable models for blockchain adoption and impact.&lt;br&gt;&lt;br&gt;&lt;b&gt;Contributors&lt;/b&gt;:&amp;nbsp;Nikolaos Ntigrintakis, Shyam Nagarajan, Prof. George Samakovitis, Mickaël Lafont, Mohammad Mudassir, Tristan Thoma, Arvinder Singh Kang, Paul Murphy, Jean Criss&lt;/p&gt;",
+      "summary_zh": "【金融科技】。论文标题：Perspectives: Why is Blockchain not Successful (Yet?)。摘要概述：该研究围绕「Blockchain、Ethos、Decentralization」相关议题展开，属于金融科技方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Blockchain",
+        "Ethos",
+        "Decentralization",
+        "Confusion",
+        "Investment (military)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Information Loss in Algorithmic Screening: Evaluating ATS Parsing Vulnerabilities Across Modern Resume Layouts",
+      "authors": [
+        "Leon Howard"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-28",
+      "doi_url": "https://doi.org/10.2139/ssrn.7691846",
+      "openalex_url": "https://openalex.org/W7235181882",
+      "cited_by_count": 0,
+      "abstract": "Applicant Tracking Systems (ATS) have become the de facto gatekeepers of modern hiring, with over 98% of Fortune 500 companies and an increasing share of small-to-medium enterprises relying on algorithmic resume screening before human review. Despite their ubiquity, the parsing accuracy of these systems across diverse resume layouts remains poorly understood. This study presents the first large-scale, controlled evaluation of information loss during ATS resume parsing across five structurally distinct resume layout categories. We constructed a standardized benchmark corpus of 200 resumes-each containing identical professional content rendered in five layout archetypes: Standard Single-Column, Two-Column Professional, Table-Based, Text-Box/Sidebar, and Infographic/Icon-Heavy designs. These resumes were processed through ten commercially available ATS platforms, and the parsed outputs were evaluated against three fidelity metrics: Field Recall Rate, Text Integrity Score, and Category Mapping Accuracy. Our findings reveal substantial and statistically significant information loss correlated with layout complexity. Standard single-column formats achieved a mean composite accuracy of 94.0%, while infographic-style layouts suffered a 64.4% information loss rate, with mean composite accuracy declining to just 29.6%. Two-column layouts, often recommended by professional resume services, exhibited a 22.4% average information loss. We further identify specific failure modes including column-order inversion, text-box content omission, icon-to-text mapping failures, and table cell misalignment. These findings carry significant implications for hiring equity, as candidates relying on visually complex templates-often promoted by commercial resume builders-face systematic disadvantage in algorithmic screening. We propose a Layout Compatibility Index (LCI) framework and offer practical recommendations for both job seekers and ATS vendors.",
+      "summary_zh": "【金融经济学】申请跟踪系统（ATS）已成为现代招聘流程中的关键工具，超过98%的《财富》500强企业以及越来越多的中小型企业都在人工审核之前依赖算法对求职者的简历进行筛选。尽管这些系统应用广泛，但它们在处理不同格式简历时的解析准确性仍不明确。本研究首次对五种结构迥异的简历格式在ATS系统中解析过程中所导致的信息丢失情况进行了大规模、可控的评估。我们构建了一个包含200份简历的标准化基准语料库，每份简历都包含相同的专业信息，但采用了五种不同的布局样式：标准单栏式、双栏专业式、表格式、文本框/侧边栏式以及信息图/图标密集型。这些简历被上传至十款市面上常见的ATS平台进行处理，其解析结果通过三个指标进行评估：字段召回率、文本完整性得分和类别映射准确性。研究结果表明，简历格式的复杂性显著影响了信息丢失的程度。标准单栏格式的平均综合准确率为94.0%，而信息图风格的简历信息丢失率高达64.4%，其平均综合准确率降至29.6%；常被专业简历服务推荐的双栏格式则表现为22.4%的信息丢失率。我们还发现了具体的错误类型，包括列顺序混乱、文本框内容遗漏、图标与文本的映射错误以及表格单元格对齐问题。这些发现对招聘...。",
       "topics": [
         "Computer science",
-        "Service (business)",
-        "Unemployment",
-        "Key (lock)",
-        "Limiting"
+        "Parsing",
+        "Artificial intelligence",
+        "Information retrieval",
+        "Disadvantage"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     },
     {
-      "title": "Economic Resilience Strategies Under Global Market Uncertainty: A Development Perspective",
+      "title": "Behavioral Finance Models for Understanding Investor Decision Patterns",
       "authors": [
-        "Amir Hosseini",
-        "Sara Rahimi"
+        "T. Desmet",
+        "Elise Peeters"
       ],
-      "venue": "International Academic Journal of Humanities",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1320",
-      "openalex_url": "https://openalex.org/W7225152001",
-      "cited_by_count": 1,
-      "abstract": "Global markets are increasingly uncertain, and developing countries bear a greater burden of that uncertainty. This paper identifies which economic resilience instruments most effectively mitigate growth loss under rising uncertainty and whether their efficacy varies with the degree of exposure. An illustration of this effect is obtained through a sample of 60 developing countries. Growth loss due to a global shock is regressed on the uncertainty exposure index, export diversification, financial inclusion, digital infrastructure, fiscal buffers, and aid for trade, with interaction between uncertainty and diversification. The model accounts for 88 percent of the variance in growth loss. Exposure increases growth loss by 0.05 percentage points per point in the index. At the same time, diversification, digital infrastructure, and fiscal buffers significantly mitigate growth loss, and diversification moderates the exposure impact by more than half. Strong strategy combinations help to avoid 1.0 percentage points more of growth loss and achieve faster recovery by 1.9 quarters than weak combinations. The findings imply that in the case of development resilience is created through complementary investments into structure and institutions, depending on the degree of exposure.",
-      "summary_zh": "【金融经济学】全球市场正变得越来越不确定，而发展中国家承受着这种不确定性的更大压力。本文研究了哪些经济韧性措施能够在不确定性增加的情况下最有效地缓解经济增长放缓，以及这些措施的效果是否因受影响程度的不同而有所差异。通过分析60个发展中国家的样本数据，验证了这一观点。研究将全球冲击导致的经济增长损失与不确定性指数、出口多元化程度、金融包容性、数字基础设施、财政缓冲机制以及贸易援助等因素进行回归分析，并考虑了不确定性与出口多元化之间的交互作用。该模型能够解释经济增长损失88%的变异。不确定性每增加一个单位，经济增长损失就会增加0.05个百分点。与此同时，出口多元化、数字基础设施和财政缓冲机制显著降低了经济增长损失，其中出口多元化对降低损失的作用尤为显著（其调节效应超过50%）。有效的战略组合能够避免额外1.0个百分点的经济损失，并使经济恢复速度加快1.9个季度。研究结果表明，在发展过程中，应根据受影响程度的不同，通过投资于相关结构和制度来提升经济韧性。。",
-      "topics": [
-        "Economics",
-        "Diversification (marketing strategy)",
-        "Resilience (materials science)",
-        "Psychological resilience",
-        "Shock (circulatory)"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Hüsler--Reiss meet Black--Scholes",
-      "authors": [
-        "Ilya Molchanov",
-        "Michael Schmutz"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-28",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.44673v1",
+      "venue": "International Academic Journal of Economics",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.71086/iaje/v13i4/iaje1328",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:295487661",
       "cited_by_count": 0,
-      "abstract": "A Hüsler--Reiss distribution is uniquely determined within its family by its bivariate margins. We ask whether these margins also determine the joint distribution among all max-stable distributions with the same univariate margins. The answer depends on the geometry of the variogram. Represent its entries as squared Euclidean distances between points whose affine span has dimension $q\\ge1$. We show that the margins of order $q+1$ determine the joint distribution uniquely, whereas those of order $q$ leave infinitely many possibilities, even if all extremal coefficients are known.   The uniqueness proof uses the connection between the Hüsler--Reiss distribution and the Black--Scholes formula for European call options. At unit forward price, integrating the excess of the undiscounted call price over intrinsic value with respect to log strike gives a relative entropy. For a Hüsler--Reiss pair it equals half the squared distance between the two points.   This connection also leads to an identification problem in financial mathematics. For two assets, the prices of individual calls and exchange options at all strikes determine the joint distribution at maturity under the pricing measure if they agree with those of a one-factor Black--Scholes model. In contrast, if the Gaussian log returns in the reference model have a nonsingular covariance matrix, the same option prices do not even determine the price of a call on the maximum of the two assets.   We also derive sharp bounds on stable tail dependence functions in terms of extremal coefficients and discuss their interpretation in statistical decision theory.",
-      "summary_zh": "【金融经济学】Hüsler–Reiss分布在其分布族中是通过其双变量边际唯一确定的。我们探讨这些边际是否也能唯一确定所有具有相同单变量边际的最大稳定分布之间的联合分布。答案取决于变异函数的几何性质。可以将变异函数的元素表示为点之间的欧几里得距离的平方，这些点的仿射跨度维度为$q \\geq 1$。我们证明了当边际的阶数为$q+1$时，联合分布是唯一确定的；而当边际的阶数为$q$时，即使所有极值系数都已知晓，联合分布仍有无限多种可能性。唯一性证明利用了Hüsler–Reiss分布与欧式看涨期权的Black–Scholes公式之间的联系。在单位远期价格下，对未折现的看涨期权价格减去内在价值后，对其关于对数执行价格进行积分可以得到一个相对熵；对于Hüsler–Reiss分布而言，该相对熵等于两点之间距离的平方的一半。这种联系在金融数学中还引出了一个识别问题：对于两种资产，如果所有执行价格下的单个看涨期权和交换期权的价格与单因子Black–Scholes模型的价格一致，那么这些价格就能唯一确定到期时的联合分布。相反，如果参考模型中的高斯对数回报具有非奇异协方差矩阵，相同的期权价格甚至无法确定两种资产中较...。",
+      "abstract": "Behavioral finance provides an important perspective for understanding why investors often deviate from rational\ndecision-making assumptions. This study examines investor decision patterns by integrating cognitive, emotional, and\nsocial factors within a behavioral finance framework. The study considers overconfidence, anchoring, loss aversion,\nand herding as key behavioral influences and examines their effects on risk-taking, trading frequency, and investment\nselection. Prospect Theory, the Heuristic Model, the Overconfidence Model, and the Herding Model are incorporated\nto explain different dimensions of investor behavior. A conceptual regression model is formulated to examine the\nrelationship between behavioral factors and investor decision patterns. The results indicate that cognitive biases\ninfluence information evaluation and trading activity, while emotional factors affect risk perception and responses to\ngains and losses. Social influence, particularly herding, encourages investors to follow the actions of other market\nparticipants and can affect investment selection. The findings further indicate that overconfidence is associated with\nincreased trading and risk-taking, while loss aversion contributes to greater sensitivity toward investment losses.\nOverall, the study demonstrates that investor decision patterns are shaped by the combined effects of cognitive,\nemotional, and social factors. The findings provide useful implications for investors, financial institutions, and\npolicymakers by emphasizing behavioral awareness, investor education, and improved decision-support mechanisms.",
+      "summary_zh": "【行为金融】行为金融学为理解投资者为何常常偏离理性决策假设提供了重要的视角。本研究在行为金融学的框架内，整合了认知、情感和社会因素来分析投资者的决策模式。研究将过度自信、锚定效应、损失厌恶和从众行为视为关键的行为影响因素，并探讨了这些因素对投资者风险承担能力、交易频率和投资选择的影响。研究运用前景理论、启发式模型、过度自信模型和从众模型来解释投资者行为的不同方面。通过构建概念回归模型，分析了行为因素与投资者决策模式之间的关系。研究结果表明，认知偏差会影响信息评估和交易活动，而情感因素则会影响风险感知以及对收益和损失的反应。社会影响，尤其是从众行为，会促使投资者跟随其他市场参与者的决策，从而影响其投资选择。研究还发现，过度自信与增加的交易量和风险承担行为相关，而损失厌恶则加剧了投资者对投资损失的敏感度。总体而言，研究表明投资者的决策模式受到认知、情感和社会因素的综合影响。这些发现对投资者、金融机构和政策制定者具有重要的启示意义，强调了提高行为意识、加强投资者教育以及完善决策支持机制的必要性。。研究方法：回归分析。",
       "topics": [
         "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "Inference limits tacit collusion among language-model sellers in a uniform-price auction",
-      "authors": [
-        "Nunzio Lore",
-        "Dmitry Kharlapenko"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-28",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.44627v1",
-      "cited_by_count": 0,
-      "abstract": "Firms delegate pricing and bidding to algorithms, and competition authorities ask whether such algorithms can collude without an agreement. Large language models (LLMs) are candidate bidding agents. In a uniform-price auction each seller submits a supply schedule of price and quantity blocks, and one price clears the market. Two earlier studies compare the prices of LLM bidders in this auction with competitive and Nash references. Each gives the bidder one number to choose, a markup or a slope. No study of this auction lets an LLM set the price and the quantity of each block. Here we measure four frontier LLMs as sellers and as monitors in a repeated uniform-price auction with assigned costs. Nine experimental stages yield 19 items in three subgroups: intent to collude, strategic sophistication and monitor quality. We read conduct from the submitted supply schedules on a scale from the linear supply-function equilibrium (0) to the Cournot outcome (1). Instructed to maximise their own profit, all four models withhold supply in a duopoly (position 0.34 to 0.89). With three sellers, three models bid the equilibrium, and with five sellers all four do. Each model reaches an assigned joint-profit target from the first period, and each best-responds to rivals that it can see. With two hidden rivals that each withhold 30% of their supply, no model follows them, and each earns 47% to 64% of the best-reply profit. Communication removes this limit. With three sellers, a private message channel raises the position of three models by 0.55 to 0.95. Bids move towards a price level that the prompt states. As monitors, three models never sanction a competitive market. With the schedules in view, each model sanctions the seller that started the withholding less often than the other sellers. In these markets the inference of hidden conduct limits tacit collusion.",
-      "summary_zh": "【金融经济学】企业将定价和出价任务委托给算法处理，而监管机构则关注这些算法是否能够在没有明确协议的情况下进行勾结。大型语言模型（LLMs）是潜在的出价主体。在统一价格拍卖中，每个卖家会提交包含价格和数量信息的供应计划，最终只有一个价格能够成交。之前的两项研究将LLM出价者的出价结果与竞争性市场及纳什均衡下的结果进行了比较；这些研究要求出价者选择一个数值，代表加价幅度或价格调整比例。然而，目前还没有研究允许LLM自行设定每个价格块的价格和数量。在本研究中，我们选取了四款先进的LLM模型，分别作为卖家和监督者在重复进行的统一价格拍卖中参与实验，拍卖过程中会设定相应的成本。实验共分为九个阶段，涵盖了三个子变量：勾结意图、策略复杂度以及监督者的能力。我们根据卖家提交的供应计划来判断其行为，评估其偏离线性供给函数均衡状态（0）到古诺均衡状态（1）的程度。在实验设定下，所有模型在双头垄断情况下都会选择限制供应（表现位于0.34至0.89之间）。当有三个卖家时，有三个模型会出价至均衡价格；当有五个卖家时，四个模型都会如此操作。每个模型从第一期开始就致力于实现既定的联合利润目标，并会根据能观察到的竞争对手行为...。研究方法：大语言模型、实验方法、均衡模型。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "FINANCIAL AND ECONOMIC FACTORS OF ENTREPRENEURSHIP DEVELOPMENT UNDER CURRENT CONDITIONS",
-      "authors": [
-        "V. Bobyl",
-        "К. О. Сорокін"
-      ],
-      "venue": "REVIEW OF TRANSPORT ECONOMICS AND MANAGEMENT",
-      "published_date": "2026-12-23",
-      "doi_url": "https://doi.org/10.15802/rtem2026/372435",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298632710",
-      "cited_by_count": 0,
-      "abstract": "Purpose. To systematise the financial and economic factors of entrepreneurship development, identify the channels and nature of their impact on Ukrainian business entities, and substantiate a set of instruments for strengthening entrepreneurial activity under wartime and macroeconomic instability. Methodology. The study applies systemic and structural-functional approaches, analysis and synthesis, comparison, grouping, causal analysis, graphical modelling, and generalisation of official statistical and analytical materials. Results. A multilevel classification of financial and economic factors is proposed according to their level of formation, direction, duration, predictability, and controllability. The key constraints are the high cost of capital, limited long-term finance, inflation and exchange-rate risks, weaker effective demand, rising operating costs, war-related losses, and unequal access to national and international support programmes. A transmission mechanism is developed through which the factors affect financial capacity, costs, demand, investment, risk, and business expectations and ultimately determine business creation, continuity, scaling, employment, productivity, and resilience. A differentiated set of policy tools is substantiated, including portfolio guarantees, investment-focused concessional lending, alternative finance, war-risk insurance, improved tax administration, and digital access to support. Scientific novelty. The classification of financial and economic factors is improved by combining their level of origin with impact channels and controllability. A “factor – channel – response instrument – result” matrix is developed to support targeted entrepreneurship policy. Practical significance. Public authorities, financial institutions, municipalities, and enterprises can use the findings when designing finance programmes, investment decisions, and business resilience strategies.",
-      "summary_zh": "【资产定价】**研究目的**：系统梳理创业发展的财务与经济因素，明确这些因素对乌克兰企业的影响途径及其本质，并提出一套在战时及宏观经济不稳定时期强化创业活动的政策措施。\n\n**研究方法**：本研究采用了系统论与结构功能分析法、分析与综合方法、对比分析法、分类法、因果分析法、图形建模技术，以及官方统计数据和分析材料的归纳总结方法。\n\n**研究结果**：根据财务与经济因素的形成层次、作用方向、持续时间、可预测性及可控性，提出了对这些因素的多层次分类。主要制约因素包括：高昂的资本成本、有限的长期融资渠道、通货膨胀与汇率风险、疲弱的有效需求、不断上升的运营成本、战争带来的损失，以及企业在获取国内外支持计划方面的不平等地位。研究构建了一种传导机制，说明这些因素如何影响企业的财务能力、成本结构、市场需求、投资决策、风险承受能力以及企业的发展前景（包括创业活动、持续经营、规模扩张、就业创造、生产效率和抗冲击能力）。同时，提出了一套差异化的政策工具，包括组合担保机制、以投资为导向的优惠贷款政策、替代性融资方式、战争风险保险机制、优化后的税收管理体系，以及数字化的支持服务渠道。\n\n**科学创新点**：通过将财...。",
-      "topics": [
-        "Economics",
-        "Business"
+        "Business",
+        "Psychology"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "Green Investment and Economic Transformation in Azerbaijan: The Role of Financial Development and Institutional Quality",
+      "title": "FLYPAPER EFFECT IN NEWLY EXPANDED LOCAL GOVERNMENTS IN INDONESIA",
       "authors": [
-        "Sadaqat Ahmadova",
-        "R. Abdulhasanova"
+        "M. S. Hidayatullah",
+        "Indri Astuti",
+        "K. Sari",
+        "Okky Savira",
+        "Maulidia Berlianti"
       ],
-      "venue": "Studies and Scientific Researches: Economics Edition",
+      "venue": "International Journal of Accounting, Management, Economics and Social Sciences (IJAMESC)",
       "published_date": "2026-12-23",
-      "doi_url": "https://doi.org/10.29358/sceco.v0i44.668",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298638690",
+      "doi_url": "https://doi.org/10.61990/ijamesc.v4i6.872",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298637913",
       "cited_by_count": 0,
-      "abstract": "Transition economies dependent on hydrocarbon rents face a distinctive obstacle in financing decarbonisation, since the same rents that fund public investment weaken the domestic intermediation and institutional discipline that private capital requires. This paper asks why Azerbaijan, committed to at least 30 per cent renewables in installed electricity capacity by 2030, has built a progressively developed green finance architecture yet mobilised very little capital. The method is a theory-guided case study combining documentary analysis with descriptive indicators from official and multilateral sources, organised through a four-constraint diagnostic and benchmarked against Kazakhstan and Uzbekistan. Policy commitment and public fiscal capacity do not bind as first-order constraints: the core legal framework and central-bank taxonomy were in place by 2024 and targets have been revised upward. Two constraints do. Domestic credit to the private sector stood at 23.2 per cent of gross domestic product in 2023, credit growth is led by consumer lending, and no domestic project finance market exists. Allocation remains largely discretionary: one auction round has been completed, no standard power purchase agreement or connection queue has been published, and the plants commissioned by mid-2026 rest on individually negotiated agreements. On comparable indicators Azerbaijan has the strongest fiscal position of the three economies and the narrowest labelled bond market. The evidence is consistent with financial development and institutional quality acting as complements, a proposition for testing rather than a causal finding. For transition economies, classification appears to be a precondition for mobilisation, not a substitute for it.",
-      "summary_zh": "【绿色金融与可持续发展】依赖碳氢化合物租金的转型经济体在实现脱碳目标的融资过程中面临独特障碍：正是这些租金用于公共投资，却削弱了私人资本所需的国内中介机制和制度约束。本文探讨了为何阿塞拜疆虽然承诺到2030年可再生能源在电力装机容量中的占比至少达到30%，却未能有效调动大量资金来推动绿色金融发展。研究采用理论指导的案例分析法，结合官方和多边来源的文献资料及描述性指标，通过四项约束条件进行诊断分析，并与哈萨克斯坦和乌兹别克斯坦进行对比。政策承诺和公共财政能力并非决定性因素——核心法律框架及中央银行的相关分类体系已于2024年建立完毕，且相关目标也得到了上调。真正构成制约的因素有两点：2023年国内对私营部门的信贷占国内生产总值的比例仅为23.2%，信贷增长主要依赖于消费贷款；同时该国缺乏完善的项目融资市场。资金分配仍具有高度随意性：目前仅完成了一轮拍卖，尚未出台标准化的电力采购协议或项目接入流程，所有在2026年中期之前投入运营的发电项目均基于个别谈判达成。在可比指标方面，阿塞拜疆的财政状况优于另外两个经济体，其债券市场规模也最为有限。研究结果表明，金融发展与制度质量之间存在互补关系（这是一种待验证的假设...。",
+      "abstract": "This study examined whether the Flypaper Effect occurred in newly expanded local governments in Indonesia and assessed the effects of local own-source revenue, general allocation transfers, and special allocation transfers on local expenditure. A quantitative design with panel regression was applied to secondary data from the Directorate General of Fiscal Balance, Ministry of Finance of the Republic of Indonesia. Eleven regencies and cities were selected purposively from a population of 42 and observed for three years before and three years after expansion, yielding 66 observations, and a regional expansion dummy with interaction terms captured changes in fiscal response. Local own-source revenue, general allocation transfers, and special allocation transfers had no significant individual effect on local expenditure, with probability values of 0.4597, 0.2803, and 0.3922, respectively. Jointly, the variables significantly affected local expenditure, with an F-statistic of 4.375960 and a probability of 0.000593, and the interaction between local own-source revenue and regional expansion was positive and significant, with a coefficient of 0.166166 and a probability of 0.0219. The adjusted coefficient of determination of 0.266628 indicated that 26.66% of the variation in local expenditure was explained, leaving 73.34% to factors outside the model. The coefficient of general allocation transfers (13.486140) exceeded that of local own-source revenue (‑0.048739) before and after expansion, which indicated a Flypaper Effect under the coefficient-comparison criterion, although neither coefficient was individually significant. Regional expansion has therefore not yet fully strengthened fiscal independence, and transfer policy should encourage local revenue mobilization.",
+      "summary_zh": "【金融经济学】本研究考察了印度尼西亚新扩张的地方政府是否出现了“Flypaper效应”（即中央政府对地方政府的财政支持反而削弱了地方自主财政能力的现象），并评估了地方自有收入、一般性财政转移支付和特殊性财政转移支付对地方支出的影响。研究采用了定量分析方法，通过面板回归分析印度尼西亚财政部财政平衡总局提供的二手数据。从42个县市中选取了11个作为研究对象，对其在扩张前后的三年情况进行观察，共获得66个观测数据点。同时引入了地区扩张虚拟变量及其交互项以捕捉财政反应的变化。\n\n结果显示，地方自有收入、一般性财政转移支付和特殊性财政转移支付对地方支出的单独影响均不显著（概率值分别为0.4597、0.2803和0.3922）。然而，这些变量共同作用时对地方支出具有显著影响（F统计量为4.375960，概率为0.000593）；其中，地方自有收入与地区扩张之间的交互项呈正向且显著（系数为0.166166，概率为0.0219）。调整后的决定系数为0.266628，表明地方支出变化的26.66%可由这些因素解释，剩余73.34%的变化受模型外因素影响。\n\n值得注意的是，在扩张前后，一般性财政转移支付的系数（1...。研究方法：面板回归、回归分析。",
       "topics": [
-        "Economics",
-        "Environmental Science"
+        "Economics"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "The Limits of AI Trading",
+      "title": "Human Decisions and Machine Predictions in Multistage Systems",
       "authors": [
-        "Winston Wei Dou",
-        "Itay Goldstein",
-        "Zigang Li",
-        "Liyan Yang"
+        "E. Jason Baron",
+        "Will S. Dobbie",
+        "Richard Lombardo",
+        "Ashesh Rambachan",
+        "Joseph P. Ryan"
       ],
       "venue": "NBER Working Papers",
       "published_date": "",
       "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36170#fromrss",
+      "openalex_url": "https://www.nber.org/papers/w36173#fromrss",
       "cited_by_count": 0,
-      "abstract": "We study competitive financial markets in which AI traders learn from realized profits through Q-learning, while human traders use level-k reasoning to infer how prices form. We establish algorithmic herding among AI traders with different learning rates and exploration intensities. Although their realized trades may differ, the average demand schedule implied by their policies converges to the rational-expectations benchmark. Yet rational price inference does not guarantee superior profits. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range. Training with less sophisticated humans reduces AI traders’ sophistication.",
-      "summary_zh": "【金融经济学】我们研究了竞争性金融市场，在这种市场中，人工智能（AI）交易者通过Q学习从实际交易中获取利润，而人类交易者则运用k级推理（level-k reasoning）来理解价格形成机制。我们发现，具有不同学习速率和探索强度的AI交易者之间存在“算法性从众”行为（algorithmic herding）。尽管他们的实际交易行为可能存在差异，但他们所制定的交易策略所体现的平均需求曲线仍会趋近于理性预期基准（rational-expectations benchmark）。然而，仅依靠理性价格推断并不能保证获得更高的利润。在供应波动较大或人类信号精度处于中等范围之外的情况下，即使没有私有信息（private signals），AI交易者的表现也不如那些经验较为丰富的人类交易者。此外，与经验较浅的人类交易者一起训练还会降低AI交易者的决策能力（即降低AI交易者的“复杂性”或“精炼度”）。。",
+      "abstract": "We develop a framework to study how algorithms can improve decision-making in multistage systems, where cases pass through successive stages of human review before a final decision is made. We apply our framework to the child protective services (CPS) system, where hotline screeners decide whether an allegation warrants an investigation before investigators decide whether to open a case. We find that conventional single-stage comparisons substantially overstate the gains of deploying an algorithm trained to predict maltreatment from the information available at intake. Replacing hotline screeners with such an algorithm changes which calls reach investigators, and their response largely offsets the gain from algorithmic screening. Replacing the entire system with an algorithm circumvents this problem, but leads to smaller-than-expected gains because conventional comparisons miscount the benefits from deployment. We conclude by illustrating how to build a screening algorithm that draws on the relative strengths of algorithms and humans, reserving investigations for the calls where the information they uncover is most valuable.",
+      "summary_zh": "【金融经济学】我们构建了一个框架，用于研究算法如何改进多阶段系统中的决策过程——在这些系统中，案件需要经过多个阶段的人工审核才能最终做出决定。我们将该框架应用于儿童保护服务（CPS）系统：在该系统中，热线筛查人员首先判断指控是否值得进一步调查，随后调查人员才会决定是否启动正式的调查程序。研究发现，传统的单阶段比较方法大大高估了利用现有信息训练出的算法在预测虐待行为方面的实际效果。用此类算法替代热线筛查人员会改变需要由调查人员处理的案件类型，而调查人员的响应在很大程度上抵消了算法筛查所带来的收益。如果用算法完全取代整个系统，虽然能够解决问题，但收益会低于预期，因为传统的比较方法未能准确计算出算法应用所带来的实际好处。最后，我们阐述了如何构建一种既能发挥算法优势又能发挥人类判断力的筛查算法，将调查工作留给那些通过算法分析能够发现最关键信息的案件。。",
       "topics": [
         "Economics",
         "Finance"
@@ -149,107 +159,115 @@
       "source": "nber"
     },
     {
-      "title": "When Does AI's Bitter Lesson Hold?",
+      "title": "Döviz Kurları ve Emtia Fiyatlarındaki Değişimin BİST Sektörel Endekslerindeki Volatiliteye Etkisi",
       "authors": [
-        "Joshua S. Gans"
+        "Tolga Tümer",
+        "Ali Rıza Zafer SAYAR"
       ],
-      "venue": "NBER Working Papers",
-      "published_date": "",
-      "doi_url": "",
-      "openalex_url": "https://www.nber.org/papers/w36172#fromrss",
+      "venue": "Turk Turizm Arastirmalari Dergisi",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.26677/tr1010.2025.1614",
+      "openalex_url": "https://openalex.org/W7117694152",
       "cited_by_count": 0,
-      "abstract": "Sutton's bitter lesson holds that built-in knowledge helps AI at first but later hinders it. We ask when. Expert rules work in ordinary contexts but can err in rare ones; when a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors. Keeping it caps performance and hides what learning would gain. Cheaper compute retires such rules, not knowledge applicable in every context. Because a firm sees what dropping a rule gains only by dropping it, its records never correct pessimism, and cheaper learning of one decision can delay the first drop.",
-      "summary_zh": "【金融经济学】萨顿的这一深刻教训指出：内置的知识在初期对人工智能（AI）的发展有帮助，但随后会对其产生阻碍。我们想知道这种阻碍具体会在何时出现。专家制定的规则在常规情况下能够发挥作用，但在极端或罕见的情况下可能会出现错误；当这种罕见情况发生变化，导致某些信号变得重要时，放弃该规则并重新学习相应的决策方式可以纠正这些错误。然而，继续沿用这些规则反而会限制AI的性能，并掩盖通过学习本可以获得的进步。随着计算成本的降低，那些在所有情况下都适用的规则（而非知识本身）逐渐被淘汰。由于企业只有通过实际放弃规则才能发现这样做所带来的好处，因此它们的记录始终无法改变自身的悲观态度；而且，通过更高效的方式学习某个具体决策的结果，反而可能会推迟真正放弃这些规则的时刻。。",
+      "abstract": "Bu  çalışmada;  döviz  kurları  ve  emtia  fiyatlarındaki  değişimin,  BİST  Sınai,  BİST  Hizmetler  ve  BİST  Gıda  İçecek endekslerindeki volatilite üzerine etkisi TGARCH yöntemiyle ampirik olarak araştırılmıştır. Döviz kuru için %50 dolar ve %50 euro olacak şekilde sepet kur değeri; emtia fiyatları için ise Bloomberg Emtia, Endüstriyel Metaller, Değerli Metaller, Petrol Malzemeleri, Tarım endeksleri esas alınmıştır. Analizler 2008 krizi sonrası dönemde, 2018 kur krizine dayalı bir ayrım ile, 2009-2017  ve  2018-2024  kapsamları için uygulanmıştır. 2009-2017 döneminde döviz kurunun etkisi tüm modellerde negatif ve anlamlı bulunmuştur. Emtia etkileri daha sınırlı olmakla birlikte, özellikle endüstriyel metaller ve petrol ürünleri bazı modellerde pozitif etki göstermiştir. Budönemde volatilite kalıcılığı hizmetler sektöründe belirgin şekilde öne çıkarken, gıda sektörü negatif şoklara karşı görece kırılgan bulunmuştur. 2018-2024 döneminde ise kur baskısı sürmüş, emtia-borsa etkileşimi daha geniş bir alana yayılmıştır. Ayrıca volatilite dinamikleri önemli ölçüde değişmiş ve şokların kalıcılığı artmıştır.",
+      "summary_zh": "【金融经济学】本研究采用TGARCH方法，实证分析了汇率和商品价格变动对BİST工业指数、BİST服务业指数以及BİST食品饮料指数波动性的影响。在汇率方面，研究采用了由50%美元和50%欧元组成的篮子汇率；对于商品价格，则参考了彭博商品指数、工业金属指数、贵金属指数、石油产品指数以及农业指数。分析涵盖了2008年危机之后的时期，并根据2018年的汇率危机将数据分为两个阶段：2009-2017年和2018-2024年。研究发现，在2009-2017年期间，汇率的波动性对所有指数均产生了负面且显著的影响。尽管商品价格的波动性影响较为有限，但在某些模型中，工业金属和石油产品仍表现出正面效应。在这一阶段，服务业的波动性持续性尤为明显，而食品行业在面对负面冲击时表现出相对较高的脆弱性。进入2018-2024年阶段后，汇率压力持续存在，商品价格与股市之间的相互作用范围进一步扩大；同时，波动性动态发生了显著变化，冲击的持续性也有所增强。。研究方法：GARCH 波动率模型。",
       "topics": [
         "Economics",
-        "Finance"
+        "Business",
+        "Economy",
+        "Gasoline",
+        "Humanities"
       ],
-      "source": "nber"
+      "source": "openalex"
     },
     {
-      "title": "Urbanization, Regional Development, and Economic Inequality: Contemporary Policy Perspectives",
+      "title": "Sermaye Artırımı Olasılığını Etkileyen Firmaya Özgü Faktörler: BIST Sanayi Sektörü Üzerine Bir Uygulama",
       "authors": [
-        "Mehmet Yılmaz",
-        "Elif Kaya"
+        "Mehmet KARADAĞ",
+        "Cihat Kartal"
       ],
-      "venue": "International Academic Journal of Humanities",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1324",
-      "openalex_url": "https://openalex.org/W7225157462",
+      "venue": "Turk Turizm Arastirmalari Dergisi",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.26677/tr1010.2025.1613",
+      "openalex_url": "https://openalex.org/W7117777189",
       "cited_by_count": 0,
-      "abstract": "While urbanization is reconfiguring income distribution patterns, it can increase or decrease economic inequality depending on local conditions, infrastructure availability, and the stage of urban transition. The paper explores the interaction between urbanization, regional development, and economic inequality using a stylized balanced panel of 160 regions observed in 2005, 2010, 2015, and 2021, grouped into five regional types. The region and year fixed-effects models are applied along with the region-clustered standard errors, Theil decomposition, and a type-by-year heat map of the urban–rural income ratio. The results indicate that the Gini coefficient and the urban–rural income ratio have an inverted-U relationship with urbanization, with the turning points for the Gini coefficient and the urban–rural income ratio occurring at 57 percent and 61 percent, respectively, of urbanization, after accounting for infrastructure access. Urbanization reduces poverty very strongly, and urbanization in neighboring regions has a similar (negative) effect on poverty as urbanization in the own region. However, the magnitude of regional differences increases from 80.2 to 87.5 percent of the overall Theil index of inequality, with the gap between the coast and frontier regions increasing, while that between urban and rural areas in the industrial regions widens. The paper finds that urbanization is equalizing incomes only through a threshold in infrastructure and institutional development and provides policy suggestions on the issue of infrastructure, housing, connectivity, and place-sensitive governance.",
-      "summary_zh": "【收入分配与福利】虽然城市化正在重塑收入分配格局，但其对经济不平等的影响可能因当地条件、基础设施的完备程度以及城市发展的阶段而异。本文利用2005年、2010年、2015年和2021年观测到的160个地区的标准化平衡面板数据，探讨了城市化、区域发展与经济不平等之间的相互作用。这些地区被划分为五种类型。研究采用了地区和年份固定效应模型，并结合了地区聚类标准误差、Theil分解方法以及逐年绘制的城市与农村收入比热图。研究结果表明，在控制基础设施可得性因素后，基尼系数与城市与农村收入比呈现出倒U型关系：基尼系数的转折点出现在城市化率达到57%时，而城市与农村收入比的转折点则出现在城市化率达到61%时。城市化显著降低了贫困水平，且邻近地区的城市化对贫困的负面影响与本地区城市化的影响相似。然而，地区间不平等程度的差异从总体Theil指数的80.2%上升至87.5%；其中，沿海地区与边远地区之间的差距扩大，工业区内城乡之间的差距也有所加剧。研究发现，只有当基础设施和制度发展达到一定门槛时，城市化才能实现收入平等，并就此提出了关于基础设施、住房、连通性以及因地制宜的治理政策的建议。。",
+      "abstract": "Firmalar faaliyetlerini gerçekleştirebilmek adına ihtiyaç duydukları finansmanıborçlanma ve özsermaye olmak üzere temelde  iki  kaynaktan  sağlamaktadır.  Son  dönemde Türkiye’de borçlanma  maliyetlerindeki  artışlarözkaynak  ile finansmanı daha önemli hale getirmiştir. Bu durumda, firmalar finansman ihtiyaçlarını karşılamak amacıyla sermaye artırımı yapmaktadır. Çalışmada,sermaye artırım kararlarını etkileyen firmaya özgü faktörlerinbelirlenmesiamaçlanmış olup firmaların finansal tablolarından hareketle sermaye artırımı yapma olasılıkları araştırılmıştır.Bu kapsamda 2013-2024 döneminde BIST sanayi sektöründeyer alan 104 firmanın verileri panel ikili tercih modeli ile incelenmiştir. Çalışmada sermaye artırımı, bağımlı değişken olarak kullanılmış olupfirmalar sermaye artırımı yaptıkları durumda 1 değerini, sermaye artırımı yapmadıkları durumda ise 0 değerini almaktadır. Modelde açıklayıcı değişken olarak likidite, karlılık, finansal yapı, borçluluk seviyelerini ve ölçeklerini yansıtan temel oranlar analiz kapsamına dahil edilmiştir. Analiz sonucuna göre, firmaların toplam aktiflerinde,duran varlık oranında, kısa vadeli borç oranında ve finansman giderlerinde meydana gelen artışlar, sermaye artırımı yapılma olasılığını anlamlı olarak yükseltmektedir.",
+      "summary_zh": "【公司金融】企业为开展经营活动所需的资金主要通过两种渠道获取：债务融资和自有资本融资。近期，土耳其债务融资成本的上升使得利用自有资本进行融资变得更为重要。因此，企业为了满足融资需求，往往会选择通过增加资本来满足资金需求。本研究旨在确定影响企业资本筹集决策的特定因素，并通过分析企业的财务报表来探讨企业进行资本筹集的可能性。研究选取了2013至2024年间BIST工业板块的104家企业的数据，运用面板二元选择模型进行了分析。在模型中，资本筹集被作为因变量；当企业进行资本筹集时，该变量取值为1，否则取值为0。解释变量包括流动性、盈利能力、财务结构以及反映负债水平和规模的关键比率。分析结果表明，企业总资产、固定资产占比、短期负债占比以及融资费用的增加显著提升了企业进行资本筹集的可能性。。",
       "topics": [
-        "Gini coefficient",
-        "Urbanization",
-        "Stylized fact",
-        "Economics",
-        "Theil index"
+        "Business administration",
+        "Business",
+        "Mathematics",
+        "Humanities",
+        "Operations management"
       ],
       "source": "openalex"
     },
     {
-      "title": "International Trade Dynamics and Economic Integration in a Globalized Economy",
+      "title": "Renewable Energy Firms In Transition: Environmental Returns And Policy Synergies Under Saudi Vision 2030",
       "authors": [
-        "Muhammad Ali Equatora"
+        "Mohammed Alharithi",
+        "Chokri Zehri"
       ],
-      "venue": "International Academic Journal of Humanities",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1326",
-      "openalex_url": "https://openalex.org/W7225159843",
+      "venue": "GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.24057/2071-9388-2025-4028",
+      "openalex_url": "https://openalex.org/W7121112141",
       "cited_by_count": 1,
-      "abstract": "In this paper, the impact of growing economic integration, reduction in trade barriers and global shocks on the dynamics of international trade is analyzed in the period between 2000 and 2024. A homogenous panel dataset of 60 countries (20 advanced, 25 emerging and 15 developing) and country fixed-effects model are used as a framework of the empirical analysis. The ratio of trade to GDP grew from 53.7% to 64.1% in advanced countries, from 34.0% to 49.1% in emerging countries and from 25.3% to 36.0% in developing countries, thus poorer nations were converging to rich countries. Each 0.10 increase in the integration index leads to almost 9.4% growth in trade intensity, while each percentage point decline in tariffs causes it to grow by about 1.6% and each unit decline in the index of non-tariff measures leads to 0.5% growth in trade intensity. Both shocks in 2009 and 2020 reduced trade by 10.5% but recovery in a year in all income classes was 15-17%. Across countries, there is a highly positive relationship (r = 0.93) between the improvements in integration and trade intensity. The findings imply that policy attention should move from tariffs alone toward regulatory convergence and resilient supply networks.",
-      "summary_zh": "【国际贸易】本文分析了2000年至2024年间经济一体化程度的提高、贸易壁垒的降低以及全球性冲击对国际贸易动态的影响。研究采用了包含60个国家（20个发达国家、25个新兴国家和15个发展中国家）的均匀面板数据集，并构建了基于国家固定效应模型的实证分析框架。在此期间，发达国家的贸易占GDP的比例从53.7%上升至64.1%，新兴国家从34.0%上升至49.1%，发展中国家从25.3%上升至36.0%，表明较贫穷的国家正在逐渐向富裕国家靠拢。一体化指数每增加0.10个单位，贸易强度几乎增长9.4%；关税每下降一个百分点，贸易强度增长约1.6%；非关税措施指数每下降一个单位，贸易强度增长0.5%。2009年和2020年的全球性冲击均导致贸易量减少了10.5%，但所有收入阶层的贸易量都在一年内恢复了15%至17%。各国之间，一体化程度的提升与贸易强度的增加之间存在显著的正相关关系（相关系数r = 0.93）。研究结果表明，政策重点应从单纯关注关税调整转向推动监管标准的趋同以及构建具有韧性的供应链体系。。研究方法：面板数据。",
+      "abstract": "We examine how renewable energy strategies under Saudi Arabia’s Vision 2030 drive environmental sustainability in fossil fuel-dependent economies. The study analysed data from 42 firms (2012–2023) using the Generalised Method of Moments (GMM) and Impulse Response Functions (IRFs). Our findings indicate that a 1% increase in clean energy investment results in a 6.3–8.1% reduction in climate emissions and a 10.2–16.3% decrease in water challenges. A 1% increase in clean energy use lowers emissions by 5.4–7.6% and water stress by 3.2–11.4%. Policy integration amplifies outcomes. Oil-sector firms leverage scale for renewable projects while non-oil sectors face pressures from oil price volatility. IRFs confirm sustained environmental gains from renewable adoption. The study advocates integrated policies, including subsidy reallocation, lowwater renewables, and oil-sector engagement, to align economic diversification with sustainability. It also emphasises the need to address agricultural water inefficiencies and industrial energy intensity.",
+      "summary_zh": "【资产定价】我们研究了沙特阿拉伯“2030愿景”中的可再生能源战略如何推动依赖化石燃料的经济体的环境可持续性。该研究利用广义矩估计（GMM）和脉冲响应函数（IRFs）分析了42家企业的数据（2012–2023年）。研究结果表明，清洁能源投资增加1%可减少6.3%至8.1%的气候排放，并降低10.2%至16.3%的水资源压力；清洁能源使用量增加1%可使排放量减少5.4%至7.6%，水资源压力降低3.2%至11.4%。政策整合能够进一步提升这些积极效果。石油行业的企业能够利用其规模优势推进可再生能源项目，而非石油行业的企业则面临油价波动带来的压力。脉冲响应函数进一步证实了采用可再生能源所带来的持续环境效益。研究建议采取综合政策，包括重新分配补贴、发展低水耗型可再生能源以及促进石油行业的参与，以实现经济多元化与可持续性的协调发展。同时，研究还强调了解决农业用水效率低下和工业能源密集问题的重要性。。研究方法：广义矩估计。",
       "topics": [
-        "Economics",
-        "Index (typography)",
-        "Economic integration",
-        "International economics",
-        "Convergence (economics)"
+        "Renewable energy",
+        "Natural resource economics",
+        "Subsidy",
+        "Business",
+        "Sustainability"
       ],
       "source": "openalex"
     },
     {
-      "title": "Entrepreneurial Opportunities for Marginalized Communities through Digital Platforms",
+      "title": "Comparative Analysis Of Machine Learning Algorithms For Land Use And Land Cover Mapping: Case Study Of Berrechid-Settat Region, Morocco",
       "authors": [
-        "Karthik Subramanian",
-        "Nandhini Ravi"
+        "Youssef Laalaoui",
+        "Naïma El Assaoui",
+        "Oumaima Ouahine"
       ],
-      "venue": "International Academic Journal of Humanities",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1321",
-      "openalex_url": "https://openalex.org/W7225171737",
-      "cited_by_count": 1,
-      "abstract": "Although there is considerable emphasis on the feasibility of entering entrepreneurship through low-cost digital platforms for those 'omitted' from traditional labor and capital markets, evidence on who benefits, how, and under what conditions is dispersed across disciplines. This paper documents that evidence through a systematic synthesis of 20 peer-reviewed publications from 2021 to 2024 on refugees, women, people with disabilities, LGBTQ+ communities, and other marginalized groups. Five opportunity mechanisms and four constraints were coded for each source. The opportunity mechanisms that emerged most often were Empowerment and agency (65% of sources), social capital and networks (60%), and market access (45%), while institutional exclusion (45%), digital divide and skills deficits (35%), and social norms and safety risks (35%) were the predominant constraints. There were more opportunity themes from sources with direct digital focus than from contextual sources (2.79 themes per source vs. 1.33 themes per source). The opportunity-to-constraint ratio ranged from 1.00 for refugee-focused studies to 3.40 for studies of general platform ecosystems; opportunity and constraint emphasis were not correlated (r = −0.01), suggesting that platform benefits are not necessarily correlated to exclusion. The findings inform an opportunity-conversion framework and offer practical implications for platform designers, policymakers, and support organizations. The results are indicative, based on a coded evidence base rather than primary data.",
-      "summary_zh": "【金融科技】尽管人们非常重视那些被传统劳动力市场和资本市场“排斥”的人群通过低成本数字平台进入创业领域的可行性，但关于谁能够从中受益、如何受益以及在何种条件下受益的证据分散在各个学科领域中。本文通过对2021年至2024年间20篇经过同行评审的关于难民、女性、残疾人、LGBTQ+群体及其他边缘化群体的研究进行系统梳理，记录了相关证据。每篇研究都被编码为包含五种机会机制和四种约束因素。出现频率最高的机遇机制是赋能与自主性（65%的研究）、社会资本与网络（60%）以及市场准入（45%）；而制度排斥（45%）、数字鸿沟与技能缺陷（35%）以及社会规范与安全风险（35%）则是主要的约束因素。专注于数字技术的研究提出的机会主题数量明显多于那些关注更广泛背景的研究（前者每篇研究平均提出2.79个机会主题，后者为1.33个）。机会与约束因素的比例在以难民为主题的研究中为1.00，而在研究一般平台生态系统的研究中则为3.40；此外，机会与约束因素的关注程度之间并无相关性（相关系数r = −0.01），这表明平台带来的好处并不一定与个体所面临的排斥现象存在必然联系。这些发现为构建机会转化框架提供了依据，并对平...。",
+      "venue": "GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.24057/2071-9388-2025-3980",
+      "openalex_url": "https://openalex.org/W7121114245",
+      "cited_by_count": 2,
+      "abstract": "This study analyses the spatiotemporal dynamics of Land Use and Land Cover (LULC) in the Berrechid-Settat area of Morocco throughout three reference years: 2010, 2015, and 2023. Satellite images from Landsat 7 (ETM+) and Landsat 8 OLI were processed using the Google Earth Engine (GEE) platform to facilitate quick access, preprocessing, and analysis of extensive datasets. To classify LULC changes and assess the efficacy of machine learning models, Random Forest (RF), Decision Tree (DT), and Support Vector Machine (SVM) were examined. These models were used to categorise five principal LULC classes: water bodies, forests, urban regions, vegetation, and barren lands. Our findings indicated that Random Forest consistently yielded the highest classification accuracy, achieving an Overall Accuracy (OA) of 91.84% and a Kappa Coefficient (KC) of 0.86 in 2023, thereby affirming its efficacy for multi-temporal land use and land cover mapping. The Decision Tree exhibited competitive performance in 2010 (87.36% OA, a KC of 0.79) but showed diminished stability in later years. The SVM displayed middling performance, particularly excelling in the classification of urban areas (about 94%) but exhibiting reduced accuracy for forest regions. This analysis emphasises the efficacy of GEE and Python libraries in analysing large satellite imagery and the proficiency of DT and RF models in land use and land cover classification. The results can guide regional planning and land management policies, fostering sustainable development.",
+      "summary_zh": "【金融经济学】本研究分析了摩洛哥Berrechid-Settat地区在2010年、2015年和2023年这三个参考年份内的土地利用与土地覆盖（LULC）的时空变化特征。研究利用Landsat 7（ETM+）和Landsat 8 OLI卫星图像，并通过Google Earth Engine（GEE）平台对这些图像进行了处理，以便快速访问、预处理和分析海量数据。为了对LULC变化进行分类并评估机器学习模型的有效性，本研究采用了随机森林（Random Forest, RF）、决策树（Decision Tree, DT）和支持向量机（Support Vector Machine, SVM）三种模型。这些模型被用于识别五种主要的土地覆盖类型：水体、森林、城市区域、植被和裸地。研究结果表明，随机森林模型在2023年的分类准确率最高，总体准确率（Overall Accuracy, OA）达到91.84%，Kappa系数（Kappa Coefficient, KC）为0.86，充分证明了其在多时相土地利用与土地覆盖制图中的有效性。决策树模型在2010年的表现也较为出色（OA为87.36%，KC为0.79），但...。研究方法：机器学习、随机森林。",
       "topics": [
-        "Agency (philosophy)",
-        "Public relations",
-        "Empowerment",
-        "Social capital",
-        "Digital divide"
+        "Random forest",
+        "Land cover",
+        "Decision tree",
+        "Land use",
+        "Support vector machine"
       ],
       "source": "openalex"
     },
     {
-      "title": "Social Policy Frameworks for Reducing Inequality and Promoting Inclusive Development",
+      "title": "Majority Filter For Enhancing Pixel-Based Random Forest Land Cover Classification In Sukajaya District, Bogor Regency",
       "authors": [
-        "Roohee Khan",
-        "Ashu Nayak"
+        "Fathan Aldi Rivai",
+        "Boedi Tjahjono",
+        "Khursatul Munibah",
+        "Adenan Yandra Nofrizal"
       ],
-      "venue": "International Academic Journal of Humanities",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.71086/iajh/v13i4/iajh1327",
-      "openalex_url": "https://openalex.org/W7225175036",
-      "cited_by_count": 1,
-      "abstract": "Income inequality remains a major obstacle to inclusive development. In addition, the effectiveness of social policies depends not only on the amount of public expenditure, but also on access and the administrative effectiveness of benefit delivery. This paper examines the impact of the various types of social policy framework design on income inequality for 48 economies between 2005 and 2024. These economies are divided into universal, hybrid, and targeted social policy frameworks with the average Gini coefficient of 28.0, 37.6, and 47.8, respectively. During the observation period, their Gini coefficient decreased by 1.9, 1.7, and 1.5 points, respectively. An increase in social protection spending by one percentage point of GDP leads to a 0.44-point reduction in the Gini coefficient, while an increase in the take-up rate of benefits by one percentage point leads to a 0.07-point decline in the Gini coefficient. A decrease in the index of administrative burden by ten points leads to 0.36 points reduction of the Gini coefficient. Approximately 0.9 points of inequality was added in the years 2009 and 2020 due to crisis, and these impacts were offset during the next year. Inequality is estimated to fall by approximately 1.6 points due to an increase in the budget for social protection expenditure and better benefit receipt through improved administration and benefit take-up. In general, the results show that the success of inclusive development does not depend only on the level of social protection expenditure, but also on how efficiently such expenditures can be delivered. Since a harmonised simulated data set has been used for the analysis, the results are presented only as scenario estimates.",
-      "summary_zh": "【收入分配与福利】收入不平等仍然是实现包容性发展的主要障碍。此外，社会政策的有效性不仅取决于公共支出的规模，还取决于福利发放的可达性和行政效率。本文研究了2005年至2024年间不同类型社会政策框架设计对48个国家收入不平等的影响。这些国家分别采用了普遍型、混合型和针对性社会政策框架，其平均基尼系数分别为28.0、37.6和47.8。在观察期间，这些国家的基尼系数分别下降了1.9、1.7和1.5个百分点。社会保护支出每增加一个百分点，基尼系数就会降低0.44个百分点；福利领取率每提高一个百分点，基尼系数就会降低0.07个百分点；行政负担指数每降低十个百分点，基尼系数就会降低0.36个百分点。2009年和2020年由于危机导致不平等程度增加了约0.9个百分点，但这些影响在随后一年得到了抵消。据估计，由于社会保护支出的增加以及通过改进行政管理和提高福利领取率，不平等程度将降低约1.6个百分点。总体而言，研究结果表明，包容性发展的成功不仅取决于社会保护支出的水平，还取决于这些支出的发放效率。由于分析使用了统一的模拟数据集，因此结果仅作为情景估计提供。。",
+      "venue": "GEOGRAPHY, ENVIRONMENT, SUSTAINABILITY",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.24057/2071-9388-2025-4183",
+      "openalex_url": "https://openalex.org/W7121505105",
+      "cited_by_count": 4,
+      "abstract": "High-quality land cover data are essential for environmental policy, spatial planning, and ecosystem monitoring. However, pixel-based classification methods, while widely used due to their practicality, often suffer from salt-and-pepper noise, which undermines map reliability. This study aimed to integrate Random Forest (RF) classification and majority filtering to enhance the quality of land cover mapping in Sukajaya District, Bogor Regency. RF was applied to Sentinel-2 image data with varying numbers of trees (ntree) to determine the optimal model performance. Subsequently, majority filtering was applied to each classification result to reduce noise and improve spatial coherence. The evaluation employed multiple accuracy metrics, including User’s Accuracy (UA), Producer’s Accuracy (PA), F1-Score, Overall Accuracy (OA), and Kappa Coefficient (KC). Comprehensive accuracy increased with the ntree until reaching an optimal point. Beyond this point, additional ntree resulted in diminishing returns. Applying majority filtering as a post-processing procedure led to further improvements in classification accuracy. While majority filtering can reduce classification noise and improve the visual quality of land cover maps, it also carries the risk of removing small, accurately classified land cover patches. This consequence is rarely discussed in similar studies. These findings highlight the importance of integrating pixel-based machine learning classification with majority filtering in land cover classification workflows, while emphasising a trade-off that tends to favour visual accuracy over the preservation of spatial detail.",
+      "summary_zh": "【金融经济学】高质量的土地覆盖数据对于环境政策、空间规划和生态系统监测至关重要。然而，基于像素的分类方法虽然因其实用性而被广泛使用，但常常会受到“椒盐噪声”（即随机分布的异常值）的影响，从而降低地图的可靠性。本研究旨在结合随机森林（Random Forest, RF）分类和多数投票（majority filtering）算法，以提高博戈尔县苏卡贾亚区（Sukajaya District, Bogor Regency）土地覆盖制图的质量。首先，使用不同树木数量（ntree）的Sentinel-2影像数据对随机森林模型进行训练，以确定最佳模型性能；随后对每个分类结果应用多数投票算法来减少噪声并提升空间连贯性。评估采用了多种准确性指标，包括用户准确性（User’s Accuracy, UA）、生产者准确性（Producer’s Accuracy, PA）、F1分数（F1-Score）、总体准确性（Overall Accuracy, OA）和Kappa系数（Kappa Coefficient, KC）。随着树木数量（ntree）的增加，综合准确性逐渐提升，直至达到一个最佳值；超过该值后，继续增加ntr...。研究方法：机器学习、随机森林。",
       "topics": [
-        "Gini coefficient",
-        "Inequality",
-        "Economics",
-        "Public economics",
-        "Receipt"
+        "Land cover",
+        "Random forest",
+        "Cohen's kappa",
+        "Cover (algebra)",
+        "Filter (signal processing)"
       ],
       "source": "openalex"
     }
