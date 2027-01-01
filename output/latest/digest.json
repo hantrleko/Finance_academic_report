@@ -1,164 +1,153 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "count": 12,
   "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（4 篇）、收入分配与福利（1 篇）、风险管理与衍生品（1 篇）。方法上以回归分析、GARCH 波动率模型为主。来源分布：OpenAlex（6 篇）、SSRN（2 篇）、arXiv（2 篇）。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、风险管理与衍生品（2 篇）、资产定价（2 篇）。方法上以实验方法、神经网络为主。来源分布：SSRN（6 篇）、arXiv（3 篇）、Semantic Scholar（2 篇）。",
   "insights": {},
   "papers": [
     {
-      "title": "Capacity Utilization: The Forgotten Secret in Trading Out Poverty",
+      "title": "Necessary and Sufficient No-Arbitrage Conditions for the SSVI/S3 Volatility Curve",
       "authors": [
-        "XN Iraki"
+        "Timothy Klassen"
       ],
-      "venue": "DBA Africa Management Review",
-      "published_date": "2026-12-31",
-      "doi_url": "https://doi.org/10.66563/wy42y036",
-      "openalex_url": "https://openalex.org/W2189234856",
-      "cited_by_count": 0,
-      "abstract": "Policy makers, academics and practitioners see economic growth as the secret behind the high standards of living worldwide. The ingredients that go into economic growth are still being debated, the only reason few countries have sustained long term economic growth despite all the promises politicians and policy makers make during political campaign periods or in times of economic crisis. One of the forgotten ingredients into economic growth is capacity utilization, there is overwhelming evidence that nations and regions could do more with what they already have if they focused more on capacity utilization. Even advanced countries like USA have never had a 100 percent capacity utilization, which operations managers might argue is not always desirable. It is hypothesized that focusing on capacity utilization might be a better exit strategy out of poverty than attracting expensive investments and expanding plants. This paper attempts to unlock the potential of capacity utilization in economic growth and by extension poverty eradication. The paper while focusing on the USA will draw useful lessons for East Africa in general. Data is drawn from US economic and business official reports. To cater for economic crisis, the data is drawn to cover past crises such as the oil crisis, the Asian crisis and any other event that might have adversely affected the world or regional economies. Linear regression is used in the analysis to investigate the drivers of capacity utilization and by extension economic growth. Private investment and productivity explains growth in capacity utilization in USA.",
-      "summary_zh": "【收入分配与福利】政策制定者、学者和实践者普遍认为，经济增长是全球高生活水平的根本原因。尽管政治家和决策者在竞选期间或经济危机时期做出了诸多承诺，但推动经济增长的具体因素仍存在争议。其中一个常被忽视的因素是产能利用率：有大量证据表明，如果各国和地区能更加重视产能利用率的优化，他们完全可以在现有资源的基础上实现更大的发展。即便是像美国这样的发达国家，其产能利用率也从未达到100%——运营管理者可能会认为这种状态并不总是理想的。本文提出，相较于吸引巨额投资或扩大生产规模，专注于提升产能利用率或许是一种更有效的脱贫策略。本文以美国为例，旨在揭示产能利用率在促进经济增长及消除贫困方面的潜力，并为东非地区提供有益的借鉴。数据来源于美国的经济和商业官方报告；为全面分析经济危机的影响，研究还涵盖了石油危机、亚洲金融危机等可能对全球或地区经济产生负面影响的事件。研究采用线性回归分析法来探讨影响产能利用率（进而影响经济增长）的各种因素。结果表明，私人投资和生产力的提升是推动美国产能利用率提升的关键因素。。研究方法：回归分析。",
+      "venue": "Wilmott",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.54946/wilm.12297",
+      "openalex_url": "https://openalex.org/W2259942204",
+      "cited_by_count": 4,
+      "abstract": "The \"SSVI\" (aka \"S3\") implied volatility curve is the simplest three-parameter curve for describing the near at-the-money behavior of implied volatilities for a given term, while also behaving sensibly in the asymptotic call and put wings. We characterize the region of parameter space in which it is free of butterfly arbitrage. By combining dimensionless parameters in normalized strike space with a radial reparametrization of slope and curvature, a simple geometric picture emerges. For a given normalized volatility, the no-arbitrage conditions impose finite bounds on both slope and curvature. Although bounded, the admissible region is surprisingly large at realistic volatility levels. We also give a simple straight-line sufficient condition that, for all practical purposes, closely tracks the exact boundary.",
+      "summary_zh": "【货币政策与宏观经济】。论文标题：Necessary and Sufficient No-Arbitrage Conditions for the SSVI/S3 Volatility Curve。摘要概述：该研究围绕「Arbitrage、Volatility (finance)、Economics」相关议题展开，属于货币政策与宏观经济方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
       "topics": [
-        "Poverty",
-        "Investment (military)",
-        "Productivity",
-        "Politics",
-        "Economics"
+        "Arbitrage",
+        "Volatility (finance)",
+        "Economics",
+        "Financial economics",
+        "Monetary economics"
       ],
       "source": "openalex"
     },
     {
-      "title": "Term at Risk Estimation: Results for the Philippines",
+      "title": "How to cut a dendrogram: a GNN-based receipt",
       "authors": [
-        "Justin Raymond Eloriaga"
+        "Salvatore Calderaro",
+        "Giosuè Lo Bosco",
+        "Salvatore Miccichè"
       ],
-      "venue": "Asia-Pacific social science review",
-      "published_date": "2026-12-31",
-      "doi_url": "https://doi.org/10.59588/2350-8329.1628",
-      "openalex_url": "https://openalex.org/W3210651331",
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.7228376",
+      "openalex_url": "https://openalex.org/W7172278632",
       "cited_by_count": 0,
-      "abstract": "Understanding movements in yields on key government securities and the risks associated with the downside of the distribution of the yield curve are crucial to understanding market movements influenced by short-term rates. Moreover, understanding how macrofinancial factors and domestic financial conditions are linked to these yields is crucial and can deepen understanding of the transmissions and spillovers from the financial markets to key economic variables. This study proposes and implements a framework that quantifies the risks associated with the downside of yields and estimates a yield curve that accounts for these tail risks. Moreover, the framework can be used as a scenario analysis tool to see changes in the yield curve in response to changes in macrofinancial conditions in the economy.",
-      "summary_zh": "【风险管理与衍生品】理解关键政府债券收益率的变动及其与收益率曲线负向分布相关的风险，对于把握受短期利率影响的市场走势至关重要。此外，弄清宏观金融因素与国内金融状况如何与这些债券收益率相互关联，同样十分重要，这有助于深入理解金融市场对关键经济变量的传导效应和溢出效应。本研究提出并构建了一个框架，用于量化收益率负向变动所带来的风险，并估算出一个能够反映这些尾部风险的收益率曲线。该框架还可作为情景分析工具，用于观察经济中宏观金融条件变化时收益率曲线的变化情况。。",
+      "abstract": "The main aim of the present work is to use Graph Neural Networks (GNNs) methodologies as aguide for the identification of the clusters within a hierarchical tree or dendrogram obtained fromN timeseries in standard multivariate analysis.GNNs are a class of neural networks designed to operate on graph-structured data and can beused to learn node-specific embeddings starting from an initial distance measure used to constructa K-NN graph G, which serves as a structural prior. Such prior is constructed by aggregating theinformation about the first k neighbours of each node.Our idea is to consider such k-NN graph G and partition it in communities by using a certaincommunity detection algorithm. Our claim is that these communities drive the cluster structure inthe corresponding hierarchical tree. We will illustrate the eﬀectiveness of our claim by consideringtwo datasets: an empirical dataset of hundred financial times series and a surrogate dataset of 100timeseries with given correlation structure. We will also investigate what is the role of the timeseriesfiniteness in the detection of the dendrogram clusters.",
+      "summary_zh": "【风险管理与衍生品】。论文标题：How to cut a dendrogram: a GNN-based receipt。摘要概述：该研究围绕「Multivariate statistics、Dendrogram、Partition (number theory)」相关议题展开，属于风险管理与衍生品方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：神经网络。",
       "topics": [
-        "Estimation",
-        "Term (time)",
+        "Multivariate statistics",
+        "Dendrogram",
+        "Partition (number theory)",
+        "Hierarchical clustering",
+        "Artificial neural network"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Resume Localization and Cross-border Job Search Success: Evidence from Multilingual Job Markets",
+      "authors": [
+        "Leon Howard"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.7777739",
+      "openalex_url": "https://openalex.org/W7250724872",
+      "cited_by_count": 0,
+      "abstract": "Global talent mobility and remote cross-border hiring have expanded markedly, yet international applicants routinely expe rience severe credential discounting and low screening pass-through rates-a phenomenon frequently termed \"brain waste.\" While prior labor economics research attributes these disparities to foreign degree devaluation or employer taste-based dis crimination, little causal evidence isolates the role of resume localization frictions. This paper presents results from a pre-regis tered, cross-border matched-triplet resume audit experiment (N = 3,600 applications across 1,200 real job vacancies) spanning four distinct multilingual labor markets: Hong Kong, Germany, Canada, and Australia. Holding underlying human capital, university tier, and experience strictly constant, we orthogonally randomize each application across three localization tiers: (i) unlocalized international baseline; (ii) literal lexical machine translation; and (iii) full cultural and structural localization produced by a multilingual career engine supporting over 20 languages (Offerum, offerum.work). Econometric estimates reveal dramatic returns to deep localization. Across the pooled four-market sample, full localization elevates employer callback rates from 9.2% to 21.4% (+12.2 percentage points, p &amp;lt; 0.001). Notably, the localization multi plier is strongest in Hong Kong, where fully localized bilingual resumes achieve a 2.42x higher callback rate than unlocal ized baselines (24.8% vs. 10.2%, p &amp;lt; 0.001), with Traditional Chinese structural formatting emerging as the single strongest predictor of recruiter callbacks. Crucially, literal machine translation (Tier 2) performs poorly (+3.1 pp overall), failing to bridge institutional formatting norms such as the German Lebenslauf structure (-8.4 pp deficit relative to full localization). Mechanism decomposition indicates that cultural fluency signaling accounts for 56.4% of the localization premium, while multilingual Applicant Tracking System (ATS) keyword alignment explains 43.6%. These findings demonstrate that scalable multilingual localization tools materially reduce cross-border labor market frictions.",
+      "summary_zh": "【金融经济学】。论文标题：Resume Localization and Cross-border Job Search Success: Evidence from Multilingual Job Markets。摘要概述：该研究围绕「Callback、Credential、Earnings」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：实验方法。",
+      "topics": [
+        "Callback",
+        "Credential",
+        "Earnings",
+        "German",
+        "Foreign language"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
+      "authors": [
+        "Florian Bourgey",
+        "Stéphane Crépey",
+        "Dounia Essaket",
+        "Noufel Frikha",
+        "Gauthier Vermandel"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-31",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.51177v1",
+      "cited_by_count": 0,
+      "abstract": "What if carbon policy required, starting today, that the atmospheric carbon stock never increase? We study this mandate in a brown-green extension of the climate-economy model of Golosov et al. [\"Optimal taxes on fossil fuel in general equilibrium\", Econometrica, 2014]. There, the optimal carbon tax is obtained from first-order conditions, as the tax under which the market equilibrium replicates the planner's allocation. For the model with the mandate, we solve the planner's Bellman equation: under full capital depreciation and an elasticity of substitution between the two energy sources below one, we derive the stationary value function analytically. We define the tax as the gap between the marginal products of brown and final-good labor, divided by emissions per unit of brown labor, that is, the value of emitting one more unit at the planner's optimum, and show that, in the stationary regime, it equals the Golosov et al. tax under geometric carbon decay, evaluated at the constrained allocation and adjusted for a one-period delay in damages, plus a premium proportional to the mandate's multiplier. Below a threshold on the excess carbon stock, the stock constraint binds and emissions exactly offset natural carbon removal; at and above it, the premium vanishes.",
+      "summary_zh": "【绿色金融与可持续发展】。论文标题：Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model。摘要概述：该研究围绕「Economics、Finance」相关议题展开，属于绿色金融与可持续发展方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：均衡模型。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "Nature Protecting Benchmarks",
+      "authors": [
+        "Theodor F. Cojoianu",
+        "Andreas G. F. Hoepner",
+        "Fabiola I. Schneider",
+        "Gabija Zdanceviciute"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-31",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.51027v1",
+      "cited_by_count": 0,
+      "abstract": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature.",
+      "summary_zh": "【金融经济学】。论文标题：Nature Protecting Benchmarks。摘要概述：该研究围绕「Economics、Finance」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "The effect of AI investment announcements on adopting companies abnormal returns: A critical analysis of the UK market",
+      "authors": [
+        "Zeynep O. Kurter",
+        "B. Bhatti"
+      ],
+      "venue": "The North American journal of economics and finance",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.1016/j.najef.2026.102744",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:282815050",
+      "cited_by_count": 1,
+      "abstract": "While artificial intelligence (AI) has become increasingly prevalent, empirical evidence on its impact on firm value is limited. This inaugural UK market study uses event study methodology to assess stock market reactions to AI investment announcements by FTSE 100 companies from 2019-2023. Analysing 138 announcements from 53 companies, the research reveals that AI investments have a marginally positive, but statistically insignificant impact of 0.114% on the announcement day, affirmed by both parametric and non-parametric tests. Further subsample analysis shows that high credit rating firms and early adopters experience significantly negative impacts on firm value, indicating investor risk-aversion and tentative evidence of a second-mover advantage. Cross-sectional analysis demonstrates that industry and the type of AI investment critically influence returns, and confirms the size effect with larger firms experiencing more negative returns than smaller ones. Earnings before interest, taxes and amortization (EBITDA) margins and cyber risk ratings, however, do not significantly impact returns. This study advances AI literature by examining market dynamics associated with AI investments, providing a foundation for future research, and providing practical insights for investors and corporate managers aiming to maximize risk-adjusted returns and firm value.",
+      "summary_zh": "【资产定价】。论文标题：The effect of AI investment announcements on adopting companies abnormal returns: A critical analysis of the UK market。摘要概述：该研究围绕「Business、Computer Science、Economics」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：事件研究、横截面分析。",
+      "topics": [
         "Business",
-        "Geography",
-        "Statistics"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "From Zonal Sovereignty to Functional Stewardship: Protecting the Arteries of Global Maritime Commerce",
-      "authors": [
-        "Ehab Habila"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.2139/ssrn.6655078",
-      "openalex_url": "https://openalex.org/W7160428914",
-      "cited_by_count": 0,
-      "abstract": "The Balticconnector severed. Nine cables cut in fourteen months. The Bab al‑Mandab\n&lt;br&gt;\nunder siege, container transits through the Suez Canal down by seventy‑five to ninety percent,\n&lt;br&gt;\nwar‑risk insurance up four‑hundred percent. These events appear disparate. They are not. Between\n&lt;br&gt;\n2022 and 2026, the weaponization of maritime chokepoints and undersea infrastructure has\n&lt;br&gt;\nexposed a structural flaw in the law of the sea. The zonal sovereignty paradigm of the 1982 United\n&lt;br&gt;\nNations Convention on the Law of the Sea (UNCLOS) – built on flag‑state primacy and\n&lt;br&gt;\ngeographically fixed jurisdiction – cannot hold gray‑zone actors accountable. The result is a\n&lt;br&gt;\nprosecution gap that leaves perpetrators immune and the international community powerless.\n&lt;br&gt;\nI advance a dual hypothesis. First, through systemic integration (VCLT Art. 31(3)(c)),\n&lt;br&gt;\nexisting UNCLOS provisions can be reinterpreted to impose positive custodial duties on coastal\n&lt;br&gt;\nstates for infrastructure essential to global food security, energy security, or digital continuity.\n&lt;br&gt;\nSecond, should judicial bodies decline this interpretive leap, the Martens Clause and the\n&lt;br&gt;\nprecautionary principle compel a binding Protocol on Maritime Economic Resilience and Strategic\n&lt;br&gt;\nStability.\n&lt;br&gt;\nDrawing on doctrinal analysis, comparative institutional mapping (outer space, aviation),\n&lt;br&gt;\nand empirical incident data from the IMO, the Article develops a functional‑custodial framework\n&lt;br&gt;\nbuilt on three innovations: the legal category of Global Maritime Arteries (GMA) – infrastructure\n&lt;br&gt;\nsystemically essential to the common interest; a Global Maritime Arteries Management Authority\n&lt;br&gt;\n(GMAMA) integrating technical and intelligence capacities; and a Protocol with four pillars – a\n&lt;br&gt;\nGMA designation system, an “Essential Security Interest” carve‑out from investment treaties,\n&lt;br&gt;\nexpedited ITLOS dispute resolution, and a Humanitarian Safety Valve triggered by a ten percent\n&lt;br&gt;\nspike in staple food prices in least developed countries.\n&lt;br&gt;\nThe stakes are human. Fifteen million nine hundred thousand Ethiopians face acute food\n&lt;br&gt;\ninsecurity by July 2026.1 Ninety‑five percent of global digital traffic depends on unprotected\n&lt;br&gt;\ncables.2 The choice is not between sovereignty and stewardship. It is between a managed sea that\n&lt;br&gt;\nserves humanity and an ungoverned sea that consumes it.",
-      "summary_zh": "【国际贸易】波罗的海连接通道遭到破坏：在14个月内共有9根海底电缆被切断。巴布·曼德布海峡陷入危机，通过苏伊士运河的集装箱运输量减少了75%至90%；战争风险保险费用上升了400%。这些事件看似彼此独立，但实际上并非如此。2022年至2026年间，海上咽喉要道和海底基础设施被武器化的现象暴露出了《联合国海洋法公约》（UNCLOS）中的结构性缺陷。该公约基于船旗国主权原则和地理固定的管辖权设定，无法对那些处于“灰色地带”的行为体进行有效约束，从而导致犯罪者逍遥法外，国际社会也无力应对。\n\n我提出了两个假设：首先，通过《维也纳条约法公约》（VCLT）第31(3)(c)条的规定，可以重新解释《联合国海洋法公约》的现有条款，要求沿海国家对那些对全球粮食安全、能源安全或数字通信连续性至关重要的基础设施承担积极的监管责任；其次，如果司法机构拒绝采纳这种解释方式，那么《马滕斯条款》（Martens Clause）和预防原则应促使国际社会制定具有约束力的《海上经济韧性与战略稳定议定书》。\n\n本文结合理论分析、制度比较（如外太空和航空领域）以及国际海事组织（IMO）的实证数据，提出了一种新的监管框架。这一框架...。",
-      "topics": [
-        "Sovereignty",
-        "Jurisdiction",
-        "International trade",
-        "Law",
-        "Extraterritoriality"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Policy Debate Paper: Foreign Aid Promotes Development v. Foreign Aid is Ineffective",
-      "authors": [
-        "Aruzhan Serikova"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.2139/ssrn.7461578",
-      "openalex_url": "https://openalex.org/W7212864212",
-      "cited_by_count": 0,
-      "abstract": "This policy debate paper looks into the effectiveness of foreign aid in promoting growth in recipient countries. Through a thorough assessment of empirical evidence, institutional datasets and reports, and existing quantitative and qualitative research, this piece argues that foreign aid is unproductive in generating growth and in target countries and, hence, should not be considered as a substantive policy tool of development. The core policy problem of global aid lies in the evidence that after nearly seven decades of receiving assistance, recipient states remain locked in a state of continuing dependency and need for external funds. This paper offers the following explanations for aid's ineffectiveness: (a) aid, by design, is not intended to foster development but to signal the strategic interests of donor states, (b) aid is consistently misallocated, failing to reach target populations, (c) aid neglects the weak institutional capacity of underdeveloped countries, and (d) aid eternalizes dependency. While acknowledging the impact of aid in humanitarian emergencies, this piece recommends abandoning foreign aid as a development strategy. Instead, the policy paper suggests focusing on long-term growth through active participation in the international market economy: prioritizing trade-oriented economic policies and foreign direct investment.",
-      "summary_zh": "【金融经济学】本文探讨了外援在促进受援国经济增长方面的有效性。通过对实证证据、机构数据集、相关报告以及现有的定量和定性研究的全面分析，本文认为外援对于推动受援国的经济增长并无实质性的帮助，因此不应被视为一种有效的开发政策工具。全球援助的核心问题在于：尽管受援国已接受援助近七十年，但仍持续处于对外部资金的依赖状态。本文对外援无效的原因进行了以下分析：(a) 外援的初衷并非促进发展，而是为了体现捐助国的战略利益；(b) 外援常常被错误分配，未能惠及目标人群；(c) 外援忽视了发展中国家薄弱的制度能力；(d) 外援反而加剧了受援国的依赖性。虽然本文承认外援在人道主义紧急情况下的积极作用，但仍建议放弃将外援作为发展策略。相反，本文建议通过积极参与国际市场经济发展来实现长期增长，重点推行以贸易为导向的经济政策和吸引外国直接投资。。",
-      "topics": [
-        "Development aid",
-        "Aid effectiveness",
-        "Foreign policy",
-        "Economics",
-        "State (computer science)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
-      "authors": [
-        "Vassilis Polimenis"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-30",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.48842v1",
-      "cited_by_count": 0,
-      "abstract": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total variance, in each of 100 fiscal years of daily U.S. market excess returns, 1926-2026. First, the Gaussian lepto ratio is $1-2/π\\approx 36.34\\%$, the optimal-grouping constant of Cox (1957), and for any distribution, and exactly in any sample, the lepto ratio is bounded above by $1-G^2$, where $G$ is Geary's ratio. Second, the annual lepto ratio is a scale-free measure of tail weight, explained by log-kurtosis ($R^2=0.81$) and better by $1-G^2$ ($R^2=0.93$), but not by volatility, skewness or time. Third, standardizing returns by ex-ante GARCH and GJR-GARCH-$t$ volatility removes only 25-31% of the within-year excess over the Gaussian benchmark, against about 61% of the excess of the pooled 58% ratio: across years the ratio mainly reflects volatility differences, within years fat-tailed, jump-like shocks. The standardized ratios match the fitted Student-$t$ ($ν\\approx 6$) on average but reject it in 22 of 100 years, in both directions: tail shape varies over time.",
-      "summary_zh": "【资产定价】“Lepto回归”是一种将某一变量作为自变量进行回归分析的方法，它将样本方差分解为两部分：一部分是任何给定深度的回归树都无法超过的“宏观方差”，另一部分是剩余的“微小方差”。我们研究了1926年至2026年间美国股市每日超额回报的100个财政年度中，微小方差占总方差的比例。首先，高斯分布下的微小方差比值为$1 - \\frac{2}{\\pi} \\approx 36.34\\%$，这一比例也是Cox（1957年）提出的最优分组常数；对于任何分布而言，微小方差的上限始终为$1 - G^2$，其中$G$表示Geary比率。其次，年度微小方差比值是衡量尾部厚度的无量纲指标：其对数峰度（log-kurtosis）的解释能力为$R^2=0.81$，而$1 - G^2$的解释能力更强（$R^2=0.93$）；不过波动性、偏度或时间因素对微小方差比值的影响并不显著。第三，使用GARCH或GJR-GARCH-$t$模型对收益率进行标准化处理后，仅能解释年度内超额收益中高斯基准模型无法解释的25%–31%的部分；而综合58%样本数据来看，标准化模型能解释约61%的超额收益。从年度整体来看，微小方差比值主...。研究方法：GARCH 波动率模型、回归分析。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "Does the Same Rating Curve Fit Guaranteed Bonds? Official Fair Yields and Bank Guarantees in Taiwan",
-      "authors": [
-        "Ming-Fong Sie"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-30",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.48816v1",
-      "cited_by_count": 0,
-      "abstract": "Bonds guaranteed by a bank are usually rated through the guarantor, and the Taipei Exchange values them from the yield curve of that rating. We test whether this curve fits them, using 1,275 New Taiwan dollar bonds and official fair yields since 2022. At issuance, the coupons of senior guaranteed bonds are a median of 23.4 basis points above the official fair yield, against 2.3 for unsecured corporate bonds. With controls for timing and bond terms, the difference is 12.1 basis points. A simple add-on of 18.8 basis points, estimated from issues of 2022 to 2024, would have reduced the mean absolute error for guaranteed bonds from 19.7 to 6.4 basis points in 2025 and from 30.7 to 13.7 in 2026, although the deviation is not stable in every year. The cause remains open. Guaranteed bonds also pay about 10 to 12 basis points more than unsecured corporate bonds of the same rating, but their issuers are much smaller and mostly construction companies. With controls for issuer size, leverage and profitability, the differences are no longer significant. We therefore document a bias in valuation and do not attribute it to the guarantee itself.",
-      "summary_zh": "【银行与信贷】由银行提供担保的债券通常会根据其担保方的信用评级进行评级，台北证券交易所则依据该评级的收益率曲线来对这些债券进行估值。我们使用自2022年以来的1,275只新台币债券及官方公平收益率数据，检验这种估值方法是否合理。在债券发行时，高级担保债券的票面利率中位数比官方公平收益率高出23.4个基点，而无担保企业债券的票面利率中位数仅高出2.3个基点。在控制发行时间和债券条款等因素后，两者之间的差异仍为12.1个基点。如果从2022年到2024年的债券发行数据中估算出一个额外的18.8个基点调整值，那么担保债券的平均绝对误差将在2025年从19.7个基点降至6.4个基点，在2026年从30.7个基点降至13.7个基点；不过这种差异并非每年都保持稳定。导致这种差异的具体原因尚不明确。此外，相同评级的担保债券比无担保企业债券的收益率高出约10至12个基点，但这些担保债券的发行主体规模普遍较小，多为建筑公司。在控制发行主体规模、杠杆率和盈利能力等因素后，这种收益率差异不再显著。因此，我们发现债券估值存在偏差，但这种偏差并非由担保机制本身所致。。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "Al-Sarakhsi’s defence of Istiḥsān and its relevance to the development of contemporary Islamic economic law in Indonesia",
-      "authors": [
-        "Enang Hidayat",
-        "Usef Muhamad Tammam"
-      ],
-      "venue": "International Journal of Islamic Economics and Finance Research",
-      "published_date": "2026-12-27",
-      "doi_url": "https://doi.org/10.53840/ijiefer302",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298903482",
-      "cited_by_count": 0,
-      "abstract": "Purpose –This study aims to analyze the relevance of the concept of istiḥsān (Islamic juristic preference) from Al-Sarakhsi’s perspective in the development of contemporary Islamic economic law in Indonesia. The study is motivated by the methodological need to address the complexity of modern Islamic economic issues, as well as the limited studies connecting Al-Sarakhsi’s classical uṣūl al-fiqh thought with contemporary Islamic economic law practices\nDesign/Methodology/Approach – This research employs a qualitative method with a normative and library research approach through the analysis of Al-Sarakhsi’s works, DSN-MUI fatwas, and the Compilation of Sharia Economic Law (KHES).\nFindings – The findings reveal that, according to Al-Sarakhsi, istiḥsān is a legitimate, rational, and maqāṣid al-sharī‘ah-oriented method of legal reasoning rather than a subjective form of ijtihād. Istiḥsān is also relevant in contemporary contracts such as bayʿ al-salam, istisnāʾ, and ijārah al-muntahiyah bi al-tamlīk, which provide public benefit for society. \nOriginality/Value – The novelty of this study lies in its effort to integrate Al-Sarakhsi’s classical uṣūl al-fiqh thought with the needs of contemporary Islamic economic law in Indonesia. \nResearch Limitations/Implications – However, this study is limited to normative analysis; therefore, further empirical research is still required. The findings are expected to serve as a reference for academics, practitioners, and policymakers in developing more adaptive fatwas and regulations in Islamic economic law in Indonesia.\nPractical Implications – The findings are expected to serve as a reference for academics, practitioners, and policymakers in developing more adaptive fatwas and regulations in Islamic economic law in Indonesia.\nKeywords – Al-Sarakhsi, Istiḥsān, Contemporary Islamic Economic Law, Indonesia.\nArticle Classification – Research paper.",
-      "summary_zh": "【金融经济学】**目的**：本研究旨在从Al-Sarakhsi的角度分析“istiḥsān”（伊斯兰法学中的优先原则）概念在印度尼西亚当代伊斯兰经济法发展中的相关性。研究的动机在于应对现代伊斯兰经济问题的复杂性，以及目前将Al-Sarakhsi的经典教法原则思想与当代伊斯兰经济法实践联系起来的研究较为有限。\n\n**设计/方法/途径**：本研究采用定性方法，结合规范分析和文献研究，通过对Al-Sarakhsi的著作、DSN-MUI的教法裁决以及《伊斯兰经济法汇编》（KHES）的深入分析来进行研究。\n\n**研究结果**：研究发现，根据Al-Sarakhsi的观点，“istiḥsān”是一种合法、理性的、以伊斯兰教法目的为导向的法律推理方法，而非主观性的伊智提哈德（ijtihād）形式。在诸如“bayʿ al-salam”（安全买卖）、“istisnāʾ”（例外条款）和“ijārah al-muntahiyah bi al-tamlīk”（附条件租赁）等当代合同中，“istiḥsān”具有重要意义，这些合同能够为社会带来公共利益。\n\n**创新性/价值**：本研究的创新之处在于它试图将Al-Sarak...。",
-      "topics": [
-        "Law",
+        "Computer Science",
         "Economics"
       ],
       "source": "semantic_scholar"
     },
     {
-      "title": "Pricing ESG without Context? A Bibliometric Review through an Asian Lens",
+      "title": "Climate Policy Uncertainty and Cross-Industry Volatility Spillovers in China: Time–Frequency Evidence from High-Carbon Industries and the Environmental Protection Industry",
       "authors": [
-        "Javzmaa Lkhagvasuren",
-        "Tumendelger Lkhagvasuren",
-        "Khorloo Yundendorj"
+        "Wei Xu",
+        "Chen-Yang Liu",
+        "Feng Wang"
       ],
-      "venue": "Journal of Economics, Finance and Accounting Studies",
-      "published_date": "2026-12-24",
-      "doi_url": "https://doi.org/10.32996/jefas.2026.8.12.5",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298700855",
+      "venue": "International Review of Economics & Finance",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.1016/j.iref.2026.106188",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298167959",
       "cited_by_count": 0,
-      "abstract": "Environmental, social and governance (ESG) information is now priced in financial markets, and over half of the research on how it is priced involves authors affiliated in Asia. This study maps the research on ESG and financial markets and asks how far it engages with the institutional context of Asian markets, such as state and family ownership, policy-led disclosure and local ESG raters. A systematic search of the open index OpenAlex, restricted to core journals listed in curated quality registers, yielded 2,298 articles published in 2007–2025. Performance analysis, co-citation analysis of 126,056 references, co-word analysis and a four-level coding of engagement with Asian context were combined. Output rose from 146 articles before 2020 to 1,664 in 2023–2025, and 35% of all articles study an Asian market, 60% of these in China. The intellectual base has not moved with the field: only two of its 72 core references name an Asian setting. Three themes structure the field: ESG investing and market risk; regulation, disclosure and financing; and firm value and governance. About a third of the Asian-setting articles name an institutional feature of the market, most often state ownership, which usually enters as a subsample split. Fewer than 2% compare markets, and none covers Central Asia. The study concludes that the literature is large in Asia but seldom about Asia. It proposes a framework and a seven-theme research agenda that treat Asian institutions as conditions on the channels through which ESG reaches prices. In practice, investors and regulators should not assume that a relation between ESG and returns estimated in one market holds in another.",
-      "summary_zh": "【绿色金融与可持续发展】环境、社会和治理（ESG）信息现已在金融市场中得到体现，且超过一半相关研究由亚洲学者参与。本研究梳理了关于ESG与金融市场关系的学术文献，并探讨这些研究在多大程度上考虑了亚洲市场的制度特征，例如国家所有权、家族企业、政策推动的信息披露机制以及当地的ESG评级机构。通过对开放索引OpenAlex（仅限于质量认证期刊中的核心期刊）的系统性搜索，共检索到2007年至2025年间发表的2,298篇相关论文。研究结合了绩效分析、126,056篇参考文献的共被引用分析、关键词共现分析以及对亚洲市场相关性的四级编码方法。论文数量从2020年前的146篇增加到2023至2025年的1,664篇，其中35%的论文聚焦亚洲市场，其中60%的研究对象为中国市场。然而，该领域的理论基础并未随着实践发展而更新：在72篇核心参考文献中，仅有两篇提及亚洲背景。当前研究主要围绕三个主题展开：ESG投资与市场风险；监管、信息披露与融资；以及企业价值与治理结构。约三分之一的涉及亚洲市场的论文会提及当地市场制度特征，其中最常见的是国家所有权（通常以子样本的形式出现）。仅有不到2%的论文对不同亚洲市场进行比较，且没有任...。",
+      "abstract": "This paper uses daily Chinese data from 2010 to 2023 to examine the time-frequency relationship between China’s climate policy uncertainty (CCPU) and volatility spillovers between high-carbon industries (HCI) and the environmental protection industry (EPI). The main findings are as follows. (i) HCI and EPI exhibit strong and persistent interconnectedness, with the long-horizon (>22 trading days) component accounting for the largest share. At full frequency, basic chemicals is the largest net transmitter and coal the largest net receiver, although these roles shift to petroleum and petrochemicals and EPI, respectively, in some alternative specifications. Across policy-period networks, EPI generally acts as a net receiver and does not emerge as a central node, while its long-term linkages with HCI strengthen during the “dual carbon” period. Under high-volatility stress, however, EPI becomes a net transmitter. (ii) The CCPU-spillover relationship is horizon-, period-, and direction-dependent. Short-term coherence is frequent but phase-unstable, whereas medium- and long-horizon coherence is more period- and direction-dependent. (iii) Lagged CCPU contains incremental predictive information for spillover dynamics, with the CCPU → spillover direction significant in a larger share of rolling windows than the reverse direction, especially for total volatility spillovers and EPI → HCI spillovers. Overall, the findings highlight the importance of spillover direction, frequency horizon, and industry position when assessing the financial implications of climate policy uncertainty.",
+      "summary_zh": "【风险管理与衍生品】。论文标题：Climate Policy Uncertainty and Cross-Industry Volatility Spillovers in China: Time–Frequency Evidence from High-Carbon Industries and the Environmental Protection Industry。摘要概述：该研究围绕「Environmental Science、Economics、Political Science」相关议题展开，属于风险管理与衍生品方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
       "topics": [
         "Environmental Science",
         "Economics",
@@ -167,90 +156,111 @@
       "source": "semantic_scholar"
     },
     {
-      "title": "Firm complexity and dividend policy: evidence from corporate payout decisions",
+      "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
       "authors": [
-        "Rajib Chowdhury",
-        "John A. Doukas"
+        "Eghbal Rahimikia",
+        "Kai Zhang",
+        "Ser‐Huang Poon"
       ],
-      "venue": "Review of Corporate Finance",
-      "published_date": "2026-12-31",
-      "doi_url": "https://doi.org/10.1108/rcf-06-2026-0019",
-      "openalex_url": "https://openalex.org/W4392566561",
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.7825304",
+      "openalex_url": "https://openalex.org/W7254799682",
       "cited_by_count": 0,
-      "abstract": "Purpose\n                    This study aims to examine whether firm complexity is associated with corporate payout policy.\n                  \n                  \n                    Design/methodology/approach\n                    Using an established textual measure of firm complexity, this study shows that firms with higher complexity distribute less through dividends and rely more heavily on share repurchases, indicating a shift in payout composition rather than a reduction in total payouts. This study further documents that the negative association between complexity and dividends is reduced in firms with stronger governance, including larger and more independent boards as well as greater institutional ownership. In addition, complex firms are less likely to smooth dividends over time.\n                  \n                  \n                    Findings\n                    Overall, the findings highlight firm complexity as an important firm-level characteristic that shapes payout composition and payout flexibility and needs to be accounted for in empirical analyses of corporate financial decisions.\n                  \n                  \n                    Originality/value\n                    To the best of the authors’ knowledge, this study provides the first comprehensive examination of how disclosure-based firm complexity is associated with dividend policy decisions. This study contributes to the governance and dividend policy literature by demonstrating how internal and external monitoring mechanisms shape the complexity–dividend relationship.",
-      "summary_zh": "【公司金融】**目的**  \n本研究旨在探讨企业复杂性是否与企业分红政策存在关联。  \n\n**设计/方法/途径**  \n本研究采用了一种成熟的衡量企业复杂性的文本分析方法，发现复杂性较高的企业通过股息分配的金额较少，而更倾向于进行股票回购，这表明企业的分红结构发生了变化，而非总分红金额的减少。此外，研究发现，在治理结构较为完善的企业中（如董事会规模较大、独立性更强，以及机构持股比例较高的企业），企业复杂性与股息分配之间的负相关关系有所减弱。同时，复杂性较高的企业也不太可能长期保持稳定的股息发放水平。  \n\n**研究结果**  \n总体而言，研究结果表明企业复杂性是一个重要的企业特征，它影响着企业的分红结构及分红政策的灵活性，在对企业财务决策的实证分析中需要予以充分考虑。  \n\n**创新性/价值**  \n据作者所知，本研究首次全面探讨了基于信息披露的企业复杂性与企业分红政策决策之间的关系。通过分析内部和外部监督机制如何影响企业复杂性与分红政策之间的关系，本研究为治理结构和分红政策领域的学术研究做出了贡献。。",
+      "abstract": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
+      "summary_zh": "【金融经济学】。论文标题：When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis。摘要概述：该研究围绕「Construct (python library)、Computer science、Earnings」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析。",
       "topics": [
-        "Dividend policy",
-        "Dividend",
-        "Monetary economics",
-        "Business",
-        "Economics"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "Terör Yönetimi Teorisi Bağlamında Şok Reklamcılığı: Bir Nekromarketing Uygulaması Olan “Ölünce Beni Kim Yıkayacak ” Reklamının İncelenmesi",
-      "authors": [
-        "Aytaç Burak Dereli"
-      ],
-      "venue": "Kün Edebiyat ve Kültür Arastirmalari Dergisi",
-      "published_date": "2026-12-31",
-      "doi_url": "https://doi.org/10.54281/kundergisi.68",
-      "openalex_url": "https://openalex.org/W7117697049",
-      "cited_by_count": 1,
-      "abstract": "Tarihin her döneminde insanlık, varoluşsal bir durum olan ölüm düşüncesi ve ölüm sonrası \nyaşam gibi konularla ilişki içinde olmuştur. Varoluşsal düşüncelerin kültürel yapı ve toplum içindeki \nyansımaları, insanların dünya görüşlerini, yaşam biçimlerini ve tüketim davranışlarını önemli düzeyde \netkilemektedir. Sosyal psikoloji alanında ortaya atılan Terör Yönetimi Teorisi (TYT), insanların ölüm \nkorkusuyla baş edebilmek adına çeşitli kültürel mekanizmalara, sembollere ve değerlere sarıldığını \niddia etmektedir. Bu doğrultuda, reklam sektöründe hazırlanan şok reklamları, dikkat çekici ve sarsıcı \niçerikleri ile tüketici üzerinde olumlu ya da olumsuz düzeyde bir etki yaratmaktadır. Ölümün reklamda \nkullanımı ölüm uyarıcısı (death prime) kavramı ile izah edilirken bu uygulamalar ölüm pazarlaması \n(nekromarketing) kapsamında değerlendirilmektedir. Araştırma, TYT kapsamında şok reklam \nstratejisini ele alarak, 2024 yılında TRT Tabii dijital platformunda yayınlanmaya başlayan “Gassal” \ndizisinin tanıtımı için hazırlanan “Ölünce Beni Kim Yıkayacak?” açık hava reklamını Roland Barthes’ın \ngöstergebilimsel tekniği ile incelemektedir. Araştırmanın amacı, açık hava reklamının içerdiği sembolik \nmesajların bireylerde nasıl varoluşsal kaygıları tetiklediğini ve şok etkisi yaratarak dikkat çektiğini \nortaya koymaktır. Bulgular, ölüm korkusunu temel alan Solomon, Greenberg ve Pyszczynski’in \nyaklaşımıyla değerlendirilmiştir. Araştırmada reklamda kullanılan içeriklerin İslam kültüründeki gasil \nritüeline dair sembolik bir anlatım oluşturduğu ve reklamda yer alan ifadenin, bireylerin kişisel olarak \nölüm sonrası süreçlerle yüzleşmelerini ve bu sürecin bireysel sorumluluğunu sorgulamalarını sağlayan \nanlam katmanlarına sahip olduğu ortaya çıkmaktadır. İçeriğin, hedef kitlede kültürel ve dinî bilinçaltını \nharekete geçiren derin sembolik mesajlarla yüklü bir metin olduğunu söylemek mümkündür. Şok \nreklamcılığın temel ilkeleri olan norm ihlali, beklenmediklik ve etik sınırları zorlama süreçlerinin \nbaşarıyla uygulandığı ve açık ölüm pazarlaması niteliği taşıyan reklamın, bilinçaltında var olan ölüm \nkorkusunu ve varoluşsal kaygıyı harekete geçiren semboller ve metaforlar kullanarak, bireylerin \nkültürel değerlerine bağlanmalarını sağlayacak mesajlar içermesi içeriğin TYT doğrultusunda \ndeğerlendirilmesini anlamlı kılmaktadır. TYT’nin varsayımları düşünüldüğünde, ölümle ilgili \nsemboller bireylerde dünya görüşüne bağlılığı artırmakta ve sembolik ölümsüzlük arzusu \nyaratmaktadır.",
-      "summary_zh": "【金融经济学】在人类历史的各个时期，人们始终都在思考与死亡这一关乎生存的本质性问题以及死后世界相关的话题。这些关于存在的思考在文化结构和社会中的体现，对人们的世界观、生活方式和消费行为产生了深远影响。社会心理学领域提出的“恐怖管理理论”（Terror Management Theory, TYT）认为，人们为了应对对死亡的恐惧，会依赖各种文化机制、符号和价值观。基于这一理论，广告行业制作的“冲击广告”（shock ads）通过其引人注目且震撼的内容，对消费者产生正面或负面的影响。广告中运用死亡元素的现象可以用“死亡触发效应”（death prime）这一概念来解释，这类广告实践被归类为“死亡营销”（nekromarketing）。本研究通过分析2024年在TRT Tabii数字平台播出的电视剧《Gassal》的宣传广告“Ölünce Beni Kim Yıkayacak?”，运用罗兰·巴特（Roland Barthes）的符号学方法对其进行了探讨。研究的目的是揭示该户外广告所蕴含的象征性信息是如何引发人们的存在焦虑，并通过制造冲击效果来吸引注意力的。研究结果借鉴了所罗门（Solomon）、格林...。",
-      "topics": [
-        "Humanities",
-        "Political science",
-        "Philosophy",
-        "Context (archaeology)",
-        "Psychology"
-      ],
-      "source": "openalex"
-    },
-    {
-      "title": "A Conceptual Framework for Automating Reservoir Characterization Workflows Using NLP and Data Integration",
-      "authors": [
-        "Lymmy Ogbidi",
-        "Benneth Oteh"
-      ],
-      "venue": "Global Journal of Engineering and Technology Research",
-      "published_date": "2026-12-31",
-      "doi_url": "https://doi.org/10.65150/ep-gjetr/v1e4/2025-09",
-      "openalex_url": "https://openalex.org/W7123345231",
-      "cited_by_count": 0,
-      "abstract": "Reservoir characterization is a critical process in the energy industry, providing insights into subsurface properties essential for efficient exploration, production, and management. Traditional workflows are hindered by inefficiencies in handling diverse datasets, reliance on manual processes, and the challenges of integrating structured and unstructured information. This paper proposes a conceptual framework to automate reservoir characterization workflows by leveraging advanced technologies such as Natural Language Processing (NLP), data integration tools, and visualization systems. The framework encompasses four key components: data acquisition and preprocessing, text analysis through NLP models, a robust integration layer for harmonizing datasets, and intuitive visualization tools for enhanced decision-making. The framework aims to improve efficiency, accuracy, and collaboration in reservoir studies by automating and streamlining these processes. The paper also discusses the anticipated benefits, including faster decision-making and greater insight, alongside challenges such as computational demands, data quality issues, and the need for domain-specific model customization. Strategies to mitigate these challenges and recommendations for future research and practical implementation are proposed. This framework represents a transformative approach, offering a scalable solution to modernize reservoir characterization and drive innovation in the energy sector.",
-      "summary_zh": "【金融经济学】水库特征分析是能源行业中的关键环节，它能够提供关于地下特性的重要信息，这些信息对于高效勘探、生产和管理至关重要。传统的工作流程在处理多样化数据集时存在效率低下、依赖人工操作以及整合结构化与非结构化信息方面的困难。本文提出了一种概念性框架，旨在通过利用自然语言处理（NLP）、数据集成工具和可视化系统等先进技术来自动化水库特征分析的工作流程。该框架包括四个关键组成部分：数据采集与预处理、通过NLP模型进行文本分析、用于协调数据集的强大集成层，以及用于提升决策能力的直观可视化工具。该框架旨在通过自动化和简化这些流程来提高水库研究的效率、准确性和协作性。文章还讨论了预期的好处，如更快的决策速度和更深入的洞察力，同时也指出了面临的挑战，如计算需求、数据质量问题以及需要针对特定领域进行模型定制。本文提出了应对这些挑战的策略，并对未来的研究和实际应用提出了建议。这一框架代表了一种变革性的方法，为现代化水库特征分析提供了可扩展的解决方案，从而推动能源领域的创新。。研究方法：自然语言处理、文本分析。",
-      "topics": [
-        "Workflow",
+        "Construct (python library)",
         "Computer science",
-        "Visualization",
-        "Data science",
-        "Data integration"
+        "Earnings",
+        "Inference",
+        "Classifier (UML)"
       ],
-      "source": "openalex"
+      "source": "ssrn"
     },
     {
-      "title": "Overeducation and Earnings in Croatia: Evidence from PIAAC",
+      "title": "The Causal Impact of Generative AI Assistance on Application Materials and Screening Outcomes: A Randomized Controlled Field Evaluation",
       "authors": [
-        "Marija Bečić"
+        "Leon Howard"
       ],
-      "venue": "Drustvena istrazivanja",
-      "published_date": "2026-12-31",
-      "doi_url": "https://doi.org/10.5559/di.34.4.03",
-      "openalex_url": "https://openalex.org/W7131412617",
-      "cited_by_count": 1,
-      "abstract": "The aim of this paper is to identify the incidence of overeducation,\nits determinants, and its impact on workers' wages in\nCroatia. The analysis was conducted on a sample of respondents\nfrom Croatia using data from the 2022 and 2023 PIAAC\nsurvey. Overeducation was measured subjectively by comparing\nrespondents' level of formal education with the level of education\nthey themselves considered necessary for their work. A total of\n30.3% of respondents stated that their work did not fully utilise\ntheir educational qualifications. To analyse the determinants of\novereducation, the Heckman selection model was used to correct\nfor possible bias in the sample due to the inclusion of only\nemployed respondents. Area of education, experience, and business\nownership were found to be statistically significant determinants\nof overeducation. The impact of overeducation on wages\nwas assessed using a regression model, which found that overeducated\nemployees earn statistically significantly less than colleagues\nwith similar educational qualifications who perform jobs\ncorresponding to their level of education.",
-      "summary_zh": "【行为金融】本文旨在探讨克罗地亚过度教育现象的普遍程度、其形成原因及其对劳动者工资的影响。研究基于2022年和2023年国际学生评估项目（PIAAC）的调查数据，对克罗地亚的受访者样本进行了分析。过度教育的判断是通过将受访者的正规教育水平与其认为自己工作所需的教育水平进行比较来主观评估的。共有30.3%的受访者表示，他们的实际工作未能充分发挥其教育背景的优势。为分析过度教育的成因，研究采用了Heckman选择模型来校正样本中可能存在的偏差（该样本仅包含就业者）。研究发现，教育领域、工作经验以及企业所有权是导致过度教育的显著影响因素。通过回归模型分析过度教育对工资的影响后发现，受过过度教育的员工所获得的工资显著低于那些拥有相似教育背景、从事与其教育水平相匹配工作的同事。。研究方法：回归分析、调查数据。",
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.2139/ssrn.7749878",
+      "openalex_url": "https://openalex.org/W7243278050",
+      "cited_by_count": 0,
+      "abstract": "The rapid diffusion of generative artificial intelligence (GenAI) based on large language models (LLMs) has fundamentally transformed the creation of employment application documents. While job seekers widely adopt AI tools to craft resumes and cover letters, empirical evidence regarding the causal impact of AI augmentation on document quality, employer perception, and screening outcomes remains scarce. This paper presents a large-scale, pre-registered randomized controlled field evaluation examining the causal effects of GenAI assistance across 600 authentic, de-identified job application profiles spanning four diverse industries: Software Engineering, Financial Services, Healthcare Management, and Digital Marketing. Application profiles were randomly assigned to one of three experimental arms: (1) Control (human-authored baseline documents), (2) Treatment 1 (basic stylistic and grammatical AI polishing), and (3) Treatment 2 (deep contextual customization and job-description alignment via the Offerum AI engine). We evaluate outcomes using a dual-track assessment combining automated computational linguistics metrics with double-blind expert evaluations conducted by 50 professional recruiters. We report four primary findings. First, GenAI assistance causes substantial, statistically significant improvements in objective document quality: Treatment 2 increases the ratio of quantified achievement metrics by 112.1% (p &amp;lt; .001) and elevates active verb density from 8.4% to 16.8%. Second, double-blind recruiter evaluations indicate that tailored AI assistance increases perceived candidate competence by 27.7% and improves interview callback recommendations by 27.6% (p &amp;lt; .001) without diminishing perceived authenticity. Third, heterogeneity analyses demonstrate that GenAI acts as a potent equalizing force: non-native English speakers (ESL candidates) experience an 82% larger marginal gain from AI augmentation than native speakers, closing 78% of the baseline linguistic evaluation gap. Fourth, we identify a critical boundary condition: when inter-document semantic similarity exceeds a threshold of 0.82, recruiters impose a statistically significant \"homogenization penalty\" on perceived candidate uniqueness. We propose practical guidelines for responsible AI augmentation in career documentation and discuss labor market equity implications.",
+      "summary_zh": "【金融经济学】。论文标题：The Causal Impact of Generative AI Assistance on Application Materials and Screening Outcomes: A Randomized Controlled Field Evaluation。摘要概述：该研究围绕「Generative grammar、Computer science、Artificial intelligence」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：大语言模型、随机实验、实验方法。",
       "topics": [
-        "Earnings",
-        "Sample (material)",
-        "Economics",
-        "Demographic economics",
-        "Selection bias"
+        "Generative grammar",
+        "Computer science",
+        "Artificial intelligence",
+        "Competence (human resources)",
+        "Baseline (sea)"
       ],
-      "source": "openalex"
+      "source": "ssrn"
+    },
+    {
+      "title": "AI and the Employment Relationship of the Audio Operator in Broadcasting: The Impacts of Generative AI and the Configuration of Accumulation of Functions",
+      "authors": [
+        "Vivaldo Cardoso de Menezes Neto"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-29",
+      "doi_url": "https://doi.org/10.2139/ssrn.7829639",
+      "openalex_url": "https://openalex.org/W7254900652",
+      "cited_by_count": 0,
+      "abstract": "This study investigates the transformations in the routine of audio operators arising from the introduction of generative artificial intelligence tools in broadcasting stations. To understand this new reality, an analytical comparison is made between the provisions of Law No. 6,615/1978 and Decree No. 84,134/1979 and the operational practices of automated companies. The objective is to analyze whether the incorporation of these technologies leads to job function deviation or illegal accumulation, in addition to verifying the legal validity of hiring workers under the generic nomenclature of \"multimedia professional\". The research adopts the deductive method, with a qualitative approach supported by documentary, legislative, and jurisprudential analysis of the Labor Courts, from the perspective of the limits of the employer's managerial power, the Principle of the Primacy of Reality, and Article 9 of the CLT in the protection of the professional category's rights.",
+      "summary_zh": "【劳动经济学】。论文标题：AI and the Employment Relationship of the Audio Operator in Broadcasting: The Impacts of Generative AI and the Configuration of Accumulation of Functions。摘要概述：该研究围绕「Generative grammar、Perspective (graphical)、Operator (biology)」相关议题展开，属于劳动经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Generative grammar",
+        "Perspective (graphical)",
+        "Operator (biology)",
+        "Computer science",
+        "Artificial intelligence"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "An e/(e-1) Guarantee for Capped Base-Surge or Dual-Index Policies in Periodic-Review Dual-Sourcing",
+      "authors": [
+        "Ming Hu"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-27",
+      "doi_url": "https://doi.org/10.2139/ssrn.7871319",
+      "openalex_url": "https://openalex.org/W7254874469",
+      "cited_by_count": 0,
+      "abstract": "A firm orders from a regular supplier and an express supplier that delivers sooner at a premium. The firm minimizes the long-run average cost of holding inventory, backlogging demand, and expediting orders. A capped base-surge policy limits each regular order. A dual-index policy limits the total regular supply due after the express lead time. We show that the infimum cost over the two families is at most e/(e-1) ≈ 1.582 times the optimal cost over all nonanticipative policies. This guarantee holds for every pair of fixed lead times, all positive costs, and any nonnegative i.i.d. demand with finite positive mean. The capped base-surge family alone has a tight uniform factor of 2, and the dual-index family alone has no uniform performance guarantee. The proof bounds the cost of each family relative to that of an arbitrary policy. The bound for the dual-index family is stronger when express premiums account for a small share of the arbitrary policy's cost, and the bound for the capped base-surge family when this share is large. The distributions of demand over the two lead times provide bounds on the potential savings from a better policy and on the value of express access. We evaluate 139 numerical instances with known demand distributions: thirteen calibrated to the case of a U.S. manufacturer with a plant in China and a closer but costlier plant in Mexico, six from a published test bed, and 120 on a grid of costs, lead times, and demand patterns. Across these instances, the better of two heuristics based on demand quantiles, one from each family, costs at most 1.390 times the optimum. After a search for the best parameters within each family, the better policy found costs on average 0.56% and at most 3.88% more than a dynamic programming benchmark. In the calibrated instances, the dual-index policies from this search cost 0.2% to 7.2% less than their capped base-surge counterparts. \n&lt;div&gt;\n AI disclosure: The author used AI tools, including ChatGPT and Claude, to assist with derivations, numerical verification, the Lean formalization, and editing. The author takes sole responsibility for the paper's content.\n&lt;/div&gt;",
+      "summary_zh": "【金融经济学】。论文标题：An e/(e-1) Guarantee for Capped Base-Surge or Dual-Index Policies in Periodic-Review Dual-Sourcing。摘要概述：该研究围绕「Expediting、Infimum and supremum、Upper and lower bounds」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：模型校准。",
+      "topics": [
+        "Expediting",
+        "Infimum and supremum",
+        "Upper and lower bounds",
+        "Heuristics",
+        "Value (mathematics)"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series",
+      "authors": [
+        "Liyuan Cui",
+        "Guanhao Feng",
+        "Yuefeng Han",
+        "Jiayan Li"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-31",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.50979v1",
+      "cited_by_count": 0,
+      "abstract": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups. Global factors and microstructure noise can mask group-specific signals. We learn the groups by modeling lower-frequency asset characteristics as a group-structured tensor time series. Group principal component analysis (GPCA) pools intraday returns within groups to reduce idiosyncratic noise and recover weak group factors of heterogeneous strength. Under group separation and regularity conditions, GPCA with the estimated groups attains the convergence rates of the oracle that knows the groups. When the average group size grows faster than the idiosyncratic sparsity, grouping reduces the error bound for weak group factors relative to direct PCA, even when the true global component is removed for the latter. An extension, GPCA-TSR, relaxes loading orthogonality and allows the loadings to vary within groups. In the baseline simulations, GPCA approaches oracle accuracy and has lower covariance estimation errors than return-based benchmarks. For S\\&P~100 stocks over 2015--2024, GPCA-TSR delivers the lowest out-of-sample minimum-variance portfolio volatility at all nine gross-exposure bounds and the highest Sharpe ratio at six.",
+      "summary_zh": "【资产定价】。论文标题：High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series。摘要概述：该研究围绕「Economics、Finance」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：时间序列、数值模拟、主成分分析。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
     }
   ]
 }
