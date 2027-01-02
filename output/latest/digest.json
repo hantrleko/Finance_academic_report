@@ -1,266 +1,272 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "count": 12,
   "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
   "latest_updated": true,
-  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（5 篇）、风险管理与衍生品（2 篇）、资产定价（2 篇）。方法上以实验方法、神经网络为主。来源分布：SSRN（6 篇）、arXiv（3 篇）、Semantic Scholar（2 篇）。",
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（1 篇）、房地产金融（1 篇）。方法上以回归分析、调查数据为主。来源分布：OpenAlex（5 篇）、SSRN（3 篇）、arXiv（2 篇）。",
   "insights": {},
   "papers": [
     {
-      "title": "Necessary and Sufficient No-Arbitrage Conditions for the SSVI/S3 Volatility Curve",
+      "title": "Seasonal Water-Flow Risk and Business Sustainability in a Mini-Scale Hydropower Enterprise: Evidence from Central Java, Indonesia",
       "authors": [
-        "Timothy Klassen"
+        "Muji Setiyo",
+        "Wawan Sadtyo Nugroho",
+        "Yun Arifatul Fatimah",
+        "Bambang Purnomo",
+        "Rachmadian Wulandana"
       ],
-      "venue": "Wilmott",
-      "published_date": "2027-01-01",
-      "doi_url": "https://doi.org/10.54946/wilm.12297",
-      "openalex_url": "https://openalex.org/W2259942204",
-      "cited_by_count": 4,
-      "abstract": "The \"SSVI\" (aka \"S3\") implied volatility curve is the simplest three-parameter curve for describing the near at-the-money behavior of implied volatilities for a given term, while also behaving sensibly in the asymptotic call and put wings. We characterize the region of parameter space in which it is free of butterfly arbitrage. By combining dimensionless parameters in normalized strike space with a radial reparametrization of slope and curvature, a simple geometric picture emerges. For a given normalized volatility, the no-arbitrage conditions impose finite bounds on both slope and curvature. Although bounded, the admissible region is surprisingly large at realistic volatility levels. We also give a simple straight-line sufficient condition that, for all practical purposes, closely tracks the exact boundary.",
-      "summary_zh": "【货币政策与宏观经济】。论文标题：Necessary and Sufficient No-Arbitrage Conditions for the SSVI/S3 Volatility Curve。摘要概述：该研究围绕「Arbitrage、Volatility (finance)、Economics」相关议题展开，属于货币政策与宏观经济方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "venue": "Scientific Experiences in Business and Entrepreneurship",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.68252/sebe.21",
+      "openalex_url": "https://openalex.org/W7223682559",
+      "cited_by_count": 1,
+      "abstract": "Fixed-tariff power purchase agreements (PPAs) give small-scale mini-hydropower plant (MHP) entrepreneurs in Indonesia price certainty, but not certainty over the volume of electricity they can sell. This study assesses the production and revenue vulnerability of an MHP enterprise to streamflow variability through a case study of the Pageruyung-1 MHP (2 MW, run-of-river) in Kendal Regency, Central Java. Recorded daily discharge for May 2023–August 2026 was used to estimate power output, simulate energy and the effective capacity factor (CF), and construct a monthly indicative revenue index; debt service capacity was analysed as a scenario. The lowest monthly mean discharge (431 L/s, October 2023) was only about one-third of the design discharge (1,311 L/s). Simulated annual CF ranged from 43% (May–December 2023) to 88% (2025), while monthly CF fell to as low as 33% in the dry season, below the 60% regulatory benchmark. In 2024, the revenue index of the lowest month was only 44% of that of the highest month (a 56% decline), with a coefficient of variation of 32%, compared with 18% in the wetter year of 2025. Under a level repayment scenario sized at an annual debt service coverage ratio (DSCR) of 1.3, the monthly DSCR in 2024 fell below 1.0 for six consecutive months (minimum 0.58); a repayment schedule sculpted to the seasonal pattern reduced this to four months. These findings indicate that the production and revenue vulnerability of MHPs should be assessed on the basis of the monthly distribution rather than annual averages, as a foundation for liquidity and financing planning by small-scale renewable energy entrepreneurs.",
+      "summary_zh": "【风险管理与衍生品】。论文标题：Seasonal Water-Flow Risk and Business Sustainability in a Mini-Scale Hydropower Enterprise: Evidence from Central Java, Indonesia。摘要概述：该研究围绕「Revenue、Hydropower、Agricultural economics」相关议题展开，属于风险管理与衍生品方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
       "topics": [
-        "Arbitrage",
-        "Volatility (finance)",
-        "Economics",
-        "Financial economics",
-        "Monetary economics"
+        "Revenue",
+        "Hydropower",
+        "Agricultural economics",
+        "Market liquidity",
+        "Business"
       ],
       "source": "openalex"
     },
     {
-      "title": "How to cut a dendrogram: a GNN-based receipt",
+      "title": "Tourism, gentrification and loss of habitability in Teacapán and Chametla",
       "authors": [
-        "Salvatore Calderaro",
-        "Giosuè Lo Bosco",
-        "Salvatore Miccichè"
+        "Victor Manuel Martínez García",
+        "Yennifer Díaz Romero",
+        "Pedro Antonio Valdez Lizarraga",
+        "Karla Karina Romero Valdez",
+        "Rosa Edilma Garzón González"
+      ],
+      "venue": "SAP Southern Studies",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.62486/ss2027109",
+      "openalex_url": "https://openalex.org/W7225268505",
+      "cited_by_count": 0,
+      "abstract": "Tourism and real estate development are advancing on the coastal localities of southern Sinaloa, Mexico, yet the perceptions of their residents are rarely measured. Using the preliminary data cut from the pilot survey of project FZ-HAB-0021 on the Factoriza UAS platform, this study described the initial behaviour of a fifteen-item scale with three dimensions, Presence of tourism, Living conditions and Rootedness, in Teacapán (Escuinapa) and Chametla (El Rosario). With a cross-sectional design, 20 cases out of a target of 100 were analysed while data collection remained open. Descriptive statistics, Cronbach’s alpha, McDonald’s omega total, exploratory factor analysis and Spearman correlations between dimensions were estimated. Rootedness showed acceptable internal consistency (α = .763; ω = .786), whereas Presence of tourism (α = .355) and Living conditions (α = .277) did not behave as homogeneous scales. The factor analysis, with KMO = .325, suggested two factors: one of rootedness and a bipolar one that opposes the presence of real estate and commercial tourism to housing affordability and the sufficiency of services. Living conditions and Rootedness were positively associated (ρ = .631, 95% CI [.219, .852]). The findings do not yet provide structural validity evidence and point to revisions of the instrument.",
+      "summary_zh": "【房地产金融】。论文标题：Tourism, gentrification and loss of habitability in Teacapán and Chametla。摘要概述：该研究围绕「Habitability、Tourism、Gentrification」相关议题展开，属于房地产金融方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：横截面分析、调查数据。",
+      "topics": [
+        "Habitability",
+        "Tourism",
+        "Gentrification",
+        "Scale (ratio)",
+        "Real estate"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Countermeasure or Expropriation? The G7’s April-June 2024 Decision on Frozen Russian Sovereign Assets, the US Repo Act, and the International Law Threshold Between Temporary Seizure and Permanent Confiscation",
+      "authors": [
+        "Ehab Habila"
       ],
       "venue": "SSRN Electronic Journal",
       "published_date": "2026-12-30",
-      "doi_url": "https://doi.org/10.2139/ssrn.7228376",
-      "openalex_url": "https://openalex.org/W7172278632",
+      "doi_url": "https://doi.org/10.2139/ssrn.6887058",
+      "openalex_url": "https://openalex.org/W7171691827",
       "cited_by_count": 0,
-      "abstract": "The main aim of the present work is to use Graph Neural Networks (GNNs) methodologies as aguide for the identification of the clusters within a hierarchical tree or dendrogram obtained fromN timeseries in standard multivariate analysis.GNNs are a class of neural networks designed to operate on graph-structured data and can beused to learn node-specific embeddings starting from an initial distance measure used to constructa K-NN graph G, which serves as a structural prior. Such prior is constructed by aggregating theinformation about the first k neighbours of each node.Our idea is to consider such k-NN graph G and partition it in communities by using a certaincommunity detection algorithm. Our claim is that these communities drive the cluster structure inthe corresponding hierarchical tree. We will illustrate the eﬀectiveness of our claim by consideringtwo datasets: an empirical dataset of hundred financial times series and a surrogate dataset of 100timeseries with given correlation structure. We will also investigate what is the role of the timeseriesfiniteness in the detection of the dendrogram clusters.",
-      "summary_zh": "【风险管理与衍生品】。论文标题：How to cut a dendrogram: a GNN-based receipt。摘要概述：该研究围绕「Multivariate statistics、Dendrogram、Partition (number theory)」相关议题展开，属于风险管理与衍生品方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：神经网络。",
+      "abstract": "This article examines the legal distinction between lawful countermeasures and unlawful expropriation through the G7’s 2024 windfall-profit mechanism and the U.S. REPO Act concerning frozen Russian sovereign assets. It develops a three-part threshold for identifying when a temporary asset freeze acquires the legal character of permanent confiscation: (1) legislative intent to permanently reallocate assets, (2) substantial and irreversible redistribution of economic value, and (3) an acquisitive rather than compliance-inducing purpose. Applying this framework, the article argues that the G7 mechanism remains defensible, albeit on a narrow interpretation of reversibility, whereas the REPO Act constitutes confiscatory expropriation without a sufficiently established basis in positive international law. It concludes by highlighting the need for a multilateral legal framework capable of reconciling accountability, reparative justice, and the structural integrity of the international legal order.",
+      "summary_zh": "【金融经济学】。论文标题：Countermeasure or Expropriation? The G7’s April-June 2024 Decision on Frozen Russian Sovereign Assets, the US Repo Act, and the International Law Threshold Between Temporary Seizure and Permanent Confiscation。摘要概述：该研究围绕「Expropriation、Countermeasure、Confiscation」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
       "topics": [
-        "Multivariate statistics",
-        "Dendrogram",
-        "Partition (number theory)",
-        "Hierarchical clustering",
-        "Artificial neural network"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Resume Localization and Cross-border Job Search Success: Evidence from Multilingual Job Markets",
-      "authors": [
-        "Leon Howard"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-30",
-      "doi_url": "https://doi.org/10.2139/ssrn.7777739",
-      "openalex_url": "https://openalex.org/W7250724872",
-      "cited_by_count": 0,
-      "abstract": "Global talent mobility and remote cross-border hiring have expanded markedly, yet international applicants routinely expe rience severe credential discounting and low screening pass-through rates-a phenomenon frequently termed \"brain waste.\" While prior labor economics research attributes these disparities to foreign degree devaluation or employer taste-based dis crimination, little causal evidence isolates the role of resume localization frictions. This paper presents results from a pre-regis tered, cross-border matched-triplet resume audit experiment (N = 3,600 applications across 1,200 real job vacancies) spanning four distinct multilingual labor markets: Hong Kong, Germany, Canada, and Australia. Holding underlying human capital, university tier, and experience strictly constant, we orthogonally randomize each application across three localization tiers: (i) unlocalized international baseline; (ii) literal lexical machine translation; and (iii) full cultural and structural localization produced by a multilingual career engine supporting over 20 languages (Offerum, offerum.work). Econometric estimates reveal dramatic returns to deep localization. Across the pooled four-market sample, full localization elevates employer callback rates from 9.2% to 21.4% (+12.2 percentage points, p &amp;lt; 0.001). Notably, the localization multi plier is strongest in Hong Kong, where fully localized bilingual resumes achieve a 2.42x higher callback rate than unlocal ized baselines (24.8% vs. 10.2%, p &amp;lt; 0.001), with Traditional Chinese structural formatting emerging as the single strongest predictor of recruiter callbacks. Crucially, literal machine translation (Tier 2) performs poorly (+3.1 pp overall), failing to bridge institutional formatting norms such as the German Lebenslauf structure (-8.4 pp deficit relative to full localization). Mechanism decomposition indicates that cultural fluency signaling accounts for 56.4% of the localization premium, while multilingual Applicant Tracking System (ATS) keyword alignment explains 43.6%. These findings demonstrate that scalable multilingual localization tools materially reduce cross-border labor market frictions.",
-      "summary_zh": "【金融经济学】。论文标题：Resume Localization and Cross-border Job Search Success: Evidence from Multilingual Job Markets。摘要概述：该研究围绕「Callback、Credential、Earnings」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：实验方法。",
-      "topics": [
-        "Callback",
-        "Credential",
-        "Earnings",
-        "German",
-        "Foreign language"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
-      "authors": [
-        "Florian Bourgey",
-        "Stéphane Crépey",
-        "Dounia Essaket",
-        "Noufel Frikha",
-        "Gauthier Vermandel"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-31",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.51177v1",
-      "cited_by_count": 0,
-      "abstract": "What if carbon policy required, starting today, that the atmospheric carbon stock never increase? We study this mandate in a brown-green extension of the climate-economy model of Golosov et al. [\"Optimal taxes on fossil fuel in general equilibrium\", Econometrica, 2014]. There, the optimal carbon tax is obtained from first-order conditions, as the tax under which the market equilibrium replicates the planner's allocation. For the model with the mandate, we solve the planner's Bellman equation: under full capital depreciation and an elasticity of substitution between the two energy sources below one, we derive the stationary value function analytically. We define the tax as the gap between the marginal products of brown and final-good labor, divided by emissions per unit of brown labor, that is, the value of emitting one more unit at the planner's optimum, and show that, in the stationary regime, it equals the Golosov et al. tax under geometric carbon decay, evaluated at the constrained allocation and adjusted for a one-period delay in damages, plus a premium proportional to the mandate's multiplier. Below a threshold on the excess carbon stock, the stock constraint binds and emissions exactly offset natural carbon removal; at and above it, the premium vanishes.",
-      "summary_zh": "【绿色金融与可持续发展】。论文标题：Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model。摘要概述：该研究围绕「Economics、Finance」相关议题展开，属于绿色金融与可持续发展方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：均衡模型。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "Nature Protecting Benchmarks",
-      "authors": [
-        "Theodor F. Cojoianu",
-        "Andreas G. F. Hoepner",
-        "Fabiola I. Schneider",
-        "Gabija Zdanceviciute"
-      ],
-      "venue": "arXiv",
-      "published_date": "2026-12-31",
-      "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.51027v1",
-      "cited_by_count": 0,
-      "abstract": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature.",
-      "summary_zh": "【金融经济学】。论文标题：Nature Protecting Benchmarks。摘要概述：该研究围绕「Economics、Finance」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
-      "topics": [
-        "Economics",
-        "Finance"
-      ],
-      "source": "arxiv"
-    },
-    {
-      "title": "The effect of AI investment announcements on adopting companies abnormal returns: A critical analysis of the UK market",
-      "authors": [
-        "Zeynep O. Kurter",
-        "B. Bhatti"
-      ],
-      "venue": "The North American journal of economics and finance",
-      "published_date": "2027-01-01",
-      "doi_url": "https://doi.org/10.1016/j.najef.2026.102744",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:282815050",
-      "cited_by_count": 1,
-      "abstract": "While artificial intelligence (AI) has become increasingly prevalent, empirical evidence on its impact on firm value is limited. This inaugural UK market study uses event study methodology to assess stock market reactions to AI investment announcements by FTSE 100 companies from 2019-2023. Analysing 138 announcements from 53 companies, the research reveals that AI investments have a marginally positive, but statistically insignificant impact of 0.114% on the announcement day, affirmed by both parametric and non-parametric tests. Further subsample analysis shows that high credit rating firms and early adopters experience significantly negative impacts on firm value, indicating investor risk-aversion and tentative evidence of a second-mover advantage. Cross-sectional analysis demonstrates that industry and the type of AI investment critically influence returns, and confirms the size effect with larger firms experiencing more negative returns than smaller ones. Earnings before interest, taxes and amortization (EBITDA) margins and cyber risk ratings, however, do not significantly impact returns. This study advances AI literature by examining market dynamics associated with AI investments, providing a foundation for future research, and providing practical insights for investors and corporate managers aiming to maximize risk-adjusted returns and firm value.",
-      "summary_zh": "【资产定价】。论文标题：The effect of AI investment announcements on adopting companies abnormal returns: A critical analysis of the UK market。摘要概述：该研究围绕「Business、Computer Science、Economics」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：事件研究、横截面分析。",
-      "topics": [
+        "Expropriation",
+        "Countermeasure",
+        "Confiscation",
         "Business",
-        "Computer Science",
-        "Economics"
+        "Sovereignty"
       ],
-      "source": "semantic_scholar"
+      "source": "ssrn"
     },
     {
-      "title": "Climate Policy Uncertainty and Cross-Industry Volatility Spillovers in China: Time–Frequency Evidence from High-Carbon Industries and the Environmental Protection Industry",
+      "title": "Beyond Accuracy: Separating Reasoning Competence from Default Reasoning Behavior in Large Language Models — A Controlled Causal-Reasoning Study in Newtonian Physics, with a Cross-Domain Probe in Deterministic Mathematics",
       "authors": [
-        "Wei Xu",
-        "Chen-Yang Liu",
-        "Feng Wang"
-      ],
-      "venue": "International Review of Economics & Finance",
-      "published_date": "2027-01-01",
-      "doi_url": "https://doi.org/10.1016/j.iref.2026.106188",
-      "openalex_url": "https://api.semanticscholar.org/CorpusID:298167959",
-      "cited_by_count": 0,
-      "abstract": "This paper uses daily Chinese data from 2010 to 2023 to examine the time-frequency relationship between China’s climate policy uncertainty (CCPU) and volatility spillovers between high-carbon industries (HCI) and the environmental protection industry (EPI). The main findings are as follows. (i) HCI and EPI exhibit strong and persistent interconnectedness, with the long-horizon (>22 trading days) component accounting for the largest share. At full frequency, basic chemicals is the largest net transmitter and coal the largest net receiver, although these roles shift to petroleum and petrochemicals and EPI, respectively, in some alternative specifications. Across policy-period networks, EPI generally acts as a net receiver and does not emerge as a central node, while its long-term linkages with HCI strengthen during the “dual carbon” period. Under high-volatility stress, however, EPI becomes a net transmitter. (ii) The CCPU-spillover relationship is horizon-, period-, and direction-dependent. Short-term coherence is frequent but phase-unstable, whereas medium- and long-horizon coherence is more period- and direction-dependent. (iii) Lagged CCPU contains incremental predictive information for spillover dynamics, with the CCPU → spillover direction significant in a larger share of rolling windows than the reverse direction, especially for total volatility spillovers and EPI → HCI spillovers. Overall, the findings highlight the importance of spillover direction, frequency horizon, and industry position when assessing the financial implications of climate policy uncertainty.",
-      "summary_zh": "【风险管理与衍生品】。论文标题：Climate Policy Uncertainty and Cross-Industry Volatility Spillovers in China: Time–Frequency Evidence from High-Carbon Industries and the Environmental Protection Industry。摘要概述：该研究围绕「Environmental Science、Economics、Political Science」相关议题展开，属于风险管理与衍生品方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
-      "topics": [
-        "Environmental Science",
-        "Economics",
-        "Political Science"
-      ],
-      "source": "semantic_scholar"
-    },
-    {
-      "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
-      "authors": [
-        "Eghbal Rahimikia",
-        "Kai Zhang",
-        "Ser‐Huang Poon"
+        "Cheng Zuo"
       ],
       "venue": "SSRN Electronic Journal",
       "published_date": "2026-12-30",
-      "doi_url": "https://doi.org/10.2139/ssrn.7825304",
-      "openalex_url": "https://openalex.org/W7254799682",
+      "doi_url": "https://doi.org/10.2139/ssrn.7291619",
+      "openalex_url": "https://openalex.org/W7203540014",
       "cited_by_count": 0,
-      "abstract": "We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that uses generative language models to construct labelled financial text across six classification tasks. Despite differences in sentence-level classification accuracy, our sentiment classifier and the human-supervised benchmark produce highly correlated measures of executive tone across 27,295 earnings calls and yield similar positive coefficients in separate regressions of three-day abnormal returns. On human-labelled synthetic text, our classifiers outperform the available benchmarks for forward-looking statements and four-category ESG classification. Our findings suggest that synthetic supervision offers a practical approach to constructing reproducible measures from financial text through deterministic inference and highlight the importance of validating these measures in their intended empirical applications.",
-      "summary_zh": "【金融经济学】。论文标题：When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis。摘要概述：该研究围绕「Construct (python library)、Computer science、Earnings」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析。",
+      "abstract": "How should an evaluation distinguish a model that can solve a causal problem from one that routinely expresses the relevant causal structure without being asked to? We use the Newton&amp;apos;s Laws Triplet Benchmark (NLTB) to evaluate GPT-4o, Claude Opus 4.8, and DeepSeek-v4-pro on accuracy together with a five-dimensional annotation of observable reasoning behavior (object and causal-variable identification, causal-direction articulation, variable parsimony, causal-chain narration), treated as behavioral indicators rather than direct evidence of an internal causal model. All three models are highly accurate, with little accuracy degradation under surface-isomorphic reformulation where tested, yet dissociate from two default behaviors. First, all three frequently re-derive a circuit time constant that is already given or irrelevant; removing a causal-statement step leaves this unchanged, while an explicit parsimony instruction reduces it in two models but not GPT-4o. Second, with the causal-statement step removed, all three still apply the correct governing law, while explicit verbalization of causal direction falls to 55%/40%/35% for Claude/GPT-4o/DeepSeek in the paired Tier-4 analysis. Demand controls recover both behaviors, separating elicitable competence from spontaneous behavior — evidence that accuracy and reasoning behavior are separable measurement targets, not that an internal causal model is established or refuted. A small exploratory mathematics extension shows a similar pattern (not used to support the main claims). Three benchmark-generator defects found during analysis show that ground truth must be validated before attributing model failures to reasoning. The study contributes a controlled evaluation framework and evidence that reasoning competence, expression, and prompt demand are distinct measurement targets.",
+      "summary_zh": "【金融经济学】。论文标题：Beyond Accuracy: Separating Reasoning Competence from Default Reasoning Behavior in Large Language Models — A Controlled Causal-Reasoning Study in Newtonian Physics, with a Cross-Domain Probe in Deterministic Mathematics。摘要概述：该研究围绕「Causal reasoning、Visual reasoning、Causal model」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
       "topics": [
-        "Construct (python library)",
-        "Computer science",
-        "Earnings",
-        "Inference",
-        "Classifier (UML)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "The Causal Impact of Generative AI Assistance on Application Materials and Screening Outcomes: A Randomized Controlled Field Evaluation",
-      "authors": [
-        "Leon Howard"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.2139/ssrn.7749878",
-      "openalex_url": "https://openalex.org/W7243278050",
-      "cited_by_count": 0,
-      "abstract": "The rapid diffusion of generative artificial intelligence (GenAI) based on large language models (LLMs) has fundamentally transformed the creation of employment application documents. While job seekers widely adopt AI tools to craft resumes and cover letters, empirical evidence regarding the causal impact of AI augmentation on document quality, employer perception, and screening outcomes remains scarce. This paper presents a large-scale, pre-registered randomized controlled field evaluation examining the causal effects of GenAI assistance across 600 authentic, de-identified job application profiles spanning four diverse industries: Software Engineering, Financial Services, Healthcare Management, and Digital Marketing. Application profiles were randomly assigned to one of three experimental arms: (1) Control (human-authored baseline documents), (2) Treatment 1 (basic stylistic and grammatical AI polishing), and (3) Treatment 2 (deep contextual customization and job-description alignment via the Offerum AI engine). We evaluate outcomes using a dual-track assessment combining automated computational linguistics metrics with double-blind expert evaluations conducted by 50 professional recruiters. We report four primary findings. First, GenAI assistance causes substantial, statistically significant improvements in objective document quality: Treatment 2 increases the ratio of quantified achievement metrics by 112.1% (p &amp;lt; .001) and elevates active verb density from 8.4% to 16.8%. Second, double-blind recruiter evaluations indicate that tailored AI assistance increases perceived candidate competence by 27.7% and improves interview callback recommendations by 27.6% (p &amp;lt; .001) without diminishing perceived authenticity. Third, heterogeneity analyses demonstrate that GenAI acts as a potent equalizing force: non-native English speakers (ESL candidates) experience an 82% larger marginal gain from AI augmentation than native speakers, closing 78% of the baseline linguistic evaluation gap. Fourth, we identify a critical boundary condition: when inter-document semantic similarity exceeds a threshold of 0.82, recruiters impose a statistically significant \"homogenization penalty\" on perceived candidate uniqueness. We propose practical guidelines for responsible AI augmentation in career documentation and discuss labor market equity implications.",
-      "summary_zh": "【金融经济学】。论文标题：The Causal Impact of Generative AI Assistance on Application Materials and Screening Outcomes: A Randomized Controlled Field Evaluation。摘要概述：该研究围绕「Generative grammar、Computer science、Artificial intelligence」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：大语言模型、随机实验、实验方法。",
-      "topics": [
-        "Generative grammar",
-        "Computer science",
-        "Artificial intelligence",
-        "Competence (human resources)",
-        "Baseline (sea)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "AI and the Employment Relationship of the Audio Operator in Broadcasting: The Impacts of Generative AI and the Configuration of Accumulation of Functions",
-      "authors": [
-        "Vivaldo Cardoso de Menezes Neto"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-29",
-      "doi_url": "https://doi.org/10.2139/ssrn.7829639",
-      "openalex_url": "https://openalex.org/W7254900652",
-      "cited_by_count": 0,
-      "abstract": "This study investigates the transformations in the routine of audio operators arising from the introduction of generative artificial intelligence tools in broadcasting stations. To understand this new reality, an analytical comparison is made between the provisions of Law No. 6,615/1978 and Decree No. 84,134/1979 and the operational practices of automated companies. The objective is to analyze whether the incorporation of these technologies leads to job function deviation or illegal accumulation, in addition to verifying the legal validity of hiring workers under the generic nomenclature of \"multimedia professional\". The research adopts the deductive method, with a qualitative approach supported by documentary, legislative, and jurisprudential analysis of the Labor Courts, from the perspective of the limits of the employer's managerial power, the Principle of the Primacy of Reality, and Article 9 of the CLT in the protection of the professional category's rights.",
-      "summary_zh": "【劳动经济学】。论文标题：AI and the Employment Relationship of the Audio Operator in Broadcasting: The Impacts of Generative AI and the Configuration of Accumulation of Functions。摘要概述：该研究围绕「Generative grammar、Perspective (graphical)、Operator (biology)」相关议题展开，属于劳动经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
-      "topics": [
-        "Generative grammar",
-        "Perspective (graphical)",
-        "Operator (biology)",
-        "Computer science",
+        "Causal reasoning",
+        "Visual reasoning",
+        "Causal model",
+        "Deductive reasoning",
         "Artificial intelligence"
       ],
       "source": "ssrn"
     },
     {
-      "title": "An e/(e-1) Guarantee for Capped Base-Surge or Dual-Index Policies in Periodic-Review Dual-Sourcing",
+      "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
       "authors": [
-        "Ming Hu"
-      ],
-      "venue": "SSRN Electronic Journal",
-      "published_date": "2026-12-27",
-      "doi_url": "https://doi.org/10.2139/ssrn.7871319",
-      "openalex_url": "https://openalex.org/W7254874469",
-      "cited_by_count": 0,
-      "abstract": "A firm orders from a regular supplier and an express supplier that delivers sooner at a premium. The firm minimizes the long-run average cost of holding inventory, backlogging demand, and expediting orders. A capped base-surge policy limits each regular order. A dual-index policy limits the total regular supply due after the express lead time. We show that the infimum cost over the two families is at most e/(e-1) ≈ 1.582 times the optimal cost over all nonanticipative policies. This guarantee holds for every pair of fixed lead times, all positive costs, and any nonnegative i.i.d. demand with finite positive mean. The capped base-surge family alone has a tight uniform factor of 2, and the dual-index family alone has no uniform performance guarantee. The proof bounds the cost of each family relative to that of an arbitrary policy. The bound for the dual-index family is stronger when express premiums account for a small share of the arbitrary policy's cost, and the bound for the capped base-surge family when this share is large. The distributions of demand over the two lead times provide bounds on the potential savings from a better policy and on the value of express access. We evaluate 139 numerical instances with known demand distributions: thirteen calibrated to the case of a U.S. manufacturer with a plant in China and a closer but costlier plant in Mexico, six from a published test bed, and 120 on a grid of costs, lead times, and demand patterns. Across these instances, the better of two heuristics based on demand quantiles, one from each family, costs at most 1.390 times the optimum. After a search for the best parameters within each family, the better policy found costs on average 0.56% and at most 3.88% more than a dynamic programming benchmark. In the calibrated instances, the dual-index policies from this search cost 0.2% to 7.2% less than their capped base-surge counterparts. \n&lt;div&gt;\n AI disclosure: The author used AI tools, including ChatGPT and Claude, to assist with derivations, numerical verification, the Lean formalization, and editing. The author takes sole responsibility for the paper's content.\n&lt;/div&gt;",
-      "summary_zh": "【金融经济学】。论文标题：An e/(e-1) Guarantee for Capped Base-Surge or Dual-Index Policies in Periodic-Review Dual-Sourcing。摘要概述：该研究围绕「Expediting、Infimum and supremum、Upper and lower bounds」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：模型校准。",
-      "topics": [
-        "Expediting",
-        "Infimum and supremum",
-        "Upper and lower bounds",
-        "Heuristics",
-        "Value (mathematics)"
-      ],
-      "source": "ssrn"
-    },
-    {
-      "title": "High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series",
-      "authors": [
-        "Liyuan Cui",
-        "Guanhao Feng",
-        "Yuefeng Han",
-        "Jiayan Li"
+        "Domenico Giannone",
+        "Michele Lenza",
+        "Giorgio E. Primiceri"
       ],
       "venue": "arXiv",
       "published_date": "2026-12-31",
       "doi_url": "",
-      "openalex_url": "http://arxiv.org/abs/2612.50979v1",
+      "openalex_url": "http://arxiv.org/abs/2612.50964v1",
       "cited_by_count": 0,
-      "abstract": "We develop a high-dimensional integrated covariance estimator for noisy, asynchronously observed high-frequency asset returns with weak factors and unknown asset groups. Global factors and microstructure noise can mask group-specific signals. We learn the groups by modeling lower-frequency asset characteristics as a group-structured tensor time series. Group principal component analysis (GPCA) pools intraday returns within groups to reduce idiosyncratic noise and recover weak group factors of heterogeneous strength. Under group separation and regularity conditions, GPCA with the estimated groups attains the convergence rates of the oracle that knows the groups. When the average group size grows faster than the idiosyncratic sparsity, grouping reduces the error bound for weak group factors relative to direct PCA, even when the true global component is removed for the latter. An extension, GPCA-TSR, relaxes loading orthogonality and allows the loadings to vary within groups. In the baseline simulations, GPCA approaches oracle accuracy and has lower covariance estimation errors than return-based benchmarks. For S\\&P~100 stocks over 2015--2024, GPCA-TSR delivers the lowest out-of-sample minimum-variance portfolio volatility at all nine gross-exposure bounds and the highest Sharpe ratio at six.",
-      "summary_zh": "【资产定价】。论文标题：High-Frequency Integrated Covariance Estimation with Weak Factors and Characteristics Tensor Time Series。摘要概述：该研究围绕「Economics、Finance」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：时间序列、数值模拟、主成分分析。",
+      "abstract": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
+      "summary_zh": "📌 研究问题：本文旨在解决使用外部工具变量识别结构冲击时，动态效应推断面临的弱识别问题。\n\n🔬 研究方法：本文提出了一种贝叶斯方法，通过构建不依赖工具变量强度的先验分布，并在局部投影和结构向量自回归模型中进行了实现。\n\n📊 核心发现：该方法能够使后验不确定性正确反映弱识别情况。\n\n💡 应用价值：这为宏观经济学中常见的弱工具变量问题提供了一种有效的解决方案，有助于更准确地分析动态因果关系。",
       "topics": [
         "Economics",
         "Finance"
       ],
       "source": "arxiv"
+    },
+    {
+      "title": "A Model of Research Competition and AI",
+      "authors": [
+        "Jingmin Huang",
+        "Chengqing Li",
+        "Jidong Zhou"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-31",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.50900v1",
+      "cited_by_count": 0,
+      "abstract": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas. We develop a model of research competition where researchers differ in their idea and execution abilities and compete for scientific recognition by choosing portfolios of routine and innovative projects. AI expands research output, but the resulting fiercer competition distorts project choices. As AI advances, it may initially stimulate innovative research but eventually tends to discourage it. AI weakly reduces each researcher's share of innovative projects, yet the aggregate innovative share can rise if AI disproportionately expands the output of more innovation-oriented researchers. Intensified competition can leave researchers worse off despite their productivity gains, with those of intermediate idea ability being particularly vulnerable. We further show that AI and a quota policy that limits individual research output tend to be complements in promoting innovation. Our framework applies to other settings, such as competition in content creation.",
+      "summary_zh": "📌 研究问题：AI如何影响研究竞争、项目选择以及研究人员的福利？\n\n🔬 研究方法：构建了一个研究竞争模型，考察研究人员在执行成本降低的情况下如何选择常规与创新项目组合。\n\n📊 核心发现：AI扩大了研究产出但加剧了竞争，扭曲了项目选择；随着AI进步，它最终倾向于抑制创新；AI与限制产出的配额政策在促进创新方面往往是互补的。\n\n💡 应用价值：该框架适用于内容创作等其他领域的竞争分析。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "SAFE: State-contingent surveillance of structural repricing and speculative bubbles in carbon markets",
+      "authors": [
+        "Zi-Hao Qiu",
+        "Si-Yu Chen",
+        "Hong-Bao Yu"
+      ],
+      "venue": "International Review of Economics & Finance",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.1016/j.iref.2026.106153",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298398196",
+      "cited_by_count": 0,
+      "abstract": "The financialization of emissions trading systems (ETSs) creates a surveillance challenge: explosive allowance prices may reflect policy-consistent repricing or destabilizing speculative excess. We introduce SAFE, a state-contingent early-warning framework that combines recursive BSADF dating, distributional regime classification, and systemic-tension gating. SAFE dates explosive regimes using the information available at each date, empirically classifies episodes into interpretable repricing and speculative-excess classes, and maps multi-horizon probability forecasts into supervisory attention rules. Using daily data for the EU ETS, the New Zealand ETS, and the Korean ETS (K-ETS) from 2014 to 2023, we show that SAFE delivers high continuation-regime discrimination and preserves economically meaningful warning power under a stringent first-onset target. Under identical rolling out-of-sample protocols, SAFE outperforms pure BSADF rules, lagged-BSADF logit, duration-hazard, GARCH-AR, macro-logit, and persistence benchmarks. A -index classification audits, administrative-boundary filters, feature-block ablations, mechanism-alignment tests, and non-nested regime checks support the economic interpretation of the class probabilities. Limited alert budgets and asymmetric-cost exercises show how calibrated probabilities translate into operational monitoring rules for carbon-market stability. The results establish SAFE as a leakage-aware empirical surveillance architecture that converts ambiguity within explosive price episodes into auditable regime probabilities and differentiated monitoring responses.",
+      "summary_zh": "【绿色金融与可持续发展】。论文标题：SAFE: State-contingent surveillance of structural repricing and speculative bubbles in carbon markets。摘要概述：该研究围绕「Environmental Science、Economics」相关议题展开，属于绿色金融与可持续发展方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：GARCH 波动率模型、模型校准。",
+      "topics": [
+        "Environmental Science",
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Interpretable feature selection for Bitcoin return forecasting",
+      "authors": [
+        "Huei-Wen Teng",
+        "Yen-Ting Chen",
+        "Yen-Chang Lee"
+      ],
+      "venue": "International Review of Economics & Finance",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.1016/j.iref.2026.106226",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298482955",
+      "cited_by_count": 0,
+      "abstract": "Bitcoin’s volatility and complex market drivers make return prediction a challenging task, even for advanced machine learning models such as XGBoost. While ensemble methods are often considered robust to irrelevant variables, this study demonstrates that feature selection remains essential for improving predictive performance and model interpretability. We apply a statistically grounded feature selection technique, powershap , to a dataset of 22 technical, macroeconomic, and market indicators spanning 2014–2023 (Verhaeghe et al. 2022). Using a rolling-window design across multiple forecast horizons, we show that powershap substantially reduces out-of-sample prediction errors for both Regression and XGBoost. The results further reveal that technical indicators and selected market-based variables are consistently identified as informative features, while macroeconomic variables contribute little to short-horizon Bitcoin return prediction. The resulting trading strategy achieves a maximum annualized Sharpe ratio of 1.501 at the 14-day rebalancing horizon, compared with 1.12 without feature selection. Overall, the results demonstrate that statistically grounded feature selection enhances both forecast reliability and economic performance in Bitcoin return prediction.",
+      "summary_zh": "【资产定价】。论文标题：Interpretable feature selection for Bitcoin return forecasting。摘要概述：该研究围绕「Computer Science、Economics、Business」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、机器学习、XGBoost。",
+      "topics": [
+        "Computer Science",
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "New Model for Analyzing Network Attacks to Protect Educational System Networks",
+      "authors": [
+        "Hayder Adnan Al Jasim",
+        "Karrar Falah Al-Tayyar"
+      ],
+      "venue": "Perfect: Journal of Smart Algorithms",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.62671/perfect.v4i1.335",
+      "openalex_url": "https://openalex.org/W7225575970",
+      "cited_by_count": 0,
+      "abstract": "Digital transformation has increased the dependence of educational institutions on reliable computer networks and secure information services. In Iraq, this development strengthens the need to protect institutional resources against malicious traffic while maintaining access for legitimate users. The problem addressed in this study is the accurate classification of normal network activity and multiple categories of cyberattacks. An intrusion detection framework based on extreme gradient boosting is proposed to analyze network flows through supervised machine learning. The framework incorporates data cleaning, missing-value treatment, label encoding, feature normalization, feature engineering, model training, and performance evaluation. Experiments use the intrusion detection benchmark released by the Canadian Institute for Cybersecurity in 2017, with eighty percent of the working data allocated to training and twenty percent to testing. The reported results show an accuracy of 98.70%, precision of 98.41%, recall of 99.11%, and a harmonic mean of precision and recall of 98.76%. These findings indicate promising classification performance and a useful balance between identifying attacks and maintaining prediction precision within the evaluated data. The results support further investigation of boosted decision trees for educational network protection. However, aggregate performance does not establish detection quality for every attack category or effectiveness in a live institutional environment. Further work should document class-level performance, clarify experimental settings, and evaluate representative educational network traffic before operational deployment.",
+      "summary_zh": "【金融经济学】。论文标题：New Model for Analyzing Network Attacks to Protect Educational System Networks。摘要概述：该研究围绕「Computer science、Intrusion detection system、Boosting (machine learning)」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：机器学习、梯度提升、实验方法。",
+      "topics": [
+        "Computer science",
+        "Intrusion detection system",
+        "Boosting (machine learning)",
+        "Precision and recall",
+        "Data mining"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Smart Sequencing of Social Media Microlearning for Higher Education: A Transparent Constraint-Based Algorithm",
+      "authors": [
+        "Serap Uğur"
+      ],
+      "venue": "Perfect: Journal of Smart Algorithms",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.62671/perfect.v4i1.339",
+      "openalex_url": "https://openalex.org/W7225581357",
+      "cited_by_count": 0,
+      "abstract": "Social media can extend learning beyond formal higher education settings, but platform-generated content order does not necessarily create a coherent pathway. This limitation is particularly important for social media learning based on brief microlearning objects. This study developed and computationally evaluated a transparent algorithm for content sequencing without using learner profiles, behavioral records, or institutional data. A controlled benchmark of 24 researcher-constructed objects on misinformation and digital verification was organized across seven themes and 42 prerequisite relations. The proposed algorithm restricted eligibility according to prerequisite satisfaction and cognitive stage, then selected among eligible objects using semantic continuity, difficulty smoothness, thematic coverage, and pedagogical content-type diversity. Its output was compared with random, prerequisite-only, semantic-only, and cognitive-only sequencing through six structural metrics, 1,771 weight configurations, and component-ablation tests. The proposed method produced no prerequisite violations, cognitive regressions, or large upward difficulty jumps. Prerequisite-only sequencing eliminated prerequisite violations but yielded a mean cognitive regression rate of .187, while semantic-only sequencing achieved the highest textual continuity but violated 57.1% of prerequisite relations. Rank correlations with the default sequence ranged from .976 to 1.000, and 537 weight configurations reproduced it exactly. The algorithm transparently balanced structural constraints and preference criteria within the benchmark. The findings verify its specified decision rules but do not establish improved human learning.",
+      "summary_zh": "【金融经济学】。论文标题：Smart Sequencing of Social Media Microlearning for Higher Education: A Transparent Constraint-Based Algorithm。摘要概述：该研究围绕「Computer science、Social media、Cognition」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析。",
+      "topics": [
+        "Computer science",
+        "Social media",
+        "Cognition",
+        "Cognitive load",
+        "Algorithm"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Analysis of Elementary School Students' Reading Ability Using K-Means and Decision Tree Algorithms",
+      "authors": [
+        "Novhirtamely Kahar",
+        "Sukma Puspitorini",
+        "Irma Suana",
+        "Fery Purnama",
+        "Lailyn Puad"
+      ],
+      "venue": "International Journal of Engineering, Science and Information Technology",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.52088/ijesty.v7i1.1978",
+      "openalex_url": "https://openalex.org/W7254167690",
+      "cited_by_count": 0,
+      "abstract": "Reading ability is a fundamental skill for elementary school students because it supports their understanding of learning materials. However, differences in reading performance are not always identified objectively through manual assessment. This study analyses students' reading abilities using K-Means clustering and Decision Tree classification based on reading speed and comprehension. The dataset comprised 100 elementary school students. Data processing was conducted using RapidMiner, while Python was used to develop the assessment system. K-Means grouped students into three categories: low, medium, and high reading ability. These cluster assignments were then used as class labels to train an interpretable Decision Tree model. The results identified 33 students in the low category, 30 in the medium category, and 37 in the high category. The manuscript reports a Silhouette Score of 0.4815, indicating some separation among the clusters; this value should be retained only if supported by a documented calculation procedure and software output. A comparison with parent questionnaire assessments, involving 47 respondents, yielded 39 matching records, corresponding to 82.98% agreement. This percentage represents agreement with parent assessments, not the predictive accuracy of the classification model. The proposed approach provides an exploratory, data-based description of reading ability patterns in the observed sample and may support structured identification of students' reading needs. However, the findings are limited by the sample size and the comparison criterion. Future research should involve larger samples, independent reading assessments, and transparent validation procedures to evaluate the reliability, generalizability, and usefulness of the proposed approach in educational settings",
+      "summary_zh": "📌 研究问题：如何客观识别小学生阅读能力的差异，以解决人工评估的主观性问题？\n\n🔬 研究方法：基于100名小学生的阅读速度和理解力数据，采用K-Means聚类算法将学生分为低、中、高三个能力组，并利用这些分组作为标签训练决策树分类模型。\n\n📊 核心发现：结果显示33名学生处于低能力组，30名为中等，37名为高等，轮廓系数为0.4815；与家长问卷评估相比，匹配率达到82.98%。\n\n💡 应用价值：该方法为观察样本中的阅读能力模式提供了探索性的数据描述，有助于结构化识别学生的阅读需求",
+      "topics": [
+        "Reading (process)",
+        "Computer science",
+        "Decision tree",
+        "Cluster analysis",
+        "Artificial intelligence"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Digital Divide in AI-Augmented Job Search: Differential Effects of AI Career Tools Across Demographic Groups",
+      "authors": [
+        "Leon Howard"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.7788078",
+      "openalex_url": "https://openalex.org/W7252557736",
+      "cited_by_count": 0,
+      "abstract": "Proponents of generative artificial intelligence (AI) frequently frame AI career tools-such as automated resume builders, Ap plicant Tracking System (ATS) optimizers, and mock interview coaches-as labor market \"equalizers\" that democratize access to elite job search polish. Yet sociological theories of digital inequality warn that technological innovations often generate a \"Matthew Effect,\" disproportionately rewarding socioeconomically advantaged users possessing superior digital literacy. This paper tests these competing hypotheses using a nationally representative U.S. survey (N = 1,200 active job seekers) combined with a nested randomized field experiment (n = 600). We examine whether educational attainment, age, digital literacy, and socioeconomic status (SES) moderate the labor market returns to AI-augmented job search. Moderated regression analyses reveal stark distributional heterogeneity. While average treatment effects are positive (+6.8 percentage points in employer callback rates, p &amp;lt; 0.001), returns are heavily skewed toward advantaged demographics. Job seekers holding graduate or bachelor's degrees capture large, statistically significant gains (² = +0.52, p &amp;lt; 0.001), driven by proficient prompt iteration and critical output verification. Conversely, older job seekers (aged 50+) with low baseline digital literacy experience negative net returns (² =-0.18, p = 0.024) when using standard unguided AI tools, suffering from unedited AI hallucinations, generic boilerplate formatting, and cognitive interface overload. Crucially, in a secondary accessibility sub-arm, deploying guided, low-barrier onboarding and multilingual UI architecture-modeled on Offerum (offerum.work)-reduces the low-literacy penalty by 72.2%, restoring positive callback gains (+4.1 pp). These findings underscore that without inten tional accessibility design, AI career tools risk amplifying rather than narrowing labor market inequality.",
+      "summary_zh": "【金融科技】。论文标题：Digital Divide in AI-Augmented Job Search: Differential Effects of AI Career Tools Across Demographic Groups。摘要概述：该研究围绕「Callback、Seekers、Digital divide」相关议题展开，属于金融科技方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、随机实验、实验方法、调查数据、田野实验。",
+      "topics": [
+        "Callback",
+        "Seekers",
+        "Digital divide",
+        "Digital literacy",
+        "Psychology"
+      ],
+      "source": "ssrn"
     }
   ]
 }

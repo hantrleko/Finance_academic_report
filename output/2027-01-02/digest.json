@@ -1,0 +1,272 @@
+{
+  "date": "2027-01-02",
+  "count": 12,
+  "source_used": "openalex(15)+ssrn(15)+arxiv(15)+semantic_scholar(15)+nber(5)",
+  "latest_updated": true,
+  "overview": "本期共收录 12 篇论文。研究方向主要集中在金融经济学（7 篇）、风险管理与衍生品（1 篇）、房地产金融（1 篇）。方法上以回归分析、调查数据为主。来源分布：OpenAlex（5 篇）、SSRN（3 篇）、arXiv（2 篇）。",
+  "insights": {},
+  "papers": [
+    {
+      "title": "Seasonal Water-Flow Risk and Business Sustainability in a Mini-Scale Hydropower Enterprise: Evidence from Central Java, Indonesia",
+      "authors": [
+        "Muji Setiyo",
+        "Wawan Sadtyo Nugroho",
+        "Yun Arifatul Fatimah",
+        "Bambang Purnomo",
+        "Rachmadian Wulandana"
+      ],
+      "venue": "Scientific Experiences in Business and Entrepreneurship",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.68252/sebe.21",
+      "openalex_url": "https://openalex.org/W7223682559",
+      "cited_by_count": 1,
+      "abstract": "Fixed-tariff power purchase agreements (PPAs) give small-scale mini-hydropower plant (MHP) entrepreneurs in Indonesia price certainty, but not certainty over the volume of electricity they can sell. This study assesses the production and revenue vulnerability of an MHP enterprise to streamflow variability through a case study of the Pageruyung-1 MHP (2 MW, run-of-river) in Kendal Regency, Central Java. Recorded daily discharge for May 2023–August 2026 was used to estimate power output, simulate energy and the effective capacity factor (CF), and construct a monthly indicative revenue index; debt service capacity was analysed as a scenario. The lowest monthly mean discharge (431 L/s, October 2023) was only about one-third of the design discharge (1,311 L/s). Simulated annual CF ranged from 43% (May–December 2023) to 88% (2025), while monthly CF fell to as low as 33% in the dry season, below the 60% regulatory benchmark. In 2024, the revenue index of the lowest month was only 44% of that of the highest month (a 56% decline), with a coefficient of variation of 32%, compared with 18% in the wetter year of 2025. Under a level repayment scenario sized at an annual debt service coverage ratio (DSCR) of 1.3, the monthly DSCR in 2024 fell below 1.0 for six consecutive months (minimum 0.58); a repayment schedule sculpted to the seasonal pattern reduced this to four months. These findings indicate that the production and revenue vulnerability of MHPs should be assessed on the basis of the monthly distribution rather than annual averages, as a foundation for liquidity and financing planning by small-scale renewable energy entrepreneurs.",
+      "summary_zh": "【风险管理与衍生品】。论文标题：Seasonal Water-Flow Risk and Business Sustainability in a Mini-Scale Hydropower Enterprise: Evidence from Central Java, Indonesia。摘要概述：该研究围绕「Revenue、Hydropower、Agricultural economics」相关议题展开，属于风险管理与衍生品方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Revenue",
+        "Hydropower",
+        "Agricultural economics",
+        "Market liquidity",
+        "Business"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Tourism, gentrification and loss of habitability in Teacapán and Chametla",
+      "authors": [
+        "Victor Manuel Martínez García",
+        "Yennifer Díaz Romero",
+        "Pedro Antonio Valdez Lizarraga",
+        "Karla Karina Romero Valdez",
+        "Rosa Edilma Garzón González"
+      ],
+      "venue": "SAP Southern Studies",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.62486/ss2027109",
+      "openalex_url": "https://openalex.org/W7225268505",
+      "cited_by_count": 0,
+      "abstract": "Tourism and real estate development are advancing on the coastal localities of southern Sinaloa, Mexico, yet the perceptions of their residents are rarely measured. Using the preliminary data cut from the pilot survey of project FZ-HAB-0021 on the Factoriza UAS platform, this study described the initial behaviour of a fifteen-item scale with three dimensions, Presence of tourism, Living conditions and Rootedness, in Teacapán (Escuinapa) and Chametla (El Rosario). With a cross-sectional design, 20 cases out of a target of 100 were analysed while data collection remained open. Descriptive statistics, Cronbach’s alpha, McDonald’s omega total, exploratory factor analysis and Spearman correlations between dimensions were estimated. Rootedness showed acceptable internal consistency (α = .763; ω = .786), whereas Presence of tourism (α = .355) and Living conditions (α = .277) did not behave as homogeneous scales. The factor analysis, with KMO = .325, suggested two factors: one of rootedness and a bipolar one that opposes the presence of real estate and commercial tourism to housing affordability and the sufficiency of services. Living conditions and Rootedness were positively associated (ρ = .631, 95% CI [.219, .852]). The findings do not yet provide structural validity evidence and point to revisions of the instrument.",
+      "summary_zh": "【房地产金融】。论文标题：Tourism, gentrification and loss of habitability in Teacapán and Chametla。摘要概述：该研究围绕「Habitability、Tourism、Gentrification」相关议题展开，属于房地产金融方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：横截面分析、调查数据。",
+      "topics": [
+        "Habitability",
+        "Tourism",
+        "Gentrification",
+        "Scale (ratio)",
+        "Real estate"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Countermeasure or Expropriation? The G7’s April-June 2024 Decision on Frozen Russian Sovereign Assets, the US Repo Act, and the International Law Threshold Between Temporary Seizure and Permanent Confiscation",
+      "authors": [
+        "Ehab Habila"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.6887058",
+      "openalex_url": "https://openalex.org/W7171691827",
+      "cited_by_count": 0,
+      "abstract": "This article examines the legal distinction between lawful countermeasures and unlawful expropriation through the G7’s 2024 windfall-profit mechanism and the U.S. REPO Act concerning frozen Russian sovereign assets. It develops a three-part threshold for identifying when a temporary asset freeze acquires the legal character of permanent confiscation: (1) legislative intent to permanently reallocate assets, (2) substantial and irreversible redistribution of economic value, and (3) an acquisitive rather than compliance-inducing purpose. Applying this framework, the article argues that the G7 mechanism remains defensible, albeit on a narrow interpretation of reversibility, whereas the REPO Act constitutes confiscatory expropriation without a sufficiently established basis in positive international law. It concludes by highlighting the need for a multilateral legal framework capable of reconciling accountability, reparative justice, and the structural integrity of the international legal order.",
+      "summary_zh": "【金融经济学】。论文标题：Countermeasure or Expropriation? The G7’s April-June 2024 Decision on Frozen Russian Sovereign Assets, the US Repo Act, and the International Law Threshold Between Temporary Seizure and Permanent Confiscation。摘要概述：该研究围绕「Expropriation、Countermeasure、Confiscation」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Expropriation",
+        "Countermeasure",
+        "Confiscation",
+        "Business",
+        "Sovereignty"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Beyond Accuracy: Separating Reasoning Competence from Default Reasoning Behavior in Large Language Models — A Controlled Causal-Reasoning Study in Newtonian Physics, with a Cross-Domain Probe in Deterministic Mathematics",
+      "authors": [
+        "Cheng Zuo"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.7291619",
+      "openalex_url": "https://openalex.org/W7203540014",
+      "cited_by_count": 0,
+      "abstract": "How should an evaluation distinguish a model that can solve a causal problem from one that routinely expresses the relevant causal structure without being asked to? We use the Newton&amp;apos;s Laws Triplet Benchmark (NLTB) to evaluate GPT-4o, Claude Opus 4.8, and DeepSeek-v4-pro on accuracy together with a five-dimensional annotation of observable reasoning behavior (object and causal-variable identification, causal-direction articulation, variable parsimony, causal-chain narration), treated as behavioral indicators rather than direct evidence of an internal causal model. All three models are highly accurate, with little accuracy degradation under surface-isomorphic reformulation where tested, yet dissociate from two default behaviors. First, all three frequently re-derive a circuit time constant that is already given or irrelevant; removing a causal-statement step leaves this unchanged, while an explicit parsimony instruction reduces it in two models but not GPT-4o. Second, with the causal-statement step removed, all three still apply the correct governing law, while explicit verbalization of causal direction falls to 55%/40%/35% for Claude/GPT-4o/DeepSeek in the paired Tier-4 analysis. Demand controls recover both behaviors, separating elicitable competence from spontaneous behavior — evidence that accuracy and reasoning behavior are separable measurement targets, not that an internal causal model is established or refuted. A small exploratory mathematics extension shows a similar pattern (not used to support the main claims). Three benchmark-generator defects found during analysis show that ground truth must be validated before attributing model failures to reasoning. The study contributes a controlled evaluation framework and evidence that reasoning competence, expression, and prompt demand are distinct measurement targets.",
+      "summary_zh": "【金融经济学】。论文标题：Beyond Accuracy: Separating Reasoning Competence from Default Reasoning Behavior in Large Language Models — A Controlled Causal-Reasoning Study in Newtonian Physics, with a Cross-Domain Probe in Deterministic Mathematics。摘要概述：该研究围绕「Causal reasoning、Visual reasoning、Causal model」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。",
+      "topics": [
+        "Causal reasoning",
+        "Visual reasoning",
+        "Causal model",
+        "Deductive reasoning",
+        "Artificial intelligence"
+      ],
+      "source": "ssrn"
+    },
+    {
+      "title": "Robust inference for dynamic causal analysis: A Bayesian approach to weak instruments in macroeconomics",
+      "authors": [
+        "Domenico Giannone",
+        "Michele Lenza",
+        "Giorgio E. Primiceri"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-31",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.50964v1",
+      "cited_by_count": 0,
+      "abstract": "We develop Bayesian methods for inference on the dynamic effects of structural shocks identified with external instruments. Our approach relies on a prior that is agnostic about instrument strength, so that posterior uncertainty appropriately reflects weak identification, a common problem in macroeconomics. We show how to implement this approach in local projections and structural vector autoregressions.",
+      "summary_zh": "📌 研究问题：本文旨在解决使用外部工具变量识别结构冲击时，动态效应推断面临的弱识别问题。\n\n🔬 研究方法：本文提出了一种贝叶斯方法，通过构建不依赖工具变量强度的先验分布，并在局部投影和结构向量自回归模型中进行了实现。\n\n📊 核心发现：该方法能够使后验不确定性正确反映弱识别情况。\n\n💡 应用价值：这为宏观经济学中常见的弱工具变量问题提供了一种有效的解决方案，有助于更准确地分析动态因果关系。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "A Model of Research Competition and AI",
+      "authors": [
+        "Jingmin Huang",
+        "Chengqing Li",
+        "Jidong Zhou"
+      ],
+      "venue": "arXiv",
+      "published_date": "2026-12-31",
+      "doi_url": "",
+      "openalex_url": "http://arxiv.org/abs/2612.50900v1",
+      "cited_by_count": 0,
+      "abstract": "Artificial intelligence makes research cheaper to execute but does less for the generation of innovative ideas. We develop a model of research competition where researchers differ in their idea and execution abilities and compete for scientific recognition by choosing portfolios of routine and innovative projects. AI expands research output, but the resulting fiercer competition distorts project choices. As AI advances, it may initially stimulate innovative research but eventually tends to discourage it. AI weakly reduces each researcher's share of innovative projects, yet the aggregate innovative share can rise if AI disproportionately expands the output of more innovation-oriented researchers. Intensified competition can leave researchers worse off despite their productivity gains, with those of intermediate idea ability being particularly vulnerable. We further show that AI and a quota policy that limits individual research output tend to be complements in promoting innovation. Our framework applies to other settings, such as competition in content creation.",
+      "summary_zh": "📌 研究问题：AI如何影响研究竞争、项目选择以及研究人员的福利？\n\n🔬 研究方法：构建了一个研究竞争模型，考察研究人员在执行成本降低的情况下如何选择常规与创新项目组合。\n\n📊 核心发现：AI扩大了研究产出但加剧了竞争，扭曲了项目选择；随着AI进步，它最终倾向于抑制创新；AI与限制产出的配额政策在促进创新方面往往是互补的。\n\n💡 应用价值：该框架适用于内容创作等其他领域的竞争分析。",
+      "topics": [
+        "Economics",
+        "Finance"
+      ],
+      "source": "arxiv"
+    },
+    {
+      "title": "SAFE: State-contingent surveillance of structural repricing and speculative bubbles in carbon markets",
+      "authors": [
+        "Zi-Hao Qiu",
+        "Si-Yu Chen",
+        "Hong-Bao Yu"
+      ],
+      "venue": "International Review of Economics & Finance",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.1016/j.iref.2026.106153",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298398196",
+      "cited_by_count": 0,
+      "abstract": "The financialization of emissions trading systems (ETSs) creates a surveillance challenge: explosive allowance prices may reflect policy-consistent repricing or destabilizing speculative excess. We introduce SAFE, a state-contingent early-warning framework that combines recursive BSADF dating, distributional regime classification, and systemic-tension gating. SAFE dates explosive regimes using the information available at each date, empirically classifies episodes into interpretable repricing and speculative-excess classes, and maps multi-horizon probability forecasts into supervisory attention rules. Using daily data for the EU ETS, the New Zealand ETS, and the Korean ETS (K-ETS) from 2014 to 2023, we show that SAFE delivers high continuation-regime discrimination and preserves economically meaningful warning power under a stringent first-onset target. Under identical rolling out-of-sample protocols, SAFE outperforms pure BSADF rules, lagged-BSADF logit, duration-hazard, GARCH-AR, macro-logit, and persistence benchmarks. A -index classification audits, administrative-boundary filters, feature-block ablations, mechanism-alignment tests, and non-nested regime checks support the economic interpretation of the class probabilities. Limited alert budgets and asymmetric-cost exercises show how calibrated probabilities translate into operational monitoring rules for carbon-market stability. The results establish SAFE as a leakage-aware empirical surveillance architecture that converts ambiguity within explosive price episodes into auditable regime probabilities and differentiated monitoring responses.",
+      "summary_zh": "【绿色金融与可持续发展】。论文标题：SAFE: State-contingent surveillance of structural repricing and speculative bubbles in carbon markets。摘要概述：该研究围绕「Environmental Science、Economics」相关议题展开，属于绿色金融与可持续发展方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：GARCH 波动率模型、模型校准。",
+      "topics": [
+        "Environmental Science",
+        "Economics"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "Interpretable feature selection for Bitcoin return forecasting",
+      "authors": [
+        "Huei-Wen Teng",
+        "Yen-Ting Chen",
+        "Yen-Chang Lee"
+      ],
+      "venue": "International Review of Economics & Finance",
+      "published_date": "2027-01-01",
+      "doi_url": "https://doi.org/10.1016/j.iref.2026.106226",
+      "openalex_url": "https://api.semanticscholar.org/CorpusID:298482955",
+      "cited_by_count": 0,
+      "abstract": "Bitcoin’s volatility and complex market drivers make return prediction a challenging task, even for advanced machine learning models such as XGBoost. While ensemble methods are often considered robust to irrelevant variables, this study demonstrates that feature selection remains essential for improving predictive performance and model interpretability. We apply a statistically grounded feature selection technique, powershap , to a dataset of 22 technical, macroeconomic, and market indicators spanning 2014–2023 (Verhaeghe et al. 2022). Using a rolling-window design across multiple forecast horizons, we show that powershap substantially reduces out-of-sample prediction errors for both Regression and XGBoost. The results further reveal that technical indicators and selected market-based variables are consistently identified as informative features, while macroeconomic variables contribute little to short-horizon Bitcoin return prediction. The resulting trading strategy achieves a maximum annualized Sharpe ratio of 1.501 at the 14-day rebalancing horizon, compared with 1.12 without feature selection. Overall, the results demonstrate that statistically grounded feature selection enhances both forecast reliability and economic performance in Bitcoin return prediction.",
+      "summary_zh": "【资产定价】。论文标题：Interpretable feature selection for Bitcoin return forecasting。摘要概述：该研究围绕「Computer Science、Economics、Business」相关议题展开，属于资产定价方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、机器学习、XGBoost。",
+      "topics": [
+        "Computer Science",
+        "Economics",
+        "Business"
+      ],
+      "source": "semantic_scholar"
+    },
+    {
+      "title": "New Model for Analyzing Network Attacks to Protect Educational System Networks",
+      "authors": [
+        "Hayder Adnan Al Jasim",
+        "Karrar Falah Al-Tayyar"
+      ],
+      "venue": "Perfect: Journal of Smart Algorithms",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.62671/perfect.v4i1.335",
+      "openalex_url": "https://openalex.org/W7225575970",
+      "cited_by_count": 0,
+      "abstract": "Digital transformation has increased the dependence of educational institutions on reliable computer networks and secure information services. In Iraq, this development strengthens the need to protect institutional resources against malicious traffic while maintaining access for legitimate users. The problem addressed in this study is the accurate classification of normal network activity and multiple categories of cyberattacks. An intrusion detection framework based on extreme gradient boosting is proposed to analyze network flows through supervised machine learning. The framework incorporates data cleaning, missing-value treatment, label encoding, feature normalization, feature engineering, model training, and performance evaluation. Experiments use the intrusion detection benchmark released by the Canadian Institute for Cybersecurity in 2017, with eighty percent of the working data allocated to training and twenty percent to testing. The reported results show an accuracy of 98.70%, precision of 98.41%, recall of 99.11%, and a harmonic mean of precision and recall of 98.76%. These findings indicate promising classification performance and a useful balance between identifying attacks and maintaining prediction precision within the evaluated data. The results support further investigation of boosted decision trees for educational network protection. However, aggregate performance does not establish detection quality for every attack category or effectiveness in a live institutional environment. Further work should document class-level performance, clarify experimental settings, and evaluate representative educational network traffic before operational deployment.",
+      "summary_zh": "【金融经济学】。论文标题：New Model for Analyzing Network Attacks to Protect Educational System Networks。摘要概述：该研究围绕「Computer science、Intrusion detection system、Boosting (machine learning)」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：机器学习、梯度提升、实验方法。",
+      "topics": [
+        "Computer science",
+        "Intrusion detection system",
+        "Boosting (machine learning)",
+        "Precision and recall",
+        "Data mining"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Smart Sequencing of Social Media Microlearning for Higher Education: A Transparent Constraint-Based Algorithm",
+      "authors": [
+        "Serap Uğur"
+      ],
+      "venue": "Perfect: Journal of Smart Algorithms",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.62671/perfect.v4i1.339",
+      "openalex_url": "https://openalex.org/W7225581357",
+      "cited_by_count": 0,
+      "abstract": "Social media can extend learning beyond formal higher education settings, but platform-generated content order does not necessarily create a coherent pathway. This limitation is particularly important for social media learning based on brief microlearning objects. This study developed and computationally evaluated a transparent algorithm for content sequencing without using learner profiles, behavioral records, or institutional data. A controlled benchmark of 24 researcher-constructed objects on misinformation and digital verification was organized across seven themes and 42 prerequisite relations. The proposed algorithm restricted eligibility according to prerequisite satisfaction and cognitive stage, then selected among eligible objects using semantic continuity, difficulty smoothness, thematic coverage, and pedagogical content-type diversity. Its output was compared with random, prerequisite-only, semantic-only, and cognitive-only sequencing through six structural metrics, 1,771 weight configurations, and component-ablation tests. The proposed method produced no prerequisite violations, cognitive regressions, or large upward difficulty jumps. Prerequisite-only sequencing eliminated prerequisite violations but yielded a mean cognitive regression rate of .187, while semantic-only sequencing achieved the highest textual continuity but violated 57.1% of prerequisite relations. Rank correlations with the default sequence ranged from .976 to 1.000, and 537 weight configurations reproduced it exactly. The algorithm transparently balanced structural constraints and preference criteria within the benchmark. The findings verify its specified decision rules but do not establish improved human learning.",
+      "summary_zh": "【金融经济学】。论文标题：Smart Sequencing of Social Media Microlearning for Higher Education: A Transparent Constraint-Based Algorithm。摘要概述：该研究围绕「Computer science、Social media、Cognition」相关议题展开，属于金融经济学方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析。",
+      "topics": [
+        "Computer science",
+        "Social media",
+        "Cognition",
+        "Cognitive load",
+        "Algorithm"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Analysis of Elementary School Students' Reading Ability Using K-Means and Decision Tree Algorithms",
+      "authors": [
+        "Novhirtamely Kahar",
+        "Sukma Puspitorini",
+        "Irma Suana",
+        "Fery Purnama",
+        "Lailyn Puad"
+      ],
+      "venue": "International Journal of Engineering, Science and Information Technology",
+      "published_date": "2027-01-02",
+      "doi_url": "https://doi.org/10.52088/ijesty.v7i1.1978",
+      "openalex_url": "https://openalex.org/W7254167690",
+      "cited_by_count": 0,
+      "abstract": "Reading ability is a fundamental skill for elementary school students because it supports their understanding of learning materials. However, differences in reading performance are not always identified objectively through manual assessment. This study analyses students' reading abilities using K-Means clustering and Decision Tree classification based on reading speed and comprehension. The dataset comprised 100 elementary school students. Data processing was conducted using RapidMiner, while Python was used to develop the assessment system. K-Means grouped students into three categories: low, medium, and high reading ability. These cluster assignments were then used as class labels to train an interpretable Decision Tree model. The results identified 33 students in the low category, 30 in the medium category, and 37 in the high category. The manuscript reports a Silhouette Score of 0.4815, indicating some separation among the clusters; this value should be retained only if supported by a documented calculation procedure and software output. A comparison with parent questionnaire assessments, involving 47 respondents, yielded 39 matching records, corresponding to 82.98% agreement. This percentage represents agreement with parent assessments, not the predictive accuracy of the classification model. The proposed approach provides an exploratory, data-based description of reading ability patterns in the observed sample and may support structured identification of students' reading needs. However, the findings are limited by the sample size and the comparison criterion. Future research should involve larger samples, independent reading assessments, and transparent validation procedures to evaluate the reliability, generalizability, and usefulness of the proposed approach in educational settings",
+      "summary_zh": "📌 研究问题：如何客观识别小学生阅读能力的差异，以解决人工评估的主观性问题？\n\n🔬 研究方法：基于100名小学生的阅读速度和理解力数据，采用K-Means聚类算法将学生分为低、中、高三个能力组，并利用这些分组作为标签训练决策树分类模型。\n\n📊 核心发现：结果显示33名学生处于低能力组，30名为中等，37名为高等，轮廓系数为0.4815；与家长问卷评估相比，匹配率达到82.98%。\n\n💡 应用价值：该方法为观察样本中的阅读能力模式提供了探索性的数据描述，有助于结构化识别学生的阅读需求",
+      "topics": [
+        "Reading (process)",
+        "Computer science",
+        "Decision tree",
+        "Cluster analysis",
+        "Artificial intelligence"
+      ],
+      "source": "openalex"
+    },
+    {
+      "title": "Digital Divide in AI-Augmented Job Search: Differential Effects of AI Career Tools Across Demographic Groups",
+      "authors": [
+        "Leon Howard"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "published_date": "2026-12-30",
+      "doi_url": "https://doi.org/10.2139/ssrn.7788078",
+      "openalex_url": "https://openalex.org/W7252557736",
+      "cited_by_count": 0,
+      "abstract": "Proponents of generative artificial intelligence (AI) frequently frame AI career tools-such as automated resume builders, Ap plicant Tracking System (ATS) optimizers, and mock interview coaches-as labor market \"equalizers\" that democratize access to elite job search polish. Yet sociological theories of digital inequality warn that technological innovations often generate a \"Matthew Effect,\" disproportionately rewarding socioeconomically advantaged users possessing superior digital literacy. This paper tests these competing hypotheses using a nationally representative U.S. survey (N = 1,200 active job seekers) combined with a nested randomized field experiment (n = 600). We examine whether educational attainment, age, digital literacy, and socioeconomic status (SES) moderate the labor market returns to AI-augmented job search. Moderated regression analyses reveal stark distributional heterogeneity. While average treatment effects are positive (+6.8 percentage points in employer callback rates, p &amp;lt; 0.001), returns are heavily skewed toward advantaged demographics. Job seekers holding graduate or bachelor's degrees capture large, statistically significant gains (² = +0.52, p &amp;lt; 0.001), driven by proficient prompt iteration and critical output verification. Conversely, older job seekers (aged 50+) with low baseline digital literacy experience negative net returns (² =-0.18, p = 0.024) when using standard unguided AI tools, suffering from unedited AI hallucinations, generic boilerplate formatting, and cognitive interface overload. Crucially, in a secondary accessibility sub-arm, deploying guided, low-barrier onboarding and multilingual UI architecture-modeled on Offerum (offerum.work)-reduces the low-literacy penalty by 72.2%, restoring positive callback gains (+4.1 pp). These findings underscore that without inten tional accessibility design, AI career tools risk amplifying rather than narrowing labor market inequality.",
+      "summary_zh": "【金融科技】。论文标题：Digital Divide in AI-Augmented Job Search: Differential Effects of AI Career Tools Across Demographic Groups。摘要概述：该研究围绕「Callback、Seekers、Digital divide」相关议题展开，属于金融科技方向的研究。。结论要点：已基于原文英文摘要提炼主题信息，建议结合原文获取精确结论与量化结果。。研究方法：回归分析、随机实验、实验方法、调查数据、田野实验。",
+      "topics": [
+        "Callback",
+        "Seekers",
+        "Digital divide",
+        "Digital literacy",
+        "Psychology"
+      ],
+      "source": "ssrn"
+    }
+  ]
+}
